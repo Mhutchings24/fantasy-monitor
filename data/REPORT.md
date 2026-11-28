@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-28T17:44:07Z UTC
+Week 12 · record 3-8 · updated 2026-11-28T17:49:11Z UTC
 
 ## Lineup check
 Current lineup projects **104.6**, best possible **107.2**.
@@ -14,8 +14,8 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Bo Nix | QB | DEN | Corey Kiner | +2.4 | +0.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 158,880 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.2 | +0.0 | 32,457 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 159,620 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.2 | +0.0 | 32,664 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
 | Aaron Jones Sr. | RB | MIN | Corey Kiner | +1.7 | +0.5 | 0 |
@@ -38,7 +38,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 135.1 | 100% |
 | 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 127.9 | 97% |
 | 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 133.4 | 95% |
-| 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 113.9 | 55% |
+| 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 113.7 | 55% |
 | 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 119.4 | 56% |
 | 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 137.9 | 80% |
 | 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.7 | 17% |
@@ -53,7 +53,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give DJ Moore, get Derrick Henry from Gibbs me Nabers 😵‍💫: +1.9 pts/week for you, -0.5 for them.
 - **Possible** · Give Jordyn Tyson, get Ollie Gordon II from Bradsbaconisundercooked: +1.6 pts/week for you, -0.4 for them.
 - **Possible** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.5 pts/week for you, +0.1 for them.
-- **Possible** · Give Mike Evans, get Derrick Henry from Gibbs me Nabers 😵‍💫: +1.4 pts/week for you, -0.1 for them.
+- **Possible** · Give Mike Evans, get Derrick Henry from Gibbs me Nabers 😵‍💫: +1.3 pts/week for you, -0.1 for them.
 - **Possible** · Give Stefon Diggs, get Rhamondre Stevenson from Atticus Dean: +1.1 pts/week for you, -0.2 for them.
 
 ## Roster
