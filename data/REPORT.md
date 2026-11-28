@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-28T22:22:10Z UTC
+Week 12 · record 3-8 · updated 2026-11-28T22:27:13Z UTC
 
 ## Lineup check
 Current lineup projects **104.2**, best possible **106.9**.
@@ -14,8 +14,8 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Bo Nix | QB | DEN | Corey Kiner | +2.4 | +0.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 161,952 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.2 | +0.0 | 34,029 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 162,316 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.2 | +0.0 | 34,152 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
 | Aaron Jones Sr. | RB | MIN | Corey Kiner | +1.7 | +0.5 | 0 |
@@ -61,7 +61,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | LAR D/ST | DEF | LAR | starter |  | 7.5 | 5.9 | 5.9 | 6.3 |
 | Jake Bates | K | DET | starter |  | 8.4 | 9.0 | 8.6 | 8.5 |
 | Jared Goff | QB | DET | starter |  | 20.4 | 18.5 | 20.0 | 16.9 |
-| Quinshon Judkins | RB | CLE | starter |  | 13.3 | 12.5 | 11.5 | 11.2 |
+| Quinshon Judkins | RB | CLE | starter |  | 13.2 | 12.5 | 11.5 | 11.2 |
 | Jordan Mason | RB | MIN | starter |  | 10.8 | 11.0 | 10.0 | 10.1 |
 | George Kittle | TE | SF | starter |  | 11.3 | 12.2 | 12.3 | 13.9 |
 | Jordyn Tyson | WR | NO | starter |  | 11.8 | 11.2 | 11.0 | 11.4 |
