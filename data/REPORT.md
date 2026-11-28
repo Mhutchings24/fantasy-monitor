@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-28T22:37:18Z UTC
+Week 12 · record 3-8 · updated 2026-11-28T22:52:24Z UTC
 
 ## Lineup check
 Current lineup projects **104.2**, best possible **106.9**.
@@ -14,8 +14,8 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Bo Nix | QB | DEN | Corey Kiner | +2.4 | +0.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 134,828 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.2 | +0.0 | 29,394 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 135,240 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.2 | +0.0 | 29,502 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
 | Aaron Jones Sr. | RB | MIN | Corey Kiner | +1.7 | +0.5 | 0 |
@@ -41,7 +41,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 113.5 | 55% |
 | 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 119.3 | 56% |
 | 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 137.9 | 81% |
-| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.6 | 17% |
+| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.7 | 17% |
 | 9 | DeshaunDontTouchdownThere | 3-8 | 1301.2 | 1316.8 | 9 | 110.6 | 0% |
 | 10 | **Conorrhea ** | 3-8 | 1212.3 | 1374.8 | 10 | 108.2 | 0% |
 
@@ -63,7 +63,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jared Goff | QB | DET | starter |  | 20.4 | 18.5 | 20.0 | 16.9 |
 | Quinshon Judkins | RB | CLE | starter |  | 13.2 | 12.5 | 11.5 | 11.2 |
 | Jordan Mason | RB | MIN | starter |  | 10.8 | 11.0 | 10.0 | 10.1 |
-| George Kittle | TE | SF | starter |  | 11.3 | 12.2 | 12.3 | 13.9 |
+| George Kittle | TE | SF | starter |  | 11.3 | 12.1 | 12.3 | 13.9 |
 | Jordyn Tyson | WR | NO | starter |  | 11.8 | 11.2 | 11.0 | 11.4 |
 | Mike Evans | WR | SF | starter | Questionable | 10.8 | 13.6 | 13.8 | 15.4 |
 | DJ Moore | WR | BUF | starter |  | 10.1 | 12.9 | 13.2 | 14.1 |
