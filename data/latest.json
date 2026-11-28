@@ -1,5 +1,5 @@
 {
- "content_hash": "79143ee81633b61a2d198746e4e30faeace83e03",
+ "content_hash": "af3ece11275a13bfdb5c5518c694de6090e3e52e",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -424,8 +424,8 @@
    "adds_24h": 0,
    "name": "Quentin Johnston",
    "pos": "WR",
-   "proj_4wk": 29.4,
-   "proj_this_week": 6.86,
+   "proj_4wk": 29.3,
+   "proj_this_week": 6.79,
    "status": null,
    "team": "LAC"
   },
@@ -467,21 +467,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "SF D/ST",
-   "pos": "DEF",
-   "proj_4wk": 28.6,
-   "proj_this_week": 6.29,
-   "status": null,
-   "team": "SF"
-  },
-  {
-   "adds_24h": 0,
    "name": "Cameron Dicker",
    "pos": "K",
    "proj_4wk": 28.6,
    "proj_this_week": 6.57,
    "status": null,
    "team": "LAC"
+  },
+  {
+   "adds_24h": 0,
+   "name": "SF D/ST",
+   "pos": "DEF",
+   "proj_4wk": 28.6,
+   "proj_this_week": 6.29,
+   "status": null,
+   "team": "SF"
   },
   {
    "adds_24h": 0,
@@ -602,6 +602,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Kimani Vidal",
+   "pos": "RB",
+   "proj_4wk": 26.9,
+   "proj_this_week": 8.2,
+   "status": null,
+   "team": "LAC"
+  },
+  {
+   "adds_24h": 0,
    "name": "Greg Dulcich",
    "pos": "TE",
    "proj_4wk": 26.9,
@@ -626,15 +635,6 @@
    "proj_this_week": 7.79,
    "status": null,
    "team": "NE"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Kimani Vidal",
-   "pos": "RB",
-   "proj_4wk": 26.4,
-   "proj_this_week": 7.67,
-   "status": null,
-   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -731,7 +731,7 @@
    "name": "Josh Cameron",
    "pos": "WR",
    "proj_4wk": 21.6,
-   "proj_this_week": 9.66,
+   "proj_this_week": 9.68,
    "status": null,
    "team": "JAX"
   },
@@ -739,8 +739,8 @@
    "adds_24h": 273510,
    "name": "DJ Uiagalelei",
    "pos": "QB",
-   "proj_4wk": 12.2,
-   "proj_this_week": 12.16,
+   "proj_4wk": 12.1,
+   "proj_this_week": 12.09,
    "status": null,
    "team": "LAC"
   },
@@ -775,8 +775,8 @@
    "adds_24h": 44924,
    "name": "Mac Jones",
    "pos": "QB",
-   "proj_4wk": 10.8,
-   "proj_this_week": 10.81,
+   "proj_4wk": 11.2,
+   "proj_this_week": 11.21,
    "status": null,
    "team": "SF"
   },
@@ -820,8 +820,8 @@
    "adds_24h": 19996,
    "name": "LeQuint Allen Jr.",
    "pos": "RB",
-   "proj_4wk": 11.6,
-   "proj_this_week": 6.91,
+   "proj_4wk": 10.7,
+   "proj_this_week": 6.01,
    "status": null,
    "team": "JAX"
   },
@@ -862,7 +862,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-11-28T15:26:43Z",
+ "generated_at": "2026-11-28T15:31:46Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -928,7 +928,7 @@
    {
     "name": "Mike Evans",
     "pid": "2216",
-    "proj": 10.45,
+    "proj": 10.4,
     "slot": "FLEX"
    },
    {
@@ -944,8 +944,8 @@
     "slot": "DEF"
    }
   ],
-  "best_projected": 106.37,
-  "current_projected": 103.69,
+  "best_projected": 106.32,
+  "current_projected": 103.64,
   "gain": 2.68,
   "problems": [],
   "source": "matchup week 12",
@@ -1050,12 +1050,12 @@
    "week": 11
   },
   "matchup": {
-   "my_proj": 103.7,
-   "opp_best_possible": 139.94,
+   "my_proj": 103.6,
+   "opp_best_possible": 139.95,
    "opp_proj": 137.0,
    "opponent": "Gibbs me Nabers 😵‍💫",
    "opponent_record": "6-5",
-   "win_prob": 0.173
+   "win_prob": 0.172
   },
   "playoff": {
    "playoff_teams": 6,
@@ -1069,7 +1069,7 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.329,
+    "first_seed_odds": 0.328,
     "losses": 4,
     "mine": false,
     "pa": 1453.28,
@@ -1090,7 +1090,7 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.445,
+    "first_seed_odds": 0.443,
     "losses": 4,
     "mine": false,
     "pa": 1412.1,
@@ -1111,7 +1111,7 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.16,
+    "first_seed_odds": 0.163,
     "losses": 4,
     "mine": false,
     "pa": 1288.58,
@@ -1141,7 +1141,7 @@
     "power_rank": 3,
     "proj_avg": 133.3,
     "proj_by_week": {
-     "12": 139.94,
+     "12": 139.95,
      "13": 126.96,
      "14": 135.17,
      "15": 131.19
@@ -1153,16 +1153,16 @@
     "wins": 6
    },
    {
-    "first_seed_odds": 0.003,
+    "first_seed_odds": 0.004,
     "losses": 5,
     "mine": false,
     "pa": 1301.3,
     "pf": 1344.66,
-    "playoff_odds": 0.564,
+    "playoff_odds": 0.565,
     "power_rank": 8,
-    "proj_avg": 114.7,
+    "proj_avg": 114.8,
     "proj_by_week": {
-     "12": 107.12,
+     "12": 107.59,
      "13": 119.33,
      "14": 117.66,
      "15": 114.66
@@ -1179,11 +1179,11 @@
     "mine": false,
     "pa": 1223.72,
     "pf": 1269.3,
-    "playoff_odds": 0.552,
+    "playoff_odds": 0.553,
     "power_rank": 7,
     "proj_avg": 119.3,
     "proj_by_week": {
-     "12": 128.34,
+     "12": 128.48,
      "13": 102.0,
      "14": 121.94,
      "15": 124.9
@@ -1200,7 +1200,7 @@
     "mine": false,
     "pa": 1397.48,
     "pf": 1389.34,
-    "playoff_odds": 0.803,
+    "playoff_odds": 0.802,
     "power_rank": 1,
     "proj_avg": 137.9,
     "proj_by_week": {
@@ -1244,9 +1244,9 @@
     "pf": 1301.24,
     "playoff_odds": 0.001,
     "power_rank": 9,
-    "proj_avg": 110.2,
+    "proj_avg": 110.1,
     "proj_by_week": {
-     "12": 117.57,
+     "12": 116.89,
      "13": 106.53,
      "14": 106.96,
      "15": 109.84
@@ -1267,7 +1267,7 @@
     "power_rank": 10,
     "proj_avg": 108.1,
     "proj_by_week": {
-     "12": 106.37,
+     "12": 106.32,
      "13": 109.55,
      "14": 107.56,
      "15": 108.85
@@ -1393,7 +1393,7 @@
    "pid": "2216",
    "pos": "WR",
    "proj_by_week": {
-    "12": 10.45,
+    "12": 10.4,
     "13": 13.69,
     "14": 13.78,
     "15": 15.43
@@ -1920,8 +1920,8 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 0.77,
-   "gain_window": 2.05,
+   "gain_this_week": 0.82,
+   "gain_window": 2.1,
    "name": "Aaron Jones Sr.",
    "pid": "4199",
    "pos": "RB",
