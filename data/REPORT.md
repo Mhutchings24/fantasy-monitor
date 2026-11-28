@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-28T18:55:11Z UTC
+Week 12 · record 3-8 · updated 2026-11-28T19:00:15Z UTC
 
 ## Lineup check
-Current lineup projects **103.7**, best possible **106.4**.
+Current lineup projects **103.7**, best possible **106.3**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (12.8) over DJ Moore (WR, BUF) (10.1)
 
@@ -14,9 +14,9 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Bo Nix | QB | DEN | Corey Kiner | +2.4 | +0.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 160,516 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.2 | +0.0 | 32,991 |
-| Aaron Jones Sr. | RB | MIN | Corey Kiner | +1.9 | +0.6 | 0 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 161,056 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.2 | +0.0 | 33,168 |
+| Aaron Jones Sr. | RB | MIN | Corey Kiner | +2.0 | +0.7 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.0 | 0 |
@@ -27,7 +27,7 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 **K stream this week:** add Spencer Shrader for Jake Bates (+0.4 pts this week)
 
 ## This week's matchup
-vs **Gibbs me Nabers 😵‍💫** (6-5): you **103.7** – 136.9 projected · win chance **17%**
+vs **Gibbs me Nabers 😵‍💫** (6-5): you **103.6** – 136.9 projected · win chance **17%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -35,7 +35,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 7-4 | 1520.8 | 1453.3 | 4 | 128.2 | 100% |
-| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 135.1 | 100% |
+| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 135.0 | 100% |
 | 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 127.9 | 97% |
 | 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 133.4 | 95% |
 | 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 113.5 | 55% |
@@ -52,7 +52,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +2.1 pts/week for you, -0.3 for them.
 - **Possible** · Give Jordyn Tyson, get Ollie Gordon II from Bradsbaconisundercooked: +1.6 pts/week for you, -0.4 for them.
 - **Possible** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.5 pts/week for you, +0.1 for them.
-- **Possible** · Give Mike Evans, get Derrick Henry from Gibbs me Nabers 😵‍💫: +1.4 pts/week for you, -0.1 for them.
+- **Possible** · Give Mike Evans, get Derrick Henry from Gibbs me Nabers 😵‍💫: +1.5 pts/week for you, -0.1 for them.
 - **Possible** · Give Stefon Diggs, get Rhamondre Stevenson from Atticus Dean: +1.1 pts/week for you, -0.2 for them.
 - **Possible** · Give DJ Moore, get Chase Brown from Bradsbaconisundercooked: +1.0 pts/week for you, -0.4 for them.
 
@@ -66,7 +66,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jordan Mason | RB | MIN | starter |  | 10.8 | 11.0 | 10.0 | 10.1 |
 | George Kittle | TE | SF | starter |  | 11.0 | 12.1 | 12.3 | 13.9 |
 | Jordyn Tyson | WR | NO | starter |  | 11.8 | 11.2 | 11.0 | 11.4 |
-| Mike Evans | WR | SF | starter | Questionable | 10.6 | 13.6 | 13.8 | 15.4 |
+| Mike Evans | WR | SF | starter | Questionable | 10.5 | 13.6 | 13.8 | 15.4 |
 | DJ Moore | WR | BUF | starter |  | 10.1 | 12.9 | 13.2 | 14.1 |
 | Rico Dowdle | RB | PIT | bench |  | 7.9 | 8.6 | 7.4 | 7.5 |
 | Corey Kiner | RB | NE | bench |  | 7.6 | 5.8 | 6.2 | 3.5 |
