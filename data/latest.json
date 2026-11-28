@@ -1,5 +1,5 @@
 {
- "content_hash": "a64651e5e7e41abd503cbb316c86fafc77ad88a7",
+ "content_hash": "535e11ffad10aac94da8f1f2383cb51f4e5fa1e0",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -430,15 +430,6 @@
    "team": "LAC"
   },
   {
-   "adds_24h": 0,
-   "name": "Kalif Raymond",
-   "pos": "WR",
-   "proj_4wk": 29.0,
-   "proj_this_week": 7.68,
-   "status": null,
-   "team": "CHI"
-  },
-  {
    "adds_24h": 20146,
    "name": "Xavier Hutchinson",
    "pos": "WR",
@@ -446,6 +437,15 @@
    "proj_this_week": 8.25,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Kalif Raymond",
+   "pos": "WR",
+   "proj_4wk": 29.0,
+   "proj_this_week": 7.68,
+   "status": null,
+   "team": "CHI"
   },
   {
    "adds_24h": 0,
@@ -862,7 +862,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-11-28T17:59:18Z",
+ "generated_at": "2026-11-28T18:04:21Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1162,7 +1162,7 @@
     "power_rank": 8,
     "proj_avg": 113.6,
     "proj_by_week": {
-     "12": 106.71,
+     "12": 106.67,
      "13": 118.43,
      "14": 116.22,
      "15": 112.98
