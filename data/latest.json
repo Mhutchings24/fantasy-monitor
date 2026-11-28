@@ -1,5 +1,5 @@
 {
- "content_hash": "92300581b6ccba039ffc41a2e0058fa012e95dfd",
+ "content_hash": "21844198614b0ad9d74978dd243deaee1db326f8",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -214,6 +214,15 @@
    "team": "TEN"
   },
   {
+   "adds_24h": 31743,
+   "name": "Darren Waller",
+   "pos": "TE",
+   "proj_4wk": 34.7,
+   "proj_this_week": 8.3,
+   "status": null,
+   "team": "CAR"
+  },
+  {
    "adds_24h": 27670,
    "name": "Dylan Sampson",
    "pos": "RB",
@@ -257,15 +266,6 @@
    "proj_this_week": 8.04,
    "status": null,
    "team": "SEA"
-  },
-  {
-   "adds_24h": 31743,
-   "name": "Darren Waller",
-   "pos": "TE",
-   "proj_4wk": 33.4,
-   "proj_this_week": 7.06,
-   "status": "Questionable",
-   "team": "CAR"
   },
   {
    "adds_24h": 15033,
@@ -430,15 +430,6 @@
    "team": "LAC"
   },
   {
-   "adds_24h": 0,
-   "name": "Kalif Raymond",
-   "pos": "WR",
-   "proj_4wk": 29.0,
-   "proj_this_week": 7.68,
-   "status": null,
-   "team": "CHI"
-  },
-  {
    "adds_24h": 19985,
    "name": "Xavier Hutchinson",
    "pos": "WR",
@@ -446,6 +437,15 @@
    "proj_this_week": 8.25,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Kalif Raymond",
+   "pos": "WR",
+   "proj_4wk": 29.0,
+   "proj_this_week": 7.68,
+   "status": null,
+   "team": "CHI"
   },
   {
    "adds_24h": 0,
@@ -862,7 +862,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-11-28T17:49:11Z",
+ "generated_at": "2026-11-28T17:54:14Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1069,7 +1069,7 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.327,
+    "first_seed_odds": 0.329,
     "losses": 4,
     "mine": false,
     "pa": 1453.28,
@@ -1090,7 +1090,7 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.446,
+    "first_seed_odds": 0.448,
     "losses": 4,
     "mine": false,
     "pa": 1412.1,
@@ -1111,12 +1111,12 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.164,
+    "first_seed_odds": 0.158,
     "losses": 4,
     "mine": false,
     "pa": 1288.58,
     "pf": 1326.64,
-    "playoff_odds": 0.968,
+    "playoff_odds": 0.967,
     "power_rank": 5,
     "proj_avg": 127.9,
     "proj_by_week": {
@@ -1132,7 +1132,7 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.059,
+    "first_seed_odds": 0.061,
     "losses": 5,
     "mine": false,
     "pa": 1400.04,
@@ -1158,13 +1158,13 @@
     "mine": false,
     "pa": 1301.3,
     "pf": 1344.66,
-    "playoff_odds": 0.551,
+    "playoff_odds": 0.549,
     "power_rank": 8,
-    "proj_avg": 113.7,
+    "proj_avg": 113.6,
     "proj_by_week": {
      "12": 106.71,
      "13": 118.43,
-     "14": 116.61,
+     "14": 116.22,
      "15": 112.98
     },
     "rank": 5,
@@ -1179,7 +1179,7 @@
     "mine": false,
     "pa": 1223.72,
     "pf": 1269.3,
-    "playoff_odds": 0.562,
+    "playoff_odds": 0.565,
     "power_rank": 7,
     "proj_avg": 119.4,
     "proj_by_week": {
@@ -1200,7 +1200,7 @@
     "mine": false,
     "pa": 1397.48,
     "pf": 1389.34,
-    "playoff_odds": 0.802,
+    "playoff_odds": 0.803,
     "power_rank": 1,
     "proj_avg": 137.9,
     "proj_by_week": {
@@ -1244,9 +1244,9 @@
     "pf": 1301.24,
     "playoff_odds": 0.001,
     "power_rank": 9,
-    "proj_avg": 110.1,
+    "proj_avg": 110.6,
     "proj_by_week": {
-     "12": 116.89,
+     "12": 119.0,
      "13": 106.63,
      "14": 106.96,
      "15": 109.84
