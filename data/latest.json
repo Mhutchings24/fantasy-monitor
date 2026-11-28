@@ -1,5 +1,5 @@
 {
- "content_hash": "f3000ee5060b908dfd8408c2c391ff10134c72dd",
+ "content_hash": "a91cd28f3cc78a2b79d52837d8550f5324d23890",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -209,7 +209,7 @@
    "name": "Chimere Dike",
    "pos": "WR",
    "proj_4wk": 35.9,
-   "proj_this_week": 8.49,
+   "proj_this_week": 8.5,
    "status": null,
    "team": "TEN"
   },
@@ -467,21 +467,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "SF D/ST",
-   "pos": "DEF",
-   "proj_4wk": 28.6,
-   "proj_this_week": 6.29,
-   "status": null,
-   "team": "SF"
-  },
-  {
-   "adds_24h": 0,
    "name": "Cameron Dicker",
    "pos": "K",
    "proj_4wk": 28.6,
    "proj_this_week": 6.57,
    "status": null,
    "team": "LAC"
+  },
+  {
+   "adds_24h": 0,
+   "name": "SF D/ST",
+   "pos": "DEF",
+   "proj_4wk": 28.6,
+   "proj_this_week": 6.29,
+   "status": null,
+   "team": "SF"
   },
   {
    "adds_24h": 0,
@@ -862,7 +862,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-11-28T14:24:58Z",
+ "generated_at": "2026-11-28T14:30:02Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1111,7 +1111,7 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.159,
+    "first_seed_odds": 0.16,
     "losses": 4,
     "mine": false,
     "pa": 1288.58,
@@ -1246,7 +1246,7 @@
     "power_rank": 9,
     "proj_avg": 110.3,
     "proj_by_week": {
-     "12": 117.58,
+     "12": 117.57,
      "13": 106.64,
      "14": 106.96,
      "15": 109.84
