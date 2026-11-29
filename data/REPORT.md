@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-29T14:36:45Z UTC
+Week 12 · record 3-8 · updated 2026-11-29T14:39:39Z UTC
 
 ## Lineup check
 Current lineup projects **104.6**, best possible **107.3**.
@@ -13,9 +13,9 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Sam Darnold | QB | SEA | Corey Kiner | +2.4 | +0.0 | 17,733 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.4 | +0.0 | 17,274 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.4 | +0.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 52,712 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 50,900 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.0 | 0 |
