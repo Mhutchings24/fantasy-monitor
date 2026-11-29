@@ -1,5 +1,5 @@
 {
- "content_hash": "584976eefb5dd3f01215236558f3037a525a82c2",
+ "content_hash": "16341cef750dbe6f1cfc29fa7dec9e4b7599d788",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -584,15 +584,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cade Otton",
-   "pos": "TE",
-   "proj_4wk": 27.1,
-   "proj_this_week": 6.19,
-   "status": null,
-   "team": "TB"
-  },
-  {
-   "adds_24h": 0,
    "name": "Andy Borregales",
    "pos": "K",
    "proj_4wk": 27.1,
@@ -602,12 +593,30 @@
   },
   {
    "adds_24h": 0,
+   "name": "Cade Otton",
+   "pos": "TE",
+   "proj_4wk": 27.1,
+   "proj_this_week": 6.19,
+   "status": null,
+   "team": "TB"
+  },
+  {
+   "adds_24h": 0,
    "name": "Greg Dulcich",
    "pos": "TE",
    "proj_4wk": 26.9,
    "proj_this_week": 6.79,
    "status": null,
    "team": "MIA"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Courtland Sutton",
+   "pos": "WR",
+   "proj_4wk": 26.8,
+   "proj_this_week": 6.92,
+   "status": null,
+   "team": "DEN"
   },
   {
    "adds_24h": 0,
@@ -718,15 +727,6 @@
    "team": "ATL"
   },
   {
-   "adds_24h": 36890,
-   "name": "NE D/ST",
-   "pos": "DEF",
-   "proj_4wk": 24.3,
-   "proj_this_week": 8.25,
-   "status": null,
-   "team": "NE"
-  },
-  {
    "adds_24h": 159084,
    "name": "DJ Uiagalelei",
    "pos": "QB",
@@ -761,6 +761,15 @@
    "proj_this_week": 7.33,
    "status": null,
    "team": "MIN"
+  },
+  {
+   "adds_24h": 36890,
+   "name": "NE D/ST",
+   "pos": "DEF",
+   "proj_4wk": 24.3,
+   "proj_this_week": 8.25,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 29529,
@@ -835,7 +844,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-11-29T14:34:34Z",
+ "generated_at": "2026-11-29T14:36:45Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
