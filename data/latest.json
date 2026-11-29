@@ -1,5 +1,5 @@
 {
- "content_hash": "5f2352a31ed89ad01801c9438e307a8ded5cb453",
+ "content_hash": "db448830bf9ca1fcc51614680bdf803f214bcfba",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -205,15 +205,6 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 16870,
-   "name": "Dylan Sampson",
-   "pos": "RB",
-   "proj_4wk": 34.7,
-   "proj_this_week": 9.05,
-   "status": null,
-   "team": "CLE"
-  },
-  {
    "adds_24h": 43200,
    "name": "Darren Waller",
    "pos": "TE",
@@ -221,6 +212,15 @@
    "proj_this_week": 8.32,
    "status": null,
    "team": "CAR"
+  },
+  {
+   "adds_24h": 16870,
+   "name": "Dylan Sampson",
+   "pos": "RB",
+   "proj_4wk": 34.7,
+   "proj_this_week": 9.05,
+   "status": null,
+   "team": "CLE"
   },
   {
    "adds_24h": 0,
@@ -835,7 +835,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-11-29T13:38:41Z",
+ "generated_at": "2026-11-29T13:43:45Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
