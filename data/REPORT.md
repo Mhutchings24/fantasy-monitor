@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-29T23:43:01Z UTC
+Week 12 · record 3-8 · updated 2026-11-29T23:53:07Z UTC
 
 ## Lineup check
 Current lineup projects **107.7**, best possible **110.5**.
@@ -14,7 +14,7 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Bo Nix | QB | DEN | Corey Kiner | +2.4 | +0.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 71,732 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 71,812 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.0 | 0 |
@@ -35,10 +35,10 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 1 | Bradsgay | 7-4 | 1520.8 | 1453.3 | 4 | 127.3 | 100% |
 | 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 133.1 | 100% |
 | 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 124.5 | 96% |
-| 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 130.1 | 92% |
+| 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 130.2 | 92% |
 | 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 114.4 | 58% |
 | 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 119.1 | 56% |
-| 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 138.1 | 81% |
+| 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 138.0 | 81% |
 | 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.2 | 18% |
 | 9 | DeshaunDontTouchdownThere | 3-8 | 1301.2 | 1316.8 | 10 | 110.3 | 0% |
 | 10 | **Conorrhea ** | 3-8 | 1212.3 | 1374.8 | 9 | 111.4 | 0% |
@@ -48,7 +48,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 
 - **Likely** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.1 pts/week for you, +1.1 for them.
 - **Possible** · Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.1 pts/week for you, -0.2 for them.
-- **Possible** · Give DJ Moore, get Derrick Henry from Gibbs me Nabers 😵‍💫: +2.0 pts/week for you, -0.4 for them.
+- **Possible** · Give DJ Moore, get Derrick Henry from Gibbs me Nabers 😵‍💫: +1.9 pts/week for you, -0.4 for them.
 - **Possible** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.5 pts/week for you, +0.0 for them.
 - **Possible** · Give Jordan Mason, get Ollie Gordon II from Bradsbaconisundercooked: +1.5 pts/week for you, -0.3 for them.
 - **Possible** · Give Mike Evans, get Jonathan Taylor from Monangynecologist: +1.5 pts/week for you, -0.3 for them.
@@ -63,13 +63,13 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jared Goff | QB | DET | starter |  | 20.4 | 18.2 | 20.0 | 16.9 |
 | Quinshon Judkins | RB | CLE | starter |  | 13.6 | 12.4 | 11.5 | 11.2 |
 | Jordan Mason | RB | MIN | starter |  | 10.7 | 11.2 | 10.1 | 10.1 |
-| George Kittle | TE | SF | starter |  | 12.1 | 13.5 | 13.9 | 15.5 |
-| Mike Evans | WR | SF | starter |  | 13.5 | 15.0 | 15.5 | 17.1 |
-| Jordyn Tyson | WR | NO | starter |  | 11.5 | 11.3 | 11.0 | 11.4 |
+| George Kittle | TE | SF | starter |  | 12.1 | 13.4 | 13.9 | 15.5 |
+| Mike Evans | WR | SF | starter |  | 13.5 | 14.9 | 15.5 | 17.1 |
+| Jordyn Tyson | WR | NO | starter |  | 11.5 | 11.2 | 11.0 | 11.4 |
 | DJ Moore | WR | BUF | starter |  | 10.1 | 13.0 | 13.2 | 14.1 |
 | Rico Dowdle | RB | PIT | bench |  | 7.9 | 8.1 | 7.4 | 7.5 |
 | Corey Kiner | RB | NE | bench |  | 7.6 | 5.9 | 6.2 | 3.5 |
-| Josh Jacobs | RB | GB | reserve | Out | 0.0 | 15.5 | 13.2 | 14.3 |
+| Josh Jacobs | RB | GB | reserve | Out | 0.0 | 15.4 | 13.2 | 14.3 |
 | Stefon Diggs | WR | WAS | bench |  | 12.9 | 13.8 | 12.3 | 12.4 |
 | Keenan Allen | WR | SF | bench |  | 6.4 | 6.2 | 6.2 | 7.1 |
 | Omar Cooper Jr. | WR | NYJ | bench | Out | 0.0 | 0.0 | 9.7 | 11.0 |
