@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 12
+- [Sun Nov 29 · Flash 14:05](2026/week-12/2026-11-29-flash-1405.md) — Evans is active and his tag is cleared, and he now projects higher than Diggs. Keep Evans in. No move needed before the 2:25 PM MT lock.
 - [Sun Nov 29 · Game day 12:49](2026/week-12/2026-11-29-gameday-1249.md) — Lineup change: Tyson/Moore locked, Diggs still benched. Start Diggs over Evans (Q, Achilles) before 2:25 PM MT (Medium). If both are out, start Allen.
 - [Sun Nov 29 · Game day 09:44](2026/week-12/2026-11-29-gameday-0944.md) — Lineup change: Diggs still benched. Start Diggs over Tyson before 11 AM MT (both active). Keep Mason. Allen is the pivot if Evans is inactive at 12:55 PM MT.
 - [Sun Nov 29 · AM](2026/week-12/2026-11-29-am.md) — Lineup change: Diggs still benched. Start Diggs over Tyson before 11 AM MT (Medium–High). Keep Evans (expected to play, Schefter); Allen if inactive at 12:55 PM MT. Mason stays at RB2; no adds.
