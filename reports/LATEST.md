@@ -1,87 +1,94 @@
-# Week 12 · Sat Nov 28 PM report
-_Conorrhea · No Fun League · record 3-8 · data as of 5:35 PM MT (fresh monitor run 46207228597 succeeded)_
+# Week 12 · Sun Nov 29 AM report
+_Conorrhea · No Fun League · record 3-8 · data as of 7:36 AM MT (fresh monitor run 46273763471 succeeded)_
 
 ## Bottom line
-- **Lineup is still unfixed: start Stefon Diggs, bench Jordyn Tyson** before **Sun 11:00 AM MT** (NO @ CIN locks at 1 PM ET). As of 5:35 PM MT, Tyson is still starting and Diggs is on the bench. Diggs is officially off Washington's injury report. **High.**
-- **Keep Mike Evans in.** Still Questionable (Achilles tendinitis). He missed Wednesday, then practiced Thu/Fri (limited). There's no Saturday downgrade. **Medium.**
-- **Sun ~12:55 PM MT:** check SF inactives. If Evans is out, start **Keenan Allen** (same 4:25 PM ET game) before **2:25 PM MT**.
-- **Optional: add Aaron Jones Sr. ($0) for Corey Kiner** and start him over Jordan Mason before Sun 11 AM MT. **Low.**
-- Win chance is still **~3–5% (est.)**. Play for ceiling.
+- **Lineup change: start Stefon Diggs and bench Jordyn Tyson before 11:00 AM MT** (NO @ CIN locks at 1 PM ET). In the 7:36 AM MT data, Tyson is still starting and Diggs is still on the bench. **Medium–High.**
+- **Keep Mike Evans in.** Adam Schefter says he's expected to play (Nov 29, 8:30 AM ET). **High.**
+- **12:55 PM MT:** check SF inactives. If Evans is inactive, start **Keenan Allen** before **2:25 PM MT** (4:25 PM ET lock).
+- **Drop the Aaron Jones idea.** Mason out-snapped him last week, and Jones no longer shows in the free-agent pool. Keep Mason.
+- Win chance is still **~3–5% (est.)**. Nothing else to do today. Save the **$78 FAAB** for Week 13.
 
 ## Recommended lineup
 | Slot | Player | Game (ET) | Proj | Plays? | Confidence | Why |
 |---|---|---|---|---|---|---|
 | QB | Jared Goff | CHI @ DET · Thu (final) | ~17 actual | Played | — | Locked |
-| RB | Quinshon Judkins | LV @ CLE · Sun 8:20 | 13.4 | ~95% (est.) | High | Not on CLE's report. He's the lead back in a home game |
-| RB | Jordan Mason (or Aaron Jones if added) | ATL @ MIN · Sun 1:00 | 10.7 | ~95% (est.) | Low | Neither RB is on MIN's final report. MIN is a home favorite vs a 3-7 ATL |
-| WR | **Stefon Diggs** (start; now benched) | WAS @ ARI · Sun 4:25 | 12.8 | ~97% (est.) | High | Off the injury report (CBS/RotoWire). ARI is on its backup QB |
-| WR | Mike Evans | SEA @ SF · Sun 4:25 | 10.8 (≈9.5 with Mac Jones) | ~85% (est.) | Medium | Q, limited Thu/Fri. "Likely to play" (LWOS/Yahoo). Watkins is out |
-| TE | George Kittle | SEA @ SF · Sun 4:25 | 11.3 | ~97% (est.) | High | Not on SF's final report |
+| RB | Quinshon Judkins | LV @ CLE · **Sun 8:20** | 13.8 | ~97% (est.) | High | Not on CLE's report. CLE −6, total 38.5, heavy rain: run-first script |
+| RB | Jordan Mason | ATL @ MIN · Sun 1:00 | 10.7 | ~97% (est.) | Medium | Led MIN in snaps Wk 11 (42% vs Jones 39%). Not on the final report |
+| WR | **Stefon Diggs** (start; now benched) | WAS @ ARI · Sun 4:25 | 12.8 | ~97% (est.) | Medium–High | Off the injury report Nov 27. SI: start. ARI on its backup QB |
+| WR | Mike Evans | SEA @ SF · Sun 4:25 | 10.8 | ~92% (est.) | High | Q (Achilles), but "expected to play" (Schefter, Nov 29) |
+| TE | George Kittle | SEA @ SF · Sun 4:25 | 11.3 | ~97% (est.) | High | No designation |
 | FLEX | DJ Moore | KC @ BUF · Thu (final) | ~3.5 actual | Played | — | Locked |
 | K | Jake Bates | CHI @ DET · Thu (final) | final | Played | — | Locked |
 | DEF | LAR D/ST | GB @ LAR · Wed (final) | final | Played | — | Locked |
 
-**Bench:** Tyson, Allen (the 4:25 pivot), Dowdle, Kiner, Cooper (Out), Jacobs (IR), Adams (IR).
+**Bench:** Tyson, Allen (the 4:25 pivot), Dowdle (played Fri), Kiner, Cooper (Out), Jacobs (IR), Adams (IR).
 
 ## This week's matchup
-vs **Gibbs me Nabers 😵‍💫** (6-5). The monitor shows **104.3 vs 136.9 (18%)**, but it still counts projections for games already played. Goff (~17) and Moore (~3.5) came in under projection, and Gibbs had about 45 for them on Thursday. My estimate is **~3–5% (est.)**, so favor ceiling. Derrick Henry has been off his injury report since Friday. I found no new opponent news today.
+vs **Gibbs me Nabers 😵‍💫** (6-5). The monitor shows **104.6 vs 136.5 (18%)**, but it still counts pregame projections for games already played. Goff (~17) and Moore (~3.5) came in under projection, and Gibbs went off Thursday. My estimate is **~3–5% (est.)**, so play for ceiling. Derrick Henry is off the injury report (concussion cleared, FantasyPros). I found no news on their other players this morning.
 
 ## Key decisions
-### WR: Diggs over Tyson (fix before Sun 11 AM MT)
-- **Diggs:** after a personal absence Wednesday he's "off injury report" (CBS / RotoWire, Nov 27). ARI's starting QB Carson Beck is out, so WAS should control the game, with Diggs as the No. 2 target. Median ~12, ceiling ~25.
-- **Tyson:** healthy, but his route rate fell to 42% last week. NO is a big road underdog at CIN. Median ~9, ceiling ~18.
-- **Call: start Diggs, bench Tyson. High.** Only a surprise Diggs inactive would flip this, and that news comes after Tyson locks.
+### WR: Diggs over Tyson (fix before 11 AM MT)
+- **Diggs (WAS @ ARI, 4:25):** off the injury report (CBS/RotoWire, Nov 27). Fabiano rates him a start: ARI has allowed the 11th-most points over six weeks (SI, Nov 25–27). On the other side, ESPN's Seth Walder projects 2 or fewer catches. ARI rarely gives up slot targets, and rookie Antonio Williams is taking more of the work (Heavy/Yardbarker, Nov 29). Median ~11, ceiling ~24.
+- **Tyson (NO @ CIN, 1:00):** Fabiano rates him a sit. CIN has allowed the 4th-lowest WR EPA since Week 6, and Tyson's route rate fell to 42% last week. Median ~8–9, ceiling ~18.
+- **Call: start Diggs. Medium–High.** Walder's note lowers Diggs' floor, but he's still the better median and ceiling play. Nothing coming before 11 AM MT would flip this.
 
 ### WR2: keep Evans (Allen pivot)
-- **News:** DNP Wed, then a participant Thu and Fri, limited (49ers Webzone, Nov 27). Questionable. Last Word on Sports calls him "likely to play" (Yahoo, Nov 27). Nothing new Saturday.
-- **QB:** Mac Jones starts. Purdy has a "mid-ankle sprain" with no surgery, and Shanahan is "pretty optimistic" about Week 13 (The Big Lead/Yahoo, Nov 28). Jones lowers Evans by roughly 10–15%. Watkins (out) concentrates targets on Evans, Kittle and McCaffrey.
-- **Chance to play ~85% (est.).** Median ~9.5, ceiling ~22. His 4:25 game keeps Allen (full practice, no tag) available as a same-game pivot.
-- **Call: keep Evans. Medium.** It flips only if SF declares him inactive (~2:55 PM ET). If you won't be around then, starting Tyson over Evans is the safer floor play. **Diggs starts either way.**
+- **News:** "Expected to play," per Schefter (RotoWire / CBS / Wire Report, Nov 29, 8:30 AM ET). He missed Wednesday, then was limited Thursday and Friday. Reports mention no snap limit. The Big Lead says start, but SF may manage his workload.
+- **QB:** Mac Jones starts for Purdy (ankle), which lowers Evans by roughly 10–15%. Watkins is out, which concentrates targets on Evans, Kittle and McCaffrey.
+- **Chance to play ~92% (est.).** Median ~9.5, ceiling ~22.
+- **Call: keep Evans. High.** Flip to Allen only if SF lists Evans inactive (~2:55 PM ET / 12:55 PM MT).
 
-### RB2: Mason or Aaron Jones Sr.
-- Neither is on Minnesota's final report (Vikings.com, Nov 27). Addison is out, which thins the passing game. Jones has more receiving and goal-line upside. **Add Jones ($0) for Kiner and start him. Low.** Mason is fine if you skip it.
+### RB2: Mason (no Jones add)
+- Week 11 snaps: Mason 28 (42%), Jones 26 (39%). Jones hasn't topped 11 carries since Mason returned (Parlae, Nov 27; NBC, Nov 22). Jones is no longer in the monitor's free-agent list, so he was likely claimed.
+- **Call: start Mason. Medium.**
 
 ## Injury watch
 | Player | Status | Latest news (date) | Chance to play | Next update |
 |---|---|---|---|---|
-| Mike Evans (SF) | Questionable (Achilles tendinitis) | DNP Wed, limited Thu/Fri (49ers Webzone, Nov 27) | ~85% (est.) | Inactives ~2:55 PM ET Sun |
-| Brock Purdy (SF QB) | **Out** (ankle) | Mid-ankle sprain, no surgery. Shanahan "optimistic" for Week 13 (Yahoo, Nov 28) | 0% | Wk 13 practice Wed |
-| Keenan Allen (SF) | No status | Full Friday (rest) | ~98% | — |
-| Stefon Diggs (WAS) | No status | Off the injury report (CBS, Nov 27) | ~97% (est.) | Inactives ~2:55 PM ET Sun |
-| Omar Cooper Jr. (NYJ) | **Out** | Ruled out Friday. Bye in Week 13 | 0% | Week 14 |
+| Mike Evans (SF) | Questionable (Achilles) | Expected to play, per Schefter (Nov 29) | ~92% (est.) | Inactives ~2:55 PM ET |
+| Brock Purdy (SF QB) | Out (ankle) | Mac Jones starts. Shanahan is optimistic about Week 13 (Yahoo, Nov 28) | 0% | Wk 13 practice Wed |
+| Stefon Diggs (WAS) | No status | Off the injury report (CBS, Nov 27) | ~97% (est.) | Inactives ~2:55 PM ET |
+| Quinshon Judkins (CLE) | No status | Not on CLE's Week 12 report (SB Nation, Nov 27) | ~97% (est.) | Inactives ~6:50 PM ET |
+| Omar Cooper Jr. (NYJ) | Out | Ruled out Friday. Bye in Week 13 | 0% | Week 14 |
 | Josh Jacobs (GB) | Out (IR) | Recovering from finger surgery | ~65% Wk 13 (est.) | GB practice Wed |
 | Davante Adams (LAR) | IR | No change | 0% | — |
 
-## Waivers & FAAB
-| Add | Drop | Bid | Why |
-|---|---|---|---|
-| Aaron Jones Sr. (MIN RB, optional) | Corey Kiner | $0 (free agent) | Small upgrade over Mason this week (+0.5 proj), and it covers MIN's backfield |
+**Late-game note:** Judkins (8:20 PM ET) is your last player. If he's a surprise inactive, every bench RB is already locked: Dowdle played Friday, and Kiner's NE @ LAC game kicks at 4:05 PM ET. The risk is small, so no action is needed.
 
-Skip the QBs (Nix, Geno, Darnold, Young, Stafford). Goff has already played, so they add 0.0 this week. Keep the **$78 FAAB** for Week 13. Cooper (Out, then bye) is the next cut if you need a spot.
+## Waivers & FAAB
+**No adds worth making today.** Goff has already played, so the monitor's QB list (Darnold, Nix, Geno, Young, Stafford) adds 0.0 this week. You start one QB. Keep the **$78** for Week 13 claims (DEF stream, plus RB depth if Jacobs is delayed).
 
 ## Trades
-**No sends.** You're at 0% playoff odds. The engine's Jeanty and Henry ideas cost the other team points, so they'd likely be turned down.
+**No sends.** At 0% playoff odds, the engine's ideas (Tyson for Jeanty, Diggs for Jeanty, Evans for Henry) are small gains that cost the partner points. Expect them to be turned down.
 
 ## Kicker & defense
-Both are locked for Week 12. For Week 13, CIN D/ST (7.4 proj) is the first stream to check on Tuesday.
+Both are locked for Week 12. For Week 13, CIN D/ST (8.5 proj) is the first stream to check on Tuesday. Keep Bates.
 
 ## Looking ahead
-- **Week 13:** Jacobs is likely back. Cooper is on bye. Purdy could return vs NYG, which would lift Evans, Kittle and Allen.
+- **Week 13:** Jacobs is the likely return (15.5 proj). Cooper is on bye. Purdy could return, which would lift Evans, Kittle and Allen.
 - **Cut order:** Kiner, then Cooper, then Allen. Hold Jacobs and Adams.
 
 ## Changes since last report
-- **Still no lineup change.** Diggs is benched behind Tyson, so the fix is still open (deadline Sun 11 AM MT).
-- **Evans:** confirmed as a participant Thu and Fri, with no Saturday downgrade. Confidence moves from Low–Medium to **Medium**.
-- **Purdy:** described as a mid-ankle sprain with no surgery. Mac Jones's remarks hint at a longer absence, but nothing confirms that.
-- **Diggs:** confirmed fully off the injury report.
+- **Still no lineup change.** Diggs is still benched behind Tyson. The deadline is 11 AM MT today.
+- **Evans:** upgraded to "expected to play" (Schefter, this morning). Confidence moves from Medium to **High**, and his chance to play from ~85% to ~92%.
+- **Diggs:** new matchup worry (slot-heavy role vs ARI, Walder projects ≤2 catches). Confidence moves from High to **Medium–High**, but he still starts.
+- **Aaron Jones add dropped:** Mason led the snaps in Week 11, and Jones is no longer in the free-agent pool.
+- **Judkins:** SNF weather is heavy rain with gusts near 30 mph, and CLE moved to −6. Both favor his volume.
 
 ## Sources
-- Sleeper / monitor data (`data/latest.json`), 2026-11-29 00:35 UTC
-- [49ers Webzone: 49ers vs. Seahawks final injury report](https://www.49erswebzone.com/articles/205570-49ers-seahawks-final-injury-report/) — Nov 27, 2:40 PM PT
-- [NBC Sports: Mike Evans (Achilles) questionable vs. Seahawks](https://www.nbcsports.com/fantasy/football/player-news/2026-11-27/mike-evans-achilles-questionable-vs-seahawks) — Nov 27
-- [Yahoo / LWOS: Mike Evans Week 12 status revealed](https://sports.yahoo.com/nfl/articles/mike-evans-injury-49ers-wr-021308824.html) — Nov 27
-- [Yahoo / The Big Lead: Mac Jones hints at longer Purdy absence](https://sports.yahoo.com/nfl/articles/49ers-qb-mac-jones-accidentally-152722632.html) — Nov 28, 10:27 AM ET
-- [CBS Sports: Commanders' Stefon Diggs off injury report](https://www.cbssports.com/fantasy/football/news/commanders-stefon-diggs-off-injury-report/) — Nov 27
-- [RotoWire: Stefon Diggs off injury report](https://www.rotowire.com/football/headlines/stefon-diggs-news-off-injury-report-649954) — Nov 27
-- [Vikings.com: Final Vikings vs Falcons injury report, Week 12](https://www.vikings.com/news/falcons-injury-report-week-12-2026-nfl-season) — Nov 27
-- [ESPN: 49ers rule Purdy out; Mac Jones to start](https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks) — Nov 27
+- Sleeper / monitor data (`data/latest.json`), 2026-11-29 14:36 UTC
+- [RotoWire: Mike Evans expected to play Sunday](https://www.rotowire.com/football/headlines/mike-evans-injury-expected-to-play-sunday-650372) — Nov 29
+- [CBS Sports: 49ers' Mike Evans expected to play Sunday](https://www.cbssports.com/fantasy/football/news/49ers-mike-evans-expected-to-play-sunday/) — Nov 29, 8:33 AM ET
+- [Wire Report: Evans expected to play vs Seahawks](https://wire.report/article/49ers-wide-receiver-mike-evans-expected-to-play-against-seahawks-2026-11-29) — Nov 29, 8:31 AM ET
+- [The Big Lead: Is Mike Evans playing today?](https://www.thebiglead.com/is-mike-evans-playing-today-injury-update-start-sit-advice-week-12/) — Nov 29, 9:01 AM ET
+- [Heavy: Worrying Stefon Diggs prediction vs Cardinals](https://heavy.com/sports/nfl/washington-commanders/commanders-worrying-stefon-diggs-prediction-cardinals/) — Nov 29
+- [Yardbarker: Concerning Stefon Diggs development](https://www.yardbarker.com/nfl/articles/commanders_receive_concerning_stefon_diggs_development/s1_17355_44635473) — Nov 29
+- [SI: Week 12 start 'em, sit 'em WRs](https://www.si.com/fantasy/week-12-start-em-sit-em-wide-receivers) — Nov 25, updated Nov 27
+- [Heavy: Why the NFL moved Browns-Raiders to SNF](https://heavy.com/sports/nfl/cleveland-browns/do-the-browns-play-today-why-the-nfl-moved-the-raiders-game/) — Nov 29 (weather, CLE −6 / 38.5)
+- [Yahoo/SB Nation: Browns vs. Raiders Week 12 need to know](https://sports.yahoo.com/nfl/articles/cleveland-browns-vs-las-vegas-213946410.html) — Nov 27
+- [Parlae: Vikings snap counts 2026](https://parlae.io/fantasy/nfl/snap-counts/minnesota-vikings) — updated Nov 27
+- [NBC Sports: Aaron Jones finds EZ again amid poor efficiency](https://nbcsports.com/fantasy/football/player-news/2026-11-22/aaron-jones-finds-ez-again-amidst-poor-efficiency) — Nov 22
+- [Vikings.com: Falcons at Vikings game info](https://www.vikings.com/tickets/2026/falcons-at-vikings-information-history-112926) — 1 PM ET kickoff
+- [FantasyPros: Derrick Henry off injury report for Week 12](https://www.fantasypros.com/nfl/news/622982/derrick-henry-concussion-off-injury-report-week-12.php)
+- [Dynasty Nerds: Week 12 Sunday injury report](https://www.dynastynerds.com/injury/week-12-sunday-injury-report-2026/) — Nov 29
+- Prior report: [Sat Nov 28 · PM](2026-11-28-pm.md)
