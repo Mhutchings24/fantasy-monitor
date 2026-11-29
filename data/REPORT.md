@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-29T22:55:53Z UTC
+Week 12 · record 3-8 · updated 2026-11-29T23:00:57Z UTC
 
 ## Lineup check
 Current lineup projects **107.8**, best possible **110.6**.
@@ -14,7 +14,7 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Bo Nix | QB | DEN | Corey Kiner | +2.4 | +0.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 73,548 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 73,612 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.0 | 0 |
@@ -46,7 +46,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Likely** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.2 pts/week for you, +1.1 for them.
+- **Likely** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.1 pts/week for you, +1.1 for them.
 - **Possible** · Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.1 pts/week for you, -0.2 for them.
 - **Possible** · Give DJ Moore, get Derrick Henry from Gibbs me Nabers 😵‍💫: +2.0 pts/week for you, -0.4 for them.
 - **Possible** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.5 pts/week for you, +0.0 for them.
@@ -61,7 +61,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | LAR D/ST | DEF | LAR | starter |  | 7.5 | 5.9 | 5.9 | 6.3 |
 | Jake Bates | K | DET | starter |  | 8.4 | 8.9 | 8.6 | 8.5 |
 | Jared Goff | QB | DET | starter |  | 20.4 | 18.2 | 20.0 | 16.9 |
-| Quinshon Judkins | RB | CLE | starter |  | 13.7 | 12.4 | 11.5 | 11.2 |
+| Quinshon Judkins | RB | CLE | starter |  | 13.6 | 12.4 | 11.5 | 11.2 |
 | Jordan Mason | RB | MIN | starter |  | 10.7 | 11.2 | 10.1 | 10.1 |
 | George Kittle | TE | SF | starter |  | 12.1 | 13.5 | 13.9 | 15.5 |
 | Mike Evans | WR | SF | starter |  | 13.5 | 15.0 | 15.5 | 17.1 |
