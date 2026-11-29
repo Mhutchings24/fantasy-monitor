@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-29T12:22:12Z UTC
+Week 12 · record 3-8 · updated 2026-11-29T12:32:19Z UTC
 
 ## Lineup check
 Current lineup projects **103.8**, best possible **106.5**.
@@ -14,8 +14,8 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Bo Nix | QB | DEN | Corey Kiner | +2.4 | +0.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 49,592 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.3 | +0.0 | 16,521 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 49,792 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.3 | +0.0 | 16,608 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.0 | 0 |
@@ -23,10 +23,10 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 
 **DEF stream this week:** add CIN D/ST for LAR D/ST (+0.8 pts this week)
 
-**K stream this week:** add Spencer Shrader for Jake Bates (+0.5 pts this week)
+**K stream this week:** add Spencer Shrader for Jake Bates (+0.6 pts this week)
 
 ## This week's matchup
-vs **Gibbs me Nabers 😵‍💫** (6-5): you **103.8** – 136.8 projected · win chance **18%**
+vs **Gibbs me Nabers 😵‍💫** (6-5): you **103.8** – 136.7 projected · win chance **18%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -38,10 +38,10 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 127.8 | 97% |
 | 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 133.4 | 95% |
 | 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 113.6 | 55% |
-| 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 119.3 | 56% |
-| 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 137.8 | 81% |
-| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.7 | 17% |
-| 9 | DeshaunDontTouchdownThere | 3-8 | 1301.2 | 1316.8 | 9 | 110.6 | 0% |
+| 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 119.4 | 56% |
+| 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 137.8 | 80% |
+| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.6 | 17% |
+| 9 | DeshaunDontTouchdownThere | 3-8 | 1301.2 | 1316.8 | 9 | 110.5 | 0% |
 | 10 | **Conorrhea ** | 3-8 | 1212.3 | 1374.8 | 10 | 108.2 | 0% |
 
 ## Trade ideas
