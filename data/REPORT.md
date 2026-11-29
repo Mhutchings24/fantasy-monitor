@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-29T20:35:07Z UTC
+Week 12 · record 3-8 · updated 2026-11-29T20:40:10Z UTC
 
 ## Lineup check
 Current lineup projects **107.9**, best possible **110.6**.
@@ -25,7 +25,7 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 **K stream this week:** add Spencer Shrader for Jake Bates (+0.6 pts this week)
 
 ## This week's matchup
-vs **Gibbs me Nabers 😵‍💫** (6-5): you **107.9** – 137.7 projected · win chance **20%**
+vs **Gibbs me Nabers 😵‍💫** (6-5): you **107.9** – 136.1 projected · win chance **21%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -33,13 +33,13 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 7-4 | 1520.8 | 1453.3 | 4 | 128.2 | 100% |
-| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 3 | 133.1 | 100% |
+| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 133.1 | 100% |
 | 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 124.6 | 96% |
-| 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 2 | 133.4 | 94% |
+| 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 133.0 | 94% |
 | 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 113.6 | 56% |
 | 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 119.0 | 56% |
 | 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 138.2 | 81% |
-| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.6 | 17% |
+| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.6 | 18% |
 | 9 | DeshaunDontTouchdownThere | 3-8 | 1301.2 | 1316.8 | 9 | 110.3 | 0% |
 | 10 | **Conorrhea ** | 3-8 | 1212.3 | 1374.8 | 10 | 109.1 | 0% |
 
