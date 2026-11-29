@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-29T04:11:21Z UTC
+Week 12 · record 3-8 · updated 2026-11-29T04:16:24Z UTC
 
 ## Lineup check
 Current lineup projects **104.0**, best possible **106.6**.
@@ -18,7 +18,6 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 | Sam Darnold | QB | SEA | Corey Kiner | +2.2 | +0.0 | 17,208 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
-| Aaron Jones Sr. | RB | MIN | Corey Kiner | +1.7 | +0.5 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.0 | 0 |
 | Michael Penix Jr. | QB | ATL | Corey Kiner | +0.1 | +0.0 | 0 |
 
