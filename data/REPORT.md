@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-29T15:30:38Z UTC
+Week 12 · record 3-8 · updated 2026-11-29T15:35:41Z UTC
 
 ## Lineup check
-Current lineup projects **104.5**, best possible **107.2**.
+Current lineup projects **104.6**, best possible **107.2**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (12.8) over DJ Moore (WR, BUF) (10.1)
 
@@ -26,7 +26,7 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 **K stream this week:** add Spencer Shrader for Jake Bates (+0.5 pts this week)
 
 ## This week's matchup
-vs **Gibbs me Nabers 😵‍💫** (6-5): you **104.5** – 136.4 projected · win chance **18%**
+vs **Gibbs me Nabers 😵‍💫** (6-5): you **104.6** – 136.4 projected · win chance **18%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -34,7 +34,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 7-4 | 1520.8 | 1453.3 | 4 | 128.1 | 100% |
-| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 135.1 | 100% |
+| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 135.2 | 100% |
 | 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 127.7 | 97% |
 | 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 133.2 | 95% |
 | 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 113.5 | 55% |
