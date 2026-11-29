@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-29T17:19:36Z UTC
+Week 12 · record 3-8 · updated 2026-11-29T17:24:39Z UTC
 
 ## Lineup check
 Current lineup projects **103.7**, best possible **106.5**.
@@ -23,10 +23,10 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 
 **DEF stream this week:** add NE D/ST for LAR D/ST (+0.8 pts this week)
 
-**K stream this week:** add Spencer Shrader for Jake Bates (+0.5 pts this week)
+**K stream this week:** add Spencer Shrader for Jake Bates (+0.6 pts this week)
 
 ## This week's matchup
-vs **Gibbs me Nabers 😵‍💫** (6-5): you **103.7** – 136.6 projected · win chance **18%**
+vs **Gibbs me Nabers 😵‍💫** (6-5): you **103.7** – 136.5 projected · win chance **18%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -34,20 +34,20 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 7-4 | 1520.8 | 1453.3 | 4 | 128.3 | 100% |
-| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 134.9 | 100% |
-| 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 126.6 | 96% |
-| 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 133.2 | 95% |
-| 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 113.5 | 55% |
-| 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 119.0 | 56% |
-| 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 138.0 | 81% |
-| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.7 | 17% |
+| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 3 | 131.9 | 100% |
+| 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 126.7 | 96% |
+| 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 2 | 133.2 | 95% |
+| 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 113.5 | 58% |
+| 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 119.1 | 55% |
+| 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 138.0 | 80% |
+| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.7 | 16% |
 | 9 | DeshaunDontTouchdownThere | 3-8 | 1301.2 | 1316.8 | 9 | 110.3 | 0% |
 | 10 | **Conorrhea ** | 3-8 | 1212.3 | 1374.8 | 10 | 108.0 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Possible** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.0 pts/week for you, -0.3 for them.
+- **Possible** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.1 pts/week for you, -0.3 for them.
 - **Possible** · Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +2.1 pts/week for you, -0.1 for them.
 - **Possible** · Give Jordyn Tyson, get Ollie Gordon II from Bradsbaconisundercooked: +1.6 pts/week for you, -0.4 for them.
 - **Possible** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.5 pts/week for you, +0.0 for them.
