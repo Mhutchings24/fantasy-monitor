@@ -1,5 +1,5 @@
 {
- "content_hash": "af2bf06e39ce905dada5506a5f5a7ca1fb297db4",
+ "content_hash": "dbc925fa462287ef4661beb3b4b85fb948480f89",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -341,21 +341,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Jadarian Price",
-   "pos": "RB",
-   "proj_4wk": 30.3,
-   "proj_this_week": 6.23,
-   "status": null,
-   "team": "SEA"
-  },
-  {
-   "adds_24h": 0,
    "name": "Elic Ayomanor",
    "pos": "WR",
    "proj_4wk": 30.3,
    "proj_this_week": 6.65,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jadarian Price",
+   "pos": "RB",
+   "proj_4wk": 30.3,
+   "proj_this_week": 6.23,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 0,
@@ -388,7 +388,7 @@
    "adds_24h": 0,
    "name": "Quentin Johnston",
    "pos": "WR",
-   "proj_4wk": 29.6,
+   "proj_4wk": 29.8,
    "proj_this_week": 7.17,
    "status": null,
    "team": "LAC"
@@ -523,10 +523,19 @@
    "adds_24h": 0,
    "name": "Carson Beck",
    "pos": "QB",
-   "proj_4wk": 27.4,
+   "proj_4wk": 27.5,
    "proj_this_week": 0.0,
    "status": "Out",
    "team": "ARI"
+  },
+  {
+   "adds_24h": 40405,
+   "name": "Kimani Vidal",
+   "pos": "RB",
+   "proj_4wk": 27.4,
+   "proj_this_week": 8.49,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 31920,
@@ -536,15 +545,6 @@
    "proj_this_week": 8.18,
    "status": null,
    "team": "CLE"
-  },
-  {
-   "adds_24h": 40405,
-   "name": "Kimani Vidal",
-   "pos": "RB",
-   "proj_4wk": 27.2,
-   "proj_this_week": 8.49,
-   "status": null,
-   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "JAX"
   }
  ],
- "generated_at": "2026-11-29T20:45:14Z",
+ "generated_at": "2026-11-29T20:50:17Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1033,17 +1033,17 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.378,
+    "first_seed_odds": 0.383,
     "losses": 4,
     "mine": false,
     "pa": 1453.28,
     "pf": 1520.82,
-    "playoff_odds": 0.995,
+    "playoff_odds": 0.996,
     "power_rank": 4,
     "proj_avg": 128.2,
     "proj_by_week": {
      "12": 133.52,
-     "13": 122.84,
+     "13": 122.77,
      "14": 118.76,
      "15": 137.65
     },
@@ -1054,7 +1054,7 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.42,
+    "first_seed_odds": 0.419,
     "losses": 4,
     "mine": false,
     "pa": 1412.1,
@@ -1064,7 +1064,7 @@
     "proj_avg": 133.1,
     "proj_by_week": {
      "12": 134.27,
-     "13": 117.99,
+     "13": 117.93,
      "14": 143.05,
      "15": 137.03
     },
@@ -1075,7 +1075,7 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.131,
+    "first_seed_odds": 0.127,
     "losses": 4,
     "mine": false,
     "pa": 1288.58,
@@ -1085,7 +1085,7 @@
     "proj_avg": 124.6,
     "proj_by_week": {
      "12": 100.92,
-     "13": 132.45,
+     "13": 132.44,
      "14": 128.32,
      "15": 136.71
     },
@@ -1096,17 +1096,17 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.066,
+    "first_seed_odds": 0.065,
     "losses": 5,
     "mine": false,
     "pa": 1400.04,
     "pf": 1453.24,
-    "playoff_odds": 0.942,
+    "playoff_odds": 0.944,
     "power_rank": 3,
     "proj_avg": 133.0,
     "proj_by_week": {
      "12": 139.01,
-     "13": 126.52,
+     "13": 126.73,
      "14": 135.17,
      "15": 131.19
     },
@@ -1117,17 +1117,17 @@
     "wins": 6
    },
    {
-    "first_seed_odds": 0.004,
+    "first_seed_odds": 0.003,
     "losses": 5,
     "mine": false,
     "pa": 1301.3,
     "pf": 1344.66,
-    "playoff_odds": 0.562,
+    "playoff_odds": 0.566,
     "power_rank": 8,
-    "proj_avg": 113.6,
+    "proj_avg": 113.8,
     "proj_by_week": {
      "12": 107.01,
-     "13": 118.32,
+     "13": 119.11,
      "14": 116.2,
      "15": 112.96
     },
@@ -1143,12 +1143,12 @@
     "mine": false,
     "pa": 1223.72,
     "pf": 1269.3,
-    "playoff_odds": 0.557,
+    "playoff_odds": 0.564,
     "power_rank": 7,
-    "proj_avg": 119.0,
+    "proj_avg": 119.1,
     "proj_by_week": {
      "12": 127.89,
-     "13": 101.22,
+     "13": 101.65,
      "14": 121.94,
      "15": 124.9
     },
@@ -1164,12 +1164,12 @@
     "mine": false,
     "pa": 1397.48,
     "pf": 1389.34,
-    "playoff_odds": 0.812,
+    "playoff_odds": 0.805,
     "power_rank": 1,
-    "proj_avg": 138.2,
+    "proj_avg": 138.1,
     "proj_by_week": {
      "12": 142.99,
-     "13": 139.01,
+     "13": 138.83,
      "14": 124.84,
      "15": 145.91
     },
@@ -1185,12 +1185,12 @@
     "mine": false,
     "pa": 1417.6,
     "pf": 1271.58,
-    "playoff_odds": 0.175,
+    "playoff_odds": 0.169,
     "power_rank": 6,
-    "proj_avg": 119.6,
+    "proj_avg": 119.2,
     "proj_by_week": {
-     "12": 118.0,
-     "13": 120.78,
+     "12": 116.07,
+     "13": 120.79,
      "14": 113.39,
      "15": 126.37
     },
@@ -1229,10 +1229,10 @@
     "pf": 1212.28,
     "playoff_odds": 0.0,
     "power_rank": 10,
-    "proj_avg": 109.1,
+    "proj_avg": 109.8,
     "proj_by_week": {
      "12": 110.64,
-     "13": 109.29,
+     "13": 111.86,
      "14": 107.68,
      "15": 108.85
     },
@@ -1328,7 +1328,7 @@
    "pos": "TE",
    "proj_by_week": {
     "12": 12.06,
-    "13": 12.22,
+    "13": 13.5,
     "14": 12.27,
     "15": 13.91
    },
@@ -1343,7 +1343,7 @@
    "pos": "WR",
    "proj_by_week": {
     "12": 13.51,
-    "13": 13.68,
+    "13": 14.98,
     "14": 13.78,
     "15": 15.43
    },
@@ -1433,7 +1433,7 @@
    "pos": "WR",
    "proj_by_week": {
     "12": 12.89,
-    "13": 13.8,
+    "13": 13.79,
     "14": 12.28,
     "15": 12.43
    },
@@ -1448,7 +1448,7 @@
    "pos": "WR",
    "proj_by_week": {
     "12": 6.41,
-    "13": 5.37,
+    "13": 6.2,
     "14": 5.22,
     "15": 6.11
    },
@@ -1644,43 +1644,6 @@
   {
    "get": [
     {
-     "name": "Ollie Gordon II",
-     "pid": "12495",
-     "pos": "RB",
-     "ros_per_week": 11.8,
-     "status": null,
-     "team": "MIA"
-    }
-   ],
-   "give": [
-    {
-     "name": "Jordyn Tyson",
-     "pid": "13281",
-     "pos": "WR",
-     "ros_per_week": 11.5,
-     "status": null,
-     "team": "NO"
-    }
-   ],
-   "likelihood": "Possible",
-   "partner": "Bradsbaconisundercooked",
-   "partner_roster_id": 1,
-   "summary": "Give Jordyn Tyson, get Ollie Gordon II from Bradsbaconisundercooked: +1.6 pts/week for you, -0.4 for them.",
-   "their_gain_per_week": -0.4,
-   "value_ratio": 1.02,
-   "why_them": [
-    "Jordyn Tyson would start 2 of 6 weeks for them",
-    "Ollie Gordon II only starts 3 of 6 weeks on their roster"
-   ],
-   "why_you": [
-    "Ollie Gordon II would start 5 of 6 weeks for you",
-    "Jordyn Tyson starts only 2 of 6 weeks for you"
-   ],
-   "your_gain_per_week": 1.6
-  },
-  {
-   "get": [
-    {
      "name": "Breece Hall",
      "pid": "8155",
      "pos": "RB",
@@ -1717,6 +1680,80 @@
   {
    "get": [
     {
+     "name": "Ollie Gordon II",
+     "pid": "12495",
+     "pos": "RB",
+     "ros_per_week": 11.5,
+     "status": "Questionable",
+     "team": "MIA"
+    }
+   ],
+   "give": [
+    {
+     "name": "Jordan Mason",
+     "pid": "8408",
+     "pos": "RB",
+     "ros_per_week": 10.1,
+     "status": null,
+     "team": "MIN"
+    }
+   ],
+   "likelihood": "Possible",
+   "partner": "Bradsbaconisundercooked",
+   "partner_roster_id": 1,
+   "summary": "Give Jordan Mason, get Ollie Gordon II from Bradsbaconisundercooked: +1.5 pts/week for you, -0.3 for them.",
+   "their_gain_per_week": -0.3,
+   "value_ratio": 1.14,
+   "why_them": [
+    "Jordan Mason would start 1 of 6 weeks for them",
+    "Ollie Gordon II only starts 3 of 6 weeks on their roster"
+   ],
+   "why_you": [
+    "Ollie Gordon II would start 6 of 6 weeks for you",
+    "Jordan Mason starts 6 of 6 weeks for you"
+   ],
+   "your_gain_per_week": 1.5
+  },
+  {
+   "get": [
+    {
+     "name": "Ollie Gordon II",
+     "pid": "12495",
+     "pos": "RB",
+     "ros_per_week": 11.5,
+     "status": "Questionable",
+     "team": "MIA"
+    }
+   ],
+   "give": [
+    {
+     "name": "Jordyn Tyson",
+     "pid": "13281",
+     "pos": "WR",
+     "ros_per_week": 11.5,
+     "status": null,
+     "team": "NO"
+    }
+   ],
+   "likelihood": "Possible",
+   "partner": "Bradsbaconisundercooked",
+   "partner_roster_id": 1,
+   "summary": "Give Jordyn Tyson, get Ollie Gordon II from Bradsbaconisundercooked: +1.4 pts/week for you, -0.1 for them.",
+   "their_gain_per_week": -0.1,
+   "value_ratio": 0.99,
+   "why_them": [
+    "Jordyn Tyson would start 2 of 6 weeks for them",
+    "Ollie Gordon II only starts 3 of 6 weeks on their roster"
+   ],
+   "why_you": [
+    "Ollie Gordon II would start 5 of 6 weeks for you",
+    "Jordyn Tyson starts only 2 of 6 weeks for you"
+   ],
+   "your_gain_per_week": 1.4
+  },
+  {
+   "get": [
+    {
      "name": "Jaylen Warren",
      "pid": "8228",
      "pos": "RB",
@@ -1730,7 +1767,7 @@
      "name": "Mike Evans",
      "pid": "2216",
      "pos": "WR",
-     "ros_per_week": 14.1,
+     "ros_per_week": 14.3,
      "status": null,
      "team": "SF"
     }
@@ -1738,9 +1775,9 @@
    "likelihood": "Possible",
    "partner": "Monangynecologist",
    "partner_roster_id": 5,
-   "summary": "Give Mike Evans, get Jaylen Warren from Monangynecologist: +1.4 pts/week for you, -0.4 for them.",
-   "their_gain_per_week": -0.4,
-   "value_ratio": 1.01,
+   "summary": "Give Mike Evans, get Jaylen Warren from Monangynecologist: +1.2 pts/week for you, -0.2 for them.",
+   "their_gain_per_week": -0.2,
+   "value_ratio": 0.99,
    "why_them": [
     "Mike Evans would start 6 of 6 weeks for them"
    ],
@@ -1748,7 +1785,7 @@
     "Jaylen Warren would start 6 of 6 weeks for you",
     "Mike Evans starts 6 of 6 weeks for you"
    ],
-   "your_gain_per_week": 1.4
+   "your_gain_per_week": 1.2
   },
   {
    "get": [
