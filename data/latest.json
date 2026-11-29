@@ -1,5 +1,5 @@
 {
- "content_hash": "99d41989b4f75974ee3d6655840322ddc7e94458",
+ "content_hash": "15404553d58e6a5805ccf5d781de94a28f862889",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -100,8 +100,8 @@
    "adds_24h": 0,
    "name": "Tommy DeVito",
    "pos": "QB",
-   "proj_4wk": 51.5,
-   "proj_this_week": 14.32,
+   "proj_4wk": 51.7,
+   "proj_this_week": 14.58,
    "status": null,
    "team": "NE"
   },
@@ -262,8 +262,8 @@
    "adds_24h": 11517,
    "name": "Hunter Henry",
    "pos": "TE",
-   "proj_4wk": 33.1,
-   "proj_this_week": 10.1,
+   "proj_4wk": 33.2,
+   "proj_this_week": 10.2,
    "status": null,
    "team": "NE"
   },
@@ -415,8 +415,8 @@
    "adds_24h": 0,
    "name": "Quentin Johnston",
    "pos": "WR",
-   "proj_4wk": 29.3,
-   "proj_this_week": 6.91,
+   "proj_4wk": 29.5,
+   "proj_this_week": 7.1,
    "status": null,
    "team": "LAC"
   },
@@ -458,21 +458,21 @@
   },
   {
    "adds_24h": 0,
+   "name": "Cameron Dicker",
+   "pos": "K",
+   "proj_4wk": 28.7,
+   "proj_this_week": 6.67,
+   "status": null,
+   "team": "LAC"
+  },
+  {
+   "adds_24h": 0,
    "name": "Charlie Smyth",
    "pos": "K",
    "proj_4wk": 28.6,
    "proj_this_week": 6.58,
    "status": null,
    "team": "NO"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Cameron Dicker",
-   "pos": "K",
-   "proj_4wk": 28.6,
-   "proj_this_week": 6.6,
-   "status": null,
-   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -565,6 +565,15 @@
    "team": "ARI"
   },
   {
+   "adds_24h": 14310,
+   "name": "Kimani Vidal",
+   "pos": "RB",
+   "proj_4wk": 27.2,
+   "proj_this_week": 8.5,
+   "status": null,
+   "team": "LAC"
+  },
+  {
    "adds_24h": 0,
    "name": "Jake Moody",
    "pos": "K",
@@ -587,18 +596,9 @@
    "name": "Andy Borregales",
    "pos": "K",
    "proj_4wk": 27.1,
-   "proj_this_week": 7.11,
+   "proj_this_week": 7.18,
    "status": null,
    "team": "NE"
-  },
-  {
-   "adds_24h": 14310,
-   "name": "Kimani Vidal",
-   "pos": "RB",
-   "proj_4wk": 27.0,
-   "proj_this_week": 8.26,
-   "status": null,
-   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -620,6 +620,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "proj_4wk": 26.4,
+   "proj_this_week": 7.91,
+   "status": null,
+   "team": "NE"
+  },
+  {
+   "adds_24h": 0,
    "name": "BUF D/ST",
    "pos": "DEF",
    "proj_4wk": 26.4,
@@ -635,15 +644,6 @@
    "proj_this_week": 6.84,
    "status": null,
    "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
-   "name": "DeMario Douglas",
-   "pos": "WR",
-   "proj_4wk": 26.3,
-   "proj_this_week": 7.81,
-   "status": null,
-   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -721,8 +721,8 @@
    "adds_24h": 34685,
    "name": "NE D/ST",
    "pos": "DEF",
-   "proj_4wk": 24.2,
-   "proj_this_week": 8.19,
+   "proj_4wk": 24.3,
+   "proj_this_week": 8.25,
    "status": null,
    "team": "NE"
   },
@@ -730,8 +730,8 @@
    "adds_24h": 154593,
    "name": "DJ Uiagalelei",
    "pos": "QB",
-   "proj_4wk": 12.4,
-   "proj_this_week": 12.36,
+   "proj_4wk": 12.8,
+   "proj_this_week": 12.79,
    "status": null,
    "team": "LAC"
   },
@@ -775,8 +775,8 @@
    "adds_24h": 25410,
    "name": "Mack Hollins",
    "pos": "WR",
-   "proj_4wk": 17.1,
-   "proj_this_week": 8.49,
+   "proj_4wk": 17.2,
+   "proj_this_week": 8.59,
    "status": null,
    "team": "NE"
   },
@@ -835,7 +835,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-11-29T13:58:57Z",
+ "generated_at": "2026-11-29T14:04:01Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1070,9 +1070,9 @@
     "pf": 1496.58,
     "playoff_odds": 0.997,
     "power_rank": 2,
-    "proj_avg": 135.0,
+    "proj_avg": 135.1,
     "proj_by_week": {
-     "12": 138.32,
+     "12": 138.46,
      "13": 121.78,
      "14": 143.05,
      "15": 137.03
@@ -1084,7 +1084,7 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.159,
+    "first_seed_odds": 0.158,
     "losses": 4,
     "mine": false,
     "pa": 1288.58,
@@ -1747,8 +1747,8 @@
    "likelihood": "Possible",
    "partner": "Atticus Dean",
    "partner_roster_id": 10,
-   "summary": "Give Stefon Diggs, get Rhamondre Stevenson from Atticus Dean: +1.1 pts/week for you, -0.2 for them.",
-   "their_gain_per_week": -0.2,
+   "summary": "Give Stefon Diggs, get Rhamondre Stevenson from Atticus Dean: +1.1 pts/week for you, -0.3 for them.",
+   "their_gain_per_week": -0.3,
    "value_ratio": 0.99,
    "why_them": [
     "Stefon Diggs would start 6 of 6 weeks for them"
