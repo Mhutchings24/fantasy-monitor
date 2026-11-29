@@ -1,5 +1,5 @@
 {
- "content_hash": "93da7657ccd9f144172d55eaf05e347b19eff0c4",
+ "content_hash": "065ef64dcdba9fee8a2784b3a233dac778830de6",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -341,21 +341,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Elic Ayomanor",
-   "pos": "WR",
-   "proj_4wk": 30.3,
-   "proj_this_week": 6.65,
-   "status": null,
-   "team": "TEN"
-  },
-  {
-   "adds_24h": 0,
    "name": "Jadarian Price",
    "pos": "RB",
    "proj_4wk": 30.3,
    "proj_this_week": 6.23,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "proj_4wk": 30.3,
+   "proj_this_week": 6.65,
+   "status": null,
+   "team": "TEN"
   },
   {
    "adds_24h": 0,
@@ -386,21 +386,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Quentin Johnston",
-   "pos": "WR",
-   "proj_4wk": 29.6,
-   "proj_this_week": 7.17,
-   "status": null,
-   "team": "LAC"
-  },
-  {
-   "adds_24h": 0,
    "name": "Germie Bernard",
    "pos": "WR",
    "proj_4wk": 29.6,
    "proj_this_week": 5.07,
    "status": null,
    "team": "PIT"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Quentin Johnston",
+   "pos": "WR",
+   "proj_4wk": 29.6,
+   "proj_this_week": 7.17,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "JAX"
   }
  ],
- "generated_at": "2026-11-29T20:04:27Z",
+ "generated_at": "2026-11-29T20:09:31Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -878,9 +878,9 @@
     "slot": "WR"
    },
    {
-    "name": "Jordyn Tyson",
-    "pid": "13281",
-    "proj": 11.52,
+    "name": "Mike Evans",
+    "pid": "2216",
+    "proj": 12.27,
     "slot": "WR"
    },
    {
@@ -890,9 +890,9 @@
     "slot": "TE"
    },
    {
-    "name": "Mike Evans",
-    "pid": "2216",
-    "proj": 10.43,
+    "name": "Jordyn Tyson",
+    "pid": "13281",
+    "proj": 11.52,
     "slot": "FLEX"
    },
    {
@@ -908,8 +908,8 @@
     "slot": "DEF"
    }
   ],
-  "best_projected": 106.41,
-  "current_projected": 103.57,
+  "best_projected": 108.25,
+  "current_projected": 105.41,
   "gain": 2.84,
   "problems": [],
   "source": "matchup week 12",
@@ -1014,12 +1014,12 @@
    "week": 11
   },
   "matchup": {
-   "my_proj": 103.6,
+   "my_proj": 105.4,
    "opp_best_possible": 140.73,
    "opp_proj": 137.8,
    "opponent": "Gibbs me Nabers 😵‍💫",
    "opponent_record": "6-5",
-   "win_prob": 0.167
+   "win_prob": 0.18
   },
   "playoff": {
    "playoff_teams": 6,
@@ -1033,7 +1033,7 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.367,
+    "first_seed_odds": 0.377,
     "losses": 4,
     "mine": false,
     "pa": 1453.28,
@@ -1054,7 +1054,7 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.409,
+    "first_seed_odds": 0.42,
     "losses": 4,
     "mine": false,
     "pa": 1412.1,
@@ -1075,16 +1075,16 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.153,
+    "first_seed_odds": 0.13,
     "losses": 4,
     "mine": false,
     "pa": 1288.58,
     "pf": 1326.64,
-    "playoff_odds": 0.965,
+    "playoff_odds": 0.959,
     "power_rank": 5,
-    "proj_avg": 126.7,
+    "proj_avg": 124.6,
     "proj_by_week": {
-     "12": 109.36,
+     "12": 100.92,
      "13": 132.45,
      "14": 128.32,
      "15": 136.71
@@ -1096,12 +1096,12 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.066,
+    "first_seed_odds": 0.068,
     "losses": 5,
     "mine": false,
     "pa": 1400.04,
     "pf": 1453.24,
-    "playoff_odds": 0.949,
+    "playoff_odds": 0.948,
     "power_rank": 2,
     "proj_avg": 133.4,
     "proj_by_week": {
@@ -1122,7 +1122,7 @@
     "mine": false,
     "pa": 1301.3,
     "pf": 1344.66,
-    "playoff_odds": 0.558,
+    "playoff_odds": 0.561,
     "power_rank": 8,
     "proj_avg": 113.5,
     "proj_by_week": {
@@ -1143,7 +1143,7 @@
     "mine": false,
     "pa": 1223.72,
     "pf": 1269.3,
-    "playoff_odds": 0.553,
+    "playoff_odds": 0.555,
     "power_rank": 7,
     "proj_avg": 119.0,
     "proj_by_week": {
@@ -1164,7 +1164,7 @@
     "mine": false,
     "pa": 1397.48,
     "pf": 1389.34,
-    "playoff_odds": 0.81,
+    "playoff_odds": 0.812,
     "power_rank": 1,
     "proj_avg": 138.3,
     "proj_by_week": {
@@ -1185,7 +1185,7 @@
     "mine": false,
     "pa": 1417.6,
     "pf": 1271.58,
-    "playoff_odds": 0.171,
+    "playoff_odds": 0.172,
     "power_rank": 6,
     "proj_avg": 119.6,
     "proj_by_week": {
@@ -1229,9 +1229,9 @@
     "pf": 1212.28,
     "playoff_odds": 0.0,
     "power_rank": 10,
-    "proj_avg": 108.1,
+    "proj_avg": 108.5,
     "proj_by_week": {
-     "12": 106.41,
+     "12": 108.25,
      "13": 109.29,
      "14": 107.68,
      "15": 108.85
@@ -1338,6 +1338,21 @@
   },
   {
    "bye_this_week": false,
+   "name": "Mike Evans",
+   "pid": "2216",
+   "pos": "WR",
+   "proj_by_week": {
+    "12": 12.27,
+    "13": 13.68,
+    "14": 13.78,
+    "15": 15.43
+   },
+   "slot": "starter",
+   "status": null,
+   "team": "SF"
+  },
+  {
+   "bye_this_week": false,
    "name": "Jordyn Tyson",
    "pid": "13281",
    "pos": "WR",
@@ -1350,21 +1365,6 @@
    "slot": "starter",
    "status": null,
    "team": "NO"
-  },
-  {
-   "bye_this_week": false,
-   "name": "Mike Evans",
-   "pid": "2216",
-   "pos": "WR",
-   "proj_by_week": {
-    "12": 10.43,
-    "13": 13.68,
-    "14": 13.78,
-    "15": 15.43
-   },
-   "slot": "starter",
-   "status": "Questionable",
-   "team": "SF"
   },
   {
    "bye_this_week": false,
@@ -1554,11 +1554,11 @@
      "team": "NO"
     }
    ],
-   "likelihood": "Possible",
+   "likelihood": "Likely",
    "partner": "I’m stuck Step Burrow",
    "partner_roster_id": 8,
-   "summary": "Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.2 pts/week for you, -0.2 for them.",
-   "their_gain_per_week": -0.2,
+   "summary": "Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.2 pts/week for you, +1.0 for them.",
+   "their_gain_per_week": 1.0,
    "value_ratio": 1.0,
    "why_them": [
     "Jordyn Tyson would start 1 of 6 weeks for them"
@@ -1572,38 +1572,38 @@
   {
    "get": [
     {
-     "name": "Ashton Jeanty",
-     "pid": "12527",
+     "name": "Bhayshul Tuten",
+     "pid": "12490",
      "pos": "RB",
-     "ros_per_week": 11.6,
-     "status": null,
-     "team": "LV"
+     "ros_per_week": 12.6,
+     "status": "Out",
+     "team": "JAX"
     }
    ],
    "give": [
     {
-     "name": "Stefon Diggs",
-     "pid": "2449",
+     "name": "Jordyn Tyson",
+     "pid": "13281",
      "pos": "WR",
-     "ros_per_week": 12.6,
+     "ros_per_week": 11.5,
      "status": null,
-     "team": "WAS"
+     "team": "NO"
     }
    ],
    "likelihood": "Possible",
    "partner": "I’m stuck Step Burrow",
    "partner_roster_id": 8,
-   "summary": "Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +2.2 pts/week for you, +0.0 for them.",
-   "their_gain_per_week": 0.0,
-   "value_ratio": 0.92,
+   "summary": "Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.1 pts/week for you, -0.2 for them.",
+   "their_gain_per_week": -0.2,
+   "value_ratio": 1.09,
    "why_them": [
-    "Stefon Diggs would start 1 of 6 weeks for them"
+    "Jordyn Tyson would start 1 of 6 weeks for them"
    ],
    "why_you": [
-    "Ashton Jeanty would start 5 of 6 weeks for you",
-    "Stefon Diggs starts 5 of 6 weeks for you"
+    "Bhayshul Tuten would start 5 of 6 weeks for you",
+    "Jordyn Tyson starts only 2 of 6 weeks for you"
    ],
-   "your_gain_per_week": 2.2
+   "your_gain_per_week": 4.1
   },
   {
    "get": [
@@ -1629,7 +1629,7 @@
    "likelihood": "Possible",
    "partner": "Gibbs me Nabers 😵‍💫",
    "partner_roster_id": 4,
-   "summary": "Give DJ Moore, get Derrick Henry from Gibbs me Nabers 😵‍💫: +2.0 pts/week for you, -0.4 for them.",
+   "summary": "Give DJ Moore, get Derrick Henry from Gibbs me Nabers 😵‍💫: +1.9 pts/week for you, -0.4 for them.",
    "their_gain_per_week": -0.4,
    "value_ratio": 0.92,
    "why_them": [
@@ -1639,7 +1639,7 @@
     "Derrick Henry would start 5 of 6 weeks for you",
     "DJ Moore starts 5 of 6 weeks for you"
    ],
-   "your_gain_per_week": 2.0
+   "your_gain_per_week": 1.9
   },
   {
    "get": [
@@ -1730,17 +1730,17 @@
      "name": "Mike Evans",
      "pid": "2216",
      "pos": "WR",
-     "ros_per_week": 13.6,
-     "status": "Questionable",
+     "ros_per_week": 13.9,
+     "status": null,
      "team": "SF"
     }
    ],
    "likelihood": "Possible",
    "partner": "Gibbs me Nabers 😵‍💫",
    "partner_roster_id": 4,
-   "summary": "Give Mike Evans, get Derrick Henry from Gibbs me Nabers 😵‍💫: +1.5 pts/week for you, -0.0 for them.",
+   "summary": "Give Mike Evans, get Derrick Henry from Gibbs me Nabers 😵‍💫: +1.2 pts/week for you, -0.0 for them.",
    "their_gain_per_week": -0.0,
-   "value_ratio": 0.88,
+   "value_ratio": 0.86,
    "why_them": [
     "Mike Evans would start 4 of 6 weeks for them"
    ],
@@ -1748,7 +1748,7 @@
     "Derrick Henry would start 5 of 6 weeks for you",
     "Mike Evans starts 6 of 6 weeks for you"
    ],
-   "your_gain_per_week": 1.5
+   "your_gain_per_week": 1.2
   },
   {
    "get": [
