@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-29T04:49:41Z UTC
+Week 12 · record 3-8 · updated 2026-11-29T04:54:44Z UTC
 
 ## Lineup check
 Current lineup projects **104.2**, best possible **106.9**.
@@ -63,12 +63,12 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jared Goff | QB | DET | starter |  | 20.4 | 18.5 | 20.0 | 16.9 |
 | Quinshon Judkins | RB | CLE | starter |  | 13.6 | 12.5 | 11.5 | 11.2 |
 | Jordan Mason | RB | MIN | starter |  | 10.7 | 11.0 | 10.0 | 10.1 |
-| George Kittle | TE | SF | starter |  | 11.1 | 12.1 | 12.3 | 13.9 |
+| George Kittle | TE | SF | starter |  | 11.1 | 12.2 | 12.3 | 13.9 |
 | Jordyn Tyson | WR | NO | starter |  | 11.7 | 11.2 | 11.0 | 11.4 |
 | Mike Evans | WR | SF | starter | Questionable | 10.7 | 13.6 | 13.8 | 15.4 |
-| DJ Moore | WR | BUF | starter |  | 10.1 | 12.9 | 13.2 | 14.1 |
+| DJ Moore | WR | BUF | starter |  | 10.1 | 12.8 | 13.2 | 14.1 |
 | Rico Dowdle | RB | PIT | bench |  | 7.9 | 8.6 | 7.4 | 7.5 |
-| Corey Kiner | RB | NE | bench |  | 7.6 | 5.8 | 6.2 | 3.5 |
+| Corey Kiner | RB | NE | bench |  | 7.6 | 5.9 | 6.2 | 3.5 |
 | Josh Jacobs | RB | GB | reserve | Out | 0.0 | 15.5 | 13.2 | 14.3 |
 | Stefon Diggs | WR | WAS | bench |  | 12.8 | 13.8 | 12.3 | 12.4 |
 | Keenan Allen | WR | SF | bench |  | 5.7 | 5.3 | 5.2 | 6.1 |
