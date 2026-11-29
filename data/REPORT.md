@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-29T18:40:40Z UTC
+Week 12 · record 3-8 · updated 2026-11-29T18:50:45Z UTC
 
 ## Lineup check
 Current lineup projects **103.6**, best possible **106.4**.
@@ -13,9 +13,9 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Sam Darnold | QB | SEA | Corey Kiner | +2.6 | +0.0 | 26,466 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.6 | +0.0 | 27,039 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.4 | +0.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 81,112 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 81,196 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.0 | 0 |
@@ -35,7 +35,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 7-4 | 1520.8 | 1453.3 | 4 | 128.1 | 100% |
 | 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 133.9 | 100% |
-| 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 127.0 | 96% |
+| 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 126.6 | 96% |
 | 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 133.5 | 95% |
 | 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 113.5 | 56% |
 | 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 119.1 | 56% |
@@ -47,8 +47,8 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Possible** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.2 pts/week for you, -0.4 for them.
-- **Possible** · Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +2.2 pts/week for you, -0.2 for them.
+- **Possible** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.2 pts/week for you, -0.2 for them.
+- **Possible** · Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +2.2 pts/week for you, +0.0 for them.
 - **Possible** · Give Jordyn Tyson, get Ollie Gordon II from Bradsbaconisundercooked: +1.6 pts/week for you, -0.4 for them.
 - **Possible** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.5 pts/week for you, +0.0 for them.
 - **Possible** · Give Mike Evans, get Derrick Henry from Gibbs me Nabers 😵‍💫: +1.4 pts/week for you, -0.1 for them.
