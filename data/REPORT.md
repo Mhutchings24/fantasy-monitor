@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-30T18:26:41Z UTC
+Week 12 · record 3-8 · updated 2026-11-30T18:31:45Z UTC
 
 ## Lineup check
 Current lineup projects **107.8**, best possible **110.6**.
@@ -13,8 +13,8 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Sam Darnold | QB | SEA | Corey Kiner | +2.4 | +0.0 | 55,212 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.4 | +0.0 | 20,892 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.4 | +0.0 | 55,515 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.4 | +0.0 | 20,956 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
@@ -37,7 +37,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 123.9 | 96% |
 | 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 129.3 | 91% |
 | 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 113.5 | 54% |
-| 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 117.8 | 59% |
+| 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 117.8 | 60% |
 | 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 137.2 | 84% |
 | 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 118.7 | 16% |
 | 9 | DeshaunDontTouchdownThere | 3-8 | 1301.2 | 1316.8 | 10 | 98.2 | 0% |
