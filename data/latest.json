@@ -1,5 +1,5 @@
 {
- "content_hash": "7a89a8854eaef20a14ca1f487e10b57ee1de6e60",
+ "content_hash": "eaa7c991fec1d1f1c4b98139ef0ccb8715a17cbb",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -512,21 +512,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Jake Elliott",
-   "pos": "K",
-   "proj_4wk": 27.9,
-   "proj_this_week": 7.0,
-   "status": null,
-   "team": "PHI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Austin Ekeler",
    "pos": "RB",
    "proj_4wk": 27.9,
    "proj_this_week": 6.75,
    "status": null,
    "team": "WAS"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jake Elliott",
+   "pos": "K",
+   "proj_4wk": 27.9,
+   "proj_this_week": 7.0,
+   "status": null,
+   "team": "PHI"
   },
   {
    "adds_24h": 0,
@@ -835,7 +835,7 @@
    "team": "CAR"
   }
  ],
- "generated_at": "2026-11-30T00:24:00Z",
+ "generated_at": "2026-11-30T00:29:03Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1093,7 +1093,7 @@
     "power_rank": 5,
     "proj_avg": 124.5,
     "proj_by_week": {
-     "12": 100.62,
+     "12": 100.68,
      "13": 132.19,
      "14": 128.34,
      "15": 136.71
@@ -1548,7 +1548,7 @@
      "name": "Ashton Jeanty",
      "pid": "12527",
      "pos": "RB",
-     "ros_per_week": 11.5,
+     "ros_per_week": 11.6,
      "status": null,
      "team": "LV"
     }
