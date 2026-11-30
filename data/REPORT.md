@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-29T23:58:10Z UTC
+Week 12 · record 3-8 · updated 2026-11-30T00:03:14Z UTC
 
 ## Lineup check
-Current lineup projects **107.7**, best possible **110.5**.
+Current lineup projects **107.8**, best possible **110.6**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (12.9) over DJ Moore (WR, BUF) (10.1)
 
@@ -14,7 +14,7 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Bo Nix | QB | DEN | Corey Kiner | +2.4 | +0.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 71,812 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 71,844 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.0 | 0 |
@@ -25,7 +25,7 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 **K stream this week:** add Spencer Shrader for Jake Bates (+0.6 pts this week)
 
 ## This week's matchup
-vs **Gibbs me Nabers 😵‍💫** (6-5): you **107.7** – 124.4 projected · win chance **32%**
+vs **Gibbs me Nabers 😵‍💫** (6-5): you **107.8** – 124.4 projected · win chance **32%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
