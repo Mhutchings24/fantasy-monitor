@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-30T23:52:26Z UTC
+Week 12 · record 3-8 · updated 2026-11-30T23:57:29Z UTC
 
 ## Lineup check
 Current lineup projects **107.8**, best possible **110.6**.
@@ -47,7 +47,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
 - **Likely** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.4 pts/week for you, +0.8 for them.
-- **Possible** · Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.2 pts/week for you, -0.2 for them.
+- **Possible** · Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.1 pts/week for you, -0.2 for them.
 - **Possible** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.5 pts/week for you, -0.2 for them.
 - **Possible** · Give Rico Dowdle, get Ollie Gordon II from Bradsbaconisundercooked: +1.5 pts/week for you, -0.4 for them.
 - **Possible** · Give Jordyn Tyson, get Ollie Gordon II from Bradsbaconisundercooked: +1.3 pts/week for you, -0.2 for them.
@@ -62,7 +62,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jake Bates | K | DET | starter |  | 8.4 | 8.9 | 8.6 | 8.5 |
 | Jared Goff | QB | DET | starter |  | 20.4 | 19.1 | 20.0 | 16.9 |
 | Quinshon Judkins | RB | CLE | starter |  | 13.6 | 11.4 | 11.5 | 11.1 |
-| Jordan Mason | RB | MIN | starter |  | 10.7 | 11.3 | 10.0 | 10.2 |
+| Jordan Mason | RB | MIN | starter |  | 10.7 | 11.4 | 10.0 | 10.2 |
 | George Kittle | TE | SF | starter |  | 12.1 | 13.2 | 13.9 | 15.6 |
 | Mike Evans | WR | SF | starter |  | 13.5 | 14.7 | 15.3 | 17.1 |
 | Jordyn Tyson | WR | NO | starter |  | 11.5 | 10.5 | 10.6 | 11.0 |
