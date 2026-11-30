@@ -1,5 +1,5 @@
 {
- "content_hash": "fc3c5f97f4f7ce9700acc149813b63ebd817ce05",
+ "content_hash": "172afa11fd2d7fbdb1d7747701439c680d23fe26",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -386,21 +386,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Andre Szmyt",
-   "pos": "K",
-   "proj_4wk": 29.8,
-   "proj_this_week": 7.46,
-   "status": null,
-   "team": "CLE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Germie Bernard",
    "pos": "WR",
    "proj_4wk": 29.8,
    "proj_this_week": 5.07,
    "status": null,
    "team": "PIT"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Andre Szmyt",
+   "pos": "K",
+   "proj_4wk": 29.8,
+   "proj_this_week": 7.46,
+   "status": null,
+   "team": "CLE"
   },
   {
    "adds_24h": 0,
@@ -835,7 +835,7 @@
    "team": "NYG"
   }
  ],
- "generated_at": "2026-11-30T04:24:12Z",
+ "generated_at": "2026-11-30T04:29:16Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1042,7 +1042,7 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.343,
+    "first_seed_odds": 0.34,
     "losses": 4,
     "mine": false,
     "pa": 1453.28,
@@ -1063,7 +1063,7 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.468,
+    "first_seed_odds": 0.465,
     "losses": 4,
     "mine": false,
     "pa": 1412.1,
@@ -1084,12 +1084,12 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.127,
+    "first_seed_odds": 0.132,
     "losses": 4,
     "mine": false,
     "pa": 1288.58,
     "pf": 1326.64,
-    "playoff_odds": 0.958,
+    "playoff_odds": 0.959,
     "power_rank": 5,
     "proj_avg": 124.3,
     "proj_by_week": {
@@ -1105,7 +1105,7 @@
     "wins": 7
    },
    {
-    "first_seed_odds": 0.057,
+    "first_seed_odds": 0.056,
     "losses": 5,
     "mine": false,
     "pa": 1400.04,
@@ -1173,7 +1173,7 @@
     "mine": false,
     "pa": 1397.48,
     "pf": 1389.34,
-    "playoff_odds": 0.804,
+    "playoff_odds": 0.803,
     "power_rank": 1,
     "proj_avg": 138.0,
     "proj_by_week": {
@@ -1217,9 +1217,9 @@
     "pf": 1301.24,
     "playoff_odds": 0.001,
     "power_rank": 10,
-    "proj_avg": 110.3,
+    "proj_avg": 109.7,
     "proj_by_week": {
-     "12": 117.96,
+     "12": 115.62,
      "13": 106.36,
      "14": 106.96,
      "15": 109.84
