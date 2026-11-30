@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-30T22:48:28Z UTC
+Week 12 · record 3-8 · updated 2026-11-30T22:53:32Z UTC
 
 ## Lineup check
 Current lineup projects **107.8**, best possible **110.6**.
@@ -14,7 +14,7 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Geno Smith | QB | NYJ | Corey Kiner | +2.4 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +0.0 | 43,350 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +0.0 | 43,554 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
@@ -32,16 +32,16 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Bradsgay | 7-4 | 1520.8 | 1453.3 | 4 | 126.8 | 100% |
-| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 134.7 | 100% |
+| 1 | Bradsgay | 7-4 | 1520.8 | 1453.3 | 4 | 126.9 | 100% |
+| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 134.6 | 100% |
 | 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 123.8 | 97% |
 | 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 129.0 | 91% |
 | 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 9 | 111.4 | 50% |
 | 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 118.3 | 63% |
-| 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 137.3 | 84% |
+| 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 137.4 | 84% |
 | 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 118.7 | 17% |
 | 9 | DeshaunDontTouchdownThere | 3-8 | 1301.2 | 1316.8 | 10 | 94.9 | 0% |
-| 10 | **Conorrhea ** | 3-8 | 1212.3 | 1374.8 | 8 | 111.5 | 0% |
+| 10 | **Conorrhea ** | 3-8 | 1212.3 | 1374.8 | 8 | 111.6 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -66,11 +66,11 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | George Kittle | TE | SF | starter |  | 12.1 | 13.2 | 13.9 | 15.6 |
 | Mike Evans | WR | SF | starter |  | 13.5 | 14.7 | 15.3 | 17.1 |
 | Jordyn Tyson | WR | NO | starter |  | 11.5 | 10.5 | 10.6 | 11.0 |
-| DJ Moore | WR | BUF | starter |  | 10.1 | 12.7 | 13.1 | 13.9 |
+| DJ Moore | WR | BUF | starter |  | 10.1 | 12.9 | 13.1 | 13.9 |
 | Rico Dowdle | RB | PIT | bench |  | 7.9 | 8.9 | 7.5 | 7.6 |
 | Corey Kiner | RB | NE | bench |  | 7.6 | 5.9 | 6.0 | 3.4 |
 | Josh Jacobs | RB | GB | reserve | Out | 0.0 | 14.3 | 11.2 | 11.7 |
-| Stefon Diggs | WR | WAS | bench |  | 12.9 | 14.6 | 12.9 | 13.0 |
+| Stefon Diggs | WR | WAS | bench |  | 12.9 | 14.7 | 12.9 | 13.0 |
 | Keenan Allen | WR | SF | bench |  | 6.4 | 6.1 | 6.2 | 7.2 |
 | Omar Cooper Jr. | WR | NYJ | bench | Out | 0.0 | 0.0 | 9.8 | 11.0 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 | 0.0 | 0.0 |
