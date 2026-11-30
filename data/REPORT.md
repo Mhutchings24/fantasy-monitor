@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-30T12:28:04Z UTC
+Week 12 · record 3-8 · updated 2026-11-30T12:42:27Z UTC
 
 ## Lineup check
 Current lineup projects **107.8**, best possible **110.6**.
@@ -14,8 +14,8 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Bo Nix | QB | DEN | Corey Kiner | +2.4 | +0.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 58,496 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +0.0 | 55,926 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.3 | +0.0 | 57,500 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +0.0 | 55,752 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.0 | 0 |
@@ -40,7 +40,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 114.4 | 58% |
 | 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 119.1 | 56% |
 | 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 137.9 | 80% |
-| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.2 | 18% |
+| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.1 | 18% |
 | 9 | DeshaunDontTouchdownThere | 3-8 | 1301.2 | 1316.8 | 10 | 109.7 | 0% |
 | 10 | **Conorrhea ** | 3-8 | 1212.3 | 1374.8 | 9 | 111.5 | 0% |
 
@@ -50,8 +50,8 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Likely** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.1 pts/week for you, +1.1 for them.
 - **Possible** · Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.1 pts/week for you, -0.2 for them.
 - **Possible** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.5 pts/week for you, -0.0 for them.
-- **Possible** · Give Mike Evans, get Jonathan Taylor from Monangynecologist: +1.4 pts/week for you, -0.3 for them.
 - **Possible** · Give Mike Evans, get Javonte Williams from Glizzy Globbler : +1.4 pts/week for you, -0.4 for them.
+- **Possible** · Give Mike Evans, get Jonathan Taylor from Monangynecologist: +1.4 pts/week for you, -0.3 for them.
 - **Possible** · Give Jordyn Tyson, get Ollie Gordon II from Bradsbaconisundercooked: +1.4 pts/week for you, -0.1 for them.
 - **Possible** · Give Jordan Mason, get Ollie Gordon II from Bradsbaconisundercooked: +1.3 pts/week for you, -0.3 for them.
 - **Possible** · Give Stefon Diggs, get Rhamondre Stevenson from Atticus Dean: +1.1 pts/week for you, -0.3 for them.
