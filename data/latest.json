@@ -1,5 +1,5 @@
 {
- "content_hash": "eba97cea455a38525ddbc05d64f3f981a8fbd393",
+ "content_hash": "a9c261296c557287b2987c8ab21745983037f0f1",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -10,7 +10,7 @@
    "adds_24h": 0,
    "name": "Bo Nix",
    "pos": "QB",
-   "proj_4wk": 68.8,
+   "proj_4wk": 69.3,
    "proj_this_week": 14.13,
    "status": null,
    "team": "DEN"
@@ -361,19 +361,10 @@
    "adds_24h": 0,
    "name": "Wil Lutz",
    "pos": "K",
-   "proj_4wk": 30.0,
+   "proj_4wk": 30.1,
    "proj_this_week": 7.1,
    "status": null,
    "team": "DEN"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Quentin Johnston",
-   "pos": "WR",
-   "proj_4wk": 29.9,
-   "proj_this_week": 7.17,
-   "status": null,
-   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -383,6 +374,15 @@
    "proj_this_week": 6.96,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Quentin Johnston",
+   "pos": "WR",
+   "proj_4wk": 29.9,
+   "proj_this_week": 7.17,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -503,15 +503,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Daniel Carlson",
-   "pos": "K",
-   "proj_4wk": 28.0,
-   "proj_this_week": 6.74,
-   "status": null,
-   "team": "MIA"
-  },
-  {
-   "adds_24h": 0,
    "name": "Austin Ekeler",
    "pos": "RB",
    "proj_4wk": 27.9,
@@ -527,6 +518,15 @@
    "proj_this_week": 7.0,
    "status": null,
    "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Daniel Carlson",
+   "pos": "K",
+   "proj_4wk": 27.9,
+   "proj_this_week": 6.74,
+   "status": null,
+   "team": "MIA"
   },
   {
    "adds_24h": 0,
@@ -584,21 +584,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Greg Dulcich",
-   "pos": "TE",
-   "proj_4wk": 26.8,
-   "proj_this_week": 6.8,
-   "status": null,
-   "team": "MIA"
-  },
-  {
-   "adds_24h": 0,
    "name": "Courtland Sutton",
    "pos": "WR",
-   "proj_4wk": 26.6,
+   "proj_4wk": 26.8,
    "proj_this_week": 6.92,
    "status": null,
    "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Greg Dulcich",
+   "pos": "TE",
+   "proj_4wk": 26.7,
+   "proj_this_week": 6.8,
+   "status": null,
+   "team": "MIA"
   },
   {
    "adds_24h": 0,
@@ -844,7 +844,7 @@
    "team": "NYG"
   }
  ],
- "generated_at": "2026-11-30T05:48:06Z",
+ "generated_at": "2026-11-30T05:53:10Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1103,7 +1103,7 @@
     "proj_avg": 124.3,
     "proj_by_week": {
      "12": 100.68,
-     "13": 131.37,
+     "13": 131.44,
      "14": 128.34,
      "15": 136.71
     },
@@ -1161,12 +1161,12 @@
     "mine": false,
     "pa": 1223.72,
     "pf": 1269.3,
-    "playoff_odds": 0.562,
+    "playoff_odds": 0.563,
     "power_rank": 6,
-    "proj_avg": 119.2,
+    "proj_avg": 119.3,
     "proj_by_week": {
      "12": 127.89,
-     "13": 101.74,
+     "13": 102.19,
      "14": 121.94,
      "15": 125.03
     },
@@ -1203,12 +1203,12 @@
     "mine": false,
     "pa": 1417.6,
     "pf": 1271.58,
-    "playoff_odds": 0.174,
+    "playoff_odds": 0.175,
     "power_rank": 7,
-    "proj_avg": 119.1,
+    "proj_avg": 119.2,
     "proj_by_week": {
      "12": 116.01,
-     "13": 120.79,
+     "13": 121.01,
      "14": 113.4,
      "15": 126.37
     },
@@ -1808,38 +1808,38 @@
   {
    "get": [
     {
-     "name": "Rhamondre Stevenson",
-     "pid": "7611",
+     "name": "Jonah Coleman",
+     "pid": "13345",
      "pos": "RB",
-     "ros_per_week": 12.6,
+     "ros_per_week": 15.5,
      "status": null,
-     "team": "NE"
+     "team": "DEN"
     }
    ],
    "give": [
     {
-     "name": "Stefon Diggs",
-     "pid": "2449",
+     "name": "Mike Evans",
+     "pid": "2216",
      "pos": "WR",
-     "ros_per_week": 12.6,
+     "ros_per_week": 15.4,
      "status": null,
-     "team": "WAS"
+     "team": "SF"
     }
    ],
    "likelihood": "Possible",
-   "partner": "Atticus Dean",
-   "partner_roster_id": 10,
-   "summary": "Give Stefon Diggs, get Rhamondre Stevenson from Atticus Dean: +1.1 pts/week for you, -0.3 for them.",
-   "their_gain_per_week": -0.3,
-   "value_ratio": 1.0,
+   "partner": "Monangynecologist",
+   "partner_roster_id": 5,
+   "summary": "Give Mike Evans, get Jonah Coleman from Monangynecologist: +1.2 pts/week for you, -0.2 for them.",
+   "their_gain_per_week": -0.2,
+   "value_ratio": 1.01,
    "why_them": [
-    "Stefon Diggs would start 6 of 6 weeks for them"
+    "Mike Evans would start 6 of 6 weeks for them"
    ],
    "why_you": [
-    "Rhamondre Stevenson would start 6 of 6 weeks for you",
-    "Stefon Diggs starts 5 of 6 weeks for you"
+    "Jonah Coleman would start 6 of 6 weeks for you",
+    "Mike Evans starts 6 of 6 weeks for you"
    ],
-   "your_gain_per_week": 1.1
+   "your_gain_per_week": 1.2
   }
  ],
  "waivers": [
@@ -1853,7 +1853,7 @@
    "pos": "QB",
    "proj_by_week": {
     "12": 14.13,
-    "13": 17.57,
+    "13": 18.04,
     "14": 17.87,
     "15": 19.26
    },

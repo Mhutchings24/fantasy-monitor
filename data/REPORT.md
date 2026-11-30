@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-30T05:48:06Z UTC
+Week 12 · record 3-8 · updated 2026-11-30T05:53:10Z UTC
 
 ## Lineup check
 Current lineup projects **107.8**, best possible **110.6**.
@@ -38,9 +38,9 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 124.3 | 96% |
 | 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 130.4 | 92% |
 | 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 114.4 | 58% |
-| 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 6 | 119.2 | 56% |
+| 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 6 | 119.3 | 56% |
 | 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 138.0 | 80% |
-| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 7 | 119.1 | 17% |
+| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 7 | 119.2 | 18% |
 | 9 | DeshaunDontTouchdownThere | 3-8 | 1301.2 | 1316.8 | 10 | 109.7 | 0% |
 | 10 | **Conorrhea ** | 3-8 | 1212.3 | 1374.8 | 9 | 111.5 | 0% |
 
@@ -54,7 +54,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give Mike Evans, get Jonathan Taylor from Monangynecologist: +1.5 pts/week for you, -0.3 for them.
 - **Possible** · Give Jordan Mason, get Ollie Gordon II from Bradsbaconisundercooked: +1.4 pts/week for you, -0.3 for them.
 - **Possible** · Give Jordyn Tyson, get Ollie Gordon II from Bradsbaconisundercooked: +1.4 pts/week for you, -0.1 for them.
-- **Possible** · Give Stefon Diggs, get Rhamondre Stevenson from Atticus Dean: +1.1 pts/week for you, -0.3 for them.
+- **Possible** · Give Mike Evans, get Jonah Coleman from Monangynecologist: +1.2 pts/week for you, -0.2 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 12 | Wk 13 | Wk 14 | Wk 15 |
