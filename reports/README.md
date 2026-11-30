@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 12
+- [Mon Nov 30 · Game day 16:53](2026/week-12/2026-11-30-gameday-1653.md) — No changes needed: none of your players is in CAR @ TB tonight. Week 12 is final. Week 13 plan unchanged (activate Jacobs, drop Kiner).
 - [Mon Nov 30 · AM](2026/week-12/2026-11-30-am.md) — Week 12 done (Judkins 12-42, 2-24; loss ~certain). Wk 13: activate Jacobs (expected back), drop Kiner. Start Mason over Judkins (Watson hurt, Sanders starts), Moore over Tyson. CIN D/ST stream idea. Keep $78.
 - [Sun Nov 29 · PM](2026/week-12/2026-11-29-pm.md) — Nothing to do tonight: Judkins (SNF, no tag) is the last player, no pivot. Diggs (7-66) outscored the started Tyson (3-38). From Wk 13, start Diggs over Tyson; Jacobs due back. Keep $78 FAAB.
 - [Sun Nov 29 · Flash 14:05](2026/week-12/2026-11-29-flash-1405.md) — Evans is active and his tag is cleared, and he now projects higher than Diggs. Keep Evans in. No move needed before the 2:25 PM MT lock.
