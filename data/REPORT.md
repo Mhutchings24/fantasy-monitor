@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-30T20:44:10Z UTC
+Week 12 · record 3-8 · updated 2026-11-30T20:49:15Z UTC
 
 ## Lineup check
 Current lineup projects **107.8**, best possible **110.6**.
@@ -36,24 +36,24 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 134.7 | 100% |
 | 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 123.9 | 97% |
 | 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 129.0 | 91% |
-| 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 113.2 | 54% |
-| 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 117.6 | 59% |
+| 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 112.4 | 54% |
+| 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 117.7 | 59% |
 | 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 137.4 | 84% |
 | 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 118.7 | 17% |
 | 9 | DeshaunDontTouchdownThere | 3-8 | 1301.2 | 1316.8 | 10 | 94.9 | 0% |
-| 10 | **Conorrhea ** | 3-8 | 1212.3 | 1374.8 | 9 | 111.2 | 0% |
+| 10 | **Conorrhea ** | 3-8 | 1212.3 | 1374.8 | 9 | 111.3 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
 - **Likely** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.4 pts/week for you, +0.8 for them.
-- **Possible** · Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.1 pts/week for you, -0.2 for them.
+- **Possible** · Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.2 pts/week for you, -0.2 for them.
+- **Possible** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.5 pts/week for you, -0.2 for them.
 - **Possible** · Give Rico Dowdle, get Ollie Gordon II from Bradsbaconisundercooked: +1.5 pts/week for you, -0.4 for them.
-- **Possible** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.4 pts/week for you, -0.2 for them.
 - **Possible** · Give Jordyn Tyson, get Ollie Gordon II from Bradsbaconisundercooked: +1.3 pts/week for you, -0.2 for them.
+- **Possible** · Give Mike Evans, get Javonte Williams from Glizzy Globbler : +1.3 pts/week for you, -0.5 for them.
 - **Possible** · Give Rico Dowdle, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.3 pts/week for you, +0.0 for them.
-- **Possible** · Give Mike Evans, get Javonte Williams from Glizzy Globbler : +1.2 pts/week for you, -0.5 for them.
-- **Possible** · Give Jordyn Tyson, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.0 pts/week for you, +0.1 for them.
+- **Possible** · Give Jordyn Tyson, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.1 pts/week for you, +0.1 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 12 | Wk 13 | Wk 14 | Wk 15 |
@@ -69,8 +69,8 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | DJ Moore | WR | BUF | starter |  | 10.1 | 12.8 | 13.1 | 13.9 |
 | Rico Dowdle | RB | PIT | bench |  | 7.9 | 8.8 | 7.5 | 7.6 |
 | Corey Kiner | RB | NE | bench |  | 7.6 | 5.9 | 6.0 | 3.4 |
-| Josh Jacobs | RB | GB | reserve | Out | 0.0 | 14.3 | 12.8 | 13.8 |
-| Stefon Diggs | WR | WAS | bench |  | 12.9 | 14.4 | 12.4 | 12.6 |
+| Josh Jacobs | RB | GB | reserve | Out | 0.0 | 14.3 | 12.8 | 11.7 |
+| Stefon Diggs | WR | WAS | bench |  | 12.9 | 14.4 | 12.4 | 13.0 |
 | Keenan Allen | WR | SF | bench |  | 6.4 | 6.1 | 6.2 | 7.2 |
 | Omar Cooper Jr. | WR | NYJ | bench | Out | 0.0 | 0.0 | 9.8 | 11.0 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 | 0.0 | 0.0 |

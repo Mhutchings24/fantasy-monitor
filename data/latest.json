@@ -1,5 +1,5 @@
 {
- "content_hash": "456654d55cea1e834059332045fe4bde8b7e61df",
+ "content_hash": "ca205889025f7afd7d86e0eaedc7afbf8f29ea15",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -412,6 +412,15 @@
    "team": "CLE"
   },
   {
+   "adds_24h": 47646,
+   "name": "Konata Mumpfield",
+   "pos": "WR",
+   "proj_4wk": 29.4,
+   "proj_this_week": 8.38,
+   "status": null,
+   "team": "LAR"
+  },
+  {
    "adds_24h": 30018,
    "name": "SF D/ST",
    "pos": "DEF",
@@ -475,6 +484,15 @@
    "team": "TEN"
   },
   {
+   "adds_24h": 0,
+   "name": "Kalif Raymond",
+   "pos": "WR",
+   "proj_4wk": 28.5,
+   "proj_this_week": 7.68,
+   "status": null,
+   "team": "CHI"
+  },
+  {
    "adds_24h": 17288,
    "name": "Brandon McManus",
    "pos": "K",
@@ -500,15 +518,6 @@
    "proj_this_week": 5.88,
    "status": null,
    "team": "GB"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Kalif Raymond",
-   "pos": "WR",
-   "proj_4wk": 28.0,
-   "proj_this_week": 7.68,
-   "status": null,
-   "team": "CHI"
   },
   {
    "adds_24h": 0,
@@ -563,15 +572,6 @@
    "proj_this_week": 8.15,
    "status": null,
    "team": "CLE"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Austin Ekeler",
-   "pos": "RB",
-   "proj_4wk": 26.9,
-   "proj_this_week": 6.75,
-   "status": null,
-   "team": "WAS"
   },
   {
    "adds_24h": 24154,
@@ -638,15 +638,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Greg Dulcich",
-   "pos": "TE",
-   "proj_4wk": 26.3,
-   "proj_this_week": 6.8,
-   "status": null,
-   "team": "MIA"
-  },
-  {
-   "adds_24h": 0,
    "name": "Tank Dell",
    "pos": "WR",
    "proj_4wk": 26.3,
@@ -656,21 +647,39 @@
   },
   {
    "adds_24h": 0,
+   "name": "Greg Dulcich",
+   "pos": "TE",
+   "proj_4wk": 26.3,
+   "proj_this_week": 6.8,
+   "status": null,
+   "team": "MIA"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Austin Ekeler",
+   "pos": "RB",
+   "proj_4wk": 26.2,
+   "proj_this_week": 6.75,
+   "status": null,
+   "team": "WAS"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Treylon Burks",
+   "pos": "WR",
+   "proj_4wk": 26.2,
+   "proj_this_week": 5.29,
+   "status": "Questionable",
+   "team": "WAS"
+  },
+  {
+   "adds_24h": 0,
    "name": "Courtland Sutton",
    "pos": "WR",
    "proj_4wk": 25.9,
    "proj_this_week": 6.92,
    "status": null,
    "team": "DEN"
-  },
-  {
-   "adds_24h": 47646,
-   "name": "Konata Mumpfield",
-   "pos": "WR",
-   "proj_4wk": 25.8,
-   "proj_this_week": 8.38,
-   "status": null,
-   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -718,19 +727,10 @@
    "team": "CHI"
   },
   {
-   "adds_24h": 0,
-   "name": "Matt Gay",
-   "pos": "K",
-   "proj_4wk": 25.0,
-   "proj_this_week": 7.37,
-   "status": null,
-   "team": "LV"
-  },
-  {
    "adds_24h": 181048,
    "name": "Sam Roush",
    "pos": "TE",
-   "proj_4wk": 11.5,
+   "proj_4wk": 12.7,
    "proj_this_week": 3.05,
    "status": null,
    "team": "CHI"
@@ -823,10 +823,10 @@
    "proj_4wk": 0.0,
    "proj_this_week": 0.0,
    "status": null,
-   "team": null
+   "team": "ATL"
   }
  ],
- "generated_at": "2026-11-30T20:44:10Z",
+ "generated_at": "2026-11-30T20:49:15Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1124,12 +1124,12 @@
     "pf": 1344.66,
     "playoff_odds": 0.537,
     "power_rank": 8,
-    "proj_avg": 113.2,
+    "proj_avg": 112.4,
     "proj_by_week": {
      "12": 107.01,
      "13": 113.82,
      "14": 117.61,
-     "15": 114.34
+     "15": 111.35
     },
     "rank": 5,
     "roster_id": 6,
@@ -1145,12 +1145,12 @@
     "pf": 1269.3,
     "playoff_odds": 0.59,
     "power_rank": 7,
-    "proj_avg": 117.6,
+    "proj_avg": 117.7,
     "proj_by_week": {
      "12": 127.89,
      "13": 98.06,
      "14": 121.42,
-     "15": 123.14
+     "15": 123.6
     },
     "rank": 6,
     "roster_id": 5,
@@ -1229,12 +1229,12 @@
     "pf": 1212.28,
     "playoff_odds": 0.0,
     "power_rank": 9,
-    "proj_avg": 111.2,
+    "proj_avg": 111.3,
     "proj_by_week": {
      "12": 110.59,
      "13": 111.24,
      "14": 110.64,
-     "15": 112.23
+     "15": 112.63
     },
     "rank": 10,
     "roster_id": 7,
@@ -1420,7 +1420,7 @@
     "12": 0.0,
     "13": 14.29,
     "14": 12.82,
-    "15": 13.76
+    "15": 11.69
    },
    "slot": "reserve",
    "status": "Out",
@@ -1435,7 +1435,7 @@
     "12": 12.89,
     "13": 14.36,
     "14": 12.42,
-    "15": 12.58
+    "15": 12.98
    },
    "slot": "bench",
    "status": null,
@@ -1593,7 +1593,7 @@
    "likelihood": "Possible",
    "partner": "I’m stuck Step Burrow",
    "partner_roster_id": 8,
-   "summary": "Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.1 pts/week for you, -0.2 for them.",
+   "summary": "Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.2 pts/week for you, -0.2 for them.",
    "their_gain_per_week": -0.2,
    "value_ratio": 1.12,
    "why_them": [
@@ -1603,7 +1603,43 @@
     "Bhayshul Tuten would start 5 of 6 weeks for you",
     "Jordyn Tyson starts only 2 of 6 weeks for you"
    ],
-   "your_gain_per_week": 4.1
+   "your_gain_per_week": 4.2
+  },
+  {
+   "get": [
+    {
+     "name": "Breece Hall",
+     "pid": "8155",
+     "pos": "RB",
+     "ros_per_week": 9.9,
+     "status": null,
+     "team": "NYJ"
+    }
+   ],
+   "give": [
+    {
+     "name": "Jordyn Tyson",
+     "pid": "13281",
+     "pos": "WR",
+     "ros_per_week": 11.2,
+     "status": null,
+     "team": "NO"
+    }
+   ],
+   "likelihood": "Possible",
+   "partner": "Atticus Dean",
+   "partner_roster_id": 10,
+   "summary": "Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.5 pts/week for you, -0.2 for them.",
+   "their_gain_per_week": -0.2,
+   "value_ratio": 0.88,
+   "why_them": [
+    "Jordyn Tyson would start 6 of 6 weeks for them"
+   ],
+   "why_you": [
+    "Breece Hall would start 5 of 6 weeks for you",
+    "Jordyn Tyson starts only 2 of 6 weeks for you"
+   ],
+   "your_gain_per_week": 1.5
   },
   {
    "get": [
@@ -1645,42 +1681,6 @@
   {
    "get": [
     {
-     "name": "Breece Hall",
-     "pid": "8155",
-     "pos": "RB",
-     "ros_per_week": 9.9,
-     "status": null,
-     "team": "NYJ"
-    }
-   ],
-   "give": [
-    {
-     "name": "Jordyn Tyson",
-     "pid": "13281",
-     "pos": "WR",
-     "ros_per_week": 11.2,
-     "status": null,
-     "team": "NO"
-    }
-   ],
-   "likelihood": "Possible",
-   "partner": "Atticus Dean",
-   "partner_roster_id": 10,
-   "summary": "Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.4 pts/week for you, -0.2 for them.",
-   "their_gain_per_week": -0.2,
-   "value_ratio": 0.88,
-   "why_them": [
-    "Jordyn Tyson would start 6 of 6 weeks for them"
-   ],
-   "why_you": [
-    "Breece Hall would start 5 of 6 weeks for you",
-    "Jordyn Tyson starts only 2 of 6 weeks for you"
-   ],
-   "your_gain_per_week": 1.4
-  },
-  {
-   "get": [
-    {
      "name": "Ollie Gordon II",
      "pid": "12495",
      "pos": "RB",
@@ -1712,6 +1712,42 @@
    "why_you": [
     "Ollie Gordon II would start 5 of 6 weeks for you",
     "Jordyn Tyson starts only 2 of 6 weeks for you"
+   ],
+   "your_gain_per_week": 1.3
+  },
+  {
+   "get": [
+    {
+     "name": "Javonte Williams",
+     "pid": "7588",
+     "pos": "RB",
+     "ros_per_week": 13.8,
+     "status": null,
+     "team": "DAL"
+    }
+   ],
+   "give": [
+    {
+     "name": "Mike Evans",
+     "pid": "2216",
+     "pos": "WR",
+     "ros_per_week": 15.3,
+     "status": null,
+     "team": "SF"
+    }
+   ],
+   "likelihood": "Possible",
+   "partner": "Glizzy Globbler ",
+   "partner_roster_id": 2,
+   "summary": "Give Mike Evans, get Javonte Williams from Glizzy Globbler : +1.3 pts/week for you, -0.5 for them.",
+   "their_gain_per_week": -0.5,
+   "value_ratio": 0.9,
+   "why_them": [
+    "Mike Evans would start 6 of 6 weeks for them"
+   ],
+   "why_you": [
+    "Javonte Williams would start 5 of 6 weeks for you",
+    "Mike Evans starts 6 of 6 weeks for you"
    ],
    "your_gain_per_week": 1.3
   },
@@ -1755,42 +1791,6 @@
   {
    "get": [
     {
-     "name": "Javonte Williams",
-     "pid": "7588",
-     "pos": "RB",
-     "ros_per_week": 13.8,
-     "status": null,
-     "team": "DAL"
-    }
-   ],
-   "give": [
-    {
-     "name": "Mike Evans",
-     "pid": "2216",
-     "pos": "WR",
-     "ros_per_week": 15.3,
-     "status": null,
-     "team": "SF"
-    }
-   ],
-   "likelihood": "Possible",
-   "partner": "Glizzy Globbler ",
-   "partner_roster_id": 2,
-   "summary": "Give Mike Evans, get Javonte Williams from Glizzy Globbler : +1.2 pts/week for you, -0.5 for them.",
-   "their_gain_per_week": -0.5,
-   "value_ratio": 0.9,
-   "why_them": [
-    "Mike Evans would start 6 of 6 weeks for them"
-   ],
-   "why_you": [
-    "Javonte Williams would start 5 of 6 weeks for you",
-    "Mike Evans starts 6 of 6 weeks for you"
-   ],
-   "your_gain_per_week": 1.2
-  },
-  {
-   "get": [
-    {
      "name": "Cam Skattebo",
      "pid": "12481",
      "pos": "RB",
@@ -1812,7 +1812,7 @@
    "likelihood": "Possible",
    "partner": "Gibbs me Nabers 😵‍💫",
    "partner_roster_id": 4,
-   "summary": "Give Jordyn Tyson, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.0 pts/week for you, +0.1 for them.",
+   "summary": "Give Jordyn Tyson, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.1 pts/week for you, +0.1 for them.",
    "their_gain_per_week": 0.1,
    "value_ratio": 0.97,
    "why_them": [
@@ -1823,7 +1823,7 @@
     "Cam Skattebo would start 4 of 6 weeks for you",
     "Jordyn Tyson starts only 2 of 6 weeks for you"
    ],
-   "your_gain_per_week": 1.0
+   "your_gain_per_week": 1.1
   }
  ],
  "waivers": [
