@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-11-30T10:48:54Z UTC
+Week 12 · record 3-8 · updated 2026-11-30T10:53:58Z UTC
 
 ## Lineup check
 Current lineup projects **107.8**, best possible **110.6**.
@@ -34,10 +34,10 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 7-4 | 1520.8 | 1453.3 | 4 | 127.0 | 100% |
-| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 133.9 | 100% |
+| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 134.0 | 100% |
 | 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 124.2 | 96% |
 | 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 130.4 | 92% |
-| 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 114.3 | 58% |
+| 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 8 | 114.4 | 58% |
 | 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 119.1 | 56% |
 | 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 137.9 | 80% |
 | 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 119.2 | 18% |
