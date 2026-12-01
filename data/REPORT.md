@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-01T06:13:28Z UTC
+Week 13 · record 3-9 · updated 2026-12-01T07:45:43Z UTC
 
 ## Lineup check
 Current lineup projects **108.1**, best possible **112.0**.
@@ -14,7 +14,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Geno Smith | QB | NYJ | Corey Kiner | +2.4 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +2.1 | 60,822 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +2.1 | 69,228 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
@@ -24,7 +24,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.9 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **108.1** – 138.3 projected · win chance **20%**
+vs **Glizzy Globbler ** (5-7): you **108.1** – 138.2 projected · win chance **20%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -32,11 +32,11 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 4 | 127.3 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 130.5 | 100% |
-| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 127.6 | 99% |
-| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 118.2 | 89% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 130.4 | 100% |
+| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 127.6 | 100% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 118.3 | 89% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 5 | 125.5 | 88% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 110.6 | 50% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 110.7 | 50% |
 | 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 137.3 | 66% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 120.9 | 7% |
 | 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 10 | 93.0 | 0% |
