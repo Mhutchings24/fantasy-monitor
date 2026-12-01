@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-01T15:43:41Z UTC
+Week 13 · record 3-9 · updated 2026-12-01T15:53:49Z UTC
 
 ## Lineup check
 Current lineup projects **108.2**, best possible **112.1**.
@@ -14,7 +14,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Geno Smith | QB | NYJ | Corey Kiner | +2.4 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +2.1 | 155,940 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +2.1 | 158,904 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
@@ -62,7 +62,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jared Goff | QB | DET | starter |  | 19.1 | 20.0 | 16.9 | 19.4 |
 | Quinshon Judkins | RB | CLE | starter |  | 11.7 | 11.5 | 11.1 | 9.6 |
 | Jordan Mason | RB | MIN | starter |  | 11.4 | 10.1 | 10.2 | 9.3 |
-| George Kittle | TE | SF | starter |  | 13.2 | 13.9 | 15.6 | 13.9 |
+| George Kittle | TE | SF | starter |  | 13.3 | 13.9 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter |  | 14.7 | 15.3 | 17.1 | 15.3 |
 | DJ Moore | WR | BUF | starter |  | 12.9 | 13.1 | 13.9 | 12.7 |
 | Jordyn Tyson | WR | NO | starter |  | 10.4 | 10.6 | 11.0 | 12.2 |
@@ -70,6 +70,6 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Corey Kiner | RB | NE | bench |  | 5.9 | 6.0 | 3.4 | 3.7 |
 | Josh Jacobs | RB | GB | reserve | Out | 0.0 | 11.2 | 11.7 | 13.5 |
 | Stefon Diggs | WR | WAS | bench |  | 14.3 | 12.9 | 13.0 | 12.1 |
-| Keenan Allen | WR | SF | bench |  | 6.1 | 6.2 | 7.2 | 6.2 |
+| Keenan Allen | WR | SF | bench |  | 6.2 | 6.2 | 7.2 | 6.2 |
 | Omar Cooper Jr. | WR | NYJ | bench | Out | 0.0 | 9.8 | 11.0 | 10.7 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 | 0.0 | 0.0 |
