@@ -1,5 +1,5 @@
 {
- "content_hash": "42892666c7cedb60f7bf97af0debb98c64a37e5c",
+ "content_hash": "4beec0fc20779ef5ed8bd82e5a6939f1ac7b46cc",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -206,21 +206,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "proj_4wk": 33.2,
-   "proj_this_week": 8.04,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Darren Waller",
    "pos": "TE",
    "proj_4wk": 33.2,
    "proj_this_week": 7.43,
    "status": null,
    "team": "CAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "proj_4wk": 33.2,
+   "proj_this_week": 8.04,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -259,15 +259,6 @@
    "team": "PIT"
   },
   {
-   "adds_24h": 0,
-   "name": "Tank Dell",
-   "pos": "WR",
-   "proj_4wk": 32.4,
-   "proj_this_week": 7.86,
-   "status": null,
-   "team": "HOU"
-  },
-  {
    "adds_24h": 52365,
    "name": "Dylan Sampson",
    "pos": "RB",
@@ -275,6 +266,15 @@
    "proj_this_week": 8.41,
    "status": null,
    "team": "CLE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Tank Dell",
+   "pos": "WR",
+   "proj_4wk": 32.4,
+   "proj_this_week": 7.86,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -799,7 +799,7 @@
    "team": "NE"
   }
  ],
- "generated_at": "2026-12-01T21:32:53Z",
+ "generated_at": "2026-12-01T21:37:57Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
