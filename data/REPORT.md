@@ -1,10 +1,10 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-01T13:26:49Z UTC
+Week 13 · record 3-9 · updated 2026-12-01T13:31:52Z UTC
 
 ## Lineup check
-Current lineup projects **108.0**, best possible **111.9**.
+Current lineup projects **107.9**, best possible **111.9**.
 
-- 🔁 Start Stefon Diggs (WR, WAS) (14.4) over Jordyn Tyson (WR, NO) (10.5)
+- 🔁 Start Stefon Diggs (WR, WAS) (14.4) over Jordyn Tyson (WR, NO) (10.4)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -24,7 +24,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.9 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **108.0** – 138.4 projected · win chance **20%**
+vs **Glizzy Globbler ** (5-7): you **107.9** – 138.3 projected · win chance **20%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -45,14 +45,14 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Likely** · Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.5 pts/week for you, +0.5 for them.
-- **Likely** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.7 pts/week for you, +1.3 for them.
+- **Likely** · Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.5 pts/week for you, +0.4 for them.
+- **Likely** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.7 pts/week for you, +1.2 for them.
 - **Likely** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.6 pts/week for you, +1.5 for them.
 - **Likely** · Give Jordan Mason, get Breece Hall from Atticus Dean: +1.2 pts/week for you, +0.7 for them.
 - **Possible** · Give Rico Dowdle, get Ollie Gordon II from Bradsbaconisundercooked: +1.7 pts/week for you, -0.5 for them.
 - **Possible** · Give Omar Cooper Jr., get Ollie Gordon II from Bradsbaconisundercooked: +1.7 pts/week for you, -0.5 for them.
 - **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +1.2 pts/week for you, +0.2 for them.
-- **Possible** · Give Mike Evans, get Jonathan Taylor from Monangynecologist: +1.2 pts/week for you, -0.3 for them.
+- **Possible** · Give Mike Evans, get Jonathan Taylor from Monangynecologist: +1.1 pts/week for you, -0.3 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 13 | Wk 14 | Wk 15 | Wk 16 |
@@ -65,7 +65,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | George Kittle | TE | SF | starter |  | 13.2 | 13.9 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter |  | 14.7 | 15.3 | 17.1 | 15.3 |
 | DJ Moore | WR | BUF | starter |  | 12.7 | 13.1 | 13.9 | 12.7 |
-| Jordyn Tyson | WR | NO | starter |  | 10.5 | 10.6 | 11.0 | 12.2 |
+| Jordyn Tyson | WR | NO | starter |  | 10.4 | 10.6 | 11.0 | 12.2 |
 | Rico Dowdle | RB | PIT | bench |  | 9.0 | 7.5 | 7.6 | 9.4 |
 | Corey Kiner | RB | NE | bench |  | 5.9 | 6.1 | 3.4 | 3.7 |
 | Josh Jacobs | RB | GB | reserve | Out | 0.0 | 11.2 | 11.7 | 13.5 |

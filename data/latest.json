@@ -1,5 +1,5 @@
 {
- "content_hash": "163088086b73589ae52778e6301e0c7f6617eb0c",
+ "content_hash": "568f36d7389ca671c713a5b2ccd4394d4d96ea03",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -56,7 +56,7 @@
    "name": "Tyler Shough",
    "pos": "QB",
    "proj_4wk": 63.5,
-   "proj_this_week": 12.28,
+   "proj_this_week": 12.2,
    "status": "Questionable",
    "team": "NO"
   },
@@ -326,7 +326,7 @@
    "name": "Trey Smack",
    "pos": "K",
    "proj_4wk": 31.6,
-   "proj_this_week": 8.77,
+   "proj_this_week": 8.74,
    "status": null,
    "team": "GB"
   },
@@ -380,7 +380,7 @@
    "name": "Charlie Smyth",
    "pos": "K",
    "proj_4wk": 30.4,
-   "proj_this_week": 7.08,
+   "proj_this_week": 7.04,
    "status": null,
    "team": "NO"
   },
@@ -515,7 +515,7 @@
    "name": "GB D/ST",
    "pos": "DEF",
    "proj_4wk": 28.1,
-   "proj_this_week": 8.39,
+   "proj_this_week": 8.36,
    "status": null,
    "team": "GB"
   },
@@ -703,8 +703,8 @@
    "adds_24h": 0,
    "name": "NO D/ST",
    "pos": "DEF",
-   "proj_4wk": 24.9,
-   "proj_this_week": 5.49,
+   "proj_4wk": 24.8,
+   "proj_this_week": 5.47,
    "status": null,
    "team": "NO"
   },
@@ -775,8 +775,8 @@
    "adds_24h": 53774,
    "name": "Devaughn Vele",
    "pos": "WR",
-   "proj_4wk": 22.9,
-   "proj_this_week": 5.42,
+   "proj_4wk": 22.8,
+   "proj_this_week": 5.35,
    "status": null,
    "team": "NO"
   },
@@ -835,7 +835,7 @@
    "team": "ATL"
   }
  ],
- "generated_at": "2026-12-01T13:26:49Z",
+ "generated_at": "2026-12-01T13:31:52Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -918,15 +918,15 @@
    }
   ],
   "best_projected": 111.89,
-  "current_projected": 107.97,
-  "gain": 3.92,
+  "current_projected": 107.89,
+  "gain": 4.0,
   "problems": [],
   "source": "matchup week 13",
   "swaps": [
    {
     "bench": "13281",
     "start": "2449",
-    "text": "Start Stefon Diggs (WR, WAS) (14.4) over Jordyn Tyson (WR, NO) (10.5)"
+    "text": "Start Stefon Diggs (WR, WAS) (14.4) over Jordyn Tyson (WR, NO) (10.4)"
    }
   ],
   "week": 13
@@ -1023,9 +1023,9 @@
    "week": 12
   },
   "matchup": {
-   "my_proj": 108.0,
-   "opp_best_possible": 138.36,
-   "opp_proj": 138.4,
+   "my_proj": 107.9,
+   "opp_best_possible": 138.27,
+   "opp_proj": 138.3,
    "opponent": "Glizzy Globbler ",
    "opponent_record": "5-7",
    "win_prob": 0.195
@@ -1050,7 +1050,7 @@
     "power_rank": 4,
     "proj_avg": 127.3,
     "proj_by_week": {
-     "13": 116.73,
+     "13": 116.71,
      "14": 118.13,
      "15": 138.13,
      "16": 136.1
@@ -1130,11 +1130,11 @@
     "mine": false,
     "pa": 1438.58,
     "pf": 1426.18,
-    "playoff_odds": 0.881,
+    "playoff_odds": 0.882,
     "power_rank": 5,
     "proj_avg": 125.5,
     "proj_by_week": {
-     "13": 103.04,
+     "13": 102.98,
      "14": 127.92,
      "15": 136.31,
      "16": 134.78
@@ -1172,11 +1172,11 @@
     "mine": false,
     "pa": 1554.9,
     "pf": 1546.44,
-    "playoff_odds": 0.661,
+    "playoff_odds": 0.66,
     "power_rank": 1,
     "proj_avg": 137.3,
     "proj_by_week": {
-     "13": 138.36,
+     "13": 138.27,
      "14": 123.93,
      "15": 144.33,
      "16": 142.54
@@ -1197,7 +1197,7 @@
     "power_rank": 6,
     "proj_avg": 121.1,
     "proj_by_week": {
-     "13": 120.91,
+     "13": 120.89,
      "14": 113.09,
      "15": 125.67,
      "16": 124.68
@@ -1380,7 +1380,7 @@
    "pid": "13281",
    "pos": "WR",
    "proj_by_week": {
-    "13": 10.52,
+    "13": 10.44,
     "14": 10.63,
     "15": 10.99,
     "16": 12.22
@@ -1546,9 +1546,9 @@
    "likelihood": "Likely",
    "partner": "I’m stuck Step Burrow",
    "partner_roster_id": 8,
-   "summary": "Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.5 pts/week for you, +0.5 for them.",
-   "their_gain_per_week": 0.5,
-   "value_ratio": 1.09,
+   "summary": "Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.5 pts/week for you, +0.4 for them.",
+   "their_gain_per_week": 0.4,
+   "value_ratio": 1.1,
    "why_them": [
     "Jordyn Tyson would start 1 of 5 weeks for them"
    ],
@@ -1582,8 +1582,8 @@
    "likelihood": "Likely",
    "partner": "I’m stuck Step Burrow",
    "partner_roster_id": 8,
-   "summary": "Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.7 pts/week for you, +1.3 for them.",
-   "their_gain_per_week": 1.3,
+   "summary": "Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.7 pts/week for you, +1.2 for them.",
+   "their_gain_per_week": 1.2,
    "value_ratio": 1.03,
    "why_them": [
     "Jordyn Tyson would start 1 of 5 weeks for them"
@@ -1801,7 +1801,7 @@
    "likelihood": "Possible",
    "partner": "Monangynecologist",
    "partner_roster_id": 5,
-   "summary": "Give Mike Evans, get Jonathan Taylor from Monangynecologist: +1.2 pts/week for you, -0.3 for them.",
+   "summary": "Give Mike Evans, get Jonathan Taylor from Monangynecologist: +1.1 pts/week for you, -0.3 for them.",
    "their_gain_per_week": -0.3,
    "value_ratio": 0.85,
    "why_them": [
@@ -1811,7 +1811,7 @@
     "Jonathan Taylor would start 4 of 5 weeks for you",
     "Mike Evans starts 5 of 5 weeks for you"
    ],
-   "your_gain_per_week": 1.2
+   "your_gain_per_week": 1.1
   }
  ],
  "waivers": [
@@ -1938,7 +1938,7 @@
    "pid": "12545",
    "pos": "QB",
    "proj_by_week": {
-    "13": 12.28,
+    "13": 12.2,
     "14": 16.39,
     "15": 14.93,
     "16": 19.95
