@@ -1,10 +1,10 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-01T13:47:02Z UTC
+Week 13 · record 3-9 · updated 2026-12-01T14:37:27Z UTC
 
 ## Lineup check
-Current lineup projects **107.9**, best possible **111.9**.
+Current lineup projects **108.2**, best possible **112.1**.
 
-- 🔁 Start Stefon Diggs (WR, WAS) (14.4) over Jordyn Tyson (WR, NO) (10.4)
+- 🔁 Start Stefon Diggs (WR, WAS) (14.3) over Jordyn Tyson (WR, NO) (10.4)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -14,7 +14,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Geno Smith | QB | NYJ | Corey Kiner | +2.4 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +2.1 | 123,474 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +2.1 | 136,407 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
@@ -24,22 +24,22 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.9 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **107.9** – 138.3 projected · win chance **20%**
+vs **Glizzy Globbler ** (5-7): you **108.2** – 138.1 projected · win chance **20%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 4 | 127.3 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 130.4 | 100% |
-| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 127.7 | 99% |
-| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 118.6 | 89% |
+| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 4 | 127.2 | 100% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 130.3 | 100% |
+| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 127.6 | 99% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 118.5 | 89% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 5 | 125.5 | 88% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 110.4 | 50% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 137.3 | 66% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 110.3 | 50% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 137.2 | 66% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.1 | 7% |
-| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 10 | 93.0 | 0% |
+| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 10 | 92.9 | 0% |
 | 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 8 | 110.9 | 0% |
 
 ## Trade ideas
@@ -60,16 +60,16 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | LAR D/ST | DEF | LAR | starter |  | 5.8 | 5.9 | 6.3 | 6.5 |
 | Jake Bates | K | DET | starter |  | 8.9 | 8.6 | 8.5 | 8.7 |
 | Jared Goff | QB | DET | starter |  | 19.1 | 20.0 | 16.9 | 19.4 |
-| Quinshon Judkins | RB | CLE | starter |  | 11.6 | 11.5 | 11.1 | 9.6 |
+| Quinshon Judkins | RB | CLE | starter |  | 11.7 | 11.5 | 11.1 | 9.6 |
 | Jordan Mason | RB | MIN | starter |  | 11.4 | 10.2 | 10.2 | 9.3 |
 | George Kittle | TE | SF | starter |  | 13.2 | 13.9 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter |  | 14.7 | 15.3 | 17.1 | 15.3 |
-| DJ Moore | WR | BUF | starter |  | 12.7 | 13.1 | 13.9 | 12.7 |
+| DJ Moore | WR | BUF | starter |  | 12.9 | 13.1 | 13.9 | 12.7 |
 | Jordyn Tyson | WR | NO | starter |  | 10.4 | 10.6 | 11.0 | 12.2 |
 | Rico Dowdle | RB | PIT | bench |  | 9.0 | 7.5 | 7.6 | 9.4 |
 | Corey Kiner | RB | NE | bench |  | 5.9 | 6.1 | 3.4 | 3.7 |
 | Josh Jacobs | RB | GB | reserve | Out | 0.0 | 11.2 | 11.7 | 13.5 |
-| Stefon Diggs | WR | WAS | bench |  | 14.4 | 12.9 | 13.0 | 12.1 |
+| Stefon Diggs | WR | WAS | bench |  | 14.3 | 12.9 | 13.0 | 12.1 |
 | Keenan Allen | WR | SF | bench |  | 6.1 | 6.2 | 7.2 | 6.2 |
 | Omar Cooper Jr. | WR | NYJ | bench | Out | 0.0 | 9.8 | 11.0 | 10.7 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 | 0.0 | 0.0 |
