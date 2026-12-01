@@ -1,5 +1,5 @@
 {
- "content_hash": "bfdca43d2dd6780f276122a778934dde768c05c8",
+ "content_hash": "21d1658d1febbdeeb556b6d136c8d12c323d0f85",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -404,21 +404,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Pat Freiermuth",
-   "pos": "TE",
-   "proj_4wk": 30.4,
-   "proj_this_week": 7.33,
-   "status": null,
-   "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
    "name": "CHI D/ST",
    "pos": "DEF",
    "proj_4wk": 30.4,
    "proj_this_week": 6.13,
    "status": null,
    "team": "CHI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "proj_4wk": 30.4,
+   "proj_this_week": 7.33,
+   "status": null,
+   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -538,15 +538,6 @@
    "team": "PHI"
   },
   {
-   "adds_24h": 0,
-   "name": "Jake Moody",
-   "pos": "K",
-   "proj_4wk": 28.0,
-   "proj_this_week": 7.63,
-   "status": null,
-   "team": "ATL"
-  },
-  {
    "adds_24h": 80264,
    "name": "GB D/ST",
    "pos": "DEF",
@@ -554,6 +545,15 @@
    "proj_this_week": 8.3,
    "status": null,
    "team": "GB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jake Moody",
+   "pos": "K",
+   "proj_4wk": 28.0,
+   "proj_this_week": 7.63,
+   "status": null,
+   "team": "ATL"
   },
   {
    "adds_24h": 176166,
@@ -799,7 +799,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-01T23:33:37Z",
+ "generated_at": "2026-12-01T23:38:40Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
