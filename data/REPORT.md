@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-01T17:18:45Z UTC
+Week 13 · record 3-9 · updated 2026-12-01T17:23:49Z UTC
 
 ## Lineup check
 Current lineup projects **107.8**, best possible **111.7**.
@@ -36,7 +36,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 4 | 127.4 | 100% |
 | 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 130.4 | 100% |
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 127.5 | 99% |
-| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 118.8 | 90% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 118.7 | 89% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 5 | 125.4 | 88% |
 | 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 110.3 | 50% |
 | 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 137.2 | 66% |

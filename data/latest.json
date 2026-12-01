@@ -1,5 +1,5 @@
 {
- "content_hash": "133f3c4553d702b6b3ff1928ddf105c7c4e460e5",
+ "content_hash": "35aef7c4e4ecc4c9d286fc6061c230f88954893c",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -416,7 +416,7 @@
    "name": "Cairo Santos",
    "pos": "K",
    "proj_4wk": 29.8,
-   "proj_this_week": 7.63,
+   "proj_this_week": 7.6,
    "status": null,
    "team": "CHI"
   },
@@ -452,18 +452,9 @@
    "name": "Kalif Raymond",
    "pos": "WR",
    "proj_4wk": 28.9,
-   "proj_this_week": 7.16,
+   "proj_this_week": 7.09,
    "status": null,
    "team": "CHI"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Tre Tucker",
-   "pos": "WR",
-   "proj_4wk": 28.8,
-   "proj_this_week": 0.0,
-   "status": null,
-   "team": "LV"
   },
   {
    "adds_24h": 214864,
@@ -473,6 +464,15 @@
    "proj_this_week": 7.29,
    "status": null,
    "team": "LAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Tre Tucker",
+   "pos": "WR",
+   "proj_4wk": 28.8,
+   "proj_this_week": 0.0,
+   "status": null,
+   "team": "LV"
   },
   {
    "adds_24h": 0,
@@ -677,7 +677,7 @@
    "name": "CHI D/ST",
    "pos": "DEF",
    "proj_4wk": 25.4,
-   "proj_this_week": 6.18,
+   "proj_this_week": 6.16,
    "status": null,
    "team": "CHI"
   },
@@ -731,7 +731,7 @@
    "name": "Sam Roush",
    "pos": "TE",
    "proj_4wk": 24.4,
-   "proj_this_week": 7.88,
+   "proj_this_week": 7.8,
    "status": null,
    "team": "CHI"
   },
@@ -803,7 +803,7 @@
    "name": "Josh Cameron",
    "pos": "WR",
    "proj_4wk": 23.8,
-   "proj_this_week": 5.51,
+   "proj_this_week": 5.49,
    "status": null,
    "team": "JAX"
   },
@@ -826,7 +826,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-01T17:18:45Z",
+ "generated_at": "2026-12-01T17:23:49Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1032,7 +1032,7 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.534,
+    "first_seed_odds": 0.533,
     "losses": 4,
     "mine": false,
     "pa": 1558.22,
@@ -1041,7 +1041,7 @@
     "power_rank": 4,
     "proj_avg": 127.4,
     "proj_by_week": {
-     "13": 117.03,
+     "13": 116.96,
      "14": 118.49,
      "15": 138.13,
      "16": 136.1
@@ -1053,7 +1053,7 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.404,
+    "first_seed_odds": 0.405,
     "losses": 4,
     "mine": false,
     "pa": 1538.22,
@@ -1074,7 +1074,7 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.061,
+    "first_seed_odds": 0.062,
     "losses": 5,
     "mine": false,
     "pa": 1489.66,
@@ -1083,7 +1083,7 @@
     "power_rank": 3,
     "proj_avg": 127.5,
     "proj_by_week": {
-     "13": 110.23,
+     "13": 110.17,
      "14": 135.52,
      "15": 128.43,
      "16": 135.98
@@ -1100,11 +1100,11 @@
     "mine": false,
     "pa": 1380.82,
     "pf": 1426.72,
-    "playoff_odds": 0.895,
+    "playoff_odds": 0.894,
     "power_rank": 7,
-    "proj_avg": 118.8,
+    "proj_avg": 118.7,
     "proj_by_week": {
-     "13": 100.21,
+     "13": 100.03,
      "14": 123.33,
      "15": 123.6,
      "16": 127.94
@@ -1146,7 +1146,7 @@
     "power_rank": 9,
     "proj_avg": 110.3,
     "proj_by_week": {
-     "13": 101.08,
+     "13": 100.99,
      "14": 113.32,
      "15": 111.35,
      "16": 115.57
@@ -1209,7 +1209,7 @@
     "power_rank": 10,
     "proj_avg": 93.1,
     "proj_by_week": {
-     "13": 90.09,
+     "13": 90.1,
      "14": 92.76,
      "15": 95.27,
      "16": 94.16
