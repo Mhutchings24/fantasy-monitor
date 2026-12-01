@@ -1,5 +1,5 @@
 {
- "content_hash": "7cff2350e06192bc303b3d1e12f14e7a5d629672",
+ "content_hash": "229a0f7252f5b4c65ace559c1bd9f2a9106c3bc9",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -349,15 +349,6 @@
    "team": "GB"
   },
   {
-   "adds_24h": 765045,
-   "name": "Malachi Fields",
-   "pos": "WR",
-   "proj_4wk": 30.9,
-   "proj_this_week": 7.83,
-   "status": null,
-   "team": "NYG"
-  },
-  {
    "adds_24h": 0,
    "name": "Cairo Santos",
    "pos": "K",
@@ -365,6 +356,15 @@
    "proj_this_week": 7.57,
    "status": null,
    "team": "CHI"
+  },
+  {
+   "adds_24h": 765045,
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "proj_4wk": 30.9,
+   "proj_this_week": 7.83,
+   "status": null,
+   "team": "NYG"
   },
   {
    "adds_24h": 452848,
@@ -404,21 +404,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "CHI D/ST",
-   "pos": "DEF",
-   "proj_4wk": 30.4,
-   "proj_this_week": 6.13,
-   "status": null,
-   "team": "CHI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Pat Freiermuth",
    "pos": "TE",
    "proj_4wk": 30.4,
    "proj_this_week": 7.33,
    "status": null,
    "team": "PIT"
+  },
+  {
+   "adds_24h": 0,
+   "name": "CHI D/ST",
+   "pos": "DEF",
+   "proj_4wk": 30.4,
+   "proj_this_week": 6.13,
+   "status": null,
+   "team": "CHI"
   },
   {
    "adds_24h": 0,
@@ -799,7 +799,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-01T23:13:21Z",
+ "generated_at": "2026-12-01T23:18:25Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
