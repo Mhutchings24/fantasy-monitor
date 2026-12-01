@@ -1,5 +1,5 @@
 {
- "content_hash": "ff5fe3af77588cadaadb1a4f54ff7a82f513fdb3",
+ "content_hash": "a85e29b228e9573ae97feed8c9be5f9eef035fe5",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -344,7 +344,7 @@
    "name": "Trey Smack",
    "pos": "K",
    "proj_4wk": 31.0,
-   "proj_this_week": 8.35,
+   "proj_this_week": 8.32,
    "status": null,
    "team": "GB"
   },
@@ -371,7 +371,7 @@
    "name": "Spencer Rattler",
    "pos": "QB",
    "proj_4wk": 30.8,
-   "proj_this_week": 12.71,
+   "proj_this_week": 12.76,
    "status": null,
    "team": "NO"
   },
@@ -452,7 +452,7 @@
    "name": "Charlie Smyth",
    "pos": "K",
    "proj_4wk": 29.8,
-   "proj_this_week": 7.01,
+   "proj_this_week": 7.04,
    "status": null,
    "team": "NO"
   },
@@ -538,15 +538,6 @@
    "team": "PHI"
   },
   {
-   "adds_24h": 79423,
-   "name": "GB D/ST",
-   "pos": "DEF",
-   "proj_4wk": 28.1,
-   "proj_this_week": 8.33,
-   "status": null,
-   "team": "GB"
-  },
-  {
    "adds_24h": 0,
    "name": "Jake Moody",
    "pos": "K",
@@ -554,6 +545,15 @@
    "proj_this_week": 7.63,
    "status": null,
    "team": "ATL"
+  },
+  {
+   "adds_24h": 79423,
+   "name": "GB D/ST",
+   "pos": "DEF",
+   "proj_4wk": 28.0,
+   "proj_this_week": 8.3,
+   "status": null,
+   "team": "GB"
   },
   {
    "adds_24h": 175098,
@@ -799,7 +799,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-01T23:23:29Z",
+ "generated_at": "2026-12-01T23:28:33Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -882,15 +882,15 @@
    }
   ],
   "best_projected": 112.58,
-  "current_projected": 107.58,
-  "gain": 5.0,
+  "current_projected": 107.65,
+  "gain": 4.93,
   "problems": [],
   "source": "matchup week 13",
   "swaps": [
    {
     "bench": "13281",
     "start": "2449",
-    "text": "Start Stefon Diggs (WR, WAS) (14.0) over Jordyn Tyson (WR, NO) (9.0)"
+    "text": "Start Stefon Diggs (WR, WAS) (14.0) over Jordyn Tyson (WR, NO) (9.1)"
    }
   ],
   "week": 13
@@ -988,7 +988,7 @@
   },
   "matchup": {
    "my_proj": 107.6,
-   "opp_best_possible": 136.62,
+   "opp_best_possible": 136.63,
    "opp_proj": 136.6,
    "opponent": "Glizzy Globbler ",
    "opponent_record": "5-7",
@@ -1014,7 +1014,7 @@
     "power_rank": 4,
     "proj_avg": 125.4,
     "proj_by_week": {
-     "13": 115.67,
+     "13": 115.68,
      "14": 116.1,
      "15": 135.7,
      "16": 134.15
@@ -1098,7 +1098,7 @@
     "power_rank": 5,
     "proj_avg": 124.5,
     "proj_by_week": {
-     "13": 103.0,
+     "13": 103.01,
      "14": 123.66,
      "15": 136.03,
      "16": 135.17
@@ -1140,7 +1140,7 @@
     "power_rank": 1,
     "proj_avg": 136.2,
     "proj_by_week": {
-     "13": 136.62,
+     "13": 136.63,
      "14": 121.99,
      "15": 144.13,
      "16": 142.02
@@ -1161,7 +1161,7 @@
     "power_rank": 6,
     "proj_avg": 121.7,
     "proj_by_week": {
-     "13": 120.34,
+     "13": 120.36,
      "14": 110.68,
      "15": 127.17,
      "16": 128.59
@@ -1344,7 +1344,7 @@
    "pid": "13281",
    "pos": "WR",
    "proj_by_week": {
-    "13": 9.01,
+    "13": 9.08,
     "14": 9.89,
     "15": 10.45,
     "16": 11.67
@@ -1656,7 +1656,7 @@
    "partner_roster_id": 6,
    "summary": "Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.2 pts/week for you, -0.4 for them.",
    "their_gain_per_week": -0.4,
-   "value_ratio": 1.1,
+   "value_ratio": 1.09,
    "why_them": [
     "Jordyn Tyson would start 0 of 5 weeks for them"
    ],

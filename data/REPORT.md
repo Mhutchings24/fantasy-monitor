@@ -1,10 +1,10 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-01T23:23:29Z UTC
+Week 13 · record 3-9 · updated 2026-12-01T23:28:33Z UTC
 
 ## Lineup check
-Current lineup projects **107.6**, best possible **112.6**.
+Current lineup projects **107.7**, best possible **112.6**.
 
-- 🔁 Start Stefon Diggs (WR, WAS) (14.0) over Jordyn Tyson (WR, NO) (9.0)
+- 🔁 Start Stefon Diggs (WR, WAS) (14.0) over Jordyn Tyson (WR, NO) (9.1)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -62,7 +62,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | George Kittle | TE | SF | starter |  | 13.3 | 13.5 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter |  | 15.4 | 15.0 | 17.1 | 15.3 |
 | DJ Moore | WR | BUF | starter |  | 12.8 | 12.2 | 13.9 | 12.7 |
-| Jordyn Tyson | WR | NO | starter |  | 9.0 | 9.9 | 10.4 | 11.7 |
+| Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.9 | 10.4 | 11.7 |
 | Rico Dowdle | RB | PIT | bench |  | 9.1 | 8.2 | 7.8 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 5.2 | 5.3 | 4.0 | 4.4 |
 | Josh Jacobs | RB | GB | reserve | Out | 0.0 | 10.9 | 11.7 | 13.5 |
