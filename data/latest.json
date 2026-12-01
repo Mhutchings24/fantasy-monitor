@@ -1,5 +1,5 @@
 {
- "content_hash": "4842e7236f6f52543a8c0fed9f109019265188c5",
+ "content_hash": "0793a648ef1128f815445d8a8b145768ab1570ac",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -17,6 +17,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Bo Nix",
+   "pos": "QB",
+   "proj_4wk": 69.0,
+   "proj_this_week": 18.31,
+   "status": null,
+   "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
    "name": "Cam Ward",
    "pos": "QB",
    "proj_4wk": 68.3,
@@ -28,26 +37,17 @@
    "adds_24h": 73659,
    "name": "Sam Darnold",
    "pos": "QB",
-   "proj_4wk": 67.5,
-   "proj_this_week": 21.15,
+   "proj_4wk": 67.6,
+   "proj_this_week": 21.16,
    "status": null,
    "team": "SEA"
   },
   {
    "adds_24h": 0,
-   "name": "Bo Nix",
-   "pos": "QB",
-   "proj_4wk": 67.4,
-   "proj_this_week": 16.72,
-   "status": null,
-   "team": "DEN"
-  },
-  {
-   "adds_24h": 0,
    "name": "Baker Mayfield",
    "pos": "QB",
-   "proj_4wk": 64.3,
-   "proj_this_week": 16.72,
+   "proj_4wk": 64.4,
+   "proj_this_week": 16.8,
    "status": null,
    "team": "TB"
   },
@@ -164,7 +164,7 @@
    "name": "Chig Okonkwo",
    "pos": "TE",
    "proj_4wk": 38.7,
-   "proj_this_week": 10.58,
+   "proj_this_week": 10.59,
    "status": null,
    "team": "WAS"
   },
@@ -623,7 +623,7 @@
    "name": "Cooper Kupp",
    "pos": "WR",
    "proj_4wk": 26.6,
-   "proj_this_week": 7.7,
+   "proj_this_week": 7.71,
    "status": null,
    "team": "SEA"
   },
@@ -686,7 +686,7 @@
    "name": "Jadarian Price",
    "pos": "RB",
    "proj_4wk": 25.4,
-   "proj_this_week": 8.03,
+   "proj_this_week": 8.02,
    "status": null,
    "team": "SEA"
   },
@@ -707,6 +707,15 @@
    "proj_this_week": 5.49,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Courtland Sutton",
+   "pos": "WR",
+   "proj_4wk": 24.7,
+   "proj_this_week": 6.6,
+   "status": null,
+   "team": "DEN"
   },
   {
    "adds_24h": 0,
@@ -844,7 +853,7 @@
    "team": "TB"
   }
  ],
- "generated_at": "2026-12-01T08:26:07Z",
+ "generated_at": "2026-12-01T08:31:11Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1033,8 +1042,8 @@
   },
   "matchup": {
    "my_proj": 108.1,
-   "opp_best_possible": 138.24,
-   "opp_proj": 138.2,
+   "opp_best_possible": 138.35,
+   "opp_proj": 138.3,
    "opponent": "Glizzy Globbler ",
    "opponent_record": "5-7",
    "win_prob": 0.197
@@ -1059,7 +1068,7 @@
     "power_rank": 4,
     "proj_avg": 127.3,
     "proj_by_week": {
-     "13": 116.66,
+     "13": 116.67,
      "14": 118.13,
      "15": 138.13,
      "16": 136.1
@@ -1078,9 +1087,9 @@
     "pf": 1650.32,
     "playoff_odds": 1.0,
     "power_rank": 2,
-    "proj_avg": 130.4,
+    "proj_avg": 130.5,
     "proj_by_week": {
-     "13": 100.69,
+     "13": 100.71,
      "14": 143.61,
      "15": 137.97,
      "16": 139.53
@@ -1097,11 +1106,11 @@
     "mine": false,
     "pa": 1489.66,
     "pf": 1618.94,
-    "playoff_odds": 0.995,
+    "playoff_odds": 0.994,
     "power_rank": 3,
     "proj_avg": 127.6,
     "proj_by_week": {
-     "13": 110.6,
+     "13": 110.59,
      "14": 135.52,
      "15": 128.43,
      "16": 135.98
@@ -1118,11 +1127,11 @@
     "mine": false,
     "pa": 1380.82,
     "pf": 1426.72,
-    "playoff_odds": 0.889,
+    "playoff_odds": 0.892,
     "power_rank": 7,
-    "proj_avg": 118.3,
+    "proj_avg": 118.5,
     "proj_by_week": {
-     "13": 99.03,
+     "13": 100.15,
      "14": 122.45,
      "15": 123.6,
      "16": 127.94
@@ -1143,7 +1152,7 @@
     "power_rank": 5,
     "proj_avg": 125.5,
     "proj_by_week": {
-     "13": 102.92,
+     "13": 103.03,
      "14": 127.96,
      "15": 136.31,
      "16": 134.78
@@ -1160,11 +1169,11 @@
     "mine": false,
     "pa": 1455.04,
     "pf": 1470.78,
-    "playoff_odds": 0.503,
+    "playoff_odds": 0.5,
     "power_rank": 9,
     "proj_avg": 110.7,
     "proj_by_week": {
-     "13": 101.28,
+     "13": 101.29,
      "14": 113.27,
      "15": 111.35,
      "16": 116.77
@@ -1181,11 +1190,11 @@
     "mine": false,
     "pa": 1554.9,
     "pf": 1546.44,
-    "playoff_odds": 0.66,
+    "playoff_odds": 0.661,
     "power_rank": 1,
     "proj_avg": 137.3,
     "proj_by_week": {
-     "13": 138.24,
+     "13": 138.35,
      "14": 123.98,
      "15": 144.33,
      "16": 142.54
@@ -1202,11 +1211,11 @@
     "mine": false,
     "pa": 1554.54,
     "pf": 1376.52,
-    "playoff_odds": 0.068,
+    "playoff_odds": 0.07,
     "power_rank": 6,
-    "proj_avg": 120.9,
+    "proj_avg": 121.1,
     "proj_by_week": {
-     "13": 120.24,
+     "13": 120.9,
      "14": 113.13,
      "15": 125.67,
      "16": 124.68
@@ -1846,13 +1855,13 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 2.1,
-   "gain_window": 2.1,
+   "gain_this_week": 2.11,
+   "gain_window": 2.11,
    "name": "Sam Darnold",
    "pid": "4943",
    "pos": "QB",
    "proj_by_week": {
-    "13": 21.15,
+    "13": 21.16,
     "14": 16.44,
     "15": 16.12,
     "16": 13.84
@@ -1871,7 +1880,7 @@
    "pid": "11563",
    "pos": "QB",
    "proj_by_week": {
-    "13": 16.72,
+    "13": 18.31,
     "14": 17.53,
     "15": 18.87,
     "16": 14.25
