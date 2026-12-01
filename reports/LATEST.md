@@ -1,102 +1,109 @@
-# Week 12 · Mon Nov 30 PM report
-_Conorrhea · No Fun League · record 3-8 · data as of 5:37 PM MT (fresh monitor run 46546681657 succeeded)_
+# Week 13 check-in · Tue Dec 1
+_Conorrhea · No Fun League · record 3-9 · 10th of 10 · playoff odds 0% (eliminated) · data as of 7:37 AM MT (fresh monitor run 46669481937 succeeded)_
 
-## Bottom line
-- **Week 12 is final for you.** You have no one in CAR @ TB tonight. The loss is all but certain (**~1–3% est.**). **No action.**
-- **Jacobs news cooled.** LaFleur now says Jacobs must get through **Thursday's padded practice** before he's cleared (NBC/Yahoo, Nov 30). **Keep Kiner until Friday's GB report.** If Jacobs is Questionable or better on Friday, activate him and drop Kiner. **Medium.**
-- **DEF: add CIN D/ST and drop LAR before Thu 6:15 PM MT** (LAR locks at KC @ LAR kickoff). CIN is −8.5 at CLE, and Watson is out for the season, so Shedeur Sanders starts. LAR hosts KC in a near pick'em. **Medium.**
-- **Week 13 lineup:** Goff · Jacobs (if cleared) + Mason · Evans + Diggs · Kittle · Moore (FLEX) · Bates · CIN. Bench Judkins (CLE is an 8.5-pt home dog) and Tyson. **Medium.**
-- **No waiver claims.** Keep the $78.
+**Fix first.** Your saved Week 13 lineup still starts **Tyson at WR** with **Diggs on the bench**, and **LAR D/ST** at DEF. Do both now: **start Diggs over Tyson**, and **add BUF D/ST / drop LAR** before **Thu 6:15 PM MT** (KC @ LAR kickoff locks LAR, and then it can't be dropped).
 
-## Recommended lineup
-Week 12 is locked. This is the **Week 13** plan (games Dec 3–7).
+## Last week
+**Lost 89.6–165.7 to Gibbs me Nabers 😵‍💫**, a 76-point loss.
+
+- **Who carried you:** Goff 16.8, Mason 13.5 (12-58-1), Kittle 13.5 (TD on 2 catches), LAR D/ST 12.0.
+- **Who let you down:** DJ Moore 3.5 (2-15 in the Buffalo rain), Evans 5.9 (2 catches on 8 targets from Mac Jones), Tyson 6.8 (3-38).
+- **Bench points left on the table: 6.8.** Diggs scored 13.6 on your bench vs Tyson's 6.8. The swap was flagged in every report from Friday to Sunday but never made. It didn't decide the game, though.
+- **The lesson:** set the lineup early in the week. The Thursday/Friday game locks are what hurt the past two weeks.
+
+## Where you stand
+- **Standings:** 10th, 3-9, last in points for (1,301.9). 6th place (Never Going Go Scottsdale) is 6-6. The most you can finish is 5-9, so **you're mathematically out** of the top 6. Playoffs start Week 15.
+- **Playoff odds: 0%**, same as last week.
+- **Schedule:** Week 13 is vs Glizzy Globbler, who leads the league in projected points per week (137.2) and is #1 in power rank. Week 14 is the regular-season finale. The monitor projects you at about 111 a week, last in the league.
+- **What it means:** you're playing spoiler. Glizzy (5-7, 66% odds) needs this win. FAAB has no future value, but nothing on the wire beats your starters.
+
+## This week
+**Opponent: Glizzy Globbler (5-7, 7th, power rank 1).** Projection: **you 108.2 as set, 112.1 with Diggs, ~115 with BUF D/ST, vs them 138.1.** Win chance is **20%** (monitor). Fixed lineup: **~22–24% (est.)**. With a healthy Jacobs: ~25%.
+The monitor doesn't carry their roster, so check their injury tags in Sleeper. **You're a clear underdog, so favor ceiling.**
+
+**Early lineup plan:**
 
 | Slot | Player | Game (ET) | Proj | Plays? | Confidence | Why |
 |---|---|---|---|---|---|---|
-| QB | Jared Goff | DET @ ATL · Sun 1:00 | 19.1 | ~98% (est.) | High | Dome game, 51.5 total (highest of your games). DET −4.5 |
-| RB | Josh Jacobs | GB @ NO · Sun 1:00 | 14.3 | ~70% (est.) | Medium | Must clear Thursday's padded practice (LaFleur, Nov 30). GB −6.5, so a positive script |
-| RB | Jordan Mason | CAR @ MIN · Sun 4:25 | 11.4 | ~97% (est.) | Medium | MIN −5.5 at home (42.5 total), so he should get a lead-protecting workload. Late kickoff |
-| WR | Mike Evans | SF @ NYG · Sun 1:00 | 14.7 | ~92% (est.) | High | Played through the Achilles tag. Deebo (shoulder) may be limited, which means more targets |
-| WR | Stefon Diggs | WAS @ TEN · Sun 1:00 | 14.7 | ~97% (est.) | High | Led WAS in receiving Week 12. 49.5 total vs a soft TEN secondary |
-| TE | George Kittle | SF @ NYG · Sun 1:00 | 13.2 | ~97% (est.) | High | No new injury. SF −5.5 |
-| FLEX | DJ Moore | BUF @ NE · Sun 4:25 | 12.9 | ~97% (est.) | Medium | Higher median than Tyson or Judkins. BUF −10, so watch for blowout snaps |
+| QB | Jared Goff | DET @ ATL · Sun 1:00 | 19.1 | ~98% (est.) | High | Dome game, 51.5 total (your highest). DET −4.5. 313 yds in Week 12 |
+| RB | **Josh Jacobs** (if cleared) / Judkins | GB @ NO · Sun 1:00 | ~14 | ~70% (est.) | Medium | "Expected to play" (Rapoport, Nov 29), but he must get through **Thursday's padded practice** (LaFleur). GB −6.5 |
+| RB | Jordan Mason | CAR @ MIN · Sun 4:25 | 11.4 | ~97% (est.) | Medium | MIN −5.5 vs CAR, the 2nd-best RB matchup. Has 58+ yds in 2 of his last 3 games. Jones takes the goal-line work |
+| WR | Mike Evans | SF @ NYG · Sun 1:00 | 14.7 | ~92% (est.) | Medium | Achilles tendinitis, but he played Week 12 on 8 targets. Deebo (shoulder) may be limited. Purdy is reassessed Wednesday |
+| WR | **Stefon Diggs** | WAS @ TEN · Sun 1:00 | 14.3 | ~97% (est.) | High | 7-for-7, 66 yds in Week 12. Antonio Williams is out 2–3 weeks, so he's the undisputed No. 1 vs a soft TEN secondary. 49.5 total |
+| TE | George Kittle | SF @ NYG · Sun 1:00 | 13.2 | ~97% (est.) | High | 8 TDs, no injury. NBC projects him top-5 |
+| FLEX | DJ Moore | BUF @ NE · Sun 4:25 | 12.9 | ~97% (est.) | Medium | Higher ceiling than Tyson or Judkins (23 pts two weeks ago). BUF −10, so blowout risk caps volume |
 | K | Jake Bates | DET @ ATL · Sun 1:00 | 8.9 | ~99% | High | Dome, high total |
-| DEF | **CIN D/ST** (add; drop LAR) | CIN @ CLE · Sun 1:00 | ~7 (est.) | — | Medium | Faces Sanders after Watson's season-ending knee injury. CIN −8.5, 42.5 total |
+| DEF | **BUF D/ST** (add; drop LAR) | BUF @ NE · Sun 4:25 | 8.7 | — | Medium | Monitor's top stream (+2.9). #4 in Yahoo's Week 13 rankings. BUF −10 |
 
-**If Jacobs isn't cleared:** start **Judkins** (CLE vs CIN, 1:00) in his slot. Dowdle (HOU @ PIT, Sun 8:20) is the only RB still unlocked on Sunday night.
-**Bench:** Judkins, Tyson (NO vs GB), Dowdle, Allen (SF), Kiner (until Jacobs is activated), Cooper (NYJ **bye**). Adams stays on IR.
+**Bench:** Tyson (NO vs GB, 1:00), Judkins (if Jacobs plays), Dowdle (HOU @ PIT, SNF), Allen, Kiner, Cooper (NYJ **bye**). Adams stays on IR.
 
-## This week's matchup
-**Week 12** vs Gibbs me Nabers 😵‍💫 (6-5): the monitor still shows pregame numbers (107.8 vs 124.4, 32%). Your side is finished, and the real result is a loss barring a miracle. The **Week 13 opponent** shows up when Sleeper rolls the week (Tuesday). Tomorrow's check-in will cover it. At 0% playoff odds, play for ceiling in close calls.
+**Decisions to revisit later in the week:**
+1. **Jacobs or Judkins (Friday).**
+   - If Jacobs is Questionable or better on Friday's report and practiced in pads Thursday: move him to the active roster, drop Kiner, start him. **Medium.**
+   - If he's Doubtful or Out: start Judkins. Judkins went 12-42 plus 2-24 in Week 12. CLE is an **8.5-pt home dog** with Shedeur Sanders now starting (Watson's season is over), so Rotoworld has him as a low-end RB2.
+2. **Mason or Judkins at RB2: Mason.** Better script (MIN −5.5 at home vs CLE +8.5) and a softer run matchup. **Medium.** Flips only if Mason shows up on MIN's injury report.
+3. **FLEX: Moore over Tyson.** Tyson was 3rd in Saints targets for a second straight quiet week. Shough's shoulder is still "being evaluated" (Saints, Dec 1). If Shough sits, Tyson's floor collapses. **Medium–High.**
+4. **Late-game risk.** Mason, Moore and BUF D/ST play at 4:25. Your only player in the SNF game is Dowdle, a low-volume RB vs the #1-ranked D/ST (HOU). If Mason is a surprise scratch, Dowdle is the only RB still unlocked. Check inactives at 2:55 PM ET (12:55 PM MT).
 
-## Key decisions
-### RB1: Jacobs, Judkins or Dowdle
-- **News:** On Nov 29 Rapoport reported Jacobs "expected to play." On Monday (Nov 30) LaFleur was more careful: "I think that's the potential but we gotta see how he gets through the week of practice." He called Thursday's padded practice the "true test" (Packers Wire/Yahoo; NBC Sports). The first GB report is Wednesday.
-- **Chance to play:** ~70% (est.), down from ~85%. Surgery was Nov 13, and he was inactive Week 12.
-- **Matchup:** GB −6.5 at NO, and the Saints QB (Shough) is banged up. That's a great script for a lead back if he's full-go.
-- **Call:** Leave Jacobs on IR through Thursday. **Friday:** if he's Questionable or better and practiced fully or limited in pads, move him off IR, drop Kiner and start him. Medium. If he's Doubtful or Out, start Judkins.
+## Waiver plan
+**$78 FAAB.** You're eliminated, so there's no reason to save money. But nothing on the wire beats your starters, so keep it.
 
-### RB2: Mason over Judkins
-- **Judkins:** Watson is out for the season. Surgery is Monday, the first of two (Yahoo, Nov 30). Sanders starts vs CIN, and CLE is an **8.5-point home underdog** with a 42.5 total. Trailing scripts cut his carries, and he caught only 2 passes last week.
-- **Mason:** MIN is a 5.5-pt home favorite vs CAR. He went 12-58-1 in Week 12 and splits work with Aaron Jones.
-- **Call: Mason. Medium.** It flips if MIN lists Mason on Wednesday–Friday reports, or if Jones is ruled out (then Mason becomes a clear RB1-type start).
-
-### FLEX: Moore over Tyson
-- Tyson: NO is a 6.5-pt home dog, and Shough's right shoulder is still being tested ("We should know in the next day or so," Moore via Rotowire, Nov 30). If Shough sits, Tyson's floor drops further.
-- **Call: Moore. Medium–High.**
-
-## Injury watch
-| Player | Status | Latest news (date) | Chance to play | Next update |
+| Priority | Add | Drop | Bid | Why |
 |---|---|---|---|---|
-| Josh Jacobs (GB) | Out (IR slot) | Status decided after Thursday padded practice (LaFleur, Nov 30) | ~70% Wk 13 (est.) | GB report Wed; Thu practice is key |
-| Quinshon Judkins (CLE) | No tag | Brief medical tent visit Week 12, returned. QB Watson out for the season (Nov 30) | ~95% (est.) | CLE report Wed |
-| Mike Evans (SF) | Q (Achilles) last week | Played Week 12, no new setback reported | ~92% (est.) | SF report Wed |
-| Brock Purdy (SF QB) | Out (ankle) | "Had a good weekend," Wednesday decides practice. Should be back by Week 14 if not Sunday (Rotowire, Nov 30) | ~45% Wk 13 (est.) | SF practice Wed |
-| Deebo Samuel (SF WR) | Shoulder | "Appears to have avoided a major issue" (Niners Wire, Nov 30) | — | Week-long eval. Small bump for Evans/Allen if he sits |
-| Deshaun Watson (CLE QB) | Out for season | Knee surgery Monday, Sanders starts (Yahoo, Nov 30) | 0% | — |
-| Tyler Shough (NO QB) | Q (shoulder) | Tests Monday, results "in the next day or so" (Rotowire, Nov 30) | ~70% (est.) | Tue–Wed |
-| Joe Burrow (CIN QB) | Ankle | Expected to play, managed in practice (Enquirer/Yahoo, Nov 30) | ~85% (est.) | Doesn't affect the CIN D/ST stream much |
-| Omar Cooper Jr. (NYJ) | Out | NYJ bye Week 13 | 0% | Week 14 |
-| Davante Adams (LAR) | IR | No change | 0% | — |
+| 1 | **BUF D/ST** | LAR D/ST | $0 (free agent now, or minimum claim) | BUF −10 at NE. Projects 8.7 vs LAR's 5.8. Must happen before **Thu 6:15 PM MT**. Fallbacks: CIN D/ST (vs Sanders, 8.4), SF D/ST (at NYG, 8.3), GB D/ST (at NO, 8.4, better if Shough sits) |
 
-## Waivers & FAAB
-| Add | Drop | Bid | Why |
-|---|---|---|---|
-| CIN D/ST | LAR D/ST | $0 | Best Week 13 spot on the board: −8.5 at CLE vs Sanders. Must happen before Thu 6:15 PM MT |
+- **No RB/WR claims.** The top waiver names (Samaje Perine, Josh Cameron, Konata Mumpfield, Malachi Fields, Makai Lemon) wouldn't start over Evans/Diggs/Moore or Mason/Judkins. Dylan Sampson is a pass-catcher only (Rotoworld says drop him).
+- **QBs:** the monitor's list is all QBs. Darnold (21.2 this week) beats Goff's projection by 2, but Goff is in the week's best game. **Pass.**
+- **Kiner** stays until Friday as Jacobs insurance, then he's the cut.
 
-Nothing else is worth it. The monitor's waiver list is all QBs, none better than Goff. The trending free-agent RBs (Dylan Sampson, Woody Marks, Kenny Gainwell, Will Shipley) wouldn't start over your group. Sampson is only a handcuff to Judkins on a team that just lost its QB. Keep **$78**. Kiner stays as Jacobs insurance until Friday.
+## Trade ideas
+_Ideas only. You're out, so these only change your weekly scores._
 
-## Trades
-**No sends.** At 3-8 with 0% playoff odds, trades only change weekly scores. The engine's top idea is Tyson for Jeanty (+3.4/wk for you, +0.8 for them). LV is on bye in Week 13, so it can't help this week. It's fine to offer for fun.
+1. **Reject: Tyson for Bhayshul Tuten** (I'm stuck Step Burrow). Tuten carries an **Out** tag in Sleeper, so the engine's +4.5 isn't real right now.
+2. **Optional: Tyson for Ashton Jeanty** (I'm stuck Step Burrow, 7-5, 88% odds). LV is on **bye in Week 13**, so it only helps Week 14. Their angle: Tyson's rookie upside for a playoff push. Message: _"Tyson for Jeanty? You get a WR for your playoff run, I'm playing out the string."_
+3. **Skip: Breece Hall deals.** NYJ is on bye in Week 13, so Hall doesn't help this week.
 
-## Kicker & defense
-- **DEF:** CIN over LAR (see Waivers). Fallbacks: SF D/ST at NYG (free agent, −5.5) or GB D/ST at NO if Shough sits. Do the swap **before Thursday's 8:15 PM ET kickoff**. After that, LAR is locked and can't be dropped.
-- **K:** keep Bates (dome, 51.5 total).
-
-## Looking ahead
-- **Week 13 byes:** BAL, IND, LV, NYJ. Only Cooper is affected.
-- **Week 14:** Cooper returns. If Jacobs is healthy, cut order is Kiner → Allen → Cooper.
-- **Purdy** is expected back by Week 14, a lift for Evans, Kittle and Allen.
-- **Judkins** is now a low-end RB2 at best for the rest of the year with Sanders at QB. Bench him whenever Jacobs is healthy.
+## Roster health
+- **Josh Jacobs (finger, surgery Nov 14):** activate if he's cleared Friday. Hold.
+- **Omar Cooper Jr. (ankle):** has missed 6 games this year. Out for the Week 13 bye; FantasyPros says "healthy for Week 15." Hold only if you have room.
+- **Mike Evans (Achilles tendinitis):** playing through it. Hold and start.
+- **Cut order** once Jacobs is active: Kiner → Allen → Cooper.
+- **Davante Adams:** IR, no change. Leave him there.
+- **Judkins:** downgrade for the rest of the season with Sanders at QB. Bench him whenever Jacobs is healthy.
 
 ## Changes since last report
-- **Jacobs:** downgraded from "expected to play" (~85%) to "decided after Thursday's padded practice" (~70%). The plan is now to wait for Friday before dropping Kiner.
-- **Watson:** confirmed out for the season (surgery Monday). Sanders starts, and CLE opened as an 8.5-pt home dog. That firms up both the Judkins bench and the **CIN D/ST stream** (now a recommendation, not just an idea).
-- **Vegas lines posted:** DET −4.5 (51.5), SF −5.5, WAS −5.5, BUF −10, MIN −5.5, GB −6.5, CIN −8.5, KC −1.5 at LAR.
-- **Purdy:** good weekend of rehab. Week 13 is still uncertain, but Week 14 is likely.
-- **New:** Deebo shoulder (minor), Shough shoulder tests pending, Burrow ankle (expected to play).
+- **DEF stream switched from CIN to BUF D/ST.** BUF is the monitor's top stream (8.7 vs CIN's 8.4) and ranks higher on Yahoo (#4 vs #8). Its 4:25 kickoff also keeps the slot unlocked longer. CIN is a fine fallback.
+- **Sleeper rolled to Week 13:** the opponent is Glizzy Globbler (138.1 projected, 20% win chance). Tyson is in your saved lineup, so start Diggs instead.
+- **Diggs upgrade:** WAS WR Antonio Williams is out 2–3 weeks, which makes Diggs the clear No. 1.
+- **Jacobs:** no Tuesday update. The plan is unchanged: decide after Thursday's padded practice and Friday's report.
+- **Shough:** the Saints were still evaluating him as of Dec 1, another strike against Tyson.
 
 ## Sources
-- Sleeper / monitor data (`data/latest.json`), 2026-12-01 00:37 UTC
-- [NBC Sports: LaFleur — Jacobs' status will be determined Thurs.](https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/lafleur-jacobs-status-will-be-determined-thurs) — Nov 30
-- [Packers Wire/Yahoo: Packers injury updates entering Week 13](https://sports.yahoo.com/nfl/articles/packers-injury-updates-entering-week-214316097.html) — Nov 30
-- [Yahoo: Watson to miss rest of season with significant knee injury](https://sports.yahoo.com/nfl/breaking-news/article/browns-qb-deshaun-watson-to-miss-rest-of-season-after-suffering-significant-knee-injury-in-loss-to-raiders-185833403.html) — Nov 30
-- [Rotowire: Purdy faring well with rehab program](https://www.rotowire.com/football/headlines/brock-purdy-injury-faring-well-with-rehab-program-650686) — Nov 30
-- [Niners Wire/Yahoo: Purdy, Deebo Samuel in question for Week 13](https://sports.yahoo.com/nfl/articles/49ers-injury-brock-purdy-deebo-211950924.html) — Nov 30
-- [Rotowire: Shough getting shoulder examined](https://www.rotowire.com/football/headlines/tyler-shough-injury-getting-shoulder-examined-after-week-12-loss-650679) — Nov 30
-- [Enquirer/Yahoo: Bengals could get back two key starters vs Browns](https://sports.yahoo.com/nfl/articles/bengals-could-back-two-key-215313017.html) — Nov 30 (Burrow ankle)
-- [ESPN: NFL Week 13 betting odds for every game](https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals) — Nov 30, spreads, totals, kickoffs
+- Sleeper / monitor data (`data/latest.json`), 2026-12-01 14:37 UTC
+- [NBC Sports: Packers expect Jacobs (finger) to play in Week 13](https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/packers-expect-jacobs-finger-to-play-in-week-13) — Nov 29 (and LaFleur's Thursday-practice note, Nov 30)
+- [NBC Sports: Purdy (ankle) not guaranteed to play in Week 13](https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/purdy-ankle-not-guarnateed-to-play-in-week-13) — Nov 29
+- [49ersWebzone: Shanahan injury updates on Samuel, Purdy](https://www.49erswebzone.com/articles/205693-injury-updates-shanahan-shares-samuel/) — Nov 30
+- [Last Word on Sports: Deebo Samuel Week 13 status](https://lastwordonsports.com/nfl/2026/12/01/deebo-samuel-injury-update/) — Dec 1
+- [NBC Sports: Evans has 39 yards on eight targets](https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/evans-has-39-yards-on-eight-targets) — Nov 29
+- [NBC Sports: Kittle makes the most of 2 grabs vs. SEA](https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/kittle-makes-the-most-of-2-grabs-vs-sea) — Nov 29
+- [CBS Sports: Goff tops 300 yards in Week 12 loss](https://www.cbssports.com/fantasy/football/news/lions-jared-goff-tops-300-yards-in-week-12-loss/) — Nov 26
+- [Yahoo: Campbell on Lions injuries before Falcons](https://sports.yahoo.com/nfl/articles/lions-injury-dan-campbell-comments-004527383.html) — Dec 1
+- [ESPN: NFL Week 13 betting odds for every game](https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals) — Nov 30
+- [NBC Sports: Saints still evaluating Shough (shoulder)](https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/moore-saints-still-evaluating-shough-shoulder) — Nov 30
+- [Saints.com: Morning Break, Dec 1](https://www.neworleanssaints.com/news/morning-break-saints-evaluate-red-zone-approach-cameron-jordan-earns-sportsmanship-nomination-new-orleans-news-headlines-12-1-2026) — Dec 1
+- [NBC Sports: Tyson held to 38 yards in Week 12 loss](https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/tyson-held-to-38-yards-in-week-12-loss) — Nov 29
+- [CBS Sports: Mason gets into end zone during win](https://www.cbssports.com/fantasy/football/news/vikings-jordan-mason-gets-into-end-zone-during-win/) — Nov 29
+- [Fantasy Life: Week 13 RB streamers (Aaron Jones)](https://www.fantasylife.com/articles/fantasy/week-13-running-back-streamers-for-fantasy-football) — Dec 1
+- [NBC Sports: Down night for Judkins in Week 12 loss](https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/down-night-for-quinshon-judkins-in-week-12-loss) — Nov 30
+- [NBC Sports: Six touches for Dylan Sampson](https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/six-touches-for-dylan-sampson-in-week-12-loss) — Nov 30
+- [ClevelandBrowns.com: Sanders becomes starting QB for Week 13](https://www.clevelandbrowns.com/news/shedeur-sanders-becomes-starting-quarterback-for-the-browns-ahead-of-week-13) — Nov 30
+- [DraftKings Network: NFL injury report Week 13](https://dknetwork.draftkings.com/2026/12/01/nfl-injury-report-week-13/) — Dec 1
 - [NBC Sports: Diggs leads Commanders in receiving in win](https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/stefon-diggs-leads-commanders-in-receiving-in-win) — Nov 29
-- [RotoBaller: Waiver wire rankings Week 13](https://www.rotoballer.com/waiver-wire-rankings-fantasy-football-week-13-2026/2008145) — Nov 30
-- [FantasyPros: Waiver wire advice Week 13](https://www.fantasypros.com/2026/11/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-13-2026/) — Nov 30
-- Prior report: [Mon Nov 30 · Game day 16:53](2026-11-30-gameday-1653.md)
+- [NBC Sports: DJ Moore held to 2/15 in rainy war of attrition](https://www.nbcsports.com/fantasy/football/player-news/2026-11-26/dj-moore-held-to-2-15-in-rainy-war-of-attrition) — Nov 26
+- [NBC Sports: Dowdle outrushes Warren in easy victory](https://www.nbcsports.com/fantasy/football/player-news/2026-11-27/dowdle-outrushes-warren-in-easy-victory) — Nov 27
+- [PFT: Jets rule Omar Cooper out with ankle injury](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-rule-omar-cooper-out-with-ankle-injury) — Nov 27
+- [Yahoo/Lindy's: Week 13 D/ST rankings](https://sports.yahoo.com/fantasy/articles/week-13-d-st-rankings-032624498.html) — Dec 1
+- [Fantasy Life: Week 13 D/ST streamers](https://www.fantasylife.com/articles/fantasy/defense-dst-streamers-for-week-13-fantasy-football) — Dec 1
+- [FantasyPros: Waiver wire advice Week 13](https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-13-2026/) — Dec 1
+- [NBC Sports: Burrow (ankle) should be good to go vs. Browns](https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/burrow-ankle-should-be-good-to-go-vs-browns) — Nov 30
+- Prior report: [Mon Nov 30 · PM](../week-12/2026-11-30-pm.md)

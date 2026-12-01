@@ -3,6 +3,9 @@
 Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
+## 2026 · Week 13
+- [Tue Dec 1 · Weekly](2026/week-13/2026-12-01-weekly.md) — Start Diggs over Tyson now. Add BUF D/ST ($0, drop LAR) before Thu 6:15 PM MT. Jacobs decided after Thu padded practice (keep Kiner till Fri). Mason RB2, Moore FLEX. Eliminated; 20–24% vs Glizzy.
+
 ## 2026 · Week 12
 - [Mon Nov 30 · PM](2026/week-12/2026-11-30-pm.md) — Wk 13: Jacobs now hinges on Thu padded practice; keep Kiner until Fri. Add CIN D/ST (drop LAR) before Thu 6:15 PM MT. Start Mason over Judkins, Moore over Tyson. Keep $78.
 - [Mon Nov 30 · Game day 16:53](2026/week-12/2026-11-30-gameday-1653.md) — No changes needed: none of your players is in CAR @ TB tonight. Week 12 is final. Week 13 plan unchanged (activate Jacobs, drop Kiner).
