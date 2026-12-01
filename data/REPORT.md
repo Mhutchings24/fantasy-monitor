@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-01T22:58:08Z UTC
+Week 13 · record 3-9 · updated 2026-12-01T23:03:13Z UTC
 
 ## Lineup check
 Current lineup projects **107.6**, best possible **112.6**.
@@ -17,7 +17,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +0.7 | +0.7 | 298,521 |
+| Sam Darnold | QB | SEA | Corey Kiner | +0.7 | +0.7 | 301,428 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.7 | +0.0 | 0 |
 
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.8 pts this week)
@@ -31,15 +31,15 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 4 | 125.4 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 131.6 | 100% |
-| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 129.1 | 100% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 131.5 | 100% |
+| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 129.3 | 100% |
 | 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 120.0 | 90% |
-| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 5 | 124.4 | 88% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 111.7 | 54% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 136.3 | 61% |
-| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 122.0 | 7% |
+| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 5 | 124.5 | 88% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 111.6 | 54% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 136.2 | 61% |
+| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.7 | 7% |
 | 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 10 | 97.3 | 0% |
-| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 9 | 111.4 | 0% |
+| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 9 | 111.6 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -56,8 +56,8 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 |---|---|---|---|---|---|---|---|---|
 | LAR D/ST | DEF | LAR | starter |  | 6.0 | 5.7 | 6.4 | 6.5 |
 | Jake Bates | K | DET | starter |  | 8.4 | 10.2 | 8.2 | 8.7 |
-| Jared Goff | QB | DET | starter |  | 19.5 | 21.5 | 16.9 | 19.4 |
-| Quinshon Judkins | RB | CLE | starter |  | 11.9 | 11.8 | 11.1 | 9.6 |
+| Jared Goff | QB | DET | starter |  | 19.5 | 21.7 | 16.9 | 19.4 |
+| Quinshon Judkins | RB | CLE | starter |  | 11.9 | 12.1 | 11.1 | 9.6 |
 | Jordan Mason | RB | MIN | starter |  | 11.3 | 10.1 | 10.2 | 9.3 |
 | George Kittle | TE | SF | starter |  | 13.3 | 13.5 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter |  | 15.4 | 15.0 | 17.1 | 15.3 |
