@@ -1,5 +1,5 @@
 {
- "content_hash": "7f31b8d2260ac7452b4c107fde232cf60652f9e8",
+ "content_hash": "8ba44ae3969403cc91fefcc7143bdf1743359d57",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -349,15 +349,6 @@
    "team": "GB"
   },
   {
-   "adds_24h": 0,
-   "name": "Cairo Santos",
-   "pos": "K",
-   "proj_4wk": 30.9,
-   "proj_this_week": 7.57,
-   "status": null,
-   "team": "CHI"
-  },
-  {
    "adds_24h": 775550,
    "name": "Malachi Fields",
    "pos": "WR",
@@ -365,6 +356,15 @@
    "proj_this_week": 7.83,
    "status": null,
    "team": "NYG"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cairo Santos",
+   "pos": "K",
+   "proj_4wk": 30.9,
+   "proj_this_week": 7.57,
+   "status": null,
+   "team": "CHI"
   },
   {
    "adds_24h": 484688,
@@ -404,21 +404,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "CHI D/ST",
-   "pos": "DEF",
-   "proj_4wk": 30.4,
-   "proj_this_week": 6.13,
-   "status": null,
-   "team": "CHI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Pat Freiermuth",
    "pos": "TE",
    "proj_4wk": 30.4,
    "proj_this_week": 7.33,
    "status": null,
    "team": "PIT"
+  },
+  {
+   "adds_24h": 0,
+   "name": "CHI D/ST",
+   "pos": "DEF",
+   "proj_4wk": 30.4,
+   "proj_this_week": 6.13,
+   "status": null,
+   "team": "CHI"
   },
   {
    "adds_24h": 0,
@@ -538,15 +538,6 @@
    "team": "PHI"
   },
   {
-   "adds_24h": 0,
-   "name": "Jake Moody",
-   "pos": "K",
-   "proj_4wk": 28.0,
-   "proj_this_week": 7.63,
-   "status": null,
-   "team": "ATL"
-  },
-  {
    "adds_24h": 80750,
    "name": "GB D/ST",
    "pos": "DEF",
@@ -554,6 +545,15 @@
    "proj_this_week": 8.3,
    "status": null,
    "team": "GB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jake Moody",
+   "pos": "K",
+   "proj_4wk": 28.0,
+   "proj_this_week": 7.63,
+   "status": null,
+   "team": "ATL"
   },
   {
    "adds_24h": 175881,
@@ -799,7 +799,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-01T23:43:44Z",
+ "generated_at": "2026-12-01T23:48:48Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
