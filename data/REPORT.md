@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-01T21:43:01Z UTC
+Week 13 · record 3-9 · updated 2026-12-01T21:48:05Z UTC
 
 ## Lineup check
 Current lineup projects **107.5**, best possible **112.2**.
@@ -30,44 +30,43 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 125.5 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 131.9 | 100% |
-| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 128.2 | 100% |
-| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 119.9 | 89% |
-| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 125.5 | 88% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 112.2 | 54% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 136.7 | 61% |
-| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 123.8 | 8% |
+| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 4 | 125.4 | 100% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 131.6 | 100% |
+| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 129.1 | 100% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 120.1 | 90% |
+| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 5 | 124.5 | 88% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 111.8 | 54% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 136.2 | 61% |
+| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 122.4 | 7% |
 | 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 10 | 97.4 | 0% |
-| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 9 | 110.9 | 0% |
+| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 9 | 111.3 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
 - **Likely** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.7 pts/week for you, +1.0 for them.
 - **Possible** · Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.5 pts/week for you, +0.2 for them.
-- **Likely** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.5 pts/week for you, +0.8 for them.
-- **Likely** · Give Rico Dowdle, get Breece Hall from Atticus Dean: +1.5 pts/week for you, +0.3 for them.
+- **Likely** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.6 pts/week for you, +0.7 for them.
+- **Likely** · Give Jordan Mason, get Breece Hall from Atticus Dean: +1.2 pts/week for you, +0.6 for them.
 - **Possible** · Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.2 pts/week for you, -0.4 for them.
-- **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +1.1 pts/week for you, +0.3 for them.
 - **Possible** · Give Rico Dowdle, get George Pickens from Never Going Go Scottsdale: +1.0 pts/week for you, -0.4 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 13 | Wk 14 | Wk 15 | Wk 16 |
 |---|---|---|---|---|---|---|---|---|
-| LAR D/ST | DEF | LAR | starter |  | 6.0 | 5.8 | 6.4 | 6.5 |
-| Jake Bates | K | DET | starter |  | 8.4 | 8.6 | 8.2 | 8.7 |
-| Jared Goff | QB | DET | starter |  | 19.5 | 20.0 | 16.9 | 19.4 |
-| Quinshon Judkins | RB | CLE | starter |  | 11.7 | 11.5 | 11.1 | 9.6 |
+| LAR D/ST | DEF | LAR | starter |  | 6.0 | 5.7 | 6.4 | 6.5 |
+| Jake Bates | K | DET | starter |  | 8.4 | 10.2 | 8.2 | 8.7 |
+| Jared Goff | QB | DET | starter |  | 19.5 | 21.5 | 16.9 | 19.4 |
+| Quinshon Judkins | RB | CLE | starter |  | 11.7 | 11.8 | 11.1 | 9.6 |
 | Jordan Mason | RB | MIN | starter |  | 11.3 | 10.1 | 10.2 | 9.3 |
-| George Kittle | TE | SF | starter |  | 13.3 | 13.9 | 15.6 | 13.9 |
-| Mike Evans | WR | SF | starter |  | 15.4 | 15.3 | 17.1 | 15.3 |
-| DJ Moore | WR | BUF | starter |  | 12.8 | 13.1 | 13.9 | 12.7 |
-| Jordyn Tyson | WR | NO | starter |  | 9.0 | 10.1 | 10.4 | 11.7 |
-| Rico Dowdle | RB | PIT | bench |  | 9.1 | 7.7 | 7.8 | 9.7 |
+| George Kittle | TE | SF | starter |  | 13.3 | 13.5 | 15.6 | 13.9 |
+| Mike Evans | WR | SF | starter |  | 15.4 | 15.0 | 17.1 | 15.3 |
+| DJ Moore | WR | BUF | starter |  | 12.8 | 12.2 | 13.9 | 12.7 |
+| Jordyn Tyson | WR | NO | starter |  | 9.0 | 9.9 | 10.4 | 11.7 |
+| Rico Dowdle | RB | PIT | bench |  | 9.1 | 8.2 | 7.8 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 5.2 | 5.3 | 4.0 | 4.4 |
-| Josh Jacobs | RB | GB | reserve | Out | 0.0 | 11.2 | 11.7 | 13.5 |
-| Stefon Diggs | WR | WAS | bench |  | 13.7 | 12.9 | 13.0 | 12.1 |
-| Keenan Allen | WR | SF | bench |  | 7.7 | 6.2 | 7.2 | 6.2 |
-| Omar Cooper Jr. | WR | NYJ | bench | Out | 0.0 | 9.8 | 11.0 | 10.7 |
+| Josh Jacobs | RB | GB | reserve | Out | 0.0 | 10.9 | 11.7 | 13.5 |
+| Stefon Diggs | WR | WAS | bench |  | 13.7 | 12.7 | 13.0 | 12.1 |
+| Keenan Allen | WR | SF | bench |  | 7.7 | 6.1 | 7.2 | 6.2 |
+| Omar Cooper Jr. | WR | NYJ | bench | Out | 0.0 | 9.9 | 11.0 | 10.7 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 | 0.0 | 0.0 |
