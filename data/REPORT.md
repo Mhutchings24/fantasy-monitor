@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-8 · updated 2026-12-01T05:33:03Z UTC
+Week 13 · record 3-9 · updated 2026-12-01T05:43:08Z UTC
 
 ## Lineup check
 Current lineup projects **107.9**, best possible **111.8**.
@@ -14,7 +14,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Geno Smith | QB | NYJ | Corey Kiner | +2.4 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +2.1 | 54,261 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +2.1 | 55,800 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
@@ -24,23 +24,23 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.9 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-6): you **107.9** – 137.8 projected · win chance **20%**
+vs **Glizzy Globbler ** (5-7): you **107.9** – 137.8 projected · win chance **20%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Bradsgay | 7-4 | 1520.8 | 1453.3 | 4 | 127.3 | 100% |
-| 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 130.5 | 100% |
-| 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 125.5 | 96% |
-| 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 127.6 | 78% |
-| 5 | Never Going Go Scottsdale | 6-5 | 1344.7 | 1301.3 | 9 | 110.6 | 65% |
-| 6 | Monangynecologist | 6-5 | 1269.3 | 1223.7 | 7 | 118.2 | 64% |
-| 7 | Glizzy Globbler  | 5-6 | 1389.3 | 1397.5 | 1 | 137.2 | 74% |
-| 8 | Bradsbaconisundercooked | 5-6 | 1271.6 | 1417.6 | 6 | 120.9 | 23% |
-| 9 | DeshaunDontTouchdownThere | 3-8 | 1301.2 | 1316.8 | 10 | 92.9 | 0% |
-| 10 | **Conorrhea ** | 3-8 | 1212.3 | 1374.8 | 8 | 110.8 | 0% |
+| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 4 | 127.3 | 100% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 130.5 | 100% |
+| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 127.6 | 100% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 118.2 | 89% |
+| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 5 | 125.5 | 88% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 110.6 | 50% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 137.2 | 66% |
+| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 120.9 | 7% |
+| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 10 | 92.9 | 0% |
+| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 8 | 110.8 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
