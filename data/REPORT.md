@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-01T05:53:14Z UTC
+Week 13 · record 3-9 · updated 2026-12-01T05:58:18Z UTC
 
 ## Lineup check
-Current lineup projects **107.9**, best possible **111.8**.
+Current lineup projects **108.1**, best possible **112.0**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (14.4) over Jordyn Tyson (WR, NO) (10.5)
 
@@ -24,7 +24,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.9 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **107.9** – 137.8 projected · win chance **20%**
+vs **Glizzy Globbler ** (5-7): you **108.1** – 138.3 projected · win chance **20%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -33,14 +33,14 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 4 | 127.3 | 100% |
 | 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 130.5 | 100% |
-| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 127.6 | 100% |
+| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 127.6 | 99% |
 | 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 118.2 | 89% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 5 | 125.5 | 88% |
 | 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 110.6 | 50% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 137.2 | 66% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 137.3 | 66% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 120.9 | 7% |
-| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 10 | 92.9 | 0% |
-| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 8 | 110.8 | 0% |
+| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 10 | 93.0 | 0% |
+| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 8 | 110.9 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -52,7 +52,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give Rico Dowdle, get Ollie Gordon II from Bradsbaconisundercooked: +1.7 pts/week for you, -0.5 for them.
 - **Possible** · Give Omar Cooper Jr., get Ollie Gordon II from Bradsbaconisundercooked: +1.7 pts/week for you, -0.5 for them.
 - **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +1.2 pts/week for you, +0.2 for them.
-- **Possible** · Give Mike Evans, get Jonathan Taylor from Monangynecologist: +1.2 pts/week for you, -0.4 for them.
+- **Possible** · Give Mike Evans, get Jonathan Taylor from Monangynecologist: +1.2 pts/week for you, -0.3 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 13 | Wk 14 | Wk 15 | Wk 16 |
@@ -60,7 +60,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | LAR D/ST | DEF | LAR | starter |  | 5.8 | 5.9 | 6.3 | 6.5 |
 | Jake Bates | K | DET | starter |  | 8.9 | 8.6 | 8.5 | 8.7 |
 | Jared Goff | QB | DET | starter |  | 19.1 | 20.0 | 16.9 | 19.4 |
-| Quinshon Judkins | RB | CLE | starter |  | 11.5 | 11.5 | 11.1 | 9.6 |
+| Quinshon Judkins | RB | CLE | starter |  | 11.6 | 11.5 | 11.1 | 9.6 |
 | Jordan Mason | RB | MIN | starter |  | 11.4 | 10.1 | 10.2 | 9.3 |
 | George Kittle | TE | SF | starter |  | 13.2 | 13.9 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter |  | 14.7 | 15.3 | 17.1 | 15.3 |
