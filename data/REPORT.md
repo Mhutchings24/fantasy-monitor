@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-01T08:31:11Z UTC
+Week 13 · record 3-9 · updated 2026-12-01T10:36:25Z UTC
 
 ## Lineup check
-Current lineup projects **108.1**, best possible **112.0**.
+Current lineup projects **108.0**, best possible **111.9**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (14.4) over Jordyn Tyson (WR, NO) (10.5)
 
@@ -14,7 +14,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Geno Smith | QB | NYJ | Corey Kiner | +2.4 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +2.1 | 73,659 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +2.1 | 83,049 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
@@ -24,7 +24,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.9 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **108.1** – 138.3 projected · win chance **20%**
+vs **Glizzy Globbler ** (5-7): you **108.0** – 138.4 projected · win chance **20%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -32,9 +32,9 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 4 | 127.3 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 130.5 | 100% |
-| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 127.6 | 99% |
-| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 118.5 | 89% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 130.4 | 100% |
+| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 127.7 | 99% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 118.6 | 89% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 5 | 125.5 | 88% |
 | 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 110.7 | 50% |
 | 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 137.3 | 66% |
@@ -66,7 +66,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Mike Evans | WR | SF | starter |  | 14.7 | 15.3 | 17.1 | 15.3 |
 | DJ Moore | WR | BUF | starter |  | 12.7 | 13.1 | 13.9 | 12.7 |
 | Jordyn Tyson | WR | NO | starter |  | 10.5 | 10.6 | 11.0 | 12.2 |
-| Rico Dowdle | RB | PIT | bench |  | 8.9 | 7.5 | 7.6 | 9.4 |
+| Rico Dowdle | RB | PIT | bench |  | 9.0 | 7.5 | 7.6 | 9.4 |
 | Corey Kiner | RB | NE | bench |  | 5.9 | 6.0 | 3.4 | 3.7 |
 | Josh Jacobs | RB | GB | reserve | Out | 0.0 | 11.2 | 11.7 | 13.5 |
 | Stefon Diggs | WR | WAS | bench |  | 14.4 | 12.9 | 13.0 | 12.1 |
