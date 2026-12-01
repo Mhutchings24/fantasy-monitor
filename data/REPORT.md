@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 12 · record 3-8 · updated 2026-12-01T01:31:12Z UTC
+Week 12 · record 3-8 · updated 2026-12-01T03:11:42Z UTC
 
 ## Lineup check
 Current lineup projects **107.8**, best possible **110.6**.
@@ -14,7 +14,7 @@ Gain = extra projected starting points over weeks 12–15 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Geno Smith | QB | NYJ | Corey Kiner | +2.4 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +0.0 | 40,599 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +0.0 | 44,610 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
@@ -32,7 +32,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Bradsgay | 7-4 | 1520.8 | 1453.3 | 4 | 126.4 | 99% |
+| 1 | Bradsgay | 7-4 | 1520.8 | 1453.3 | 4 | 126.3 | 99% |
 | 2 | Atticus Dean | 7-4 | 1496.6 | 1412.1 | 2 | 134.6 | 100% |
 | 3 | I’m stuck Step Burrow | 7-4 | 1326.6 | 1288.6 | 5 | 123.8 | 97% |
 | 4 | Gibbs me Nabers 😵‍💫 | 6-5 | 1453.2 | 1400.0 | 3 | 129.0 | 91% |
@@ -62,13 +62,13 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jake Bates | K | DET | starter |  | 8.4 | 8.9 | 8.6 | 8.5 |
 | Jared Goff | QB | DET | starter |  | 20.4 | 19.1 | 20.0 | 16.9 |
 | Quinshon Judkins | RB | CLE | starter |  | 13.6 | 11.4 | 11.5 | 11.1 |
-| Jordan Mason | RB | MIN | starter |  | 10.7 | 11.4 | 10.2 | 10.2 |
+| Jordan Mason | RB | MIN | starter |  | 10.7 | 11.4 | 10.1 | 10.2 |
 | George Kittle | TE | SF | starter |  | 12.1 | 13.2 | 13.9 | 15.6 |
 | Mike Evans | WR | SF | starter |  | 13.5 | 14.7 | 15.3 | 17.1 |
 | Jordyn Tyson | WR | NO | starter |  | 11.5 | 10.5 | 10.6 | 11.0 |
 | DJ Moore | WR | BUF | starter |  | 10.1 | 12.7 | 13.1 | 13.9 |
 | Rico Dowdle | RB | PIT | bench |  | 7.9 | 8.9 | 7.5 | 7.6 |
-| Corey Kiner | RB | NE | bench |  | 7.6 | 5.9 | 6.1 | 3.4 |
+| Corey Kiner | RB | NE | bench |  | 7.6 | 5.9 | 6.0 | 3.4 |
 | Josh Jacobs | RB | GB | reserve | Out | 0.0 | 14.3 | 11.2 | 11.7 |
 | Stefon Diggs | WR | WAS | bench |  | 12.9 | 14.6 | 12.9 | 13.0 |
 | Keenan Allen | WR | SF | bench |  | 6.4 | 6.1 | 6.2 | 7.2 |
