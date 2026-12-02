@@ -1,5 +1,5 @@
 {
- "content_hash": "c93562984f2c47f70c6ea264a31106f914256a40",
+ "content_hash": "943cffb2da60290324bf68c833ac1cc7b8ca4ef0",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -808,7 +808,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-02T19:49:40Z",
+ "generated_at": "2026-12-02T19:54:45Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -854,15 +854,15 @@
     "slot": "RB"
    },
    {
-    "name": "Mike Evans",
-    "pid": "2216",
-    "proj": 15.36,
-    "slot": "WR"
-   },
-   {
     "name": "Stefon Diggs",
     "pid": "2449",
     "proj": 13.89,
+    "slot": "WR"
+   },
+   {
+    "name": "Mike Evans",
+    "pid": "2216",
+    "proj": 13.06,
     "slot": "WR"
    },
    {
@@ -890,8 +890,8 @@
     "slot": "DEF"
    }
   ],
-  "best_projected": 112.27,
-  "current_projected": 107.46,
+  "best_projected": 109.97,
+  "current_projected": 105.16,
   "gain": 4.81,
   "problems": [],
   "source": "matchup week 13",
@@ -996,12 +996,12 @@
    "week": 12
   },
   "matchup": {
-   "my_proj": 107.5,
+   "my_proj": 105.2,
    "opp_best_possible": 136.47,
    "opp_proj": 133.5,
    "opponent": "Glizzy Globbler ",
    "opponent_record": "5-7",
-   "win_prob": 0.231
+   "win_prob": 0.212
   },
   "playoff": {
    "playoff_teams": 6,
@@ -1082,7 +1082,7 @@
     "mine": false,
     "pa": 1380.82,
     "pf": 1426.72,
-    "playoff_odds": 0.889,
+    "playoff_odds": 0.886,
     "power_rank": 7,
     "proj_avg": 119.8,
     "proj_by_week": {
@@ -1103,7 +1103,7 @@
     "mine": false,
     "pa": 1438.58,
     "pf": 1426.18,
-    "playoff_odds": 0.929,
+    "playoff_odds": 0.928,
     "power_rank": 4,
     "proj_avg": 128.6,
     "proj_by_week": {
@@ -1124,7 +1124,7 @@
     "mine": false,
     "pa": 1455.04,
     "pf": 1470.78,
-    "playoff_odds": 0.635,
+    "playoff_odds": 0.63,
     "power_rank": 8,
     "proj_avg": 116.6,
     "proj_by_week": {
@@ -1145,7 +1145,7 @@
     "mine": false,
     "pa": 1554.9,
     "pf": 1546.44,
-    "playoff_odds": 0.456,
+    "playoff_odds": 0.469,
     "power_rank": 2,
     "proj_avg": 134.0,
     "proj_by_week": {
@@ -1166,7 +1166,7 @@
     "mine": false,
     "pa": 1554.54,
     "pf": 1376.52,
-    "playoff_odds": 0.078,
+    "playoff_odds": 0.076,
     "power_rank": 6,
     "proj_avg": 121.5,
     "proj_by_week": {
@@ -1187,7 +1187,7 @@
     "mine": false,
     "pa": 1416.36,
     "pf": 1451.24,
-    "playoff_odds": 0.014,
+    "playoff_odds": 0.013,
     "power_rank": 9,
     "proj_avg": 113.9,
     "proj_by_week": {
@@ -1210,9 +1210,9 @@
     "pf": 1301.9,
     "playoff_odds": 0.0,
     "power_rank": 10,
-    "proj_avg": 111.4,
+    "proj_avg": 110.8,
     "proj_by_week": {
-     "13": 112.27,
+     "13": 109.97,
      "14": 112.8,
      "15": 112.47,
      "16": 108.0
@@ -1323,13 +1323,13 @@
    "pid": "2216",
    "pos": "WR",
    "proj_by_week": {
-    "13": 15.36,
+    "13": 13.06,
     "14": 14.65,
     "15": 17.12,
     "16": 15.33
    },
    "slot": "starter",
-   "status": null,
+   "status": "Questionable",
    "team": "SF"
   },
   {

@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-02T19:49:40Z UTC
+Week 13 · record 3-9 · updated 2026-12-02T19:54:45Z UTC
 
 ## Lineup check
-Current lineup projects **107.5**, best possible **112.3**.
+Current lineup projects **105.2**, best possible **110.0**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (13.9) over Jordyn Tyson (WR, NO) (9.1)
 
@@ -23,7 +23,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.8 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **107.5** – 133.5 projected · win chance **23%**
+vs **Glizzy Globbler ** (5-7): you **105.2** – 133.5 projected · win chance **21%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -35,11 +35,11 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 131.6 | 100% |
 | 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 119.8 | 89% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.6 | 93% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 116.6 | 64% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 134.0 | 46% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 116.6 | 63% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 134.0 | 47% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.5 | 8% |
 | 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 9 | 113.9 | 1% |
-| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 111.4 | 0% |
+| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.8 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -57,7 +57,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Quinshon Judkins | RB | CLE | starter |  | 11.6 | 12.7 | 11.1 | 9.6 |
 | Jordan Mason | RB | MIN | starter |  | 11.4 | 10.0 | 10.2 | 9.3 |
 | George Kittle | TE | SF | starter |  | 13.3 | 13.3 | 15.6 | 13.9 |
-| Mike Evans | WR | SF | starter |  | 15.4 | 14.7 | 17.1 | 15.3 |
+| Mike Evans | WR | SF | starter | Questionable | 13.1 | 14.7 | 17.1 | 15.3 |
 | DJ Moore | WR | BUF | starter |  | 12.8 | 12.0 | 13.9 | 12.7 |
 | Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.8 | 10.4 | 11.7 |
 | Josh Jacobs | RB | GB | reserve | Questionable | 10.8 | 11.1 | 11.7 | 13.5 |
