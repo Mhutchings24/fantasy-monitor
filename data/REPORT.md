@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-02T10:28:36Z UTC
+Week 13 · record 3-9 · updated 2026-12-02T10:33:39Z UTC
 
 ## Lineup check
-Current lineup projects **107.7**, best possible **112.6**.
+Current lineup projects **107.8**, best possible **112.7**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (14.0) over Jordyn Tyson (WR, NO) (9.1)
 
@@ -23,7 +23,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.8 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **107.7** – 136.5 projected · win chance **21%**
+vs **Glizzy Globbler ** (5-7): you **107.8** – 136.5 projected · win chance **21%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -31,7 +31,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.0 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 135.6 | 100% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 135.7 | 100% |
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 131.3 | 100% |
 | 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 119.8 | 88% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.8 | 92% |
