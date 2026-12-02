@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-02T13:07:53Z UTC
+Week 13 · record 3-9 · updated 2026-12-02T13:12:57Z UTC
 
 ## Lineup check
 Current lineup projects **107.6**, best possible **112.5**.
@@ -31,14 +31,14 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.0 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 135.7 | 100% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 135.7 | 100% |
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 131.3 | 100% |
-| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 119.7 | 89% |
-| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.8 | 92% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 113.2 | 55% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 136.2 | 55% |
-| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.6 | 8% |
-| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 8 | 113.9 | 1% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 119.7 | 90% |
+| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.8 | 93% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 113.2 | 57% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 134.2 | 49% |
+| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.6 | 9% |
+| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 8 | 113.9 | 2% |
 | 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 111.3 | 0% |
 
 ## Trade ideas
