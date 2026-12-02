@@ -1,5 +1,5 @@
 {
- "content_hash": "9403f30865b28a468be2d2007e1246c8570dc9bd",
+ "content_hash": "a8b54463b9e48a1774baf5289437e97be8ce403c",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -29,7 +29,7 @@
    "name": "Cam Ward",
    "pos": "QB",
    "proj_4wk": 66.9,
-   "proj_this_week": 15.79,
+   "proj_this_week": 15.74,
    "status": null,
    "team": "TEN"
   },
@@ -37,8 +37,8 @@
    "adds_24h": 0,
    "name": "Bo Nix",
    "pos": "QB",
-   "proj_4wk": 66.2,
-   "proj_this_week": 17.01,
+   "proj_4wk": 65.3,
+   "proj_this_week": 16.12,
    "status": null,
    "team": "DEN"
   },
@@ -55,8 +55,8 @@
    "adds_24h": 80547,
    "name": "Michael Penix Jr.",
    "pos": "QB",
-   "proj_4wk": 60.2,
-   "proj_this_week": 17.21,
+   "proj_4wk": 60.1,
+   "proj_this_week": 17.09,
    "status": null,
    "team": "ATL"
   },
@@ -155,7 +155,7 @@
    "name": "Chig Okonkwo",
    "pos": "TE",
    "proj_4wk": 38.5,
-   "proj_this_week": 10.66,
+   "proj_this_week": 10.58,
    "status": null,
    "team": "WAS"
   },
@@ -181,8 +181,8 @@
    "adds_24h": 322903,
    "name": "Kyle Pitts Sr.",
    "pos": "TE",
-   "proj_4wk": 36.8,
-   "proj_this_week": 10.1,
+   "proj_4wk": 36.6,
+   "proj_this_week": 9.97,
    "status": null,
    "team": "ATL"
   },
@@ -335,7 +335,7 @@
    "name": "Treylon Burks",
    "pos": "WR",
    "proj_4wk": 31.0,
-   "proj_this_week": 7.39,
+   "proj_this_week": 7.38,
    "status": "Questionable",
    "team": "WAS"
   },
@@ -377,21 +377,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Eddy Pineiro",
-   "pos": "K",
-   "proj_4wk": 30.6,
-   "proj_this_week": 7.71,
-   "status": null,
-   "team": "SF"
-  },
-  {
-   "adds_24h": 0,
    "name": "Joey Slye",
    "pos": "K",
    "proj_4wk": 30.6,
    "proj_this_week": 7.61,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Eddy Pineiro",
+   "pos": "K",
+   "proj_4wk": 30.6,
+   "proj_this_week": 7.71,
+   "status": null,
+   "team": "SF"
   },
   {
    "adds_24h": 0,
@@ -569,7 +569,7 @@
    "name": "Jahan Dotson",
    "pos": "WR",
    "proj_4wk": 27.8,
-   "proj_this_week": 6.24,
+   "proj_this_week": 6.16,
    "status": "Questionable",
    "team": "ATL"
   },
@@ -709,15 +709,6 @@
    "team": "SEA"
   },
   {
-   "adds_24h": 99869,
-   "name": "WAS D/ST",
-   "pos": "DEF",
-   "proj_4wk": 25.9,
-   "proj_this_week": 7.52,
-   "status": null,
-   "team": "WAS"
-  },
-  {
    "adds_24h": 0,
    "name": "Daniel Carlson",
    "pos": "K",
@@ -725,6 +716,15 @@
    "proj_this_week": 5.87,
    "status": null,
    "team": "MIA"
+  },
+  {
+   "adds_24h": 99869,
+   "name": "WAS D/ST",
+   "pos": "DEF",
+   "proj_4wk": 25.9,
+   "proj_this_week": 7.47,
+   "status": null,
+   "team": "WAS"
   },
   {
    "adds_24h": 444456,
@@ -808,7 +808,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-02T19:59:49Z",
+ "generated_at": "2026-12-02T20:03:41Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -856,7 +856,7 @@
    {
     "name": "Stefon Diggs",
     "pid": "2449",
-    "proj": 13.89,
+    "proj": 13.82,
     "slot": "WR"
    },
    {
@@ -890,16 +890,16 @@
     "slot": "DEF"
    }
   ],
-  "best_projected": 109.97,
+  "best_projected": 109.9,
   "current_projected": 105.16,
-  "gain": 4.81,
+  "gain": 4.74,
   "problems": [],
   "source": "matchup week 13",
   "swaps": [
    {
     "bench": "13281",
     "start": "2449",
-    "text": "Start Stefon Diggs (WR, WAS) (13.9) over Jordyn Tyson (WR, NO) (9.1)"
+    "text": "Start Stefon Diggs (WR, WAS) (13.8) over Jordyn Tyson (WR, NO) (9.1)"
    }
   ],
   "week": 13
@@ -997,11 +997,11 @@
   },
   "matchup": {
    "my_proj": 105.2,
-   "opp_best_possible": 136.47,
-   "opp_proj": 133.5,
+   "opp_best_possible": 136.26,
+   "opp_proj": 133.3,
    "opponent": "Glizzy Globbler ",
    "opponent_record": "5-7",
-   "win_prob": 0.212
+   "win_prob": 0.213
   },
   "playoff": {
    "playoff_teams": 6,
@@ -1014,7 +1014,7 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.406,
+    "first_seed_odds": 0.407,
     "losses": 4,
     "mine": false,
     "pa": 1558.22,
@@ -1065,7 +1065,7 @@
     "power_rank": 3,
     "proj_avg": 131.6,
     "proj_by_week": {
-     "13": 122.92,
+     "13": 122.73,
      "14": 139.15,
      "15": 128.53,
      "16": 135.98
@@ -1082,11 +1082,11 @@
     "mine": false,
     "pa": 1380.82,
     "pf": 1426.72,
-    "playoff_odds": 0.886,
+    "playoff_odds": 0.882,
     "power_rank": 7,
-    "proj_avg": 119.8,
+    "proj_avg": 119.6,
     "proj_by_week": {
-     "13": 103.43,
+     "13": 102.6,
      "14": 123.6,
      "15": 123.76,
      "16": 128.47
@@ -1107,7 +1107,7 @@
     "power_rank": 4,
     "proj_avg": 128.6,
     "proj_by_week": {
-     "13": 120.37,
+     "13": 120.39,
      "14": 122.77,
      "15": 136.03,
      "16": 135.17
@@ -1124,11 +1124,11 @@
     "mine": false,
     "pa": 1455.04,
     "pf": 1470.78,
-    "playoff_odds": 0.63,
+    "playoff_odds": 0.633,
     "power_rank": 8,
     "proj_avg": 116.6,
     "proj_by_week": {
-     "13": 112.77,
+     "13": 112.75,
      "14": 120.5,
      "15": 118.8,
      "16": 114.24
@@ -1149,7 +1149,7 @@
     "power_rank": 2,
     "proj_avg": 134.0,
     "proj_by_week": {
-     "13": 136.47,
+     "13": 136.26,
      "14": 113.08,
      "15": 146.12,
      "16": 140.5
@@ -1166,11 +1166,11 @@
     "mine": false,
     "pa": 1554.54,
     "pf": 1376.52,
-    "playoff_odds": 0.076,
+    "playoff_odds": 0.075,
     "power_rank": 6,
-    "proj_avg": 121.5,
+    "proj_avg": 121.4,
     "proj_by_week": {
-     "13": 120.34,
+     "13": 119.78,
      "14": 109.87,
      "15": 127.17,
      "16": 128.59
@@ -1212,7 +1212,7 @@
     "power_rank": 10,
     "proj_avg": 110.8,
     "proj_by_week": {
-     "13": 109.97,
+     "13": 109.9,
      "14": 112.8,
      "15": 112.47,
      "16": 108.0
@@ -1413,7 +1413,7 @@
    "pid": "2449",
    "pos": "WR",
    "proj_by_week": {
-    "13": 13.89,
+    "13": 13.82,
     "14": 12.58,
     "15": 12.98,
     "16": 12.13
@@ -1633,7 +1633,7 @@
    "pid": "11563",
    "pos": "QB",
    "proj_by_week": {
-    "13": 17.01,
+    "13": 16.12,
     "14": 16.05,
     "15": 18.87,
     "16": 14.25
@@ -1709,7 +1709,7 @@
    "pid": "12522",
    "pos": "QB",
    "proj_by_week": {
-    "13": 15.79,
+    "13": 15.74,
     "14": 16.22,
     "15": 17.61,
     "16": 17.33
