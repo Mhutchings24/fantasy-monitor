@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-01T23:48:48Z UTC
+Week 13 · record 3-9 · updated 2026-12-02T00:37:03Z UTC
 
 ## Lineup check
-Current lineup projects **107.7**, best possible **112.6**.
+Current lineup projects **107.8**, best possible **112.8**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (14.0) over Jordyn Tyson (WR, NO) (9.1)
 
@@ -17,13 +17,13 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +0.7 | +0.7 | 309,102 |
+| Sam Darnold | QB | SEA | Corey Kiner | +0.7 | +0.7 | 321,549 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.7 | +0.0 | 0 |
 
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.8 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **107.6** – 136.6 projected · win chance **21%**
+vs **Glizzy Globbler ** (5-7): you **107.8** – 136.6 projected · win chance **21%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -48,8 +48,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.5 pts/week for you, +0.2 for them.
 - **Likely** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.6 pts/week for you, +0.7 for them.
 - **Likely** · Give Jordan Mason, get Breece Hall from Atticus Dean: +1.2 pts/week for you, +0.6 for them.
-- **Possible** · Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.2 pts/week for you, -0.4 for them.
-- **Possible** · Give Rico Dowdle, get George Pickens from Never Going Go Scottsdale: +1.0 pts/week for you, -0.4 for them.
+- **Possible** · Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.1 pts/week for you, -0.4 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 13 | Wk 14 | Wk 15 | Wk 16 |
@@ -61,7 +60,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jordan Mason | RB | MIN | starter |  | 11.3 | 10.1 | 10.2 | 9.3 |
 | George Kittle | TE | SF | starter |  | 13.3 | 13.5 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter |  | 15.4 | 15.0 | 17.1 | 15.3 |
-| DJ Moore | WR | BUF | starter |  | 12.8 | 12.2 | 13.9 | 12.7 |
+| DJ Moore | WR | BUF | starter |  | 13.0 | 12.2 | 13.9 | 12.7 |
 | Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.9 | 10.4 | 11.7 |
 | Rico Dowdle | RB | PIT | bench |  | 9.1 | 8.2 | 7.8 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 5.2 | 5.3 | 4.0 | 4.4 |
