@@ -1,5 +1,5 @@
 {
- "content_hash": "0a28c034ed24764ae02a7533bbdc6d2a9e539ed5",
+ "content_hash": "091c5002a90e79bc51bcf6beabbbf24aab8bacd7",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -377,21 +377,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Joey Slye",
-   "pos": "K",
-   "proj_4wk": 30.6,
-   "proj_this_week": 7.61,
-   "status": null,
-   "team": "TEN"
-  },
-  {
-   "adds_24h": 0,
    "name": "Eddy Pineiro",
    "pos": "K",
    "proj_4wk": 30.6,
    "proj_this_week": 7.71,
    "status": null,
    "team": "SF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Joey Slye",
+   "pos": "K",
+   "proj_4wk": 30.6,
+   "proj_this_week": 7.61,
+   "status": null,
+   "team": "TEN"
   },
   {
    "adds_24h": 0,
@@ -502,15 +502,6 @@
    "team": "IND"
   },
   {
-   "adds_24h": 490760,
-   "name": "Brandon McManus",
-   "pos": "K",
-   "proj_4wk": 28.7,
-   "proj_this_week": 7.26,
-   "status": null,
-   "team": "LAR"
-  },
-  {
    "adds_24h": 0,
    "name": "Jake Elliott",
    "pos": "K",
@@ -518,6 +509,15 @@
    "proj_this_week": 7.6,
    "status": null,
    "team": "PHI"
+  },
+  {
+   "adds_24h": 490760,
+   "name": "Brandon McManus",
+   "pos": "K",
+   "proj_4wk": 28.7,
+   "proj_this_week": 7.26,
+   "status": null,
+   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-02T21:40:05Z",
+ "generated_at": "2026-12-02T21:45:10Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
