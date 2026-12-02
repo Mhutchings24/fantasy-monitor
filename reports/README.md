@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 13
+- [Tue Dec 1 · PM](2026/week-13/2026-12-01-pm.md) — Still unfixed: start Diggs over Tyson (Shough out, Rattler starts). Add GB D/ST (or BUF), drop LAR, before Thu 6:15 PM MT. Jacobs hinges on Thu padded practice; keep Kiner. ~21–24% vs Glizzy.
 - [Tue Dec 1 · Weekly](2026/week-13/2026-12-01-weekly.md) — Start Diggs over Tyson now. Add BUF D/ST ($0, drop LAR) before Thu 6:15 PM MT. Jacobs decided after Thu padded practice (keep Kiner till Fri). Mason RB2, Moore FLEX. Eliminated; 20–24% vs Glizzy.
 
 ## 2026 · Week 12
