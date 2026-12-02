@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-02T23:26:01Z UTC
+Week 13 · record 3-9 · updated 2026-12-02T23:31:04Z UTC
 
 ## Lineup check
-Current lineup projects **105.2**, best possible **110.0**.
+Current lineup projects **105.3**, best possible **110.0**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (13.8) over Jordyn Tyson (WR, NO) (9.1)
 
@@ -17,13 +17,13 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.8 | 314,277 |
+| Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.8 | 315,528 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.7 | +0.0 | 0 |
 
-**DEF stream this week:** add BUF D/ST for LAR D/ST (+2.8 pts this week)
+**DEF stream this week:** add BUF D/ST for LAR D/ST (+2.7 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **105.2** – 130.3 projected · win chance **24%**
+vs **Glizzy Globbler ** (5-7): you **105.3** – 130.3 projected · win chance **24%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -31,7 +31,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.9 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 138.2 | 100% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 138.1 | 100% |
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 132.3 | 100% |
 | 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 6 | 121.8 | 92% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.6 | 93% |
@@ -45,7 +45,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
 - **Possible** · Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +1.4 pts/week for you, -0.3 for them.
-- **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.1 pts/week for you, -0.4 for them.
+- **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.2 pts/week for you, -0.4 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 13 | Wk 14 | Wk 15 | Wk 16 |
