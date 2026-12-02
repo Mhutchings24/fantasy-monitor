@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 13
+- [Wed Dec 2 · AM](2026/week-13/2026-12-02-am.md) — Still unfixed: start Diggs over Tyson. Add GB D/ST (or BUF), drop LAR, before Thu 6:15 PM MT. Check Jacobs's IR slot for a warning (bench him, drop Kiner if so). Jacobs call Fri. ~25% vs Glizzy.
 - [Wed Dec 2 · Flash 02:03](2026/week-13/2026-12-02-flash-0203.md) — Jacobs now Questionable (still on IR). If Sleeper flags his IR slot, bench him and drop Kiner so moves unlock. Start Diggs over Tyson. Add GB D/ST, drop LAR, before Thu 6:15 PM MT.
 - [Tue Dec 1 · PM](2026/week-13/2026-12-01-pm.md) — Still unfixed: start Diggs over Tyson (Shough out, Rattler starts). Add GB D/ST (or BUF), drop LAR, before Thu 6:15 PM MT. Jacobs hinges on Thu padded practice; keep Kiner. ~21–24% vs Glizzy.
 - [Tue Dec 1 · Weekly](2026/week-13/2026-12-01-weekly.md) — Start Diggs over Tyson now. Add BUF D/ST ($0, drop LAR) before Thu 6:15 PM MT. Jacobs decided after Thu padded practice (keep Kiner till Fri). Mason RB2, Moore FLEX. Eliminated; 20–24% vs Glizzy.
