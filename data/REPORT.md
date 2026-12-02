@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-02T12:37:35Z UTC
+Week 13 · record 3-9 · updated 2026-12-02T12:47:41Z UTC
 
 ## Lineup check
 Current lineup projects **107.6**, best possible **112.5**.
@@ -17,7 +17,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.8 | 403,827 |
+| Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.8 | 406,566 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.7 | +0.0 | 0 |
 
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.8 pts this week)
@@ -30,7 +30,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.1 | 100% |
+| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.0 | 100% |
 | 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 135.7 | 100% |
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 131.3 | 100% |
 | 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 119.7 | 89% |
@@ -38,7 +38,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 113.2 | 55% |
 | 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 136.2 | 55% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.6 | 8% |
-| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 8 | 114.0 | 1% |
+| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 8 | 113.9 | 1% |
 | 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 111.3 | 0% |
 
 ## Trade ideas
@@ -58,8 +58,8 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jordan Mason | RB | MIN | starter |  | 11.3 | 9.9 | 10.2 | 9.3 |
 | George Kittle | TE | SF | starter |  | 13.3 | 13.4 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter |  | 15.4 | 14.8 | 17.1 | 15.3 |
-| DJ Moore | WR | BUF | starter |  | 12.8 | 12.2 | 13.9 | 12.7 |
-| Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.9 | 10.4 | 11.7 |
+| DJ Moore | WR | BUF | starter |  | 12.8 | 12.0 | 13.9 | 12.7 |
+| Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.8 | 10.4 | 11.7 |
 | Josh Jacobs | RB | GB | reserve | Questionable | 10.9 | 11.1 | 11.7 | 13.5 |
 | Rico Dowdle | RB | PIT | bench |  | 9.1 | 8.2 | 7.8 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 5.2 | 5.4 | 4.0 | 4.4 |
