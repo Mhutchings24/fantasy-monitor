@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-02T08:14:53Z UTC
+Week 13 · record 3-9 · updated 2026-12-02T08:19:57Z UTC
 
 ## Lineup check
 Current lineup projects **107.7**, best possible **112.6**.
@@ -30,24 +30,21 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 4 | 125.4 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 131.5 | 100% |
-| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 129.3 | 100% |
-| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 119.9 | 90% |
-| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 5 | 124.6 | 88% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 111.6 | 54% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 136.2 | 61% |
+| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.2 | 100% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 135.9 | 100% |
+| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 131.7 | 100% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 119.9 | 88% |
+| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 129.0 | 92% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 113.4 | 55% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 1 | 136.2 | 57% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.7 | 7% |
-| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 10 | 97.3 | 0% |
+| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 10 | 110.8 | 1% |
 | 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 9 | 111.6 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Likely** · Give Jordyn Tyson, get Ashton Jeanty from I’m stuck Step Burrow: +3.7 pts/week for you, +1.0 for them.
-- **Possible** · Give Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +4.5 pts/week for you, +0.2 for them.
-- **Likely** · Give Jordyn Tyson, get Breece Hall from Atticus Dean: +1.6 pts/week for you, +0.7 for them.
-- **Likely** · Give Jordan Mason, get Breece Hall from Atticus Dean: +1.2 pts/week for you, +0.6 for them.
+- **Possible** · Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +1.3 pts/week for you, -0.3 for them.
 - **Possible** · Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.1 pts/week for you, -0.4 for them.
 
 ## Roster
@@ -62,9 +59,9 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Mike Evans | WR | SF | starter |  | 15.4 | 15.0 | 17.1 | 15.3 |
 | DJ Moore | WR | BUF | starter |  | 13.0 | 12.3 | 13.9 | 12.7 |
 | Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.9 | 10.4 | 11.7 |
+| Josh Jacobs | RB | GB | reserve | Questionable | 10.9 | 10.9 | 11.7 | 13.5 |
 | Rico Dowdle | RB | PIT | bench |  | 9.1 | 8.2 | 7.8 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 5.2 | 5.4 | 4.0 | 4.4 |
-| Josh Jacobs | RB | GB | reserve | Out | 0.0 | 10.9 | 11.7 | 13.5 |
 | Stefon Diggs | WR | WAS | bench |  | 14.0 | 12.7 | 13.0 | 12.1 |
 | Keenan Allen | WR | SF | bench |  | 7.7 | 6.1 | 7.2 | 6.2 |
 | Omar Cooper Jr. | WR | NYJ | bench | Out | 0.0 | 9.9 | 11.0 | 10.7 |
