@@ -1,5 +1,5 @@
 {
- "content_hash": "596f9886e2011eba6bf3faaad06a04e1089cd9c0",
+ "content_hash": "d4b7c58df2bef198a0ac4341909c48b06d55bf94",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -233,21 +233,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Darren Waller",
-   "pos": "TE",
-   "proj_4wk": 32.9,
-   "proj_this_week": 7.43,
-   "status": null,
-   "team": "CAR"
-  },
-  {
-   "adds_24h": 0,
    "name": "Dalton Schultz",
    "pos": "TE",
    "proj_4wk": 32.9,
    "proj_this_week": 8.0,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Darren Waller",
+   "pos": "TE",
+   "proj_4wk": 32.9,
+   "proj_this_week": 7.43,
+   "status": null,
+   "team": "CAR"
   },
   {
    "adds_24h": 88950,
@@ -610,15 +610,6 @@
    "team": "BUF"
   },
   {
-   "adds_24h": 219710,
-   "name": "Josh Cameron",
-   "pos": "WR",
-   "proj_4wk": 27.2,
-   "proj_this_week": 9.09,
-   "status": null,
-   "team": "JAX"
-  },
-  {
    "adds_24h": 0,
    "name": "Matt Gay",
    "pos": "K",
@@ -626,6 +617,15 @@
    "proj_this_week": 0.0,
    "status": null,
    "team": "LV"
+  },
+  {
+   "adds_24h": 219710,
+   "name": "Josh Cameron",
+   "pos": "WR",
+   "proj_4wk": 27.2,
+   "proj_this_week": 9.09,
+   "status": null,
+   "team": "JAX"
   },
   {
    "adds_24h": 428202,
@@ -808,7 +808,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-02T18:01:01Z",
+ "generated_at": "2026-12-02T18:06:04Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
