@@ -1,5 +1,5 @@
 {
- "content_hash": "4791326365e7eb4a350a2e6973033159327f7706",
+ "content_hash": "a33a487f773e8ba5e6e2c43781d8d0f6011fbacf",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -502,15 +502,6 @@
    "team": "IND"
   },
   {
-   "adds_24h": 421984,
-   "name": "Brandon McManus",
-   "pos": "K",
-   "proj_4wk": 28.7,
-   "proj_this_week": 7.26,
-   "status": null,
-   "team": "LAR"
-  },
-  {
    "adds_24h": 0,
    "name": "Jake Elliott",
    "pos": "K",
@@ -518,6 +509,15 @@
    "proj_this_week": 7.6,
    "status": null,
    "team": "PHI"
+  },
+  {
+   "adds_24h": 421984,
+   "name": "Brandon McManus",
+   "pos": "K",
+   "proj_4wk": 28.7,
+   "proj_this_week": 7.26,
+   "status": null,
+   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -808,7 +808,7 @@
    "team": "NYG"
   }
  ],
- "generated_at": "2026-12-02T10:18:29Z",
+ "generated_at": "2026-12-02T10:23:32Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
