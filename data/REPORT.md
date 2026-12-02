@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-02T03:56:01Z UTC
+Week 13 · record 3-9 · updated 2026-12-02T05:24:09Z UTC
 
 ## Lineup check
-Current lineup projects **107.9**, best possible **112.8**.
+Current lineup projects **107.7**, best possible **112.6**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (14.0) over Jordyn Tyson (WR, NO) (9.1)
 
@@ -17,13 +17,13 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +0.7 | +0.7 | 369,846 |
+| Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.8 | 389,610 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.7 | +0.0 | 0 |
 
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.8 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **107.9** – 136.5 projected · win chance **21%**
+vs **Glizzy Globbler ** (5-7): you **107.7** – 136.5 projected · win chance **21%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -31,7 +31,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 4 | 125.4 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 131.6 | 100% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 2 | 131.5 | 100% |
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 129.2 | 100% |
 | 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 119.9 | 90% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 5 | 124.6 | 88% |
@@ -56,7 +56,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | LAR D/ST | DEF | LAR | starter |  | 6.0 | 5.7 | 6.4 | 6.5 |
 | Jake Bates | K | DET | starter |  | 8.4 | 10.2 | 8.2 | 8.7 |
 | Jared Goff | QB | DET | starter |  | 19.5 | 21.7 | 16.9 | 19.4 |
-| Quinshon Judkins | RB | CLE | starter |  | 11.9 | 12.1 | 11.1 | 9.6 |
+| Quinshon Judkins | RB | CLE | starter |  | 11.7 | 12.1 | 11.1 | 9.6 |
 | Jordan Mason | RB | MIN | starter |  | 11.3 | 9.9 | 10.2 | 9.3 |
 | George Kittle | TE | SF | starter |  | 13.3 | 13.5 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter |  | 15.4 | 15.0 | 17.1 | 15.3 |
