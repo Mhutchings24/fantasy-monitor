@@ -1,5 +1,5 @@
 {
- "content_hash": "5d90863e70986fa22a6cf805d4a2234e692ab656",
+ "content_hash": "d2c0a146d92c370a3268eaf7ca85cb6ddb2c2048",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -349,15 +349,6 @@
    "team": "GB"
   },
   {
-   "adds_24h": 0,
-   "name": "Cairo Santos",
-   "pos": "K",
-   "proj_4wk": 30.9,
-   "proj_this_week": 7.57,
-   "status": null,
-   "team": "CHI"
-  },
-  {
    "adds_24h": 819560,
    "name": "Malachi Fields",
    "pos": "WR",
@@ -365,6 +356,15 @@
    "proj_this_week": 7.83,
    "status": null,
    "team": "NYG"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cairo Santos",
+   "pos": "K",
+   "proj_4wk": 30.9,
+   "proj_this_week": 7.57,
+   "status": null,
+   "team": "CHI"
   },
   {
    "adds_24h": 556856,
@@ -538,15 +538,6 @@
    "team": "PHI"
   },
   {
-   "adds_24h": 86267,
-   "name": "GB D/ST",
-   "pos": "DEF",
-   "proj_4wk": 28.0,
-   "proj_this_week": 8.3,
-   "status": null,
-   "team": "GB"
-  },
-  {
    "adds_24h": 0,
    "name": "Jake Moody",
    "pos": "K",
@@ -554,6 +545,15 @@
    "proj_this_week": 7.63,
    "status": null,
    "team": "ATL"
+  },
+  {
+   "adds_24h": 86267,
+   "name": "GB D/ST",
+   "pos": "DEF",
+   "proj_4wk": 28.0,
+   "proj_this_week": 8.3,
+   "status": null,
+   "team": "GB"
   },
   {
    "adds_24h": 182295,
@@ -808,7 +808,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-12-02T00:51:29Z",
+ "generated_at": "2026-12-02T00:56:33Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
