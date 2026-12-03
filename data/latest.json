@@ -1,5 +1,5 @@
 {
- "content_hash": "d9928516e8d88f3462a07bb8683913ff5c6d0a73",
+ "content_hash": "26bf44a049d51dabf029e2bf91bdfaae2a297584",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -100,7 +100,7 @@
    "adds_24h": 0,
    "name": "Tommy DeVito",
    "pos": "QB",
-   "proj_4wk": 53.3,
+   "proj_4wk": 53.1,
    "proj_this_week": 12.13,
    "status": null,
    "team": "NE"
@@ -181,7 +181,7 @@
    "adds_24h": 93591,
    "name": "Jordan Addison",
    "pos": "WR",
-   "proj_4wk": 37.3,
+   "proj_4wk": 37.2,
    "proj_this_week": 7.22,
    "status": "Questionable",
    "team": "MIN"
@@ -278,21 +278,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Hunter Henry",
-   "pos": "TE",
-   "proj_4wk": 31.9,
-   "proj_this_week": 7.83,
-   "status": null,
-   "team": "NE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Darren Waller",
    "pos": "TE",
    "proj_4wk": 31.8,
    "proj_this_week": 6.38,
    "status": "Questionable",
    "team": "CAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "proj_4wk": 31.8,
+   "proj_this_week": 7.83,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 42472,
@@ -368,21 +368,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cairo Santos",
-   "pos": "K",
-   "proj_4wk": 30.6,
-   "proj_this_week": 7.44,
-   "status": null,
-   "team": "CHI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Joey Slye",
    "pos": "K",
    "proj_4wk": 30.6,
    "proj_this_week": 7.64,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cairo Santos",
+   "pos": "K",
+   "proj_4wk": 30.6,
+   "proj_this_week": 7.44,
+   "status": null,
+   "team": "CHI"
   },
   {
    "adds_24h": 0,
@@ -631,7 +631,7 @@
    "adds_24h": 0,
    "name": "DeMario Douglas",
    "pos": "WR",
-   "proj_4wk": 26.9,
+   "proj_4wk": 26.8,
    "proj_this_week": 7.37,
    "status": null,
    "team": "NE"
@@ -826,7 +826,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-03T16:47:55Z",
+ "generated_at": "2026-12-03T16:52:59Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1053,7 +1053,7 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.581,
+    "first_seed_odds": 0.58,
     "losses": 4,
     "mine": false,
     "pa": 1538.22,
@@ -1063,7 +1063,7 @@
     "proj_avg": 138.1,
     "proj_by_week": {
      "13": 127.19,
-     "14": 143.86,
+     "14": 143.63,
      "15": 139.73,
      "16": 141.81
     },
@@ -1105,7 +1105,7 @@
     "proj_avg": 121.7,
     "proj_by_week": {
      "13": 111.32,
-     "14": 123.31,
+     "14": 123.25,
      "15": 123.76,
      "16": 128.47
     },
@@ -1142,7 +1142,7 @@
     "mine": false,
     "pa": 1455.04,
     "pf": 1470.78,
-    "playoff_odds": 0.63,
+    "playoff_odds": 0.632,
     "power_rank": 8,
     "proj_avg": 116.4,
     "proj_by_week": {
@@ -1163,12 +1163,12 @@
     "mine": false,
     "pa": 1554.9,
     "pf": 1546.44,
-    "playoff_odds": 0.447,
+    "playoff_odds": 0.446,
     "power_rank": 2,
     "proj_avg": 133.5,
     "proj_by_week": {
      "13": 134.82,
-     "14": 112.52,
+     "14": 112.39,
      "15": 146.12,
      "16": 140.5
     },
@@ -1184,12 +1184,12 @@
     "mine": false,
     "pa": 1554.54,
     "pf": 1376.52,
-    "playoff_odds": 0.072,
+    "playoff_odds": 0.071,
     "power_rank": 7,
-    "proj_avg": 121.6,
+    "proj_avg": 121.5,
     "proj_by_week": {
      "13": 120.17,
-     "14": 110.39,
+     "14": 110.19,
      "15": 127.17,
      "16": 128.59
     },
@@ -1231,7 +1231,7 @@
     "proj_avg": 110.5,
     "proj_by_week": {
      "13": 109.44,
-     "14": 112.12,
+     "14": 112.07,
      "15": 112.47,
      "16": 108.0
     },
@@ -1312,7 +1312,7 @@
    "pos": "RB",
    "proj_by_week": {
     "13": 11.37,
-    "14": 10.02,
+    "14": 9.97,
     "15": 10.18,
     "16": 9.27
    },
@@ -1417,7 +1417,7 @@
    "pos": "RB",
    "proj_by_week": {
     "13": 5.19,
-    "14": 5.49,
+    "14": 5.42,
     "15": 4.03,
     "16": 4.42
    },

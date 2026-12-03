@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-03T16:47:55Z UTC
+Week 13 · record 3-9 · updated 2026-12-03T16:52:59Z UTC
 
 ## Lineup check
 Current lineup projects **104.8**, best possible **109.4**.
@@ -36,7 +36,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.6 | 93% |
 | 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 116.4 | 63% |
 | 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 45% |
-| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 7 | 121.6 | 7% |
+| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 7 | 121.5 | 7% |
 | 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 9 | 116.2 | 1% |
 | 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.5 | 0% |
 
@@ -60,7 +60,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.8 | 10.4 | 11.7 |
 | Josh Jacobs | RB | GB | reserve | Questionable | 10.8 | 11.0 | 11.7 | 13.5 |
 | Rico Dowdle | RB | PIT | bench |  | 9.1 | 8.3 | 7.8 | 9.7 |
-| Corey Kiner | RB | NE | bench |  | 5.2 | 5.5 | 4.0 | 4.4 |
+| Corey Kiner | RB | NE | bench |  | 5.2 | 5.4 | 4.0 | 4.4 |
 | Stefon Diggs | WR | WAS | bench |  | 13.8 | 12.5 | 13.0 | 12.1 |
 | Keenan Allen | WR | SF | bench |  | 7.7 | 6.0 | 7.2 | 6.2 |
 | Omar Cooper Jr. | WR | NYJ | bench | Out | 0.0 | 9.8 | 11.0 | 10.7 |
