@@ -1,5 +1,5 @@
 {
- "content_hash": "2b1dafa27693cc537a94a70f8127513ac66be0f5",
+ "content_hash": "f5901874eace5a522c95bac2628651e9af53031a",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -475,15 +475,6 @@
    "team": "CLE"
   },
   {
-   "adds_24h": 0,
-   "name": "Kalif Raymond",
-   "pos": "WR",
-   "proj_4wk": 28.8,
-   "proj_this_week": 7.31,
-   "status": null,
-   "team": "CHI"
-  },
-  {
    "adds_24h": 294592,
    "name": "Brandon McManus",
    "pos": "K",
@@ -491,6 +482,15 @@
    "proj_this_week": 7.39,
    "status": null,
    "team": "LAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Kalif Raymond",
+   "pos": "WR",
+   "proj_4wk": 28.8,
+   "proj_this_week": 7.31,
+   "status": null,
+   "team": "CHI"
   },
   {
    "adds_24h": 0,
@@ -835,7 +835,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-12-03T18:45:54Z",
+ "generated_at": "2026-12-03T18:50:57Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
