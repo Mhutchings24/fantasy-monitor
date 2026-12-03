@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-03T04:50:52Z UTC
+Week 13 · record 3-9 · updated 2026-12-03T04:55:56Z UTC
 
 ## Lineup check
 Current lineup projects **105.1**, best possible **109.8**.
@@ -53,7 +53,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jake Bates | K | DET | starter |  | 8.4 | 10.2 | 8.2 | 8.7 |
 | Jared Goff | QB | DET | starter |  | 19.4 | 21.7 | 16.9 | 19.4 |
 | Quinshon Judkins | RB | CLE | starter |  | 11.6 | 12.0 | 11.1 | 9.6 |
-| Jordan Mason | RB | MIN | starter |  | 11.4 | 10.0 | 10.2 | 9.3 |
+| Jordan Mason | RB | MIN | starter |  | 11.4 | 9.9 | 10.2 | 9.3 |
 | George Kittle | TE | SF | starter |  | 13.3 | 13.3 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter | Questionable | 13.0 | 14.6 | 17.1 | 15.3 |
 | DJ Moore | WR | BUF | starter |  | 12.8 | 12.1 | 13.9 | 12.7 |
