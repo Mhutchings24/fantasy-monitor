@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-03T09:29:01Z UTC
+Week 13 · record 3-9 · updated 2026-12-03T09:34:05Z UTC
 
 ## Lineup check
-Current lineup projects **105.0**, best possible **109.7**.
+Current lineup projects **105.1**, best possible **109.8**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (13.8) over Jordyn Tyson (WR, NO) (9.1)
 
@@ -22,7 +22,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.7 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **105.0** – 130.1 projected · win chance **24%**
+vs **Glizzy Globbler ** (5-7): you **105.1** – 130.1 projected · win chance **24%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
