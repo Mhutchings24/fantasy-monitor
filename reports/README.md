@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 13
+- [Wed Dec 2 · PM](2026/week-13/2026-12-02-pm.md) — Still unfixed: start Diggs over Tyson. GB D/ST looks taken: add BUF (CIN/PHI fallback), drop LAR, before Thu 6:15 PM MT. Keep Evans (rest day; Purdy back limited). Jacobs over Judkins if he clears Thu pads (drop Kiner). ~26%.
 - [Wed Dec 2 · Flash 13:04](2026/week-13/2026-12-02-flash-1304.md) — Evans Questionable after an Achilles maintenance day (same as last week). Keep him in; bench for Tyson only if he misses Thu and Fri or is ruled out. Start Diggs over Tyson now. D/ST swap before Thu 6:15 PM MT.
 - [Wed Dec 2 · AM](2026/week-13/2026-12-02-am.md) — Still unfixed: start Diggs over Tyson. Add GB D/ST (or BUF), drop LAR, before Thu 6:15 PM MT. Check Jacobs's IR slot for a warning (bench him, drop Kiner if so). Jacobs call Fri. ~25% vs Glizzy.
 - [Wed Dec 2 · Flash 02:03](2026/week-13/2026-12-02-flash-0203.md) — Jacobs now Questionable (still on IR). If Sleeper flags his IR slot, bench him and drop Kiner so moves unlock. Start Diggs over Tyson. Add GB D/ST, drop LAR, before Thu 6:15 PM MT.
