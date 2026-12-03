@@ -1,5 +1,5 @@
 {
- "content_hash": "e3106b4944aa48d1353bbabb70df6a6992bb1274",
+ "content_hash": "9f611dd1551d9087aca5f4101f027e9b88da8ad0",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -413,21 +413,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Pat Freiermuth",
-   "pos": "TE",
-   "proj_4wk": 30.1,
-   "proj_this_week": 7.15,
-   "status": null,
-   "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
    "name": "Cameron Dicker",
    "pos": "K",
    "proj_4wk": 30.1,
    "proj_this_week": 7.45,
    "status": null,
    "team": "LAC"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "proj_4wk": 30.1,
+   "proj_this_week": 7.15,
+   "status": null,
+   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -619,15 +619,6 @@
    "team": "JAX"
   },
   {
-   "adds_24h": 225000,
-   "name": "Konata Mumpfield",
-   "pos": "WR",
-   "proj_4wk": 26.9,
-   "proj_this_week": 8.6,
-   "status": null,
-   "team": "LAR"
-  },
-  {
    "adds_24h": 0,
    "name": "DeMario Douglas",
    "pos": "WR",
@@ -635,6 +626,15 @@
    "proj_this_week": 7.33,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 225000,
+   "name": "Konata Mumpfield",
+   "pos": "WR",
+   "proj_4wk": 26.9,
+   "proj_this_week": 8.6,
+   "status": null,
+   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "HOU"
   }
  ],
- "generated_at": "2026-12-03T10:04:25Z",
+ "generated_at": "2026-12-03T10:09:28Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
