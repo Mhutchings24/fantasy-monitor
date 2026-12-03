@@ -1,5 +1,5 @@
 {
- "content_hash": "a9b440f7e71fe34197f5500695f4e040cbd1c203",
+ "content_hash": "ea9b468664560c857f68778c96ef833ade29af52",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -152,21 +152,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Dalton Kincaid",
-   "pos": "TE",
-   "proj_4wk": 38.4,
-   "proj_this_week": 9.57,
-   "status": null,
-   "team": "BUF"
-  },
-  {
-   "adds_24h": 0,
    "name": "Chig Okonkwo",
    "pos": "TE",
    "proj_4wk": 38.4,
    "proj_this_week": 10.6,
    "status": null,
    "team": "WAS"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "proj_4wk": 38.4,
+   "proj_this_week": 9.57,
+   "status": null,
+   "team": "BUF"
   },
   {
    "adds_24h": 0,
@@ -232,15 +232,6 @@
    "team": "HOU"
   },
   {
-   "adds_24h": 0,
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "proj_4wk": 32.5,
-   "proj_this_week": 6.34,
-   "status": "Questionable",
-   "team": "NO"
-  },
-  {
    "adds_24h": 85965,
    "name": "Dylan Sampson",
    "pos": "RB",
@@ -248,6 +239,15 @@
    "proj_this_week": 8.31,
    "status": null,
    "team": "CLE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "proj_4wk": 32.5,
+   "proj_this_week": 6.34,
+   "status": "Questionable",
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "HOU"
   }
  ],
- "generated_at": "2026-12-03T06:58:48Z",
+ "generated_at": "2026-12-03T07:03:52Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
