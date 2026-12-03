@@ -1,5 +1,5 @@
 {
- "content_hash": "9bc0ff422968a7d712e40f771143b130dc4f3d76",
+ "content_hash": "534401068fd8b525a776e7d29c9303ff6bbd1283",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -232,15 +232,6 @@
    "team": "HOU"
   },
   {
-   "adds_24h": 85800,
-   "name": "Dylan Sampson",
-   "pos": "RB",
-   "proj_4wk": 32.5,
-   "proj_this_week": 8.31,
-   "status": null,
-   "team": "CLE"
-  },
-  {
    "adds_24h": 0,
    "name": "Juwan Johnson",
    "pos": "TE",
@@ -248,6 +239,15 @@
    "proj_this_week": 6.34,
    "status": "Questionable",
    "team": "NO"
+  },
+  {
+   "adds_24h": 85800,
+   "name": "Dylan Sampson",
+   "pos": "RB",
+   "proj_4wk": 32.5,
+   "proj_this_week": 8.31,
+   "status": null,
+   "team": "CLE"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "HOU"
   }
  ],
- "generated_at": "2026-12-03T06:43:39Z",
+ "generated_at": "2026-12-03T06:53:44Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
