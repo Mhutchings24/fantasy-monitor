@@ -1,5 +1,5 @@
 {
- "content_hash": "516b0ccd99a28465f42ed512d5974f1cf56ae839",
+ "content_hash": "d6d9691652e1b5e41c84992e61fe94df11168109",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -368,21 +368,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Eddy Pineiro",
-   "pos": "K",
-   "proj_4wk": 30.6,
-   "proj_this_week": 7.71,
-   "status": null,
-   "team": "SF"
-  },
-  {
-   "adds_24h": 0,
    "name": "Cairo Santos",
    "pos": "K",
    "proj_4wk": 30.6,
    "proj_this_week": 7.41,
    "status": null,
    "team": "CHI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Eddy Pineiro",
+   "pos": "K",
+   "proj_4wk": 30.6,
+   "proj_this_week": 7.71,
+   "status": null,
+   "team": "SF"
   },
   {
    "adds_24h": 0,
@@ -410,15 +410,6 @@
    "proj_this_week": 8.02,
    "status": null,
    "team": "DEN"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Pat Freiermuth",
-   "pos": "TE",
-   "proj_4wk": 30.1,
-   "proj_this_week": 7.1,
-   "status": null,
-   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -464,6 +455,15 @@
    "proj_this_week": 7.89,
    "status": null,
    "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "proj_4wk": 29.1,
+   "proj_this_week": 6.03,
+   "status": "Questionable",
+   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -593,15 +593,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "BUF D/ST",
-   "pos": "DEF",
-   "proj_4wk": 27.3,
-   "proj_this_week": 8.76,
-   "status": null,
-   "team": "BUF"
-  },
-  {
-   "adds_24h": 0,
    "name": "Matt Gay",
    "pos": "K",
    "proj_4wk": 27.2,
@@ -633,6 +624,15 @@
    "pos": "WR",
    "proj_4wk": 26.8,
    "proj_this_week": 8.86,
+   "status": null,
+   "team": "JAX"
+  },
+  {
+   "adds_24h": 0,
+   "name": "JAX D/ST",
+   "pos": "DEF",
+   "proj_4wk": 26.8,
+   "proj_this_week": 5.75,
    "status": null,
    "team": "JAX"
   },
@@ -683,15 +683,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Michael Pittman Jr.",
-   "pos": "WR",
-   "proj_4wk": 26.0,
-   "proj_this_week": 6.12,
-   "status": null,
-   "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
    "name": "Daniel Carlson",
    "pos": "K",
    "proj_4wk": 25.8,
@@ -716,6 +707,15 @@
    "proj_this_week": 6.4,
    "status": null,
    "team": "KC"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Michael Pittman Jr.",
+   "pos": "WR",
+   "proj_4wk": 25.1,
+   "proj_this_week": 5.2,
+   "status": "Questionable",
+   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -835,7 +835,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-03T20:59:37Z",
+ "generated_at": "2026-12-03T21:04:41Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1041,19 +1041,19 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.303,
+    "first_seed_odds": 0.316,
     "losses": 4,
     "mine": false,
     "pa": 1558.22,
     "pf": 1657.76,
     "playoff_odds": 1.0,
     "power_rank": 5,
-    "proj_avg": 126.1,
+    "proj_avg": 126.2,
     "proj_by_week": {
-     "13": 117.2,
-     "14": 117.24,
-     "15": 135.7,
-     "16": 134.15
+     "13": 120.21,
+     "14": 115.06,
+     "15": 135.14,
+     "16": 134.4
     },
     "rank": 1,
     "roster_id": 9,
@@ -1062,7 +1062,7 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.601,
+    "first_seed_odds": 0.587,
     "losses": 4,
     "mine": false,
     "pa": 1538.22,
@@ -1083,7 +1083,7 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.096,
+    "first_seed_odds": 0.097,
     "losses": 5,
     "mine": false,
     "pa": 1489.66,
@@ -1109,7 +1109,7 @@
     "mine": false,
     "pa": 1380.82,
     "pf": 1426.72,
-    "playoff_odds": 0.906,
+    "playoff_odds": 0.905,
     "power_rank": 6,
     "proj_avg": 121.5,
     "proj_by_week": {
@@ -1130,7 +1130,7 @@
     "mine": false,
     "pa": 1438.58,
     "pf": 1426.18,
-    "playoff_odds": 0.934,
+    "playoff_odds": 0.939,
     "power_rank": 4,
     "proj_avg": 128.6,
     "proj_by_week": {
@@ -1151,7 +1151,7 @@
     "mine": false,
     "pa": 1455.04,
     "pf": 1470.78,
-    "playoff_odds": 0.629,
+    "playoff_odds": 0.627,
     "power_rank": 9,
     "proj_avg": 116.2,
     "proj_by_week": {
@@ -1172,7 +1172,7 @@
     "mine": false,
     "pa": 1554.9,
     "pf": 1546.44,
-    "playoff_odds": 0.447,
+    "playoff_odds": 0.445,
     "power_rank": 2,
     "proj_avg": 133.5,
     "proj_by_week": {
@@ -1499,20 +1499,20 @@
   {
    "drop": "LAR",
    "drop_name": "LAR D/ST",
-   "gain_this_week": 2.67,
-   "gain_window": 2.67,
-   "name": "BUF D/ST",
-   "pid": "BUF",
+   "gain_this_week": 2.26,
+   "gain_window": 2.26,
+   "name": "CIN D/ST",
+   "pid": "CIN",
    "pos": "DEF",
    "proj_by_week": {
-    "13": 8.76,
-    "14": 6.19,
-    "15": 5.97,
-    "16": 6.35
+    "13": 8.35,
+    "14": 5.64,
+    "15": 6.31,
+    "16": 7.1
    },
    "status": null,
    "stream": true,
-   "team": "BUF",
+   "team": "CIN",
    "trending_adds_24h": 0
   }
  ],
