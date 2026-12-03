@@ -1,5 +1,5 @@
 {
- "content_hash": "315a21485a8a454480b00d30d940b5195b22f4ac",
+ "content_hash": "f666e4891af95a517e0727ac58bdfeeb50f0d2d3",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -269,21 +269,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Tank Dell",
-   "pos": "WR",
-   "proj_4wk": 32.0,
-   "proj_this_week": 7.78,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Hunter Henry",
    "pos": "TE",
    "proj_4wk": 32.0,
    "proj_this_week": 7.85,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Tank Dell",
+   "pos": "WR",
+   "proj_4wk": 32.0,
+   "proj_this_week": 7.78,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -439,15 +439,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 83480,
-   "name": "Makai Lemon",
-   "pos": "WR",
-   "proj_4wk": 29.4,
-   "proj_this_week": 7.89,
-   "status": null,
-   "team": "PHI"
-  },
-  {
    "adds_24h": 0,
    "name": "Keon Coleman",
    "pos": "WR",
@@ -455,6 +446,15 @@
    "proj_this_week": 7.92,
    "status": null,
    "team": "BUF"
+  },
+  {
+   "adds_24h": 83480,
+   "name": "Makai Lemon",
+   "pos": "WR",
+   "proj_4wk": 29.4,
+   "proj_this_week": 7.89,
+   "status": null,
+   "team": "PHI"
   },
   {
    "adds_24h": 0,
@@ -619,15 +619,6 @@
    "team": "JAX"
   },
   {
-   "adds_24h": 233442,
-   "name": "Konata Mumpfield",
-   "pos": "WR",
-   "proj_4wk": 26.9,
-   "proj_this_week": 8.6,
-   "status": null,
-   "team": "LAR"
-  },
-  {
    "adds_24h": 0,
    "name": "DeMario Douglas",
    "pos": "WR",
@@ -635,6 +626,15 @@
    "proj_this_week": 7.33,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 233442,
+   "name": "Konata Mumpfield",
+   "pos": "WR",
+   "proj_4wk": 26.9,
+   "proj_this_week": 8.6,
+   "status": null,
+   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "HOU"
   }
  ],
- "generated_at": "2026-12-03T09:23:58Z",
+ "generated_at": "2026-12-03T09:29:01Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
