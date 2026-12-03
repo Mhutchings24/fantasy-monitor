@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-03T14:23:15Z UTC
+Week 13 · record 3-9 · updated 2026-12-03T14:28:19Z UTC
 
 ## Lineup check
 Current lineup projects **105.2**, best possible **109.9**.
@@ -22,7 +22,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.7 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **105.2** – 130.2 projected · win chance **24%**
+vs **Glizzy Globbler ** (5-7): you **105.2** – 130.3 projected · win chance **24%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -30,13 +30,13 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.8 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 138.2 | 100% |
-| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 132.0 | 100% |
-| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 121.6 | 91% |
-| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.7 | 93% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 116.2 | 63% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.6 | 45% |
-| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.6 | 7% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 138.3 | 100% |
+| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 132.1 | 100% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 6 | 121.7 | 91% |
+| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.6 | 93% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 116.3 | 63% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 44% |
+| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 7 | 121.6 | 7% |
 | 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 8 | 116.3 | 1% |
 | 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.7 | 0% |
 
@@ -60,7 +60,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | DJ Moore | WR | BUF | starter |  | 12.8 | 12.1 | 13.9 | 12.7 |
 | Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.8 | 10.4 | 11.7 |
 | Josh Jacobs | RB | GB | reserve | Questionable | 10.8 | 11.1 | 11.7 | 13.5 |
-| Rico Dowdle | RB | PIT | bench |  | 9.1 | 8.3 | 7.8 | 9.7 |
+| Rico Dowdle | RB | PIT | bench |  | 9.0 | 8.3 | 7.8 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 5.2 | 5.5 | 4.0 | 4.4 |
 | Stefon Diggs | WR | WAS | bench |  | 13.8 | 12.6 | 13.0 | 12.1 |
 | Keenan Allen | WR | SF | bench |  | 7.7 | 6.0 | 7.2 | 6.2 |
