@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-03T00:37:12Z UTC
+Week 13 · record 3-9 · updated 2026-12-03T01:29:05Z UTC
 
 ## Lineup check
 Current lineup projects **105.3**, best possible **110.0**.
@@ -17,7 +17,6 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.8 | 306,387 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.7 | +0.0 | 0 |
 
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+2.7 pts this week)
@@ -33,12 +32,12 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.9 | 100% |
 | 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 138.2 | 100% |
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 132.2 | 100% |
-| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 6 | 121.7 | 92% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 6 | 121.7 | 91% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.7 | 93% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 116.3 | 62% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 46% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 116.3 | 63% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 44% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 7 | 121.5 | 7% |
-| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 9 | 113.1 | 1% |
+| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 8 | 116.4 | 1% |
 | 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.6 | 0% |
 
 ## Trade ideas
