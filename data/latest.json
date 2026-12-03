@@ -1,5 +1,5 @@
 {
- "content_hash": "79c452c3d4794094701faa456ccb7d73d0d791d0",
+ "content_hash": "6b426ef178bc13f960d52556f09aba9e591989ca",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -439,15 +439,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 0,
-   "name": "Keon Coleman",
-   "pos": "WR",
-   "proj_4wk": 29.4,
-   "proj_this_week": 7.92,
-   "status": null,
-   "team": "BUF"
-  },
-  {
    "adds_24h": 59524,
    "name": "Makai Lemon",
    "pos": "WR",
@@ -455,6 +446,15 @@
    "proj_this_week": 7.89,
    "status": null,
    "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Keon Coleman",
+   "pos": "WR",
+   "proj_4wk": 29.4,
+   "proj_this_week": 7.92,
+   "status": null,
+   "team": "BUF"
   },
   {
    "adds_24h": 0,
@@ -700,15 +700,6 @@
    "team": "SEA"
   },
   {
-   "adds_24h": 99386,
-   "name": "WAS D/ST",
-   "pos": "DEF",
-   "proj_4wk": 25.8,
-   "proj_this_week": 7.44,
-   "status": null,
-   "team": "WAS"
-  },
-  {
    "adds_24h": 0,
    "name": "Daniel Carlson",
    "pos": "K",
@@ -716,6 +707,15 @@
    "proj_this_week": 5.87,
    "status": null,
    "team": "MIA"
+  },
+  {
+   "adds_24h": 99386,
+   "name": "WAS D/ST",
+   "pos": "DEF",
+   "proj_4wk": 25.8,
+   "proj_this_week": 7.44,
+   "status": null,
+   "team": "WAS"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-03T14:37:07Z",
+ "generated_at": "2026-12-03T14:38:28Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
