@@ -1,115 +1,110 @@
-# Week 13 · Wed Dec 2 PM report
-_Conorrhea · No Fun League · record 3-9 · data as of 5:37 PM MT (fresh monitor run 47004729961 succeeded)_
+# Week 13 · Thu Dec 3 AM report
+_Conorrhea · No Fun League · record 3-9 · data as of 7:37 AM MT (fresh monitor run 47128690272 succeeded)_
 
 ## Bottom line
-- **Your lineup still isn't fixed.** Sleeper still starts **Tyson** and benches **Diggs**. Swap them now (**High**, +4.7 projected). Diggs' missed practice Wednesday was his usual veteran rest day.
-- **D/ST: add BUF D/ST and drop LAR D/ST before Thu 6:15 PM MT** (**Medium**). **GB D/ST looks taken**: it isn't on the monitor's free-agent list. If BUF is gone, add CIN D/ST (at CLE), then PHI D/ST (at ARI).
-- **Keep Evans in.** He missed Wednesday's practice for planned Achilles rest, same as last week. Purdy is back at practice (limited), which helps Evans and Kittle. Bench Evans for Tyson only if he misses Thursday and Friday too.
-- **Jacobs was limited Wednesday, practicing with a splint.** Thursday's padded practice decides it. If he gets through it and isn't worse than Questionable on Friday, **start him over Judkins and drop Kiner** to take him off IR.
-- You're still a clear underdog (**~25%**), so keep the ceiling plays: Mason at RB2 and Moore at FLEX.
+- **Do the D/ST swap today: add BUF D/ST, drop LAR D/ST, before 6:15 PM MT** (LAR locks at Thursday night kickoff). BUF is still a free agent. It's a 9.5-point road favorite in a 42.5-point game, so New England's implied total is about 16.5. **Medium-High.** If BUF is gone, add CIN D/ST, then PHI D/ST.
+- **Your lineup still isn't fixed.** Sleeper still starts **Tyson** and benches **Diggs**. Swap them now (**High**, +4.7 projected).
+- **Jacobs news is better.** Ian Rapoport (NFL Network, Wed night) says the Packers *expect* him to play Sunday with his last two fingers bound together. Chance to play is up from ~65% to **~75% (est.)**. Thursday's padded practice is still the test, and the report comes out this afternoon.
+- **Keep Evans in.** He hasn't practiced since Wednesday's planned Achilles rest day. Bench him for Tyson only if he misses Thursday *and* Friday, or is tagged Doubtful/Out.
+- Win chance is **~26% (est.)** with these fixes, so keep the ceiling plays: Mason at RB2, Moore at FLEX.
 
 ## Recommended lineup
 | Slot | Player | Game (ET) | Proj | Plays? | Confidence | Why |
 |---|---|---|---|---|---|---|
-| QB | Jared Goff | DET @ ATL · Sun 1:00 | 19.5 | ~98% (est.) | High | Not on Wednesday's Lions injury report. Dome game. Darnold is only +0.8 |
-| RB | **Judkins** → Jacobs if cleared Fri | CLE vs CIN / GB @ NO · Sun 1:00 | 11.7 / 10.8 | Jacobs ~65% (est.) | Medium-Low | Judkins: 43 yards in each of his last 4 games, and CIN allows the 8th-fewest RB points. Jacobs has the better matchup (NO allows the 9th-most RB points per touch), but the splint may cut his touches |
-| RB | Jordan Mason | CAR @ MIN · Sun 4:25 | 11.4 | ~97% (est.) | Medium-High | Not on the injury report. CAR allows the most RB points. 39 carries over his last 3 games and 7 red-zone touches over his last 5 (SI calls him the "sleeper of the week") |
-| WR | Mike Evans | SF @ NYG · Sun 1:00 | 13.0 | ~85% (est.) | Medium | Wednesday DNP was planned Achilles rest. Samuel (shoulder) also missed practice, which means more targets for Evans |
-| WR | **Stefon Diggs** (move in) | WAS @ TEN · Sun 1:00 | 13.8 | ~96% (est.) | High | Wednesday DNP was his weekly veteran rest day. TEN has a bottom-2 pass defense |
-| TE | George Kittle | SF @ NYG · Sun 1:00 | 13.3 | ~97% (est.) | High | Not on the 49ers injury report |
-| FLEX | DJ Moore | BUF @ NE · Sun 4:25 | 12.8 | ~97% (est.) | Medium | Bills had all 53 players practicing Wednesday. Higher ceiling than Tyson, but a BUF blowout could limit his volume |
+| QB | Jared Goff | DET @ ATL · Sun 1:00 | 19.5 | ~98% (est.) | High | Healthy, dome game. No free-agent QB beats him this week |
+| RB | **Judkins** → Jacobs if cleared Fri | CLE vs CIN / GB @ NO · Sun 1:00 | 11.7 / 10.8 | Jacobs ~75% (est.) | Medium-Low | Judkins has a safe floor but a low ceiling (43 rush yards in each of his last 4 games). Jacobs has the better matchup and goal-line role, but the finger binding could cut his catches |
+| RB | Jordan Mason | CAR @ MIN · Sun 4:25 | 11.4 | ~97% (est.) | Medium-High | Not on the injury report. Carolina allows the most RB fantasy points |
+| WR | Mike Evans | SF @ NYG · Sun 1:00 | 13.0 | ~85% (est.) | Medium | His Wednesday DNP was planned Achilles maintenance, the same pattern as last week, when he played. SF is a ~6-point favorite |
+| WR | **Stefon Diggs** (move in) | WAS @ TEN · Sun 1:00 | 13.8 | ~96% (est.) | High | Wednesday DNP was his veteran rest day. Tennessee has a bottom-2 pass defense |
+| TE | George Kittle | SF @ NYG · Sun 1:00 | 13.3 | ~97% (est.) | High | Healthy. Purdy is back at practice |
+| FLEX | DJ Moore | BUF @ NE · Sun 4:25 | 12.8 | ~97% (est.) | Medium | Higher ceiling than Tyson. Downside: at -9.5, BUF could run the ball late |
 | K | Jake Bates | DET @ ATL · Sun 1:00 | 8.4 | ~99% | High | Dome game with a high total |
-| DEF | **BUF D/ST** (add; drop LAR) | BUF @ NE · Sun 4:25 | 8.8 | — | Medium | Faces DeVito (Maye is out) as the road favorite. The 4:25 kickoff keeps you flexible. Fallbacks: CIN (8.4), PHI (8.3) |
+| DEF | **BUF D/ST** (add; drop LAR) | BUF @ NE · Sun 4:25 | 8.8 | — | Medium-High | Faces DeVito, with NE implied at ~16.5 points. Fallbacks: CIN (8.3), PHI (8.3) |
 
 **Bench:** Tyson, Judkins or Jacobs (whoever sits), Dowdle (HOU @ PIT, SNF), Allen, Kiner, Cooper (NYJ bye). Adams stays on IR.
 
 ## This week's matchup
-**Glizzy Globbler (5-7, power rank #2).** The monitor has **you at 105.3 and them at 130.1, win chance 24%**. Their projection keeps sliding (136.6 → 133.8 → 130.1).
-With Diggs in and BUF D/ST, you project **~112.5**, about **26% (est.)**. If Evans sits and Tyson starts, subtract ~3 points.
-They're 7th with 46% playoff odds, so expect their best lineup. The monitor doesn't carry their roster, so check their tags in Sleeper. Two Giants starters, Malik Nabers (heel) and Cam Skattebo (calf), missed Wednesday's practice, in case either is theirs.
+**Glizzy Globbler (5-7, power rank #2).** The monitor has **you at 105.2 and them at 130.3** (their best possible lineup is 134.8), **win chance 24%**.
+With Diggs in and BUF D/ST, you project **~112.7**, about **26% (est.)**. If Evans sits and Tyson starts, subtract ~3 points.
+They're 7th with 44% playoff odds and need this game, so expect their best lineup. The monitor doesn't carry their roster, so check their tags in Sleeper. Two Giants starters, Nabers (heel) and Skattebo (calf), missed Wednesday's practice, in case either is theirs.
 **You're a clear underdog, so favor ceiling.**
 
 ## Key decisions
+### D/ST: BUF over LAR (before 6:15 PM MT today)
+- LAR plays KC tonight and locks at kickoff. After that, you can't drop LAR this week.
+- **BUF:** -9.5 at NE, total 42.5 (TeamRankings). Faces DeVito with Maye out. **CIN** (at CLE, Sanders starting) and **PHI** (at ARI) are the fallbacks.
+- **Add BUF for $0 or the minimum and drop LAR. Medium-High.**
+
 ### WR2: Diggs over Tyson (do it now)
-- **Diggs:** missed Wednesday on a scheduled veteran rest day (Commanders report, Dec 2). He's the clear No. 1 receiver facing a bottom-2 pass defense. Floor ~8, ceiling ~22.
-- **Tyson:** Rattler is starting at QB for the Saints. Floor ~3, ceiling ~15.
+- Diggs is the clear No. 1 receiver against a bottom-2 pass defense. Floor ~8, ceiling ~22.
+- Tyson's QB is backup Rattler. Floor ~3, ceiling ~15.
 - **Start Diggs. High.**
 
-### WR: Evans or Tyson (decide Fri, check Sun)
-- **News:** DNP Wednesday for Achilles rest (49ers report, Dec 2). It matches last week: sat Wednesday, practiced Thursday, played.
-- **QB:** Purdy was limited Wednesday, his first practice back. Mac Jones was also limited (ankle, not a high-ankle sprain). That beats the third-stringer worry from Monday.
-- **Chance to play: ~85% (est.)**, so expected points are about 11.1 vs Tyson's 9.1. **Keep Evans. Medium.**
-- **What flips it:** DNPs Thursday and Friday, or a Doubtful/Out tag Friday, means start Tyson.
-
 ### RB1: Judkins or Jacobs (decide Friday)
-- **Jacobs:** limited Wednesday, practicing with a splint on the repaired finger (NBC, Yahoo, Dec 2). LaFleur said the trainers are "working on something" for the finger, and that ball protection and Thursday's padded practice are "the true test."
-- **Chance to play: ~65% (est.)**, unchanged. If he plays, a bulky club could reduce his receiving work.
-- **Judkins:** stuck at 43 yards a game for four straight weeks. Shedeur Sanders makes his second start, and Fannin (concussion) and Boston (hamstring) missed Wednesday, so the Browns are thin.
-- **Call:** start Jacobs if he gets through Thursday in pads and is Questionable or better on Friday. **Medium-Low**, since the finger adds downside. Activating him means **dropping Kiner** (the roster is full).
+- **News:** Rapoport (Dec 2, evening): "The expectation is he is going to play," wearing a device that binds his ring finger and pinkie. He was limited Wednesday. LaFleur says Thursday's padded practice decides it (Heavy, XFN, Dec 2).
+- **Chance to play: ~75% (est.)**, up from ~65%.
+- **Role risk:** the binding may limit his catches and ball security. Expect most of the early-down and goal-line work. Floor ~5, ceiling ~20 against a Saints run defense that has been leaky.
+- **Judkins:** floor ~7, ceiling ~14. Cincinnati allows the 8th-fewest RB points.
+- **Call:** start Jacobs if he gets through Thursday in pads and is Questionable or better Friday, since you need the ceiling. Activating him means **dropping Kiner** to make room. **Medium-Low.**
+- **What flips it:** a DNP or downgrade Thursday or Friday, or reports of a reduced workload. Then keep Judkins.
 
-### D/ST: BUF over LAR (before Thu 6:15 PM MT)
-- GB D/ST, the top streamer in most rankings, isn't on the free-agent list, so someone has it.
-- **BUF** (8.8) faces DeVito. **CIN** (8.4) gets a Browns line allowing an NFL-high 4.1 sacks a game. **PHI** (8.3) gets an Arizona offense averaging 8.3 points over its last four games.
-- **BUF. Medium.** LAR plays Thursday vs KC and locks then.
+### WR: Evans or Tyson (decide Fri, check Sun)
+- His Wednesday DNP was planned Achilles maintenance (49ers report, Dec 2). Last week he sat Wednesday, practiced Thursday and played.
+- Purdy is back at practice (limited), which raises the 49ers' passing ceiling.
+- **Keep Evans** (expected ~11.1 vs Tyson ~9.1). **Medium.** DNPs Thursday and Friday, or a Doubtful/Out tag, means start Tyson.
 
 ### Late-game risk
-Mason, Moore and BUF D/ST all kick off at 4:25 ET. Dowdle (SNF) is your only RB still unlocked after that, and Allen/Tyson can cover WR. **Check inactives at 2:55 PM ET (12:55 PM MT).**
+- Evans, Diggs, Kittle, Goff and Judkins/Jacobs all play at 1:00 ET. Inactives come out at 11:30 ET (9:30 AM MT). If Evans is inactive, **start Tyson** (his game is also at 1:00, so make the swap before 11 AM MT) or Allen.
+- Mason, Moore and BUF D/ST play at 4:25 ET. Dowdle (SNF) is your only unlocked RB pivot after that. **Check inactives at 12:55 PM MT.**
 
 ## Injury watch
 | Player | Status | Latest news (date) | Chance to play | Next update |
 |---|---|---|---|---|
-| Josh Jacobs (finger) | Questionable, in IR slot | Limited Wed, practicing with a splint (Dec 2) | ~65% (est.) | Thu padded practice; Fri tag |
-| Mike Evans (Achilles) | Questionable | DNP Wed for maintenance (Dec 2) | ~85% (est.) | Thu practice |
-| Brock Purdy (affects Evans/Kittle) | — | Limited Wed, back at practice (Dec 2) | ~60% (est.) | Thu/Fri |
-| Deebo Samuel (SF) | — | DNP Wed (shoulder) | ~40% (est.) | Thu |
+| Josh Jacobs (finger) | Questionable, in IR slot | Limited Wed. Rapoport says he's expected to play with finger binding (Dec 2) | ~75% (est.) | Thu padded practice (report ~3 PM MT); Fri tag |
+| Mike Evans (Achilles) | Questionable | DNP Wed for maintenance (Dec 2) | ~85% (est.) | Thu practice report |
+| Brock Purdy (affects Evans/Kittle) | — | Limited Wed, first practice back from ankle injury (Dec 2) | ~60% (est.) | Thu/Fri |
 | Stefon Diggs | — | DNP Wed (veteran rest) | ~96% (est.) | Thu |
 | Omar Cooper Jr. | Out | NYJ on bye | 0% | Week 14 |
 | Davante Adams | IR | No change | 0% | — |
 
 ## Waivers & FAAB
-**$78 left.** You're eliminated, so FAAB has no future value. Only a D/ST beats what you have.
+**$78 left.** You're eliminated, so FAAB has no future value. Only a D/ST helps this week.
 
 | Add | Drop | Bid | Why |
 |---|---|---|---|
-| **BUF D/ST** (or CIN, then PHI) | LAR D/ST | $0 / minimum | +2.7 projected over LAR vs KC |
+| **BUF D/ST** (or CIN, then PHI) | LAR D/ST | $0 / minimum | +2.7 projected. Must happen before LAR locks at 6:15 PM MT |
 
-- **QBs:** the monitor's waiver list is all QBs. None beats Goff this week (Darnold +0.8). **Pass.**
+- **QBs:** the monitor's waiver list is all QBs (Geno Smith, Nix, Stafford, Young, Ward). None beats Goff this week. **Pass.**
 - **Kiner** stays until Friday as Jacobs insurance. He's the drop if Jacobs is activated.
 
 ## Trades
-- **Diggs for Jeanty (I'm stuck Step Burrow): reject.** LV is on bye this week, and Diggs is your best WR. With one regular-season week left after this, it nets you nothing.
-- **Diggs for DeVonta Smith (Never Going Go Scottsdale): reject.** Smith missed Wednesday with a tailbone injury and is Questionable.
-- Last report's Tyson-for-Pickens idea is gone from the engine. Nothing worth sending.
+- **Diggs for Jeanty (I'm stuck Step Burrow): reject.** Jeanty is on bye (LV), and Diggs is your best WR this week.
+- **Diggs for DeVonta Smith (Never Going Go Scottsdale): reject.** Smith is Questionable (tailbone).
+- **Evans for Jonathan Taylor (Monangynecologist): reject for now.** It's a new idea, but with one regular-season week left after this, it gains at most ~1 point per week. A 4th-place team won't hand over its RB1 for a receiver who misses Wednesday practices. Not worth the message.
 
 ## Kicker & defense
-Bates stays. Stream **BUF D/ST** (CIN or PHI as fallbacks) **before Thursday's lock**.
+Bates stays. Stream **BUF D/ST before 6:15 PM MT today**.
 
 ## Looking ahead
-- Week 14 is the regular-season finale. Cooper comes back from his bye, and Jacobs, if healthy, gives you depth. Playing for pride and spoiling Glizzy's playoff push.
+- Week 14 is the regular-season finale. Cooper returns from his bye, and Jacobs gives you depth if healthy. You're playing for pride and to spoil a rival's playoff push.
 - Tyson stays a bench piece while Rattler starts.
 
 ## Changes since last report
-- **D/ST:** GB is apparently rostered, so the pick is now **BUF** (CIN/PHI fallbacks).
-- **Evans:** went Questionable after Wednesday's planned Achilles rest. Estimate drops ~92% → ~85%. Still starts.
-- **49ers QBs:** Purdy returned to practice (limited), which is good news for Evans and Kittle. Samuel missed practice.
-- **Jacobs:** limited Wednesday with a splint. Still ~65%, and Thursday's padded practice is still the test.
-- **Mason:** off the injury report and flagged as a top sleeper vs CAR. Confidence up to Medium-High.
-- **Matchup:** Glizzy 133.8 → 130.1. Win chance 24% (monitor), ~26% with fixes (est.).
-- **Trades:** the engine now offers Diggs for Jeanty or for DeVonta Smith. Reject both.
+- **Jacobs:** Rapoport reports the Packers expect him to play with finger binding. Estimate up from ~65% to ~75%.
+- **D/ST:** BUF is confirmed still a free agent in the fresh data. Vegas has BUF -9.5 with a 42.5 total, so confidence is up to Medium-High. Today's 6:15 PM MT deadline is the urgent item.
+- **Trades:** the engine added Evans for Jonathan Taylor. Reject.
+- **Matchup:** Glizzy 130.1 → 130.3. Win chance 24% (monitor), ~26% with fixes (est.).
 - **Lineup:** still not fixed in Sleeper. Diggs is benched and LAR D/ST is still in.
+- No new practice news yet for Evans, Diggs or Purdy. Thursday reports arrive this afternoon.
 
 ## Sources
-- Sleeper / monitor data (`data/latest.json`), 2026-12-03 00:37 UTC
+- Sleeper / monitor data (`data/latest.json`), 2026-12-03 14:37 UTC
+- [XFN Football: Packers expect Jacobs to play vs Saints with finger protection](https://www.xfnfootball.com/news/packers-josh-jacobs-expected-to-play-saints-finger-protection/) — Dec 2, 8:25 PM ET
+- [Heavy: Packers get crucial Josh Jacobs injury update before Saints](https://heavy.com/sports/nfl/green-bay-packers/packers-josh-jacobs-finger-injury-update-saints/) — Dec 2
 - [NBC Sports: Josh Jacobs (finger) remains limited in practice](https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/josh-jacobs-finger-remains-limited-in-practice) — Dec 2
-- [Yahoo: Packers' first injury report of Week 13](https://sports.yahoo.com/nfl/articles/packers-first-injury-report-week-221605839.html) — Dec 2
+- [TeamRankings: Bills at Patriots, Week 13 2026 (BUF -9.5, total 42.5)](https://www.teamrankings.com/nfl/matchup/bills-patriots-week-13-2026)
+- [SI: Purdy injury update and 49ers-Giants odds (SF -6)](https://www.si.com/betting/brock-purdy-injury-update-leaves-star-qb-s-status-in-question-impacts-49ers-vs-giants-odds-for-week-13) — Nov 30
 - [49ers Webzone: 49ers vs Giants injury report, top 2 QBs limited](https://www.49erswebzone.com/articles/205772-giants-injury-report-limited-practice/) — Dec 2
 - [Yahoo: Commanders vs Titans Wednesday injury report](https://sports.yahoo.com/nfl/articles/commanders-vs-titans-wednesday-injury-222716423.html) — Dec 2
-- [Vikings.com: Initial Vikings vs Panthers injury report](https://www.vikings.com/news/panthers-injury-report-week-13-2026-nfl-season) — Dec 2
-- [Detroit Sports Nation: Lions initial injury report vs Falcons](https://detroitsportsnation.com/detroit-lions-atlanta-falcons-injury-report-december-2-2026/ddrysdale/detroit-lions/12/02/2026/512080/) — Dec 2
-- [Yahoo: Bengals vs Browns injury report](https://sports.yahoo.com/nfl/articles/bengals-vs-browns-injury-report-231125730.html) — Dec 2
-- [SI: Bills' injury news from first practice of Patriots week](https://www.si.com/nfl/bills/onsi/injuries-week-13-bills-uplifting-news-from-first-practice-patriots) — Dec 2
-- [Yahoo/SI: Week 13 RB projections (Mason sleeper, sit Judkins)](https://sports.yahoo.com/fantasy/articles/fantasy-football-week-13-running-210247662.html) — Dec 2
-- [Draft Sharks: Streaming defense Week 13 (GB, PHI, CIN)](https://www.draftsharks.com/article/streaming-defense) — Dec 1
-- [CBS Sports: Eagles' DeVonta Smith misses Wednesday's practice](https://www.cbssports.com/fantasy/football/news/eagles-devonta-smith-misses-wednesdays-practice/) — Dec 2
-- [Athlon: Commanders at Titans analytics (bottom-2 pass defense)](https://athlonsports.com/nfl/commanders-titans-analytics-week-13)
-- Prior report: [Wed Dec 2 · AM](2026-12-02-am.md), [Flash 13:04](2026-12-02-flash-1304.md)
+- [Draft Sharks: Streaming defense Week 13](https://www.draftsharks.com/article/streaming-defense) — Dec 1
+- Prior report: [Wed Dec 2 · PM](2026-12-02-pm.md)
