@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-03T17:28:26Z UTC
+Week 13 · record 3-9 · updated 2026-12-03T18:40:50Z UTC
 
 ## Lineup check
-Current lineup projects **104.9**, best possible **109.6**.
+Current lineup projects **105.0**, best possible **109.7**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (13.8) over Jordyn Tyson (WR, NO) (9.1)
 
@@ -19,24 +19,24 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.7 | +0.0 | 0 |
 
-**DEF stream this week:** add BUF D/ST for LAR D/ST (+2.7 pts this week)
+**DEF stream this week:** add BUF D/ST for LAR D/ST (+2.6 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **104.9** – 130.2 projected · win chance **24%**
+vs **Glizzy Globbler ** (5-7): you **105.0** – 130.0 projected · win chance **24%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.9 | 100% |
+| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.8 | 100% |
 | 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 138.1 | 100% |
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 132.0 | 100% |
 | 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 6 | 121.7 | 91% |
-| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.6 | 93% |
+| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.5 | 93% |
 | 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 116.4 | 63% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 45% |
-| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 7 | 121.6 | 7% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.4 | 44% |
+| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 7 | 121.5 | 7% |
 | 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 9 | 116.2 | 1% |
 | 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.5 | 0% |
 
@@ -45,7 +45,6 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 
 - **Possible** · Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +1.4 pts/week for you, -0.3 for them.
 - **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.2 pts/week for you, -0.4 for them.
-- **Possible** · Give Mike Evans, get Jonathan Taylor from Monangynecologist: +1.1 pts/week for you, -0.5 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 13 | Wk 14 | Wk 15 | Wk 16 |
@@ -57,7 +56,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jordan Mason | RB | MIN | starter |  | 11.4 | 10.0 | 10.2 | 9.3 |
 | George Kittle | TE | SF | starter |  | 13.3 | 13.3 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter | Questionable | 13.1 | 14.7 | 17.1 | 15.3 |
-| DJ Moore | WR | BUF | starter |  | 12.8 | 12.1 | 13.9 | 12.7 |
+| DJ Moore | WR | BUF | starter |  | 12.7 | 12.1 | 13.9 | 12.7 |
 | Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.8 | 10.4 | 11.7 |
 | Josh Jacobs | RB | GB | reserve | Questionable | 10.8 | 11.0 | 11.7 | 13.5 |
 | Rico Dowdle | RB | PIT | bench |  | 9.1 | 8.3 | 7.8 | 9.7 |
