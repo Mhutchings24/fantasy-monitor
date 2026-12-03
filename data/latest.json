@@ -1,5 +1,5 @@
 {
- "content_hash": "f0d77c88c829792910fcafdb216a2a77473fe3fc",
+ "content_hash": "2715160a2e9bf56134a5b31fe1ae182cbd3333a9",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -37,8 +37,8 @@
    "adds_24h": 0,
    "name": "Baker Mayfield",
    "pos": "QB",
-   "proj_4wk": 63.6,
-   "proj_this_week": 15.85,
+   "proj_4wk": 63.8,
+   "proj_this_week": 16.02,
    "status": null,
    "team": "TB"
   },
@@ -64,8 +64,8 @@
    "adds_24h": 0,
    "name": "Justin Herbert",
    "pos": "QB",
-   "proj_4wk": 58.8,
-   "proj_this_week": 11.37,
+   "proj_4wk": 59.0,
+   "proj_this_week": 11.55,
    "status": "Questionable",
    "team": "LAC"
   },
@@ -200,7 +200,7 @@
    "name": "Chris Godwin Jr.",
    "pos": "WR",
    "proj_4wk": 33.5,
-   "proj_this_week": 8.13,
+   "proj_this_week": 8.17,
    "status": null,
    "team": "TB"
   },
@@ -349,6 +349,15 @@
    "team": "WAS"
   },
   {
+   "adds_24h": 0,
+   "name": "Tre' Harris",
+   "pos": "WR",
+   "proj_4wk": 30.8,
+   "proj_this_week": 6.33,
+   "status": "Questionable",
+   "team": "LAC"
+  },
+  {
    "adds_24h": 226195,
    "name": "Malachi Fields",
    "pos": "WR",
@@ -356,15 +365,6 @@
    "proj_this_week": 7.83,
    "status": null,
    "team": "NYG"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Tre' Harris",
-   "pos": "WR",
-   "proj_4wk": 30.7,
-   "proj_this_week": 6.23,
-   "status": "Questionable",
-   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -415,8 +415,8 @@
    "adds_24h": 0,
    "name": "Cameron Dicker",
    "pos": "K",
-   "proj_4wk": 30.1,
-   "proj_this_week": 7.48,
+   "proj_4wk": 30.2,
+   "proj_this_week": 7.55,
    "status": null,
    "team": "LAC"
   },
@@ -619,6 +619,15 @@
    "team": "NE"
   },
   {
+   "adds_24h": 0,
+   "name": "Cade Otton",
+   "pos": "TE",
+   "proj_4wk": 26.8,
+   "proj_this_week": 6.6,
+   "status": null,
+   "team": "TB"
+  },
+  {
    "adds_24h": 71664,
    "name": "Josh Cameron",
    "pos": "WR",
@@ -635,15 +644,6 @@
    "proj_this_week": 5.75,
    "status": null,
    "team": "JAX"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Cade Otton",
-   "pos": "TE",
-   "proj_4wk": 26.7,
-   "proj_this_week": 6.5,
-   "status": null,
-   "team": "TB"
   },
   {
    "adds_24h": 0,
@@ -730,8 +730,8 @@
    "adds_24h": 690849,
    "name": "Sean Tucker",
    "pos": "RB",
-   "proj_4wk": 22.3,
-   "proj_this_week": 5.78,
+   "proj_4wk": 22.4,
+   "proj_this_week": 5.84,
    "status": null,
    "team": "TB"
   },
@@ -835,7 +835,7 @@
    "team": "CIN"
   }
  ],
- "generated_at": "2026-12-03T21:30:00Z",
+ "generated_at": "2026-12-03T21:35:04Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1024,11 +1024,11 @@
   },
   "matchup": {
    "my_proj": 105.3,
-   "opp_best_possible": 134.47,
-   "opp_proj": 129.6,
+   "opp_best_possible": 134.68,
+   "opp_proj": 129.8,
    "opponent": "Glizzy Globbler ",
    "opponent_record": "5-7",
-   "win_prob": 0.246
+   "win_prob": 0.244
   },
   "playoff": {
    "playoff_teams": 6,
@@ -1062,7 +1062,7 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.587,
+    "first_seed_odds": 0.588,
     "losses": 4,
     "mine": false,
     "pa": 1538.22,
@@ -1071,7 +1071,7 @@
     "power_rank": 1,
     "proj_avg": 138.1,
     "proj_by_week": {
-     "13": 127.16,
+     "13": 127.23,
      "14": 143.64,
      "15": 139.73,
      "16": 141.81
@@ -1111,9 +1111,9 @@
     "pf": 1426.72,
     "playoff_odds": 0.905,
     "power_rank": 6,
-    "proj_avg": 121.5,
+    "proj_avg": 121.6,
     "proj_by_week": {
-     "13": 110.53,
+     "13": 110.66,
      "14": 123.38,
      "15": 123.76,
      "16": 128.47
@@ -1151,7 +1151,7 @@
     "mine": false,
     "pa": 1455.04,
     "pf": 1470.78,
-    "playoff_odds": 0.627,
+    "playoff_odds": 0.626,
     "power_rank": 9,
     "proj_avg": 116.2,
     "proj_by_week": {
@@ -1172,11 +1172,11 @@
     "mine": false,
     "pa": 1554.9,
     "pf": 1546.44,
-    "playoff_odds": 0.445,
+    "playoff_odds": 0.446,
     "power_rank": 2,
     "proj_avg": 133.5,
     "proj_by_week": {
-     "13": 134.47,
+     "13": 134.68,
      "14": 112.88,
      "15": 146.12,
      "16": 140.5
