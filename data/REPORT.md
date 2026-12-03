@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-03T14:48:36Z UTC
+Week 13 · record 3-9 · updated 2026-12-03T14:53:41Z UTC
 
 ## Lineup check
 Current lineup projects **105.2**, best possible **109.9**.
@@ -34,18 +34,17 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 132.1 | 100% |
 | 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 6 | 121.7 | 91% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.6 | 93% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 116.3 | 63% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 116.4 | 63% |
 | 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 44% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 7 | 121.6 | 7% |
-| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 8 | 116.3 | 1% |
-| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.7 | 0% |
+| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 9 | 116.3 | 1% |
+| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.6 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
 - **Possible** · Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +1.4 pts/week for you, -0.3 for them.
 - **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.1 pts/week for you, -0.4 for them.
-- **Possible** · Give Mike Evans, get Jonathan Taylor from Monangynecologist: +1.0 pts/week for you, -0.5 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 13 | Wk 14 | Wk 15 | Wk 16 |
@@ -59,7 +58,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Mike Evans | WR | SF | starter | Questionable | 13.0 | 14.7 | 17.1 | 15.3 |
 | DJ Moore | WR | BUF | starter |  | 12.8 | 12.1 | 13.9 | 12.7 |
 | Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.8 | 10.4 | 11.7 |
-| Josh Jacobs | RB | GB | reserve | Questionable | 10.8 | 11.1 | 11.7 | 13.5 |
+| Josh Jacobs | RB | GB | reserve | Questionable | 10.8 | 11.0 | 11.7 | 13.5 |
 | Rico Dowdle | RB | PIT | bench |  | 9.0 | 8.3 | 7.8 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 5.2 | 5.5 | 4.0 | 4.4 |
 | Stefon Diggs | WR | WAS | bench |  | 13.8 | 12.6 | 13.0 | 12.1 |
