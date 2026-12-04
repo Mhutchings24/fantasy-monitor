@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-04T12:36:46Z UTC
+Week 13 · record 3-9 · updated 2026-12-04T13:15:27Z UTC
 
 ## Lineup check
 Current lineup projects **104.8**, best possible **109.2**.
@@ -38,7 +38,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.6 | 46% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.3 | 7% |
 | 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 9 | 116.2 | 1% |
-| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.7 | 0% |
+| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.8 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -53,14 +53,14 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jake Bates | K | DET | starter |  | 8.4 | 10.2 | 8.2 | 8.7 |
 | Jared Goff | QB | DET | starter |  | 19.4 | 21.7 | 16.9 | 19.4 |
 | Quinshon Judkins | RB | CLE | starter |  | 11.5 | 12.7 | 11.1 | 9.6 |
-| Jordan Mason | RB | MIN | starter |  | 11.2 | 9.9 | 10.2 | 9.3 |
+| Jordan Mason | RB | MIN | starter |  | 11.2 | 10.0 | 10.2 | 9.3 |
 | George Kittle | TE | SF | starter |  | 13.2 | 13.3 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter | Questionable | 13.0 | 14.8 | 17.1 | 15.3 |
 | DJ Moore | WR | BUF | starter |  | 12.9 | 12.4 | 13.9 | 12.7 |
 | Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.8 | 10.4 | 11.7 |
 | Josh Jacobs | RB | GB | reserve | Questionable | 10.8 | 10.9 | 11.7 | 13.5 |
 | Rico Dowdle | RB | PIT | bench |  | 9.0 | 8.3 | 7.8 | 9.7 |
-| Corey Kiner | RB | NE | bench |  | 5.2 | 5.5 | 4.0 | 4.4 |
+| Corey Kiner | RB | NE | bench |  | 5.2 | 5.4 | 4.0 | 4.4 |
 | Stefon Diggs | WR | WAS | bench |  | 13.6 | 12.6 | 13.0 | 12.1 |
 | Keenan Allen | WR | SF | bench |  | 7.6 | 6.0 | 7.2 | 6.2 |
 | Omar Cooper Jr. | WR | NYJ | bench | Out | 0.0 | 9.8 | 11.0 | 10.7 |
