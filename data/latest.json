@@ -1,5 +1,5 @@
 {
- "content_hash": "212409a879823094131033169fc7a128d606683b",
+ "content_hash": "c1a20558cfcbf1884d7fdb672a183de24b559474",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -368,21 +368,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cairo Santos",
-   "pos": "K",
-   "proj_4wk": 30.6,
-   "proj_this_week": 7.41,
-   "status": null,
-   "team": "CHI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Eddy Pineiro",
    "pos": "K",
    "proj_4wk": 30.6,
    "proj_this_week": 7.71,
    "status": null,
    "team": "SF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cairo Santos",
+   "pos": "K",
+   "proj_4wk": 30.6,
+   "proj_this_week": 7.41,
+   "status": null,
+   "team": "CHI"
   },
   {
    "adds_24h": 0,
@@ -601,15 +601,6 @@
    "team": "LV"
   },
   {
-   "adds_24h": 65100,
-   "name": "Josh Cameron",
-   "pos": "WR",
-   "proj_4wk": 27.0,
-   "proj_this_week": 9.01,
-   "status": null,
-   "team": "JAX"
-  },
-  {
    "adds_24h": 0,
    "name": "DeMario Douglas",
    "pos": "WR",
@@ -617,6 +608,15 @@
    "proj_this_week": 7.51,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 65100,
+   "name": "Josh Cameron",
+   "pos": "WR",
+   "proj_4wk": 27.0,
+   "proj_this_week": 9.01,
+   "status": null,
+   "team": "JAX"
   },
   {
    "adds_24h": 186669,
@@ -826,7 +826,7 @@
    "team": "NE"
   }
  ],
- "generated_at": "2026-12-04T08:21:39Z",
+ "generated_at": "2026-12-04T08:26:42Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
