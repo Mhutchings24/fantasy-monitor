@@ -1,5 +1,5 @@
 {
- "content_hash": "fbd9029ae7dc6c99bb9e0122ada28f55e5965289",
+ "content_hash": "0472e79685749f4e313473685667e9dc2d53295f",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -368,21 +368,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cairo Santos",
-   "pos": "K",
-   "proj_4wk": 30.6,
-   "proj_this_week": 7.41,
-   "status": null,
-   "team": "CHI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Eddy Pineiro",
    "pos": "K",
    "proj_4wk": 30.6,
    "proj_this_week": 7.71,
    "status": null,
    "team": "SF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cairo Santos",
+   "pos": "K",
+   "proj_4wk": 30.6,
+   "proj_this_week": 7.41,
+   "status": null,
+   "team": "CHI"
   },
   {
    "adds_24h": 0,
@@ -439,15 +439,6 @@
    "team": "BUF"
   },
   {
-   "adds_24h": 0,
-   "name": "SEA D/ST",
-   "pos": "DEF",
-   "proj_4wk": 29.3,
-   "proj_this_week": 6.66,
-   "status": null,
-   "team": "SEA"
-  },
-  {
    "adds_24h": 42000,
    "name": "Makai Lemon",
    "pos": "WR",
@@ -455,6 +446,15 @@
    "proj_this_week": 7.89,
    "status": null,
    "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "SEA D/ST",
+   "pos": "DEF",
+   "proj_4wk": 29.3,
+   "proj_this_week": 6.66,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "NE"
   }
  ],
- "generated_at": "2026-12-04T04:14:13Z",
+ "generated_at": "2026-12-04T04:19:17Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
