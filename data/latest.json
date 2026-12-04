@@ -1,5 +1,5 @@
 {
- "content_hash": "f94fa301ae9fdf23a5283ddf2f1a18b2ae9ba8d6",
+ "content_hash": "39a4a1abe19565eefd53fc8931bbee273ee68119",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -187,15 +187,6 @@
    "team": "MIN"
   },
   {
-   "adds_24h": 110173,
-   "name": "Devaughn Vele",
-   "pos": "WR",
-   "proj_4wk": 33.5,
-   "proj_this_week": 8.11,
-   "status": null,
-   "team": "NO"
-  },
-  {
    "adds_24h": 0,
    "name": "Chris Godwin Jr.",
    "pos": "WR",
@@ -203,6 +194,15 @@
    "proj_this_week": 8.17,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 110173,
+   "name": "Devaughn Vele",
+   "pos": "WR",
+   "proj_4wk": 33.5,
+   "proj_this_week": 8.11,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 51485,
@@ -368,21 +368,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cairo Santos",
-   "pos": "K",
-   "proj_4wk": 30.6,
-   "proj_this_week": 7.41,
-   "status": null,
-   "team": "CHI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Eddy Pineiro",
    "pos": "K",
    "proj_4wk": 30.6,
    "proj_this_week": 7.71,
    "status": null,
    "team": "SF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cairo Santos",
+   "pos": "K",
+   "proj_4wk": 30.6,
+   "proj_this_week": 7.41,
+   "status": null,
+   "team": "CHI"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "NE"
   }
  ],
- "generated_at": "2026-12-04T08:41:53Z",
+ "generated_at": "2026-12-04T08:46:56Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
