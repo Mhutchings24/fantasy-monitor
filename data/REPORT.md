@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-04T06:48:36Z UTC
+Week 13 · record 3-9 · updated 2026-12-04T06:53:39Z UTC
 
 ## Lineup check
 Current lineup projects **105.0**, best possible **109.5**.
@@ -44,7 +44,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
 - **Possible** · Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +1.4 pts/week for you, -0.3 for them.
-- **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.2 pts/week for you, -0.4 for them.
+- **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.2 pts/week for you, -0.5 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 13 | Wk 14 | Wk 15 | Wk 16 |
