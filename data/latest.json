@@ -1,5 +1,5 @@
 {
- "content_hash": "0e8d4c88948cb63a3f7187d5c579a66c93db69cf",
+ "content_hash": "7fcda9dc893e3edae76b62abaef1033e3ee68d50",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -439,15 +439,6 @@
    "team": "BUF"
   },
   {
-   "adds_24h": 0,
-   "name": "SEA D/ST",
-   "pos": "DEF",
-   "proj_4wk": 29.3,
-   "proj_this_week": 6.66,
-   "status": null,
-   "team": "SEA"
-  },
-  {
    "adds_24h": 42664,
    "name": "Makai Lemon",
    "pos": "WR",
@@ -455,6 +446,15 @@
    "proj_this_week": 7.89,
    "status": null,
    "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "SEA D/ST",
+   "pos": "DEF",
+   "proj_4wk": 29.3,
+   "proj_this_week": 6.66,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "NE"
   }
  ],
- "generated_at": "2026-12-04T04:34:28Z",
+ "generated_at": "2026-12-04T04:39:32Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
