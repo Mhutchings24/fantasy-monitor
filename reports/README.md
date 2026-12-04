@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 13
+- [Fri Dec 4 · AM](2026/week-13/2026-12-04-am.md) — Start Diggs over Tyson now (still benched). LAR D/ST locked (played Thu), no stream. Keep Evans (expected to play per Rapoport); Tyson if inactive. Jacobs: if active Sun 9:30 AM MT, drop Kiner, start over Judkins. ~25%.
 - [Thu Dec 3 · PM](2026/week-13/2026-12-03-pm.md) — Lineup change: add CIN D/ST, drop LAR before 6:15 PM MT tonight (still unfixed). Start Diggs (full Thu) over Tyson. Evans "highly questionable" (~55%): start Tyson unless he practices Fri. Jacobs a game-time decision; keep Judkins and Kiner.
 - [Thu Dec 3 · Game day 16:53](2026/week-13/2026-12-03-gameday-1653.md) — Lineup change: BUF D/ST is gone. Add CIN D/ST (PHI fallback), drop LAR, before 6:15 PM MT tonight. Start Diggs over Tyson. Evans DNP Thu (~65%); Jacobs a game-time decision, so hold Kiner.
 - [Thu Dec 3 · AM](2026/week-13/2026-12-03-am.md) — Add BUF D/ST, drop LAR before 6:15 PM MT today. Start Diggs over Tyson (still unfixed). Jacobs now expected to play (Rapoport); start him over Judkins if Thu pads go well (drop Kiner). Keep Evans. ~26%.
