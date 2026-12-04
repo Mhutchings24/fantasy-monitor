@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-04T08:26:42Z UTC
+Week 13 · record 3-9 · updated 2026-12-04T08:31:46Z UTC
 
 ## Lineup check
-Current lineup projects **105.0**, best possible **109.5**.
+Current lineup projects **105.3**, best possible **109.7**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (13.6) over Jordyn Tyson (WR, NO) (9.1)
 
@@ -22,7 +22,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add CIN D/ST for LAR D/ST (+2.3 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **105.0** – 129.9 projected · win chance **24%**
+vs **Glizzy Globbler ** (5-7): you **105.3** – 129.9 projected · win chance **24%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -35,10 +35,10 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 121.4 | 90% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.4 | 94% |
 | 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 116.3 | 63% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 45% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 44% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.5 | 7% |
 | 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 9 | 116.2 | 1% |
-| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.5 | 0% |
+| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.6 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -54,7 +54,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jared Goff | QB | DET | starter |  | 19.4 | 21.7 | 16.9 | 19.4 |
 | Quinshon Judkins | RB | CLE | starter |  | 11.8 | 12.0 | 11.1 | 9.6 |
 | Jordan Mason | RB | MIN | starter |  | 11.2 | 9.9 | 10.2 | 9.3 |
-| George Kittle | TE | SF | starter |  | 13.2 | 13.3 | 15.6 | 13.9 |
+| George Kittle | TE | SF | starter |  | 13.3 | 13.3 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter | Questionable | 13.0 | 14.7 | 17.1 | 15.3 |
 | DJ Moore | WR | BUF | starter |  | 12.9 | 12.1 | 13.9 | 12.7 |
 | Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.8 | 10.4 | 11.7 |
@@ -62,6 +62,6 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Rico Dowdle | RB | PIT | bench |  | 8.9 | 8.3 | 7.8 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 5.2 | 5.5 | 4.0 | 4.4 |
 | Stefon Diggs | WR | WAS | bench |  | 13.6 | 12.6 | 13.0 | 12.1 |
-| Keenan Allen | WR | SF | bench |  | 7.6 | 6.0 | 7.2 | 6.2 |
+| Keenan Allen | WR | SF | bench |  | 7.7 | 6.0 | 7.2 | 6.2 |
 | Omar Cooper Jr. | WR | NYJ | bench | Out | 0.0 | 9.8 | 11.0 | 10.7 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 | 0.0 | 0.0 |
