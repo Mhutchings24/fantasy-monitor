@@ -1,5 +1,5 @@
 {
- "content_hash": "b5575f28150c586f5aff383d9a09aadc609925e6",
+ "content_hash": "b4cbd8208a6a0360057108099cdd6acd6da091cc",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -187,15 +187,6 @@
    "team": "MIN"
   },
   {
-   "adds_24h": 0,
-   "name": "Chris Godwin Jr.",
-   "pos": "WR",
-   "proj_4wk": 33.5,
-   "proj_this_week": 8.17,
-   "status": null,
-   "team": "TB"
-  },
-  {
    "adds_24h": 110054,
    "name": "Devaughn Vele",
    "pos": "WR",
@@ -203,6 +194,15 @@
    "proj_this_week": 8.11,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Chris Godwin Jr.",
+   "pos": "WR",
+   "proj_4wk": 33.5,
+   "proj_this_week": 8.17,
+   "status": null,
+   "team": "TB"
   },
   {
    "adds_24h": 51425,
@@ -601,15 +601,6 @@
    "team": "LV"
   },
   {
-   "adds_24h": 64186,
-   "name": "Josh Cameron",
-   "pos": "WR",
-   "proj_4wk": 27.0,
-   "proj_this_week": 9.01,
-   "status": null,
-   "team": "JAX"
-  },
-  {
    "adds_24h": 0,
    "name": "DeMario Douglas",
    "pos": "WR",
@@ -617,6 +608,15 @@
    "proj_this_week": 7.51,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 64186,
+   "name": "Josh Cameron",
+   "pos": "WR",
+   "proj_4wk": 27.0,
+   "proj_this_week": 9.01,
+   "status": null,
+   "team": "JAX"
   },
   {
    "adds_24h": 184527,
@@ -826,7 +826,7 @@
    "team": "NE"
   }
  ],
- "generated_at": "2026-12-04T08:31:46Z",
+ "generated_at": "2026-12-04T08:36:49Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
