@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-04T00:59:03Z UTC
+Week 13 · record 3-9 · updated 2026-12-04T01:04:07Z UTC
 
 ## Lineup check
-Current lineup projects **105.2**, best possible **109.8**.
+Current lineup projects **105.2**, best possible **109.7**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (13.7) over Jordyn Tyson (WR, NO) (9.1)
 
@@ -22,7 +22,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add CIN D/ST for LAR D/ST (+2.3 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **105.2** – 129.9 projected · win chance **24%**
+vs **Glizzy Globbler ** (5-7): you **105.1** – 130.0 projected · win chance **24%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -44,12 +44,12 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
 - **Possible** · Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +1.4 pts/week for you, -0.3 for them.
-- **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.1 pts/week for you, -0.4 for them.
+- **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.2 pts/week for you, -0.4 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 13 | Wk 14 | Wk 15 | Wk 16 |
 |---|---|---|---|---|---|---|---|---|
-| LAR D/ST | DEF | LAR | starter |  | 6.1 | 5.7 | 6.4 | 6.5 |
+| LAR D/ST | DEF | LAR | starter |  | 6.0 | 5.7 | 6.4 | 6.5 |
 | Jake Bates | K | DET | starter |  | 8.4 | 10.2 | 8.2 | 8.7 |
 | Jared Goff | QB | DET | starter |  | 19.4 | 21.7 | 16.9 | 19.4 |
 | Quinshon Judkins | RB | CLE | starter |  | 11.7 | 12.8 | 11.1 | 9.6 |
