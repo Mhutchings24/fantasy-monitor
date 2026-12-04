@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-04T21:50:33Z UTC
+Week 13 · record 3-9 · updated 2026-12-04T21:55:37Z UTC
 
 ## Lineup check
 Current lineup projects **105.1**, best possible **109.6**.
@@ -30,12 +30,12 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.2 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 137.9 | 100% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 138.0 | 100% |
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 132.4 | 100% |
 | 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 121.4 | 89% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.4 | 93% |
 | 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 118.2 | 66% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.6 | 43% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 43% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.5 | 6% |
 | 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 9 | 117.3 | 1% |
 | 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.6 | 0% |
@@ -45,7 +45,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 
 - **Possible** · Give Quinshon Judkins, get Ashton Jeanty from I’m stuck Step Burrow: +2.1 pts/week for you, -0.5 for them.
 - **Possible** · Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +1.4 pts/week for you, -0.4 for them.
-- **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.2 pts/week for you, -0.3 for them.
+- **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.2 pts/week for you, -0.4 for them.
 - **Possible** · Give Jordyn Tyson + Rico Dowdle, get Patrick Mahomes from Bradsgay: +1.2 pts/week for you, +0.1 for them.
 - **Possible** · Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.1 pts/week for you, -0.4 for them.
 
@@ -64,7 +64,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Josh Jacobs | RB | GB | reserve | Questionable | 10.8 | 11.1 | 11.7 | 13.5 |
 | Rico Dowdle | RB | PIT | bench |  | 9.0 | 8.3 | 7.8 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 5.2 | 5.4 | 4.0 | 4.4 |
-| Stefon Diggs | WR | WAS | bench |  | 13.6 | 12.6 | 13.0 | 12.1 |
+| Stefon Diggs | WR | WAS | bench |  | 13.6 | 12.5 | 13.0 | 12.1 |
 | Keenan Allen | WR | SF | bench |  | 7.7 | 6.0 | 7.2 | 6.2 |
 | Omar Cooper Jr. | WR | NYJ | bench | Out | 0.0 | 9.8 | 11.0 | 10.7 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 | 0.0 | 0.0 |

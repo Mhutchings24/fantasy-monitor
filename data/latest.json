@@ -1,5 +1,5 @@
 {
- "content_hash": "cd7755ea5d5bd795696043d6c81a4d54e0be2c8d",
+ "content_hash": "23b65f6f0d7b8385243ff014888eedc3ba6e6890",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -224,21 +224,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "proj_4wk": 32.9,
-   "proj_this_week": 8.06,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Darren Waller",
    "pos": "TE",
    "proj_4wk": 32.9,
    "proj_this_week": 7.5,
    "status": null,
    "team": "CAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "proj_4wk": 32.9,
+   "proj_this_week": 8.06,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 134748,
@@ -271,7 +271,7 @@
    "adds_24h": 46424,
    "name": "Tank Dell",
    "pos": "WR",
-   "proj_4wk": 32.0,
+   "proj_4wk": 32.1,
    "proj_this_week": 7.87,
    "status": null,
    "team": "HOU"
@@ -331,15 +331,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 133917,
-   "name": "Treylon Burks",
-   "pos": "WR",
-   "proj_4wk": 30.9,
-   "proj_this_week": 7.28,
-   "status": "Questionable",
-   "team": "WAS"
-  },
-  {
    "adds_24h": 0,
    "name": "Tre' Harris",
    "pos": "WR",
@@ -347,6 +338,15 @@
    "proj_this_week": 6.33,
    "status": "Questionable",
    "team": "LAC"
+  },
+  {
+   "adds_24h": 133917,
+   "name": "Treylon Burks",
+   "pos": "WR",
+   "proj_4wk": 30.8,
+   "proj_this_week": 7.28,
+   "status": "Questionable",
+   "team": "WAS"
   },
   {
    "adds_24h": 175485,
@@ -557,21 +557,21 @@
   },
   {
    "adds_24h": 0,
+   "name": "HOU D/ST",
+   "pos": "DEF",
+   "proj_4wk": 27.9,
+   "proj_this_week": 7.68,
+   "status": null,
+   "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
    "name": "Jake Moody",
    "pos": "K",
    "proj_4wk": 27.9,
    "proj_this_week": 7.5,
    "status": null,
    "team": "ATL"
-  },
-  {
-   "adds_24h": 0,
-   "name": "HOU D/ST",
-   "pos": "DEF",
-   "proj_4wk": 27.8,
-   "proj_this_week": 7.68,
-   "status": null,
-   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -682,10 +682,19 @@
    "team": "MIA"
   },
   {
+   "adds_24h": 0,
+   "name": "Greg Dulcich",
+   "pos": "TE",
+   "proj_4wk": 25.7,
+   "proj_this_week": 5.01,
+   "status": null,
+   "team": "MIA"
+  },
+  {
    "adds_24h": 106729,
    "name": "WAS D/ST",
    "pos": "DEF",
-   "proj_4wk": 25.8,
+   "proj_4wk": 25.7,
    "proj_this_week": 7.36,
    "status": null,
    "team": "WAS"
@@ -716,15 +725,6 @@
    "proj_this_week": 5.46,
    "status": null,
    "team": "CAR"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Marvin Harrison Jr.",
-   "pos": "WR",
-   "proj_4wk": 25.0,
-   "proj_this_week": 5.41,
-   "status": "Questionable",
-   "team": "HOU"
   },
   {
    "adds_24h": 673272,
@@ -826,7 +826,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-12-04T21:50:33Z",
+ "generated_at": "2026-12-04T21:55:37Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1032,7 +1032,7 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.314,
+    "first_seed_odds": 0.313,
     "losses": 4,
     "mine": false,
     "pa": 1558.22,
@@ -1053,17 +1053,17 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.57,
+    "first_seed_odds": 0.572,
     "losses": 4,
     "mine": false,
     "pa": 1538.22,
     "pf": 1650.32,
     "playoff_odds": 1.0,
     "power_rank": 1,
-    "proj_avg": 137.9,
+    "proj_avg": 138.0,
     "proj_by_week": {
      "13": 127.19,
-     "14": 143.07,
+     "14": 143.3,
      "15": 139.73,
      "16": 141.81
     },
@@ -1074,7 +1074,7 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.116,
+    "first_seed_odds": 0.115,
     "losses": 5,
     "mine": false,
     "pa": 1489.66,
@@ -1084,7 +1084,7 @@
     "proj_avg": 132.4,
     "proj_by_week": {
      "13": 127.91,
-     "14": 138.84,
+     "14": 138.69,
      "15": 128.6,
      "16": 134.4
     },
@@ -1121,12 +1121,12 @@
     "mine": false,
     "pa": 1438.58,
     "pf": 1426.18,
-    "playoff_odds": 0.933,
+    "playoff_odds": 0.934,
     "power_rank": 4,
     "proj_avg": 128.4,
     "proj_by_week": {
      "13": 119.18,
-     "14": 123.29,
+     "14": 123.37,
      "15": 136.03,
      "16": 135.17
     },
@@ -1142,7 +1142,7 @@
     "mine": false,
     "pa": 1455.04,
     "pf": 1470.78,
-    "playoff_odds": 0.664,
+    "playoff_odds": 0.665,
     "power_rank": 8,
     "proj_avg": 118.2,
     "proj_by_week": {
@@ -1163,12 +1163,12 @@
     "mine": false,
     "pa": 1554.9,
     "pf": 1546.44,
-    "playoff_odds": 0.432,
+    "playoff_odds": 0.431,
     "power_rank": 2,
-    "proj_avg": 133.6,
+    "proj_avg": 133.5,
     "proj_by_week": {
      "13": 134.71,
-     "14": 112.75,
+     "14": 112.54,
      "15": 146.2,
      "16": 140.57
     },
@@ -1231,7 +1231,7 @@
     "proj_avg": 110.6,
     "proj_by_week": {
      "13": 109.58,
-     "14": 112.54,
+     "14": 112.46,
      "15": 112.47,
      "16": 108.0
     },
@@ -1432,7 +1432,7 @@
    "pos": "WR",
    "proj_by_week": {
     "13": 13.57,
-    "14": 12.58,
+    "14": 12.5,
     "15": 12.98,
     "16": 12.13
    },
@@ -1565,7 +1565,7 @@
      "name": "Stefon Diggs",
      "pid": "2449",
      "pos": "WR",
-     "ros_per_week": 12.9,
+     "ros_per_week": 12.8,
      "status": null,
      "team": "WAS"
     }
@@ -1601,7 +1601,7 @@
      "name": "Stefon Diggs",
      "pid": "2449",
      "pos": "WR",
-     "ros_per_week": 12.9,
+     "ros_per_week": 12.8,
      "status": null,
      "team": "WAS"
     }
@@ -1609,8 +1609,8 @@
    "likelihood": "Possible",
    "partner": "Never Going Go Scottsdale",
    "partner_roster_id": 6,
-   "summary": "Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.2 pts/week for you, -0.3 for them.",
-   "their_gain_per_week": -0.3,
+   "summary": "Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.2 pts/week for you, -0.4 for them.",
+   "their_gain_per_week": -0.4,
    "value_ratio": 1.09,
    "why_them": [
     "Stefon Diggs would start 2 of 5 weeks for them"
