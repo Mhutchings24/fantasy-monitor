@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-04T21:55:37Z UTC
+Week 13 · record 3-9 · updated 2026-12-04T22:00:41Z UTC
 
 ## Lineup check
 Current lineup projects **105.1**, best possible **109.6**.
