@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-04T08:46:56Z UTC
+Week 13 · record 3-9 · updated 2026-12-04T08:51:59Z UTC
 
 ## Lineup check
 Current lineup projects **105.3**, best possible **109.7**.
@@ -29,16 +29,16 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.9 | 100% |
+| 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.7 | 100% |
 | 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 138.1 | 100% |
-| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 131.9 | 100% |
-| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 121.4 | 90% |
-| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.4 | 94% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 116.3 | 63% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 44% |
-| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.5 | 7% |
-| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 9 | 116.2 | 1% |
-| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.6 | 0% |
+| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 132.0 | 100% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 6 | 121.5 | 90% |
+| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.5 | 94% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 116.4 | 63% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.6 | 45% |
+| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 7 | 121.4 | 7% |
+| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 9 | 116.1 | 1% |
+| 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.8 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -52,13 +52,13 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | LAR D/ST | DEF | LAR | starter |  | 6.0 | 5.7 | 6.4 | 6.5 |
 | Jake Bates | K | DET | starter |  | 8.4 | 10.2 | 8.2 | 8.7 |
 | Jared Goff | QB | DET | starter |  | 19.4 | 21.7 | 16.9 | 19.4 |
-| Quinshon Judkins | RB | CLE | starter |  | 11.8 | 12.0 | 11.1 | 9.6 |
+| Quinshon Judkins | RB | CLE | starter |  | 11.8 | 12.7 | 11.1 | 9.6 |
 | Jordan Mason | RB | MIN | starter |  | 11.2 | 9.9 | 10.2 | 9.3 |
 | George Kittle | TE | SF | starter |  | 13.3 | 13.3 | 15.6 | 13.9 |
-| Mike Evans | WR | SF | starter | Questionable | 13.0 | 14.7 | 17.1 | 15.3 |
-| DJ Moore | WR | BUF | starter |  | 12.9 | 12.1 | 13.9 | 12.7 |
+| Mike Evans | WR | SF | starter | Questionable | 13.0 | 14.8 | 17.1 | 15.3 |
+| DJ Moore | WR | BUF | starter |  | 12.9 | 12.4 | 13.9 | 12.7 |
 | Jordyn Tyson | WR | NO | starter |  | 9.1 | 9.8 | 10.4 | 11.7 |
-| Josh Jacobs | RB | GB | reserve | Questionable | 10.8 | 11.1 | 11.7 | 13.5 |
+| Josh Jacobs | RB | GB | reserve | Questionable | 10.8 | 10.9 | 11.7 | 13.5 |
 | Rico Dowdle | RB | PIT | bench |  | 8.9 | 8.3 | 7.8 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 5.2 | 5.5 | 4.0 | 4.4 |
 | Stefon Diggs | WR | WAS | bench |  | 13.6 | 12.6 | 13.0 | 12.1 |
