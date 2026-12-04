@@ -1,5 +1,5 @@
 {
- "content_hash": "42f9543de693018837d05c6266c519c1077733df",
+ "content_hash": "ea7cde217ec192128cd3b8093d7b1ac7f70714e4",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -368,15 +368,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cairo Santos",
-   "pos": "K",
-   "proj_4wk": 30.6,
-   "proj_this_week": 7.41,
-   "status": null,
-   "team": "CHI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Eddy Pineiro",
    "pos": "K",
    "proj_4wk": 30.6,
@@ -386,12 +377,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Germie Bernard",
-   "pos": "WR",
-   "proj_4wk": 30.5,
-   "proj_this_week": 7.34,
+   "name": "Cairo Santos",
+   "pos": "K",
+   "proj_4wk": 30.6,
+   "proj_this_week": 7.41,
    "status": null,
-   "team": "PIT"
+   "team": "CHI"
   },
   {
    "adds_24h": 0,
@@ -401,6 +392,15 @@
    "proj_this_week": 7.54,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Germie Bernard",
+   "pos": "WR",
+   "proj_4wk": 30.5,
+   "proj_this_week": 7.34,
+   "status": null,
+   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -439,15 +439,6 @@
    "team": "BUF"
   },
   {
-   "adds_24h": 0,
-   "name": "SEA D/ST",
-   "pos": "DEF",
-   "proj_4wk": 29.3,
-   "proj_this_week": 6.66,
-   "status": null,
-   "team": "SEA"
-  },
-  {
    "adds_24h": 37232,
    "name": "Makai Lemon",
    "pos": "WR",
@@ -455,6 +446,15 @@
    "proj_this_week": 7.89,
    "status": null,
    "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "SEA D/ST",
+   "pos": "DEF",
+   "proj_4wk": 29.3,
+   "proj_this_week": 6.66,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "BUF"
   }
  ],
- "generated_at": "2026-12-04T11:46:15Z",
+ "generated_at": "2026-12-04T11:51:18Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
