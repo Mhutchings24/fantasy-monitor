@@ -1,5 +1,5 @@
 {
- "content_hash": "97b692faa154ea03d93c76ee0ae90b93fa172dd2",
+ "content_hash": "ce7b0c189efc82e484e412a47f4b8e31f561dc30",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -601,15 +601,6 @@
    "team": "LV"
   },
   {
-   "adds_24h": 0,
-   "name": "DeMario Douglas",
-   "pos": "WR",
-   "proj_4wk": 27.0,
-   "proj_this_week": 7.51,
-   "status": null,
-   "team": "NE"
-  },
-  {
    "adds_24h": 65752,
    "name": "Josh Cameron",
    "pos": "WR",
@@ -617,6 +608,15 @@
    "proj_this_week": 9.01,
    "status": null,
    "team": "JAX"
+  },
+  {
+   "adds_24h": 0,
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "proj_4wk": 27.0,
+   "proj_this_week": 7.51,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 188955,
@@ -826,7 +826,7 @@
    "team": "NE"
   }
  ],
- "generated_at": "2026-12-04T07:13:52Z",
+ "generated_at": "2026-12-04T07:18:56Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
