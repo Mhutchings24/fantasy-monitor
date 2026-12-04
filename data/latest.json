@@ -1,5 +1,5 @@
 {
- "content_hash": "d3fba321a921f519ad5605b45212f5c025d436a1",
+ "content_hash": "53349f9df8bd3f0d6fbfdde8c1c8bb3b428afb41",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -386,21 +386,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Germie Bernard",
-   "pos": "WR",
-   "proj_4wk": 30.5,
-   "proj_this_week": 7.34,
-   "status": null,
-   "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
    "name": "Joey Slye",
    "pos": "K",
    "proj_4wk": 30.5,
    "proj_this_week": 7.54,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Germie Bernard",
+   "pos": "WR",
+   "proj_4wk": 30.5,
+   "proj_this_week": 7.34,
+   "status": null,
+   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -439,15 +439,6 @@
    "team": "BUF"
   },
   {
-   "adds_24h": 37280,
-   "name": "Makai Lemon",
-   "pos": "WR",
-   "proj_4wk": 29.3,
-   "proj_this_week": 7.89,
-   "status": null,
-   "team": "PHI"
-  },
-  {
    "adds_24h": 0,
    "name": "SEA D/ST",
    "pos": "DEF",
@@ -455,6 +446,15 @@
    "proj_this_week": 6.66,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 37280,
+   "name": "Makai Lemon",
+   "pos": "WR",
+   "proj_4wk": 29.3,
+   "proj_this_week": 7.89,
+   "status": null,
+   "team": "PHI"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "BUF"
   }
  ],
- "generated_at": "2026-12-04T11:56:21Z",
+ "generated_at": "2026-12-04T12:01:24Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
