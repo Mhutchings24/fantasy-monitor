@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-04T04:24:21Z UTC
+Week 13 · record 3-9 · updated 2026-12-04T04:29:25Z UTC
 
 ## Lineup check
-Current lineup projects **105.0**, best possible **109.4**.
+Current lineup projects **105.0**, best possible **109.5**.
 
 - 🔁 Start Stefon Diggs (WR, WAS) (13.6) over Jordyn Tyson (WR, NO) (9.1)
 
@@ -22,7 +22,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add CIN D/ST for LAR D/ST (+2.3 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **105.0** – 129.7 projected · win chance **24%**
+vs **Glizzy Globbler ** (5-7): you **105.0** – 129.9 projected · win chance **24%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -32,10 +32,10 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 127.0 | 100% |
 | 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 137.9 | 100% |
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 132.0 | 100% |
-| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 121.2 | 90% |
-| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.6 | 94% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 116.2 | 63% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 45% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 121.4 | 90% |
+| 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.5 | 93% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 116.3 | 63% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 44% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.5 | 7% |
 | 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 8 | 116.3 | 1% |
 | 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 110.5 | 0% |
@@ -52,7 +52,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | LAR D/ST | DEF | LAR | starter |  | 6.0 | 5.7 | 6.4 | 6.5 |
 | Jake Bates | K | DET | starter |  | 8.4 | 10.2 | 8.2 | 8.7 |
 | Jared Goff | QB | DET | starter |  | 19.4 | 21.7 | 16.9 | 19.4 |
-| Quinshon Judkins | RB | CLE | starter |  | 11.7 | 12.0 | 11.1 | 9.6 |
+| Quinshon Judkins | RB | CLE | starter |  | 11.8 | 12.0 | 11.1 | 9.6 |
 | Jordan Mason | RB | MIN | starter |  | 11.2 | 9.9 | 10.2 | 9.3 |
 | George Kittle | TE | SF | starter |  | 13.2 | 13.3 | 15.6 | 13.9 |
 | Mike Evans | WR | SF | starter | Questionable | 13.0 | 14.7 | 17.1 | 15.3 |
