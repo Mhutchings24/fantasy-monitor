@@ -1,5 +1,5 @@
 {
- "content_hash": "3cde7de95fab964f415cd785c08d9b7e1d09a85d",
+ "content_hash": "d6e7ab990d936b91f916d6bbddc8e1fb500b44cf",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -235,7 +235,7 @@
    "adds_24h": 0,
    "name": "Dalton Schultz",
    "pos": "TE",
-   "proj_4wk": 32.6,
+   "proj_4wk": 32.7,
    "proj_this_week": 7.74,
    "status": null,
    "team": "HOU"
@@ -298,7 +298,7 @@
    "adds_24h": 0,
    "name": "Woody Marks",
    "pos": "RB",
-   "proj_4wk": 31.4,
+   "proj_4wk": 31.3,
    "proj_this_week": 7.37,
    "status": null,
    "team": "HOU"
@@ -343,7 +343,7 @@
    "adds_24h": 33296,
    "name": "Tank Dell",
    "pos": "WR",
-   "proj_4wk": 30.7,
+   "proj_4wk": 30.6,
    "proj_this_week": 6.43,
    "status": "Questionable",
    "team": "HOU"
@@ -356,15 +356,6 @@
    "proj_this_week": 7.35,
    "status": null,
    "team": "CHI"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Eddy Pineiro",
-   "pos": "K",
-   "proj_4wk": 30.5,
-   "proj_this_week": 7.64,
-   "status": null,
-   "team": "SF"
   },
   {
    "adds_24h": 0,
@@ -383,6 +374,15 @@
    "proj_this_week": 7.54,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Eddy Pineiro",
+   "pos": "K",
+   "proj_4wk": 30.5,
+   "proj_this_week": 7.64,
+   "status": null,
+   "team": "SF"
   },
   {
    "adds_24h": 0,
@@ -673,6 +673,15 @@
    "team": "MIA"
   },
   {
+   "adds_24h": 49203,
+   "name": "WAS D/ST",
+   "pos": "DEF",
+   "proj_4wk": 25.8,
+   "proj_this_week": 7.36,
+   "status": null,
+   "team": "WAS"
+  },
+  {
    "adds_24h": 0,
    "name": "Greg Dulcich",
    "pos": "TE",
@@ -680,15 +689,6 @@
    "proj_this_week": 5.08,
    "status": null,
    "team": "MIA"
-  },
-  {
-   "adds_24h": 49203,
-   "name": "WAS D/ST",
-   "pos": "DEF",
-   "proj_4wk": 25.7,
-   "proj_this_week": 7.36,
-   "status": null,
-   "team": "WAS"
   },
   {
    "adds_24h": 0,
@@ -718,13 +718,13 @@
    "team": "CAR"
   },
   {
-   "adds_24h": 0,
-   "name": "Marvin Harrison Jr.",
+   "adds_24h": 46608,
+   "name": "Cooper Kupp",
    "pos": "WR",
    "proj_4wk": 24.9,
-   "proj_this_week": 5.22,
+   "proj_this_week": 6.08,
    "status": "Questionable",
-   "team": "HOU"
+   "team": "SEA"
   },
   {
    "adds_24h": 1044027,
@@ -770,15 +770,6 @@
    "proj_this_week": 0.0,
    "status": "IR",
    "team": "PHI"
-  },
-  {
-   "adds_24h": 46608,
-   "name": "Cooper Kupp",
-   "pos": "WR",
-   "proj_4wk": 24.9,
-   "proj_this_week": 6.08,
-   "status": "Questionable",
-   "team": "SEA"
   },
   {
    "adds_24h": 35121,
@@ -835,7 +826,7 @@
    "team": "NE"
   }
  ],
- "generated_at": "2026-12-05T03:43:49Z",
+ "generated_at": "2026-12-05T03:48:52Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1041,7 +1032,7 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.323,
+    "first_seed_odds": 0.324,
     "losses": 4,
     "mine": false,
     "pa": 1558.22,
@@ -1062,17 +1053,17 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.563,
+    "first_seed_odds": 0.561,
     "losses": 4,
     "mine": false,
     "pa": 1538.22,
     "pf": 1650.32,
     "playoff_odds": 1.0,
     "power_rank": 1,
-    "proj_avg": 137.7,
+    "proj_avg": 137.6,
     "proj_by_week": {
      "13": 125.83,
-     "14": 143.46,
+     "14": 143.19,
      "15": 139.73,
      "16": 141.81
     },
@@ -1083,17 +1074,17 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.114,
+    "first_seed_odds": 0.115,
     "losses": 5,
     "mine": false,
     "pa": 1489.66,
     "pf": 1618.94,
     "playoff_odds": 1.0,
     "power_rank": 3,
-    "proj_avg": 132.2,
+    "proj_avg": 132.3,
     "proj_by_week": {
      "13": 127.02,
-     "14": 138.89,
+     "14": 139.04,
      "15": 128.6,
      "16": 134.4
     },
@@ -1135,7 +1126,7 @@
     "proj_avg": 128.3,
     "proj_by_week": {
      "13": 118.61,
-     "14": 123.3,
+     "14": 123.22,
      "15": 136.03,
      "16": 135.17
     },
@@ -1151,7 +1142,7 @@
     "mine": false,
     "pa": 1455.04,
     "pf": 1470.78,
-    "playoff_odds": 0.645,
+    "playoff_odds": 0.644,
     "power_rank": 9,
     "proj_avg": 117.1,
     "proj_by_week": {
@@ -1172,12 +1163,12 @@
     "mine": false,
     "pa": 1554.9,
     "pf": 1546.44,
-    "playoff_odds": 0.435,
+    "playoff_odds": 0.438,
     "power_rank": 2,
-    "proj_avg": 133.4,
+    "proj_avg": 133.5,
     "proj_by_week": {
      "13": 134.39,
-     "14": 112.63,
+     "14": 112.82,
      "15": 146.2,
      "16": 140.57
     },
@@ -1240,7 +1231,7 @@
     "proj_avg": 110.9,
     "proj_by_week": {
      "13": 110.19,
-     "14": 112.86,
+     "14": 112.94,
      "15": 112.47,
      "16": 108.0
     },
@@ -1441,7 +1432,7 @@
    "pos": "WR",
    "proj_by_week": {
     "13": 12.83,
-    "14": 12.57,
+    "14": 12.65,
     "15": 12.98,
     "16": 12.13
    },
@@ -1618,8 +1609,8 @@
    "likelihood": "Possible",
    "partner": "Never Going Go Scottsdale",
    "partner_roster_id": 6,
-   "summary": "Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.3 pts/week for you, -0.5 for them.",
-   "their_gain_per_week": -0.5,
+   "summary": "Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.3 pts/week for you, -0.4 for them.",
+   "their_gain_per_week": -0.4,
    "value_ratio": 1.1,
    "why_them": [
     "Stefon Diggs would start 2 of 5 weeks for them"
