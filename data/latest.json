@@ -1,5 +1,5 @@
 {
- "content_hash": "e595a7944815ff67ff29277c749568fa409512a5",
+ "content_hash": "1fc0416444d196b48c0f95522bda82a2d4ec987a",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -55,8 +55,8 @@
    "adds_24h": 0,
    "name": "J.J. McCarthy",
    "pos": "QB",
-   "proj_4wk": 58.3,
-   "proj_this_week": 15.63,
+   "proj_4wk": 58.2,
+   "proj_this_week": 15.53,
    "status": null,
    "team": "NYG"
   },
@@ -254,7 +254,7 @@
    "name": "Dominic Zvada",
    "pos": "K",
    "proj_4wk": 32.2,
-   "proj_this_week": 8.16,
+   "proj_this_week": 8.13,
    "status": null,
    "team": "NYG"
   },
@@ -335,7 +335,7 @@
    "name": "Malachi Fields",
    "pos": "WR",
    "proj_4wk": 30.8,
-   "proj_this_week": 7.88,
+   "proj_this_week": 7.87,
    "status": null,
    "team": "NYG"
   },
@@ -350,15 +350,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Eddy Pineiro",
-   "pos": "K",
-   "proj_4wk": 30.6,
-   "proj_this_week": 7.68,
-   "status": null,
-   "team": "SF"
-  },
-  {
-   "adds_24h": 0,
    "name": "Cairo Santos",
    "pos": "K",
    "proj_4wk": 30.5,
@@ -368,21 +359,30 @@
   },
   {
    "adds_24h": 0,
-   "name": "Germie Bernard",
-   "pos": "WR",
-   "proj_4wk": 30.5,
-   "proj_this_week": 7.22,
-   "status": null,
-   "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
    "name": "Joey Slye",
    "pos": "K",
    "proj_4wk": 30.5,
    "proj_this_week": 7.54,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Eddy Pineiro",
+   "pos": "K",
+   "proj_4wk": 30.5,
+   "proj_this_week": 7.64,
+   "status": null,
+   "team": "SF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Germie Bernard",
+   "pos": "WR",
+   "proj_4wk": 30.5,
+   "proj_this_week": 7.22,
+   "status": null,
+   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -718,20 +718,20 @@
    "team": "CAR"
   },
   {
-   "adds_24h": 50046,
-   "name": "Cooper Kupp",
+   "adds_24h": 0,
+   "name": "Marvin Harrison Jr.",
    "pos": "WR",
    "proj_4wk": 24.9,
-   "proj_this_week": 6.08,
+   "proj_this_week": 5.22,
    "status": "Questionable",
-   "team": "SEA"
+   "team": "HOU"
   },
   {
    "adds_24h": 1037619,
    "name": "Devin Singletary",
    "pos": "RB",
-   "proj_4wk": 19.1,
-   "proj_this_week": 9.53,
+   "proj_4wk": 19.0,
+   "proj_this_week": 9.47,
    "status": null,
    "team": "NYG"
   },
@@ -770,6 +770,15 @@
    "proj_this_week": 0.0,
    "status": "IR",
    "team": "PHI"
+  },
+  {
+   "adds_24h": 50046,
+   "name": "Cooper Kupp",
+   "pos": "WR",
+   "proj_4wk": 24.9,
+   "proj_this_week": 6.08,
+   "status": "Questionable",
+   "team": "SEA"
   },
   {
    "adds_24h": 35576,
@@ -826,7 +835,7 @@
    "team": "JAX"
   }
  ],
- "generated_at": "2026-12-05T03:28:38Z",
+ "generated_at": "2026-12-05T03:33:42Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -874,7 +883,7 @@
    {
     "name": "Mike Evans",
     "pid": "2216",
-    "proj": 14.21,
+    "proj": 14.13,
     "slot": "WR"
    },
    {
@@ -886,7 +895,7 @@
    {
     "name": "George Kittle",
     "pid": "4217",
-    "proj": 13.88,
+    "proj": 13.8,
     "slot": "TE"
    },
    {
@@ -908,8 +917,8 @@
     "slot": "DEF"
    }
   ],
-  "best_projected": 110.35,
-  "current_projected": 106.6,
+  "best_projected": 110.19,
+  "current_projected": 106.44,
   "gain": 3.75,
   "problems": [],
   "source": "matchup week 13",
@@ -1014,12 +1023,12 @@
    "week": 12
   },
   "matchup": {
-   "my_proj": 106.6,
+   "my_proj": 106.4,
    "opp_best_possible": 134.39,
    "opp_proj": 131.0,
    "opponent": "Glizzy Globbler ",
    "opponent_record": "5-7",
-   "win_prob": 0.245
+   "win_prob": 0.243
   },
   "playoff": {
    "playoff_teams": 6,
@@ -1053,7 +1062,7 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.564,
+    "first_seed_odds": 0.563,
     "losses": 4,
     "mine": false,
     "pa": 1538.22,
@@ -1142,11 +1151,11 @@
     "mine": false,
     "pa": 1455.04,
     "pf": 1470.78,
-    "playoff_odds": 0.647,
+    "playoff_odds": 0.645,
     "power_rank": 9,
     "proj_avg": 117.1,
     "proj_by_week": {
-     "13": 112.74,
+     "13": 112.56,
      "14": 121.55,
      "15": 119.39,
      "16": 114.85
@@ -1188,7 +1197,7 @@
     "power_rank": 6,
     "proj_avg": 121.4,
     "proj_by_week": {
-     "13": 119.94,
+     "13": 119.85,
      "14": 109.95,
      "15": 127.17,
      "16": 128.59
@@ -1209,7 +1218,7 @@
     "power_rank": 8,
     "proj_avg": 117.1,
     "proj_by_week": {
-     "13": 114.41,
+     "13": 114.32,
      "14": 116.63,
      "15": 120.38,
      "16": 117.11
@@ -1230,7 +1239,7 @@
     "power_rank": 10,
     "proj_avg": 110.9,
     "proj_by_week": {
-     "13": 110.35,
+     "13": 110.19,
      "14": 112.86,
      "15": 112.47,
      "16": 108.0
@@ -1326,7 +1335,7 @@
    "pid": "4217",
    "pos": "TE",
    "proj_by_week": {
-    "13": 13.88,
+    "13": 13.8,
     "14": 13.47,
     "15": 15.63,
     "16": 13.91
@@ -1341,7 +1350,7 @@
    "pid": "2216",
    "pos": "WR",
    "proj_by_week": {
-    "13": 14.21,
+    "13": 14.13,
     "14": 14.87,
     "15": 17.12,
     "16": 15.33
@@ -1446,7 +1455,7 @@
    "pid": "1479",
    "pos": "WR",
    "proj_by_week": {
-    "13": 9.14,
+    "13": 9.12,
     "14": 6.04,
     "15": 7.19,
     "16": 6.21
