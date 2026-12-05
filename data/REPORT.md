@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-05T20:59:16Z UTC
+Week 13 · record 3-9 · updated 2026-12-05T21:02:59Z UTC
 
 ## Lineup check
 Current lineup projects **110.0**, best possible **110.6**.
@@ -30,14 +30,14 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.1 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 138.1 | 100% |
-| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 132.7 | 100% |
-| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 121.3 | 89% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 137.3 | 100% |
+| 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 132.5 | 100% |
+| 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 7 | 121.1 | 90% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 128.3 | 94% |
-| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 9 | 117.2 | 65% |
-| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.5 | 44% |
+| 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 117.2 | 65% |
+| 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 133.4 | 44% |
 | 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 6 | 121.4 | 6% |
-| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 8 | 117.6 | 2% |
+| 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 9 | 116.8 | 2% |
 | 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 112.6 | 0% |
 
 ## Trade ideas
@@ -47,7 +47,6 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give Stefon Diggs, get Ashton Jeanty from I’m stuck Step Burrow: +1.4 pts/week for you, -0.4 for them.
 - **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.3 pts/week for you, -0.5 for them.
 - **Possible** · Give Jordyn Tyson + Jordan Mason, get Patrick Mahomes from Bradsgay: +1.2 pts/week for you, +0.0 for them.
-- **Possible** · Give Jordan Mason, get George Pickens from Never Going Go Scottsdale: +1.0 pts/week for you, -0.4 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 13 | Wk 14 | Wk 15 | Wk 16 |

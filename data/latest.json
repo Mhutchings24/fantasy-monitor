@@ -1,5 +1,5 @@
 {
- "content_hash": "2f745d9ed44ccc8a024c412859a44b49cc780d45",
+ "content_hash": "9919111669cea42659ce31fe21ccd34ade457755",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -700,15 +700,6 @@
    "team": "WAS"
   },
   {
-   "adds_24h": 26574,
-   "name": "Cooper Kupp",
-   "pos": "WR",
-   "proj_4wk": 25.3,
-   "proj_this_week": 6.54,
-   "status": "Questionable",
-   "team": "SEA"
-  },
-  {
    "adds_24h": 0,
    "name": "Michael Pittman Jr.",
    "pos": "WR",
@@ -725,6 +716,15 @@
    "proj_this_week": 5.46,
    "status": null,
    "team": "CAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Xavier Worthy",
+   "pos": "WR",
+   "proj_4wk": 24.9,
+   "proj_this_week": 5.6,
+   "status": null,
+   "team": "KC"
   },
   {
    "adds_24h": 1501425,
@@ -748,8 +748,8 @@
    "adds_24h": 254151,
    "name": "Emanuel Wilson",
    "pos": "RB",
-   "proj_4wk": 0.0,
-   "proj_this_week": 0.0,
+   "proj_4wk": 5.9,
+   "proj_this_week": 5.94,
    "status": null,
    "team": "SEA"
   },
@@ -817,6 +817,15 @@
    "team": "WAS"
   },
   {
+   "adds_24h": 26574,
+   "name": "Cooper Kupp",
+   "pos": "WR",
+   "proj_4wk": 24.6,
+   "proj_this_week": 5.88,
+   "status": "Questionable",
+   "team": "SEA"
+  },
+  {
    "adds_24h": 24136,
    "name": "Gregory Desrosiers Jr.",
    "pos": "RB",
@@ -853,7 +862,7 @@
    "team": "DET"
   }
  ],
- "generated_at": "2026-12-05T20:59:16Z",
+ "generated_at": "2026-12-05T21:02:59Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1042,7 +1051,7 @@
   },
   "matchup": {
    "my_proj": 110.0,
-   "opp_best_possible": 134.53,
+   "opp_best_possible": 134.41,
    "opp_proj": 130.8,
    "opponent": "Glizzy Globbler ",
    "opponent_record": "5-7",
@@ -1059,7 +1068,7 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.304,
+    "first_seed_odds": 0.327,
     "losses": 4,
     "mine": false,
     "pa": 1558.22,
@@ -1080,16 +1089,16 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.577,
+    "first_seed_odds": 0.553,
     "losses": 4,
     "mine": false,
     "pa": 1538.22,
     "pf": 1650.32,
     "playoff_odds": 1.0,
     "power_rank": 1,
-    "proj_avg": 138.1,
+    "proj_avg": 137.3,
     "proj_by_week": {
-     "13": 127.96,
+     "13": 124.83,
      "14": 142.83,
      "15": 139.73,
      "16": 141.81
@@ -1101,16 +1110,16 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.119,
+    "first_seed_odds": 0.121,
     "losses": 5,
     "mine": false,
     "pa": 1489.66,
     "pf": 1618.94,
     "playoff_odds": 1.0,
     "power_rank": 3,
-    "proj_avg": 132.7,
+    "proj_avg": 132.5,
     "proj_by_week": {
-     "13": 129.01,
+     "13": 127.92,
      "14": 138.9,
      "15": 128.6,
      "16": 134.4
@@ -1127,11 +1136,11 @@
     "mine": false,
     "pa": 1380.82,
     "pf": 1426.72,
-    "playoff_odds": 0.89,
+    "playoff_odds": 0.897,
     "power_rank": 7,
-    "proj_avg": 121.3,
+    "proj_avg": 121.1,
     "proj_by_week": {
-     "13": 109.45,
+     "13": 108.64,
      "14": 123.51,
      "15": 123.76,
      "16": 128.47
@@ -1148,7 +1157,7 @@
     "mine": false,
     "pa": 1438.58,
     "pf": 1426.18,
-    "playoff_odds": 0.939,
+    "playoff_odds": 0.94,
     "power_rank": 4,
     "proj_avg": 128.3,
     "proj_by_week": {
@@ -1169,11 +1178,11 @@
     "mine": false,
     "pa": 1455.04,
     "pf": 1470.78,
-    "playoff_odds": 0.652,
-    "power_rank": 9,
+    "playoff_odds": 0.648,
+    "power_rank": 8,
     "proj_avg": 117.2,
     "proj_by_week": {
-     "13": 112.91,
+     "13": 112.85,
      "14": 121.59,
      "15": 119.39,
      "16": 114.85
@@ -1190,11 +1199,11 @@
     "mine": false,
     "pa": 1554.9,
     "pf": 1546.44,
-    "playoff_odds": 0.44,
+    "playoff_odds": 0.437,
     "power_rank": 2,
-    "proj_avg": 133.5,
+    "proj_avg": 133.4,
     "proj_by_week": {
-     "13": 134.53,
+     "13": 134.41,
      "14": 112.6,
      "15": 146.2,
      "16": 140.57
@@ -1233,10 +1242,10 @@
     "pa": 1416.36,
     "pf": 1451.24,
     "playoff_odds": 0.015,
-    "power_rank": 8,
-    "proj_avg": 117.6,
+    "power_rank": 9,
+    "proj_avg": 116.8,
     "proj_by_week": {
-     "13": 117.0,
+     "13": 113.78,
      "14": 116.09,
      "15": 120.38,
      "16": 117.11
@@ -1679,42 +1688,6 @@
     "Jordan Mason starts only 1 of 5 weeks for you"
    ],
    "your_gain_per_week": 1.2
-  },
-  {
-   "get": [
-    {
-     "name": "George Pickens",
-     "pid": "8137",
-     "pos": "WR",
-     "ros_per_week": 11.2,
-     "status": null,
-     "team": "DAL"
-    }
-   ],
-   "give": [
-    {
-     "name": "Jordan Mason",
-     "pid": "8408",
-     "pos": "RB",
-     "ros_per_week": 10.0,
-     "status": null,
-     "team": "MIN"
-    }
-   ],
-   "likelihood": "Possible",
-   "partner": "Never Going Go Scottsdale",
-   "partner_roster_id": 6,
-   "summary": "Give Jordan Mason, get George Pickens from Never Going Go Scottsdale: +1.0 pts/week for you, -0.4 for them.",
-   "their_gain_per_week": -0.4,
-   "value_ratio": 1.12,
-   "why_them": [
-    "Jordan Mason would start 1 of 5 weeks for them"
-   ],
-   "why_you": [
-    "George Pickens would start 4 of 5 weeks for you",
-    "Jordan Mason starts only 1 of 5 weeks for you"
-   ],
-   "your_gain_per_week": 1.0
   }
  ],
  "waivers": [
