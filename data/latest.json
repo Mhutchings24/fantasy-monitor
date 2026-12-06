@@ -1,5 +1,5 @@
 {
- "content_hash": "b3f4d7cd0bf428c8c02252b08b80074c2d6744f9",
+ "content_hash": "492e57609bb166f1cf36f697acd96c0136ba5cb3",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -322,15 +322,6 @@
    "team": "HOU"
   },
   {
-   "adds_24h": 0,
-   "name": "Konata Mumpfield",
-   "pos": "WR",
-   "proj_4wk": 31.0,
-   "proj_this_week": 8.59,
-   "status": null,
-   "team": "LAR"
-  },
-  {
    "adds_24h": 31412,
    "name": "Trey Smack",
    "pos": "K",
@@ -338,6 +329,15 @@
    "proj_this_week": 8.25,
    "status": null,
    "team": "GB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Konata Mumpfield",
+   "pos": "WR",
+   "proj_4wk": 31.0,
+   "proj_this_week": 8.59,
+   "status": null,
+   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -665,21 +665,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "KC D/ST",
-   "pos": "DEF",
-   "proj_4wk": 26.5,
-   "proj_this_week": 7.34,
-   "status": null,
-   "team": "KC"
-  },
-  {
-   "adds_24h": 0,
    "name": "Andy Borregales",
    "pos": "K",
    "proj_4wk": 26.5,
    "proj_this_week": 6.5,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "KC D/ST",
+   "pos": "DEF",
+   "proj_4wk": 26.5,
+   "proj_this_week": 7.34,
+   "status": null,
+   "team": "KC"
   },
   {
    "adds_24h": 23120,
@@ -853,7 +853,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-12-06T02:35:08Z",
+ "generated_at": "2026-12-06T02:40:12Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
