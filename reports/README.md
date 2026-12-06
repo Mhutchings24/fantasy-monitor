@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 13
+- [Sun Dec 6 · Game day 09:44](2026/week-13/2026-12-06-gameday-0944.md) — Lineup change: start Mason over Judkins before 11:00 AM MT (Sleeper still has Judkins in). Keep Jacobs: playing per Schefter, GB list out with no Jacobs scratch. Evans, Kittle, Diggs officially active. Dowdle is the only pivot if Mason scratches at 4:25.
 - [Sun Dec 6 · AM](2026/week-13/2026-12-06-am.md) — Lineup change: start Mason over Judkins before 11 AM MT (Jacobs confirmed back, so no pivot needed). Keep Jacobs and Evans (both expected to play, Schefter); Allen if Evans inactive at 9:30 AM MT. No waiver move. ~29%.
 - [Sat Dec 5 · PM](2026/week-13/2026-12-05-pm.md) — Lineup set; no changes tonight. No Saturday news. Sun 9:30 AM MT: Mason for Jacobs if inactive/limited (by 2:25 PM MT), Allen for Evans if inactive. No waiver move. ~28%.
 - [Sat Dec 5 · Flash 14:03](2026/week-13/2026-12-05-flash-1403.md) — You dropped Cooper, activated Jacobs (starting over Mason) and started Diggs. Keep it; Mason (4:25 ET) is the pivot if Jacobs is inactive or limited at Sun 9:30 AM MT. Allen if Evans sits.
