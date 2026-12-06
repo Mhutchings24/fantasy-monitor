@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-06T19:47:05Z UTC
+Week 13 · record 3-9 · updated 2026-12-06T20:02:59Z UTC
 
 ## Lineup check
 Current lineup projects **115.7**, best possible **116.1**.
@@ -37,7 +37,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 5 | 126.3 | 92% |
 | 6 | Never Going Go Scottsdale | 6-6 | 1470.8 | 1455.0 | 8 | 119.0 | 67% |
 | 7 | Glizzy Globbler  | 5-7 | 1546.4 | 1554.9 | 2 | 134.8 | 43% |
-| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 7 | 121.5 | 6% |
+| 8 | Bradsbaconisundercooked | 5-7 | 1376.5 | 1554.5 | 7 | 121.6 | 6% |
 | 9 | DeshaunDontTouchdownThere | 4-8 | 1451.2 | 1416.4 | 9 | 117.0 | 1% |
 | 10 | **Conorrhea ** | 3-9 | 1301.9 | 1540.5 | 10 | 113.3 | 0% |
 
