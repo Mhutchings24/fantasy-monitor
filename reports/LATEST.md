@@ -1,17 +1,28 @@
-# Flash: Jacobs and Evans tags cleared at kickoff
-_Conorrhea · No Fun League · Week 13 · Sun 12:03 PM MT · fresh monitor run 47688985929 (data as of 12:03 PM MT)_
+# Week 13 game-day check · Sun 12:53 PM MT
+_Conorrhea · No Fun League · record 3-9 · data as of 12:47 PM MT (fresh monitor run 47693532100 succeeded) · projected 115.7–114.3 vs Glizzy Globbler (52% per model)_
 
-## What changed
-- **Josh Jacobs (RB, GB)** and **Mike Evans (WR, SF)** both lost their injury designations on Sleeper at 11:44 AM MT. This is Sleeper clearing tags once their 1:00 PM ET games kicked off. Both were already confirmed active in this morning's game-day check, and both are in your lineup and playing.
-- Sleeper still shows **Quinshon Judkins** starting over Jordan Mason. Judkins's game (CIN @ CLE) locked at 11:00 AM MT, so the Mason-for-Judkins swap (+0.3 proj) can no longer be made. That swap was a coin flip, so this costs you very little.
+## Make these moves now
+- **No changes needed. Your lineup is final.** DJ Moore is your only starter left to play (BUF @ NE, **4:25 PM ET / 2:25 PM MT lock**). He carries no injury tag, and the Bills went into the weekend with all 53 players practicing. **High confidence** that he plays.
+- **There is no pivot for Moore anyway.** Diggs (FLEX), Allen and Tyson are locked in 1:00 games. Mason and Dowdle are RBs, so neither can fill Moore's WR slot. If Moore were a surprise scratch, the slot would score 0.
+- **Leave Jordan Mason on the bench.** Both RB slots (Jacobs, Judkins) locked at 11:00 AM MT, so he can't come in. The monitor's "start Mason over Judkins" suggestion is stale.
 
-## What to do
-- **Nothing now.** All seven 1:00 PM ET starters are locked and active.
-- **12:55 PM MT:** check the 4:25 PM ET inactives for **DJ Moore** (BUF @ NE). Neither has an injury tag, so a scratch is unlikely. Mason sits on your bench and can't replace a starter at WR. If Moore is inactive, you have no eligible WR left to start, because Allen and Tyson are locked.
+## Inactives and late news
+| Player | Game (ET) | Status | Source (time) |
+|---|---|---|---|
+| DJ Moore (WR, starter) | BUF @ NE 4:25 | **Expected active**, no designation | The Bills' final report (Dec 5) lists only Benford and TJ Sanders as Questionable. NBC Boston's pregame blog previews Moore as Buffalo's No. 1 WR. I couldn't find the official BUF inactives list yet (due ~2:55 PM ET). Estimate ~98%. |
+| Jordan Mason (RB, bench) | CAR @ MIN 4:25 | No designation | Not relevant: no RB slot is open. |
+| Rico Dowdle (RB, bench) | HOU @ PIT 8:20 SNF | No designation | Not relevant: no RB slot is open. |
+| Patriots defense matchup | — | NE QB Drake Maye is out, so Tommy DeVito starts | NBC Boston. A Patriots offense under DeVito could stay pass-heavy if they fall behind, which helps BUF game script. Corner Carlton Davis is also out for NE, which is good for Moore. |
+
+## Still to decide
+- **Nothing for Sunday night or Monday night.** None of your starters play in those games, and no bench player can move into an open slot.
+- **The week comes down to Moore at 4:25** plus whatever your opponent still has left to play. Results will show up in Tuesday's check-in.
+- **Waivers (Tue/Wed):** the monitor ranks Geno Smith / Bo Nix as QB adds over Corey Kiner, but at 3-9 with 0% playoff odds, nothing here is urgent.
 
 ## Sources
-- [Josh Jacobs could be game-time call for Sunday — Fantasy Footballers](https://www.thefantasyfootballers.com/news/651199/josh-jacobs-could-be-game-time-call-for-sunday/)
-- [Packers' Emanuel Wilson: Joined by Jacobs again in Week 13 — CBS Sports](https://www.cbssports.com/fantasy/football/news/packers-emanuel-wilson-joined-by-jacobs-again-in-week-13)
-- [49ers news: Brock Purdy, Mike Evans return vs. Giants — ClutchPoints](https://clutchpoints.com/nfl/san-francisco-49ers/49ers-news-brock-purdy-mike-evans-return-giants)
-- [Mike Evans back at practice Friday — Fantasy Footballers](https://www.thefantasyfootballers.com/news/651357/mike-evans-back-at-practice-friday/)
-- Earlier inactives sourcing: [Week 13 game-day check](2026-12-06-gameday-0944.md)
+- [Bills' Final Week 13 Injury Report: Kincaid Cleared, Two Questionable — SI (Dec 5)](https://www.si.com/nfl/bills/onsi/injury-report-week-13-bills-final-dalton-kincaid-cleared-two-questionable-vs-patriots) — only Benford and Sanders are Questionable
+- [Buffalo Bills Week 13 injury report: All 53 players practice — Buffalo Rumblings](https://www.buffalorumblings.com/buffalo-bills-injuries/146830/buffalo-bills-week-13-injury-report-all-53-players-practice)
+- [Live updates: Patriots vs. Bills — NBC Boston (Dec 6)](https://www.nbcboston.com/news/local/live-updates-patriots-bills-score-highlights-video-analysis/4060022/) — Maye out, DeVito starts, Moore previewed as WR1
+- [2026 NFL Inactives — FantasyPros](https://www.fantasypros.com/nfl/players/inactives.php) — 4:25 lists not yet posted when checked
+- [Jordan Mason Week 13 Outlook — RotoBaller](https://www.rotoballer.com/player-news/jordan-mason-faces-prime-opportunity-in-week-13/2012697)
+- Earlier sourcing on the 1:00 PM ET players: [Week 13 game-day check 09:44](2026-12-06-gameday-0944.md)
