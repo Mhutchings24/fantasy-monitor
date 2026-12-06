@@ -1,5 +1,5 @@
 {
- "content_hash": "1fa31e038d6f442944cb67f379c18edadc2941f1",
+ "content_hash": "e32cc12bbfd91933b74fca17ad27fd4194d9b3f6",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -673,15 +673,6 @@
    "team": "NE"
   },
   {
-   "adds_24h": 0,
-   "name": "KC D/ST",
-   "pos": "DEF",
-   "proj_4wk": 26.5,
-   "proj_this_week": 7.34,
-   "status": null,
-   "team": "KC"
-  },
-  {
    "adds_24h": 23960,
    "name": "Josh Cameron",
    "pos": "WR",
@@ -689,6 +680,15 @@
    "proj_this_week": 8.58,
    "status": null,
    "team": "JAX"
+  },
+  {
+   "adds_24h": 0,
+   "name": "KC D/ST",
+   "pos": "DEF",
+   "proj_4wk": 26.5,
+   "proj_this_week": 7.34,
+   "status": null,
+   "team": "KC"
   },
   {
    "adds_24h": 0,
@@ -853,7 +853,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-12-06T10:07:41Z",
+ "generated_at": "2026-12-06T10:12:45Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
