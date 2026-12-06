@@ -1,91 +1,88 @@
-# Week 13 · Sat Dec 5 PM report
-_Conorrhea · No Fun League · record 3-9 · data as of 5:36 PM MT (fresh monitor run 47588681975 succeeded)_
+# Week 13 · Sun Dec 6 AM report
+_Conorrhea · No Fun League · record 3-9 · data as of 7:36 AM MT (fresh monitor run 47661883198 succeeded)_
 
 ## Bottom line
-- **Your lineup is set correctly. Make no changes tonight.** Jacobs and Judkins start at RB. Mason sits as the 4:25 ET backup. Diggs is in. **High.**
-- **Sunday 9:30 AM MT: check 1:00 ET inactives.** If Jacobs is inactive or on a reported snap limit, start **Mason** in his spot. You have until 2:25 PM MT, but make the swap right away. If Evans is inactive, start **Keenan Allen** before 11:00 AM MT.
-- **No news Saturday on Jacobs or Evans.** Jacobs is ~65–70% to play (est.). Evans is ~80% (est.). Both estimates are carried over from Friday.
-- **No waiver or D/ST move.** LAR D/ST is locked, and no QB on the wire beats Goff.
-- You're a clear underdog (~28%). Keep the ceiling plays in.
+- **Lineup change: start Jordan Mason over Quinshon Judkins before 11:00 AM MT** (Judkins's 1:00 ET kickoff). Jacobs is confirmed back, so Mason no longer needs to stay on the bench as his backup. He now projects higher than Judkins (11.3 vs 10.8). **Low-Medium.**
+- **Jacobs is back.** Schefter and CBS (Sunday morning) say he's playing. Keep him at RB. **Medium-High.**
+- **Evans is expected to play** (Schefter, Sunday). Keep him in. If he's surprisingly inactive at 9:30 AM MT, start **Keenan Allen**.
+- **If Jacobs is a surprise inactive at 9:30 AM MT,** put Judkins back in for Jacobs and keep Mason in.
+- No waiver or D/ST moves. You're the underdog (~29%), so play for ceiling.
 
 ## Recommended lineup
 | Slot | Player | Game (ET) | Proj | Plays? | Confidence | Why |
 |---|---|---|---|---|---|---|
-| QB | Jared Goff | DET @ ATL · Sun 1:00 | 19.4 | ~99% (est.) | High | Not on the injury report. Dome game, 54.5 total |
-| RB | Quinshon Judkins | CIN @ CLE · Sun 1:00 | 11.2 | ~98% (est.) | Medium | Lead back with no designation. Wind favors the run. Fannin (TE) is cleared, which helps the offense a little |
-| RB | Josh Jacobs | GB @ NO · Sun 1:00 | 10.8 | ~65–70% (est.) | Low-Medium | Questionable, "true game-time decision." Rapoport (Thu) expects him to play. Mason is the late pivot |
-| WR | Mike Evans | SF @ NYG · Sun 1:00 | 14.4 | ~80% (est.) | Medium-High | Limited Fri, Questionable. Rapoport: "should be ok" (Dec 4). Gets more targets with Samuel out |
-| WR | DJ Moore | BUF @ NE · Sun 4:25 | 12.9 | ~98% (est.) | Medium | Not on the report. Doubs's return to NE doesn't affect him |
-| TE | George Kittle | SF @ NYG · Sun 1:00 | 14.1 | ~98% (est.) | High | Not on the report. Gets more targets with Samuel out |
-| FLEX | Stefon Diggs | WAS @ TEN · Sun 1:00 | 12.8 | ~98% (est.) | High | No designation. Dyami Brown's expected return adds some competition for targets but doesn't change the call |
-| K | Jake Bates | DET @ ATL · Sun 1:00 | 8.4 | ~99% | High | Dome game, high total |
-| DEF | LAR D/ST | KC @ LAR · played Thu | final | — | — | Locked |
+| QB | Jared Goff | DET @ ATL · 1:00 | 19.6 | ~99% (est.) | High | No designation. Dome game, high total |
+| RB | Jordan Mason | CAR @ MIN · 4:25 | 11.3 | ~98% (est.) | Low-Medium | Out-snapped Jones 33–26 last week and scored. MIN is a 7-point home favorite in a dome, so the game script favors running |
+| RB | Josh Jacobs | GB @ NO · 1:00 | 10.9 | ~93% (est.) | Medium-High | Confirmed back Sunday (Schefter). Dome game, GB favored. He'll wear a glove on the injured finger |
+| WR | Mike Evans | SF @ NYG · 1:00 | 14.5 | ~90% (est.) | Medium-High | Expected to play (Schefter, Sun). 8-148-1 over his last 2 games. Samuel is out |
+| WR | DJ Moore | BUF @ NE · 4:25 | 13.0 | ~98% (est.) | Medium | Not on the injury report |
+| TE | George Kittle | SF @ NYG · 1:00 | 14.2 | ~98% (est.) | High | Not on the report. Purdy arrived late Saturday and is starting |
+| FLEX | Stefon Diggs | WAS @ TEN · 1:00 | 12.7 | ~98% (est.) | High | No designation |
+| K | Jake Bates | DET @ ATL · 1:00 | 8.5 | ~99% | High | Dome game |
+| DEF | LAR D/ST | played Thu | final | — | — | Locked |
 
-**Bench:** Mason (CAR @ MIN 4:25, the Jacobs pivot), Allen (the Evans pivot), Tyson, Dowdle (HOU @ PIT, SNF), Kiner. Adams is on IR.
+**Bench:** Judkins (CIN @ CLE 1:00), Allen (the Evans backup), Tyson, Dowdle (SNF), Kiner. Adams is on IR.
 
 ## This week's matchup
-**Glizzy Globbler (5-7).** Monitor: **you 110.0, them 130.9** (best possible 134.6). Win chance **28%**.
-- My estimate is **~27%**. If Jacobs sits and Mason replaces him, your score barely changes. If Evans sits, take off about 4 points.
-- They're 43% to make the playoffs and need the win.
-- Opponent-side news (Giants): **Skattebo is Out.** **Nabers is Questionable (heel)** after missing practice all week. There was no Saturday update.
-- **You're a clear underdog, so play for ceiling.** Jacobs's touchdown upside in a GB -5.5 dome game is the reason to start him over Mason, even though the projections are nearly tied.
+**Glizzy Globbler (5-7).** Monitor: **you 110.2 (110.7 with Mason), them 130.8.** Win chance **28%**.
+- My estimate is **~29%**. Jacobs and Evans are both trending toward playing, which removes most of your downside risk.
+- They're 43% to make the playoffs, so they need this game.
+- **Giants news:** Skattebo is Out. **Nabers is Questionable (heel).** He missed every practice and was reportedly limping. Call him ~45% to play (est.). If he sits, their projection drops, but they're still favored.
+- As the underdog, you want ceiling: Mason's touchdown chances in a positive game script and Jacobs's goal-line role.
 
 ## Key decisions
-### RB2: Jacobs, with Mason as the late pivot (Sunday 9:30 AM MT)
-- **News:** limited all week, listed Questionable, and he called himself a "true game-time decision" (Dec 3–4). On Thursday, Rapoport reported he's expected to play after passing a grip test in padded practice. He'll wear a modified goalie glove. **Nothing new Saturday.** The Packers' only Saturday move was a defensive-line elevation (Mazi Smith).
-- **Chance to play: ~65–70% (est.).** Rapoport's report is the reason for the slight bump. A last-minute decision still carries real risk.
-- **Role risk:** the glove could cut into his receiving work. Kaleb Johnson and Chris Brooks would share some of the carries. Floor ~4, median ~10, ceiling ~20.
-- **Mason:** splits time with Aaron Jones at home against Carolina, MIN -7, dome game. Floor ~5, median ~10, ceiling ~18.
-- **Expected points are about even.** Starting Jacobs keeps both options open, because Mason's game kicks off later.
-- **Call: start Jacobs. Swap in Mason if Jacobs is inactive or reported on a snap limit. Low-Medium.**
+### RB2: Mason or Judkins (decide before 11:00 AM MT)
+- **Why this changed:** on Saturday, Judkins started and Mason sat on the bench because Mason was the late backup if Jacobs couldn't go. Jacobs is now confirmed back (Schefter, CBS 8:09 AM ET), so that reason no longer applies. This is now a straight comparison.
+- **Judkins:** CLE is a 7-point home underdog with a 41.5 total and Shedeur Sanders at QB. The forecast is soaking rain with **40–45 mph gusts**. That pushes the game toward the run, and CIN allows 4.9 yards per carry (tied for 3rd-worst in the league). The catch: his carry prop is 14.5, Sampson takes passing downs, and a trailing script plus fumble risk in the rain cap his upside. Floor ~4, median ~10, ceiling ~18.
+- **Mason:** he led the split with Jones last week (33 snaps to 26, 13 touches to 12, and a TD). MIN is a 7-point favorite at home in a dome against CAR, so expect a lead and more carries late in the game. Floor ~5, median ~10.5, ceiling ~19.
+- **Call: start Mason. Low-Medium.** The two are close, so this isn't a strong edge. The tiebreakers are the better game script, a dome instead of a storm, and a slightly higher projection.
+- **What flips it:** if Jacobs is inactive at 9:30 AM MT, start **both** Mason and Judkins. If Jones gets a surprise designation or is ruled inactive, Mason becomes a stronger start.
 
-### WR: Evans, with Allen as the pivot (Sunday 9:30 AM MT)
-- **News:** DNP Wed and Thu, limited Fri, listed Questionable. Rapoport: "dealing with an Achilles, should be ok" (Dec 4). He played through the same tag last week. Nothing new Saturday.
-- **Chance to play: ~80% (est.).**
-- **Call: keep Evans. Medium-High.** If he's inactive, start Allen (same game, practiced in full).
+### WR: Evans, with Allen as the backup (9:30 AM MT)
+- **News:** Schefter reports Evans is expected to play (Dec 6). He had one limited practice this week and was listed Questionable, which is the same pattern as last week, when he played.
+- **Chance to play: ~90% (est.).** Up from ~80% on Saturday.
+- **Call: keep Evans. Medium-High.** If he's inactive, start Allen, who is in the same game and practiced fully.
 
 ### Late-game safety net
-- Mason and Moore kick off at 4:25 ET (2:25 PM MT). Check inactives around **12:55 PM MT**. After 2:25 PM MT, only Dowdle (SNF) is still unlocked, and he's a weak pivot.
+- Mason and Moore kick off at 4:25 ET (2:25 PM MT). Check inactives around **12:55 PM MT**. If Mason is a surprise scratch, your 1:00 backups will already be locked. Dowdle (SNF) is your only option then, and a weak one.
 
 ## Injury watch
 | Player | Status | Latest news (date) | Chance to play | Next update |
 |---|---|---|---|---|
-| Josh Jacobs (finger) | Questionable, active roster | Expected to play per Rapoport (Thu). "True game-time decision" (Dec 3–4). Nothing Saturday | ~65–70% (est.) | Inactives 9:30 AM MT Sun |
-| Mike Evans (Achilles) | Questionable | Limited Fri. "Should be ok" (Rapoport, Dec 4) | ~80% (est.) | Inactives 9:30 AM MT Sun |
-| Brock Purdy (ankle) | No designation | Set to return (49ers.com, Dec 4) | ~98% (est.) | — |
-| Deebo Samuel (SF) | Out | Shoulder (Dec 4) | 0% | — |
-| Malik Nabers (opponent's team, NYG) | Questionable (heel) | Missed practice all week (Dec 4) | ~50% (est.) | Inactives Sun |
+| Josh Jacobs (finger) | Questionable | Slated to return (Schefter / CBS, Dec 6 AM) | ~93% (est.) | Inactives 9:30 AM MT |
+| Mike Evans (Achilles) | Questionable | Expected to play (Schefter, Dec 6) | ~90% (est.) | Inactives 9:30 AM MT |
+| Brock Purdy (SF QB) | No longer listed | Arrived late Saturday, will start (Dec 5–6) | ~98% (est.) | — |
+| Deebo Samuel (SF) | Out | Shoulder (Dec 4–6) | 0% | — |
+| Malik Nabers (opponent's team, NYG) | Questionable (heel) | No practice all week, reportedly limping (Dec 4–6) | ~45% (est.) | Inactives 9:30 AM MT |
 | Davante Adams | IR | No change | 0% | — |
 
 ## Waivers & FAAB
-**No adds worth making.** The monitor's list (Geno Smith, Nix, Stafford, Young, Ward) is all backup-level QBs. None beats Goff. The CIN D/ST stream isn't possible, because LAR is locked.
-- **$78 FAAB left.** You're eliminated, so spend it on a Week 14 D/ST stream in Tuesday's check-in.
-- Kiner is now the obvious drop when you need a roster spot.
+**No adds worth making.** The monitor's list (Geno Smith, Nix, Stafford, Young, Ward) is all backup QBs, and none of them beats Goff. You can't stream PHI D/ST because LAR has already played. Save the **$78** for a Week 14 D/ST stream (covered in Tuesday's check-in). Kiner is the drop when you need a spot.
 
 ## Trades
-The engine's ideas haven't changed: Mason or Diggs for Jeanty, Diggs for DeVonta Smith, Tyson + Mason for Mahomes. **Reject all of them.** Jeanty is on bye this week, you're eliminated, and only Week 14 is left. None of these adds more than ~1–2 points for that one game.
+**Reject both engine ideas.** Tyson + Mason for Mahomes, and Mason for Pickens, each add only ~1 point a week. You're eliminated and only Week 14 is left, and you need Mason today.
 
 ## Kicker & defense
-Bates stays. LAR D/ST is final. Plan the Week 14 D/ST stream on Tuesday.
+Keep Bates. LAR D/ST's result is final. Plan the Week 14 stream on Tuesday.
 
 ## Looking ahead
-- **Week 14 is your last game.** Playoffs start in Week 15 without you.
-- Goff projects 21.7 in Week 14. Evans's Achilles needs weekly checks, so keep Allen.
+- Week 14 is your last game. Goff projects 21.7 that week.
+- Keep Allen while Evans's Achilles still needs checking each week.
 
 ## Changes since last report
-- **Since the 2:03 PM flash:** no injury news for Jacobs, Evans or any other starter. Projections are unchanged: you 110.0, them 130.9, win chance 28%.
-- **Since this morning's report:** you dropped Cooper, Jacobs moved from IR to the active roster and into the lineup, and Diggs replaced Tyson. All of this followed earlier advice.
-- **New info:** Dyami Brown is set to return for Washington and Romeo Doubs for New England. Both are minor target competition, for Diggs and against Moore's opponent respectively. Neither changes a call.
-- **Weather:** I couldn't get a fresh forecast this run. This morning's notes still apply: wind and storms for WAS @ TEN and CIN @ CLE.
+- **Jacobs:** went from a "true game-time decision" (~65–70%) to confirmed playing (~93%), per Schefter and CBS this morning.
+- **Evans:** went from "should be ok" (~80%) to expected to play (~90%), per Schefter.
+- **RB2 call flipped to Mason over Judkins.** Mason no longer needs to be held as Jacobs's backup, and the monitor now projects him ahead (Judkins dropped from 11.2 to 10.8, Mason rose to 11.3). Cleveland's forecast is worse: 40–45 mph gusts with rain.
+- Purdy arrived after his travel delay and is cleared to start. Projections are otherwise unchanged (them 130.8, win chance 28%).
 
 ## Sources
-- Sleeper / monitor data (`data/latest.json`), 2026-12-06 00:36 UTC
-- [NFL.com: News roundup, Saturday Dec. 5](https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5): Dec 5
-- [Particle: Jacobs expected to suit up after passing grip test (Rapoport)](https://particle.news/story/josh-jacobs-expected-to-suit-up-for-packers-at-saints-after-passing-grip-test): Dec 4
-- [RotoWire: Josh Jacobs could be game-time call](https://www.rotowire.com/football/headlines/josh-jacobs-injury-could-be-game-time-call-for-sunday-651199): Dec 3
-- [NBC/Rotoworld: Josh Jacobs (finger) questionable to face Saints](https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/josh-jacobs-finger-questionable-to-face-saints): Dec 4
-- [Heavy: Rapoport injury update on Mike Evans](https://heavy.com/sports/nfl/san-francisco-49ers/ian-rapoport-gives-major-injury-update-on-wr-mike-evans/): Dec 4
-- [49ers.com: Purdy set to return, Samuel out vs. Giants](https://49ers.com/news/brock-purdy-set-to-return-deebo-samuel-sr-out-vs-giants-practice-report-sfvsnyg): Dec 4
-- [Yahoo: Week 13 injury tracker (Skattebo out, Nabers questionable)](https://ca.sports.yahoo.com/news/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-malik-nabers-heel-brock-purdy-ankle-questionable-justin-herbert-concussion-clears-protocol-174242783.html): Dec 4–5
-- [PFT: Nabers questionable after missing Friday's practice](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-nabers-questionable-to-play-after-missing-fridays-practice): Dec 4
-- Prior reports: [Sat Dec 5 · Flash 2:03 PM](2026-12-05-flash-1403.md), [Sat Dec 5 · AM](2026-12-05-am.md)
+- Sleeper / monitor data (`data/latest.json`), 2026-12-06 14:36 UTC
+- [RotoWire: Josh Jacobs expected to play Sunday (Schefter)](https://www.rotowire.com/football/headlines/josh-jacobs-injury-expected-to-play-sunday-651622): Dec 6
+- [CBS Sports: Week 13 inactives / injury tracker (live)](https://www.cbssports.com/nfl/news/nfl-week-13-inactives-injury-tracker-latest-news-updates/live/): Dec 6, Jacobs back 8:09 ET, Nabers limping
+- [RotoWire: Mike Evans on track to play Sunday (Schefter)](https://www.rotowire.com/football/headlines/mike-evans-injury-on-track-to-play-sunday-651634): Dec 6
+- [Yahoo: NFL live updates, Purdy expected to play after late flight](https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-13-163138734.html): Dec 5–6
+- [Yahoo: Browns-Bengals wind forecast "got worse again"](https://sports.yahoo.com/nfl/articles/browns-bengals-weather-updates-wind-210002622.html): Dec 5–6
+- [DK Network: Bengals vs. Browns props (CIN -7, 41.5, Judkins 14.5 carries)](https://dknetwork.draftkings.com/2026/12/06/bengals-vs-browns-nfl-player-prop-bets-for-sunday-12-6-26/): Dec 6
+- [Draft Sharks: Mason out-touches Jones in a tight split](https://www.draftsharks.com/fantasy-football-news/84583/jordan-mason-finds-the-end-zone-and-out-touches-aaron-jones-in-a-tight-split): Nov 30
+- [Fantasy Footballers: Nabers questionable for Week 13](https://www.thefantasyfootballers.com/news/651385/malik-nabers-questionable-for-week-13/): Dec 4
+- Prior report: [Sat Dec 5 · PM](2026-12-05-pm.md)
