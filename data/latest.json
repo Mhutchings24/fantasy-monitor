@@ -1,5 +1,5 @@
 {
- "content_hash": "111e89bc5086f422138268489fff6de193a556be",
+ "content_hash": "9da535a74039260d632fe18331296e6c3b9cb270",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -10,7 +10,7 @@
    "adds_24h": 0,
    "name": "Bryce Young",
    "pos": "QB",
-   "proj_4wk": 69.5,
+   "proj_4wk": 69.4,
    "proj_this_week": 14.54,
    "status": null,
    "team": "CAR"
@@ -28,7 +28,7 @@
    "adds_24h": 0,
    "name": "Cam Ward",
    "pos": "QB",
-   "proj_4wk": 66.0,
+   "proj_4wk": 66.1,
    "proj_this_week": 14.54,
    "status": null,
    "team": "TEN"
@@ -53,21 +53,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "J.J. McCarthy",
-   "pos": "QB",
-   "proj_4wk": 58.8,
-   "proj_this_week": 15.41,
-   "status": null,
-   "team": "NYG"
-  },
-  {
-   "adds_24h": 0,
    "name": "Matthew Stafford",
    "pos": "QB",
    "proj_4wk": 58.8,
    "proj_this_week": 11.07,
    "status": "Questionable",
    "team": "LAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "J.J. McCarthy",
+   "pos": "QB",
+   "proj_4wk": 58.8,
+   "proj_this_week": 15.41,
+   "status": null,
+   "team": "NYG"
   },
   {
    "adds_24h": 0,
@@ -214,22 +214,22 @@
    "team": "KC"
   },
   {
-   "adds_24h": 73600,
-   "name": "Elic Ayomanor",
-   "pos": "WR",
-   "proj_4wk": 33.1,
-   "proj_this_week": 7.37,
-   "status": null,
-   "team": "TEN"
-  },
-  {
    "adds_24h": 58284,
    "name": "Darren Waller",
    "pos": "TE",
-   "proj_4wk": 33.0,
+   "proj_4wk": 32.9,
    "proj_this_week": 7.5,
    "status": null,
    "team": "CAR"
+  },
+  {
+   "adds_24h": 73600,
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "proj_4wk": 32.9,
+   "proj_this_week": 7.37,
+   "status": null,
+   "team": "TEN"
   },
   {
    "adds_24h": 0,
@@ -376,15 +376,6 @@
    "team": "HOU"
   },
   {
-   "adds_24h": 53728,
-   "name": "Spencer Rattler",
-   "pos": "QB",
-   "proj_4wk": 30.5,
-   "proj_this_week": 12.87,
-   "status": null,
-   "team": "NO"
-  },
-  {
    "adds_24h": 0,
    "name": "Cairo Santos",
    "pos": "K",
@@ -395,21 +386,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Joey Slye",
-   "pos": "K",
-   "proj_4wk": 30.4,
-   "proj_this_week": 7.43,
-   "status": null,
-   "team": "TEN"
-  },
-  {
-   "adds_24h": 0,
    "name": "Germie Bernard",
    "pos": "WR",
    "proj_4wk": 30.4,
    "proj_this_week": 7.2,
    "status": null,
    "team": "PIT"
+  },
+  {
+   "adds_24h": 53728,
+   "name": "Spencer Rattler",
+   "pos": "QB",
+   "proj_4wk": 30.4,
+   "proj_this_week": 12.87,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -439,15 +430,6 @@
    "team": "LAC"
   },
   {
-   "adds_24h": 75320,
-   "name": "Gunnar Helm",
-   "pos": "TE",
-   "proj_4wk": 30.1,
-   "proj_this_week": 6.75,
-   "status": null,
-   "team": "TEN"
-  },
-  {
    "adds_24h": 0,
    "name": "Charlie Smyth",
    "pos": "K",
@@ -455,6 +437,24 @@
    "proj_this_week": 7.18,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 75320,
+   "name": "Gunnar Helm",
+   "pos": "TE",
+   "proj_4wk": 29.8,
+   "proj_this_week": 6.75,
+   "status": null,
+   "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Joey Slye",
+   "pos": "K",
+   "proj_4wk": 29.8,
+   "proj_this_week": 7.43,
+   "status": null,
+   "team": "TEN"
   },
   {
    "adds_24h": 58464,
@@ -844,7 +844,7 @@
    "team": "DAL"
   }
  ],
- "generated_at": "2026-12-06T18:49:46Z",
+ "generated_at": "2026-12-06T18:54:51Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1050,7 +1050,7 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.361,
+    "first_seed_odds": 0.357,
     "losses": 4,
     "mine": false,
     "pa": 1558.22,
@@ -1060,7 +1060,7 @@
     "proj_avg": 127.4,
     "proj_by_week": {
      "13": 124.76,
-     "14": 113.91,
+     "14": 113.77,
      "15": 135.9,
      "16": 135.17
     },
@@ -1071,7 +1071,7 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.526,
+    "first_seed_odds": 0.538,
     "losses": 4,
     "mine": false,
     "pa": 1538.22,
@@ -1092,17 +1092,17 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.112,
+    "first_seed_odds": 0.104,
     "losses": 5,
     "mine": false,
     "pa": 1489.66,
     "pf": 1618.94,
     "playoff_odds": 0.999,
     "power_rank": 3,
-    "proj_avg": 132.4,
+    "proj_avg": 131.8,
     "proj_by_week": {
      "13": 127.62,
-     "14": 139.18,
+     "14": 136.41,
      "15": 128.6,
      "16": 134.4
     },
@@ -1118,12 +1118,12 @@
     "mine": false,
     "pa": 1380.82,
     "pf": 1426.72,
-    "playoff_odds": 0.912,
+    "playoff_odds": 0.904,
     "power_rank": 6,
-    "proj_avg": 123.5,
+    "proj_avg": 123.0,
     "proj_by_week": {
      "13": 115.82,
-     "14": 125.68,
+     "14": 123.66,
      "15": 123.56,
      "16": 128.93
     },
@@ -1139,12 +1139,12 @@
     "mine": false,
     "pa": 1438.58,
     "pf": 1426.18,
-    "playoff_odds": 0.925,
+    "playoff_odds": 0.924,
     "power_rank": 5,
-    "proj_avg": 126.1,
+    "proj_avg": 126.3,
     "proj_by_week": {
      "13": 119.35,
-     "14": 122.47,
+     "14": 123.06,
      "15": 132.1,
      "16": 130.62
     },
@@ -1162,10 +1162,10 @@
     "pf": 1470.78,
     "playoff_odds": 0.657,
     "power_rank": 8,
-    "proj_avg": 118.6,
+    "proj_avg": 118.5,
     "proj_by_week": {
      "13": 117.05,
-     "14": 122.26,
+     "14": 121.81,
      "15": 119.76,
      "16": 115.28
     },
@@ -1181,12 +1181,12 @@
     "mine": false,
     "pa": 1554.9,
     "pf": 1546.44,
-    "playoff_odds": 0.429,
+    "playoff_odds": 0.436,
     "power_rank": 2,
     "proj_avg": 134.8,
     "proj_by_week": {
      "13": 138.45,
-     "14": 113.78,
+     "14": 113.89,
      "15": 146.2,
      "16": 140.57
     },
@@ -1202,12 +1202,12 @@
     "mine": false,
     "pa": 1554.54,
     "pf": 1376.52,
-    "playoff_odds": 0.064,
+    "playoff_odds": 0.067,
     "power_rank": 7,
-    "proj_avg": 122.1,
+    "proj_avg": 122.2,
     "proj_by_week": {
      "13": 120.78,
-     "14": 111.87,
+     "14": 112.11,
      "15": 127.17,
      "16": 128.59
     },
@@ -1225,10 +1225,10 @@
     "pf": 1451.24,
     "playoff_odds": 0.014,
     "power_rank": 9,
-    "proj_avg": 117.3,
+    "proj_avg": 117.0,
     "proj_by_week": {
      "13": 115.58,
-     "14": 116.14,
+     "14": 114.74,
      "15": 120.38,
      "16": 117.11
     },
@@ -1246,10 +1246,10 @@
     "pf": 1301.9,
     "playoff_odds": 0.0,
     "power_rank": 10,
-    "proj_avg": 114.1,
+    "proj_avg": 113.3,
     "proj_by_week": {
      "13": 116.14,
-     "14": 114.14,
+     "14": 110.88,
      "15": 113.98,
      "16": 112.07
     },
@@ -1285,7 +1285,7 @@
    "pos": "K",
    "proj_by_week": {
     "13": 8.51,
-    "14": 10.25,
+    "14": 9.5,
     "15": 8.23,
     "16": 8.72
    },
@@ -1300,7 +1300,7 @@
    "pos": "QB",
    "proj_by_week": {
     "13": 19.84,
-    "14": 21.92,
+    "14": 19.41,
     "15": 16.88,
     "16": 19.43
    },
@@ -1450,7 +1450,7 @@
    "pos": "WR",
    "proj_by_week": {
     "13": 9.66,
-    "14": 10.3,
+    "14": 10.2,
     "15": 10.99,
     "16": 12.22
    },
@@ -1519,6 +1519,53 @@
   {
    "get": [
     {
+     "name": "Patrick Mahomes",
+     "pid": "4046",
+     "pos": "QB",
+     "ros_per_week": 20.1,
+     "status": null,
+     "team": "KC"
+    }
+   ],
+   "give": [
+    {
+     "name": "Jordyn Tyson",
+     "pid": "13281",
+     "pos": "WR",
+     "ros_per_week": 10.8,
+     "status": null,
+     "team": "NO"
+    },
+    {
+     "name": "Jordan Mason",
+     "pid": "8408",
+     "pos": "RB",
+     "ros_per_week": 10.0,
+     "status": null,
+     "team": "MIN"
+    }
+   ],
+   "likelihood": "Possible",
+   "partner": "Bradsgay",
+   "partner_roster_id": 9,
+   "summary": "Give Jordyn Tyson + Jordan Mason, get Patrick Mahomes from Bradsgay: +1.4 pts/week for you, +0.2 for them.",
+   "their_gain_per_week": 0.2,
+   "value_ratio": 0.96,
+   "why_them": [
+    "Jordyn Tyson would start 1 of 5 weeks for them",
+    "Jordan Mason would start 0 of 5 weeks for them",
+    "Patrick Mahomes only starts 0 of 5 weeks on their roster"
+   ],
+   "why_you": [
+    "Patrick Mahomes would start 3 of 5 weeks for you",
+    "Jordyn Tyson starts only 1 of 5 weeks for you",
+    "Jordan Mason starts only 1 of 5 weeks for you"
+   ],
+   "your_gain_per_week": 1.4
+  },
+  {
+   "get": [
+    {
      "name": "DeVonta Smith",
      "pid": "7525",
      "pos": "WR",
@@ -1556,53 +1603,6 @@
   {
    "get": [
     {
-     "name": "Patrick Mahomes",
-     "pid": "4046",
-     "pos": "QB",
-     "ros_per_week": 20.1,
-     "status": null,
-     "team": "KC"
-    }
-   ],
-   "give": [
-    {
-     "name": "Jordyn Tyson",
-     "pid": "13281",
-     "pos": "WR",
-     "ros_per_week": 10.9,
-     "status": null,
-     "team": "NO"
-    },
-    {
-     "name": "Jordan Mason",
-     "pid": "8408",
-     "pos": "RB",
-     "ros_per_week": 10.0,
-     "status": null,
-     "team": "MIN"
-    }
-   ],
-   "likelihood": "Possible",
-   "partner": "Bradsgay",
-   "partner_roster_id": 9,
-   "summary": "Give Jordyn Tyson + Jordan Mason, get Patrick Mahomes from Bradsgay: +1.2 pts/week for you, +0.2 for them.",
-   "their_gain_per_week": 0.2,
-   "value_ratio": 0.96,
-   "why_them": [
-    "Jordyn Tyson would start 1 of 5 weeks for them",
-    "Jordan Mason would start 0 of 5 weeks for them",
-    "Patrick Mahomes only starts 0 of 5 weeks on their roster"
-   ],
-   "why_you": [
-    "Patrick Mahomes would start 2 of 5 weeks for you",
-    "Jordyn Tyson starts only 1 of 5 weeks for you",
-    "Jordan Mason starts only 1 of 5 weeks for you"
-   ],
-   "your_gain_per_week": 1.2
-  },
-  {
-   "get": [
-    {
      "name": "George Pickens",
      "pid": "8137",
      "pos": "WR",
@@ -1616,7 +1616,7 @@
      "name": "Jordyn Tyson",
      "pid": "13281",
      "pos": "WR",
-     "ros_per_week": 10.9,
+     "ros_per_week": 10.8,
      "status": null,
      "team": "NO"
     }
@@ -1635,6 +1635,43 @@
     "Jordyn Tyson starts only 1 of 5 weeks for you"
    ],
    "your_gain_per_week": 1.1
+  },
+  {
+   "get": [
+    {
+     "name": "Patrick Mahomes",
+     "pid": "4046",
+     "pos": "QB",
+     "ros_per_week": 20.1,
+     "status": null,
+     "team": "KC"
+    }
+   ],
+   "give": [
+    {
+     "name": "Jared Goff",
+     "pid": "3163",
+     "pos": "QB",
+     "ros_per_week": 19.2,
+     "status": null,
+     "team": "DET"
+    }
+   ],
+   "likelihood": "Possible",
+   "partner": "Bradsgay",
+   "partner_roster_id": 9,
+   "summary": "Give Jared Goff, get Patrick Mahomes from Bradsgay: +1.0 pts/week for you, +0.0 for them.",
+   "their_gain_per_week": 0.0,
+   "value_ratio": 1.05,
+   "why_them": [
+    "Jared Goff would start 1 of 5 weeks for them",
+    "Patrick Mahomes only starts 0 of 5 weeks on their roster"
+   ],
+   "why_you": [
+    "Patrick Mahomes would start 5 of 5 weeks for you",
+    "Jared Goff starts 5 of 5 weeks for you"
+   ],
+   "your_gain_per_week": 1.0
   }
  ],
  "waivers": [
@@ -1705,7 +1742,7 @@
    "pos": "QB",
    "proj_by_week": {
     "13": 14.54,
-    "14": 18.71,
+    "14": 18.6,
     "15": 18.59,
     "16": 17.68
    },
@@ -1724,7 +1761,7 @@
    "pos": "QB",
    "proj_by_week": {
     "13": 14.54,
-    "14": 16.49,
+    "14": 16.64,
     "15": 17.61,
     "16": 17.33
    },
