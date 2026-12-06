@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-06T19:04:59Z UTC
+Week 13 · record 3-9 · updated 2026-12-06T19:10:04Z UTC
 
 ## Lineup check
 Current lineup projects **115.7**, best possible **116.1**.
@@ -65,5 +65,5 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Rico Dowdle | RB | PIT | bench |  | 8.9 | 8.3 | 7.8 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 5.2 | 4.8 | 4.0 | 4.4 |
 | Jordyn Tyson | WR | NO | bench |  | 9.7 | 10.2 | 11.0 | 12.2 |
-| Keenan Allen | WR | SF | bench |  | 9.3 | 6.1 | 7.2 | 6.2 |
+| Keenan Allen | WR | SF | bench | Questionable | 7.9 | 6.1 | 7.2 | 6.2 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 | 0.0 | 0.0 |
