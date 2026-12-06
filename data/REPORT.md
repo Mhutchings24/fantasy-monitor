@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-06T02:30:05Z UTC
+Week 13 · record 3-9 · updated 2026-12-06T02:35:08Z UTC
 
 ## Lineup check
-Current lineup projects **110.4**, best possible **110.9**.
+Current lineup projects **110.3**, best possible **110.9**.
 
 - 🔁 Start Jordan Mason (RB, MIN) (11.3) over Josh Jacobs (RB, GB) (10.8)
 
@@ -14,7 +14,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Geno Smith | QB | NYJ | Corey Kiner | +2.4 | +0.0 | 0 |
-| Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 20,376 |
+| Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 19,380 |
 | Matthew Stafford (Questionable) | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.7 | +0.0 | 0 |
@@ -22,7 +22,7 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 **DEF stream this week:** add CIN D/ST for LAR D/ST (+2.2 pts this week)
 
 ## This week's matchup
-vs **Glizzy Globbler ** (5-7): you **110.4** – 130.9 projected · win chance **28%**
+vs **Glizzy Globbler ** (5-7): you **110.3** – 130.9 projected · win chance **28%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
