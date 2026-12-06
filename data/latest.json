@@ -1,5 +1,5 @@
 {
- "content_hash": "a8de5d5fce78949bfb126efea6aa71c2f8cdf699",
+ "content_hash": "14390e17bd2811e98c47e4554642ab5e9d5b8e8e",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -268,15 +268,6 @@
    "team": "NE"
   },
   {
-   "adds_24h": 0,
-   "name": "Ryan Fitzgerald",
-   "pos": "K",
-   "proj_4wk": 31.7,
-   "proj_this_week": 7.23,
-   "status": null,
-   "team": "CAR"
-  },
-  {
    "adds_24h": 75304,
    "name": "Romeo Doubs",
    "pos": "WR",
@@ -284,6 +275,15 @@
    "proj_this_week": 6.3,
    "status": "Questionable",
    "team": "NE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Ryan Fitzgerald",
+   "pos": "K",
+   "proj_4wk": 31.7,
+   "proj_this_week": 7.23,
+   "status": null,
+   "team": "CAR"
   },
   {
    "adds_24h": 0,
@@ -322,15 +322,6 @@
    "team": "HOU"
   },
   {
-   "adds_24h": 31700,
-   "name": "Trey Smack",
-   "pos": "K",
-   "proj_4wk": 31.0,
-   "proj_this_week": 8.25,
-   "status": null,
-   "team": "GB"
-  },
-  {
    "adds_24h": 0,
    "name": "Konata Mumpfield",
    "pos": "WR",
@@ -338,6 +329,15 @@
    "proj_this_week": 8.59,
    "status": null,
    "team": "LAR"
+  },
+  {
+   "adds_24h": 31700,
+   "name": "Trey Smack",
+   "pos": "K",
+   "proj_4wk": 31.0,
+   "proj_this_week": 8.25,
+   "status": null,
+   "team": "GB"
   },
   {
    "adds_24h": 0,
@@ -665,21 +665,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Andy Borregales",
-   "pos": "K",
-   "proj_4wk": 26.5,
-   "proj_this_week": 6.5,
-   "status": null,
-   "team": "NE"
-  },
-  {
-   "adds_24h": 0,
    "name": "KC D/ST",
    "pos": "DEF",
    "proj_4wk": 26.5,
    "proj_this_week": 7.34,
    "status": null,
    "team": "KC"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Andy Borregales",
+   "pos": "K",
+   "proj_4wk": 26.5,
+   "proj_this_week": 6.5,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 23804,
@@ -853,7 +853,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-12-06T01:54:40Z",
+ "generated_at": "2026-12-06T01:59:43Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
