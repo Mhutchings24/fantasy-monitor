@@ -1,5 +1,5 @@
 {
- "content_hash": "29d27c1fc516ccd5a4ebe4f4b1875d4f0f684f19",
+ "content_hash": "4df9c4bb1070be326b4e765d707e4a077d1b59eb",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -7,7 +7,7 @@
  },
  "free_agents": [
   {
-   "adds_24h": 11976,
+   "adds_24h": 11752,
    "name": "Bryce Young",
    "pos": "QB",
    "proj_4wk": 69.6,
@@ -16,7 +16,7 @@
    "team": "CAR"
   },
   {
-   "adds_24h": 19218,
+   "adds_24h": 17988,
    "name": "Bo Nix",
    "pos": "QB",
    "proj_4wk": 66.8,
@@ -46,7 +46,7 @@
    "adds_24h": 0,
    "name": "Justin Herbert",
    "pos": "QB",
-   "proj_4wk": 61.3,
+   "proj_4wk": 61.8,
    "proj_this_week": 13.72,
    "status": null,
    "team": "LAC"
@@ -73,13 +73,13 @@
    "adds_24h": 0,
    "name": "Joe Milton",
    "pos": "QB",
-   "proj_4wk": 54.9,
+   "proj_4wk": 55.0,
    "proj_this_week": 15.57,
    "status": null,
    "team": "PHI"
   },
   {
-   "adds_24h": 159320,
+   "adds_24h": 147944,
    "name": "Shedeur Sanders",
    "pos": "QB",
    "proj_4wk": 54.4,
@@ -106,10 +106,10 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 22624,
+   "adds_24h": 21680,
    "name": "Fernando Mendoza",
    "pos": "QB",
-   "proj_4wk": 49.9,
+   "proj_4wk": 49.8,
    "proj_this_week": 0.0,
    "status": null,
    "team": "LV"
@@ -118,7 +118,7 @@
    "adds_24h": 0,
    "name": "Ladd McConkey",
    "pos": "WR",
-   "proj_4wk": 48.2,
+   "proj_4wk": 48.4,
    "proj_this_week": 11.95,
    "status": null,
    "team": "LAC"
@@ -127,7 +127,7 @@
    "adds_24h": 0,
    "name": "Mason Rudolph",
    "pos": "QB",
-   "proj_4wk": 47.9,
+   "proj_4wk": 47.8,
    "proj_this_week": 11.57,
    "status": null,
    "team": "PIT"
@@ -151,7 +151,7 @@
    "team": "CLE"
   },
   {
-   "adds_24h": 12593,
+   "adds_24h": 12397,
    "name": "Dalton Kincaid",
    "pos": "TE",
    "proj_4wk": 38.7,
@@ -169,7 +169,7 @@
    "team": "BAL"
   },
   {
-   "adds_24h": 13716,
+   "adds_24h": 12087,
    "name": "Jordan Addison",
    "pos": "WR",
    "proj_4wk": 37.3,
@@ -205,7 +205,7 @@
    "team": "NE"
   },
   {
-   "adds_24h": 40914,
+   "adds_24h": 40851,
    "name": "Darren Waller",
    "pos": "TE",
    "proj_4wk": 33.0,
@@ -242,6 +242,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Tre' Harris",
+   "pos": "WR",
+   "proj_4wk": 32.1,
+   "proj_this_week": 7.45,
+   "status": null,
+   "team": "LAC"
+  },
+  {
+   "adds_24h": 0,
    "name": "Hunter Henry",
    "pos": "TE",
    "proj_4wk": 32.0,
@@ -250,16 +259,7 @@
    "team": "NE"
   },
   {
-   "adds_24h": 0,
-   "name": "Tre' Harris",
-   "pos": "WR",
-   "proj_4wk": 32.0,
-   "proj_this_week": 7.45,
-   "status": null,
-   "team": "LAC"
-  },
-  {
-   "adds_24h": 10340,
+   "adds_24h": 9875,
    "name": "Dylan Sampson",
    "pos": "RB",
    "proj_4wk": 31.9,
@@ -289,13 +289,13 @@
    "adds_24h": 0,
    "name": "Chris Boswell",
    "pos": "K",
-   "proj_4wk": 31.6,
+   "proj_4wk": 31.5,
    "proj_this_week": 7.95,
    "status": null,
    "team": "PIT"
   },
   {
-   "adds_24h": 14316,
+   "adds_24h": 13556,
    "name": "Trey Smack",
    "pos": "K",
    "proj_4wk": 31.4,
@@ -304,7 +304,7 @@
    "team": "GB"
   },
   {
-   "adds_24h": 21170,
+   "adds_24h": 20478,
    "name": "CHI D/ST",
    "pos": "DEF",
    "proj_4wk": 31.2,
@@ -322,7 +322,7 @@
    "team": "HOU"
   },
   {
-   "adds_24h": 9800,
+   "adds_24h": 9088,
    "name": "Spencer Rattler",
    "pos": "QB",
    "proj_4wk": 31.0,
@@ -331,7 +331,7 @@
    "team": "NO"
   },
   {
-   "adds_24h": 9873,
+   "adds_24h": 9504,
    "name": "Konata Mumpfield",
    "pos": "WR",
    "proj_4wk": 30.9,
@@ -397,7 +397,7 @@
    "adds_24h": 0,
    "name": "Germie Bernard",
    "pos": "WR",
-   "proj_4wk": 30.4,
+   "proj_4wk": 30.3,
    "proj_this_week": 7.2,
    "status": null,
    "team": "PIT"
@@ -413,21 +413,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cameron Dicker",
-   "pos": "K",
-   "proj_4wk": 30.2,
-   "proj_this_week": 7.55,
-   "status": null,
-   "team": "LAC"
-  },
-  {
-   "adds_24h": 0,
    "name": "DeMario Douglas",
    "pos": "WR",
    "proj_4wk": 30.2,
    "proj_this_week": 7.58,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cameron Dicker",
+   "pos": "K",
+   "proj_4wk": 30.2,
+   "proj_this_week": 7.55,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -460,7 +460,7 @@
    "adds_24h": 0,
    "name": "Pat Freiermuth",
    "pos": "TE",
-   "proj_4wk": 30.0,
+   "proj_4wk": 29.9,
    "proj_this_week": 7.07,
    "status": null,
    "team": "PIT"
@@ -475,7 +475,7 @@
    "team": "HOU"
   },
   {
-   "adds_24h": 10376,
+   "adds_24h": 9740,
    "name": "SEA D/ST",
    "pos": "DEF",
    "proj_4wk": 29.2,
@@ -484,7 +484,7 @@
    "team": "SEA"
   },
   {
-   "adds_24h": 12096,
+   "adds_24h": 11655,
    "name": "Brenton Strange",
    "pos": "TE",
    "proj_4wk": 29.2,
@@ -512,15 +512,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Tre Tucker",
-   "pos": "WR",
-   "proj_4wk": 28.6,
-   "proj_this_week": 0.0,
-   "status": null,
-   "team": "LV"
-  },
-  {
-   "adds_24h": 0,
    "name": "Andre Szmyt",
    "pos": "K",
    "proj_4wk": 28.6,
@@ -539,6 +530,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Tre Tucker",
+   "pos": "WR",
+   "proj_4wk": 28.6,
+   "proj_this_week": 0.0,
+   "status": null,
+   "team": "LV"
+  },
+  {
+   "adds_24h": 0,
    "name": "Jake Elliott",
    "pos": "K",
    "proj_4wk": 28.6,
@@ -547,7 +547,7 @@
    "team": "PHI"
   },
   {
-   "adds_24h": 20991,
+   "adds_24h": 20721,
    "name": "Audric Estime",
    "pos": "RB",
    "proj_4wk": 28.4,
@@ -592,7 +592,7 @@
    "team": "ATL"
   },
   {
-   "adds_24h": 12885,
+   "adds_24h": 12425,
    "name": "Matt Gay",
    "pos": "K",
    "proj_4wk": 27.3,
@@ -619,7 +619,7 @@
    "team": "KC"
   },
   {
-   "adds_24h": 19848,
+   "adds_24h": 19056,
    "name": "Cade Otton",
    "pos": "TE",
    "proj_4wk": 26.7,
@@ -637,16 +637,7 @@
    "team": "NE"
   },
   {
-   "adds_24h": 11628,
-   "name": "JAX D/ST",
-   "pos": "DEF",
-   "proj_4wk": 26.6,
-   "proj_this_week": 5.64,
-   "status": null,
-   "team": "JAX"
-  },
-  {
-   "adds_24h": 62514,
+   "adds_24h": 55800,
    "name": "Cooper Kupp",
    "pos": "WR",
    "proj_4wk": 26.6,
@@ -655,7 +646,16 @@
    "team": "SEA"
   },
   {
-   "adds_24h": 66619,
+   "adds_24h": 11322,
+   "name": "JAX D/ST",
+   "pos": "DEF",
+   "proj_4wk": 26.6,
+   "proj_this_week": 5.64,
+   "status": null,
+   "team": "JAX"
+  },
+  {
+   "adds_24h": 65086,
    "name": "CLE D/ST",
    "pos": "DEF",
    "proj_4wk": 26.4,
@@ -700,7 +700,7 @@
    "team": "MIA"
   },
   {
-   "adds_24h": 19232,
+   "adds_24h": 18680,
    "name": "Marvin Harrison Jr.",
    "pos": "WR",
    "proj_4wk": 25.7,
@@ -727,7 +727,7 @@
    "team": "LAR"
   },
   {
-   "adds_24h": 275303,
+   "adds_24h": 267281,
    "name": "Sione Vaki",
    "pos": "RB",
    "proj_4wk": 13.2,
@@ -736,7 +736,7 @@
    "team": "DET"
   },
   {
-   "adds_24h": 200835,
+   "adds_24h": 184842,
    "name": "Emanuel Wilson",
    "pos": "RB",
    "proj_4wk": 15.9,
@@ -745,7 +745,7 @@
    "team": "SEA"
   },
   {
-   "adds_24h": 63392,
+   "adds_24h": 58898,
    "name": "Eli Raridon",
    "pos": "TE",
    "proj_4wk": 18.0,
@@ -754,7 +754,7 @@
    "team": "NE"
   },
   {
-   "adds_24h": 45784,
+   "adds_24h": 44232,
    "name": "Isiah Pacheco",
    "pos": "RB",
    "proj_4wk": 0.0,
@@ -763,16 +763,7 @@
    "team": "DET"
   },
   {
-   "adds_24h": 32517,
-   "name": "Devin Singletary",
-   "pos": "RB",
-   "proj_4wk": 19.7,
-   "proj_this_week": 10.26,
-   "status": null,
-   "team": "NYG"
-  },
-  {
-   "adds_24h": 30288,
+   "adds_24h": 30196,
    "name": "Kedon Slovis",
    "pos": "QB",
    "proj_4wk": 13.1,
@@ -781,7 +772,16 @@
    "team": "ARI"
   },
   {
-   "adds_24h": 21972,
+   "adds_24h": 30177,
+   "name": "Devin Singletary",
+   "pos": "RB",
+   "proj_4wk": 19.7,
+   "proj_this_week": 10.26,
+   "status": null,
+   "team": "NYG"
+  },
+  {
+   "adds_24h": 20724,
    "name": "Marcus Mariota",
    "pos": "QB",
    "proj_4wk": 0.0,
@@ -790,7 +790,7 @@
    "team": "WAS"
   },
   {
-   "adds_24h": 19503,
+   "adds_24h": 17946,
    "name": "Jerry Jeudy",
    "pos": "WR",
    "proj_4wk": 17.6,
@@ -799,7 +799,7 @@
    "team": "CLE"
   },
   {
-   "adds_24h": 17706,
+   "adds_24h": 17280,
    "name": "LV D/ST",
    "pos": "DEF",
    "proj_4wk": 20.9,
@@ -808,7 +808,7 @@
    "team": "LV"
   },
   {
-   "adds_24h": 15480,
+   "adds_24h": 14104,
    "name": "Ryan Flournoy",
    "pos": "WR",
    "proj_4wk": 23.9,
@@ -817,7 +817,7 @@
    "team": "DAL"
   },
   {
-   "adds_24h": 11098,
+   "adds_24h": 10822,
    "name": "Xavier Restrepo",
    "pos": "WR",
    "proj_4wk": 16.9,
@@ -826,16 +826,16 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 10304,
+   "adds_24h": 9933,
    "name": "Xavier Hutchinson",
    "pos": "WR",
-   "proj_4wk": 20.8,
+   "proj_4wk": 20.7,
    "proj_this_week": 4.92,
    "status": null,
    "team": "HOU"
   },
   {
-   "adds_24h": 9885,
+   "adds_24h": 9420,
    "name": "Ameer Abdullah",
    "pos": "RB",
    "proj_4wk": 8.4,
@@ -844,7 +844,7 @@
    "team": "JAX"
   }
  ],
- "generated_at": "2026-12-07T23:41:52Z",
+ "generated_at": "2026-12-07T23:51:41Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1050,18 +1050,18 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.34,
+    "first_seed_odds": 0.336,
     "losses": 4,
     "mine": false,
     "pa": 1558.22,
     "pf": 1657.76,
     "playoff_odds": 1.0,
     "power_rank": 5,
-    "proj_avg": 126.2,
+    "proj_avg": 125.1,
     "proj_by_week": {
      "13": 122.94,
-     "14": 112.18,
-     "15": 135.14,
+     "14": 110.99,
+     "15": 132.26,
      "16": 134.4
     },
     "rank": 1,
@@ -1071,7 +1071,7 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.565,
+    "first_seed_odds": 0.567,
     "losses": 4,
     "mine": false,
     "pa": 1538.22,
@@ -1081,7 +1081,7 @@
     "proj_avg": 137.2,
     "proj_by_week": {
      "13": 125.11,
-     "14": 142.64,
+     "14": 142.48,
      "15": 139.55,
      "16": 141.63
     },
@@ -1092,7 +1092,7 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.095,
+    "first_seed_odds": 0.098,
     "losses": 5,
     "mine": false,
     "pa": 1489.66,
@@ -1118,12 +1118,12 @@
     "mine": false,
     "pa": 1380.82,
     "pf": 1426.72,
-    "playoff_odds": 0.908,
+    "playoff_odds": 0.906,
     "power_rank": 6,
-    "proj_avg": 122.8,
+    "proj_avg": 122.7,
     "proj_by_week": {
      "13": 115.7,
-     "14": 122.91,
+     "14": 122.78,
      "15": 123.56,
      "16": 128.93
     },
@@ -1139,12 +1139,12 @@
     "mine": false,
     "pa": 1438.58,
     "pf": 1426.18,
-    "playoff_odds": 0.936,
+    "playoff_odds": 0.939,
     "power_rank": 4,
-    "proj_avg": 126.4,
+    "proj_avg": 126.5,
     "proj_by_week": {
      "13": 119.47,
-     "14": 123.42,
+     "14": 123.7,
      "15": 132.1,
      "16": 130.62
     },
@@ -1160,7 +1160,7 @@
     "mine": false,
     "pa": 1455.04,
     "pf": 1470.78,
-    "playoff_odds": 0.7,
+    "playoff_odds": 0.697,
     "power_rank": 8,
     "proj_avg": 119.8,
     "proj_by_week": {
@@ -1181,12 +1181,12 @@
     "mine": false,
     "pa": 1554.9,
     "pf": 1546.44,
-    "playoff_odds": 0.39,
+    "playoff_odds": 0.393,
     "power_rank": 2,
-    "proj_avg": 133.6,
+    "proj_avg": 133.9,
     "proj_by_week": {
      "13": 136.04,
-     "14": 111.69,
+     "14": 112.87,
      "15": 146.12,
      "16": 140.5
     },
@@ -1202,7 +1202,7 @@
     "mine": false,
     "pa": 1554.54,
     "pf": 1376.52,
-    "playoff_odds": 0.054,
+    "playoff_odds": 0.053,
     "power_rank": 7,
     "proj_avg": 119.8,
     "proj_by_week": {
@@ -1225,11 +1225,11 @@
     "pf": 1451.24,
     "playoff_odds": 0.013,
     "power_rank": 9,
-    "proj_avg": 116.9,
+    "proj_avg": 117.3,
     "proj_by_week": {
      "13": 115.32,
-     "14": 114.72,
-     "15": 120.38,
+     "14": 115.41,
+     "15": 121.35,
      "16": 117.11
     },
     "rank": 9,
@@ -1249,7 +1249,7 @@
     "proj_avg": 113.7,
     "proj_by_week": {
      "13": 116.29,
-     "14": 112.58,
+     "14": 112.59,
      "15": 113.98,
      "16": 111.98
     },
@@ -1390,7 +1390,7 @@
    "pos": "WR",
    "proj_by_week": {
     "13": 12.72,
-    "14": 12.43,
+    "14": 12.44,
     "15": 12.98,
     "16": 12.13
    },
@@ -1435,7 +1435,7 @@
    "pos": "RB",
    "proj_by_week": {
     "13": 0.0,
-    "14": 8.27,
+    "14": 8.25,
     "15": 7.76,
     "16": 9.71
    },
@@ -1590,7 +1590,7 @@
    "status": null,
    "stream": false,
    "team": "DEN",
-   "trending_adds_24h": 19218
+   "trending_adds_24h": 17988
   },
   {
    "drop": "12491",
@@ -1602,7 +1602,7 @@
    "pos": "QB",
    "proj_by_week": {
     "13": 11.07,
-    "14": 14.63,
+    "14": 14.67,
     "15": 18.62,
     "16": 14.14
    },
@@ -1628,7 +1628,7 @@
    "status": null,
    "stream": false,
    "team": "CAR",
-   "trending_adds_24h": 11976
+   "trending_adds_24h": 11752
   },
   {
    "drop": "12491",
@@ -1640,7 +1640,7 @@
    "pos": "WR",
    "proj_by_week": {
     "13": 11.95,
-    "14": 11.95,
+    "14": 12.1,
     "15": 11.46,
     "16": 12.87
    },
