@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-07T22:56:21Z UTC
+Week 13 · record 3-9 · updated 2026-12-07T23:01:25Z UTC
 
 ## Lineup check
 Current lineup projects **114.2**, best possible **116.3**.
@@ -14,9 +14,9 @@ Gain = extra projected starting points over weeks 13–16 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | Geno Smith | QB | NYJ | Corey Kiner | +2.4 | +0.0 | 0 |
-| Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 18,936 |
+| Bo Nix | QB | DEN | Corey Kiner | +2.0 | +0.0 | 19,002 |
 | Matthew Stafford (Questionable) | QB | LAR | Corey Kiner | +1.7 | +0.0 | 0 |
-| Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 11,708 |
+| Bryce Young | QB | CAR | Corey Kiner | +1.7 | +0.0 | 11,788 |
 | Ladd McConkey | WR | LAC | Corey Kiner | +0.7 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.7 | +0.0 | 0 |
 
@@ -31,7 +31,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Bradsgay | 8-4 | 1657.8 | 1558.2 | 5 | 126.2 | 100% |
-| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 137.3 | 100% |
+| 2 | Atticus Dean | 8-4 | 1650.3 | 1538.2 | 1 | 137.2 | 100% |
 | 3 | Gibbs me Nabers 😵‍💫 | 7-5 | 1618.9 | 1489.7 | 3 | 130.7 | 100% |
 | 4 | Monangynecologist | 7-5 | 1426.7 | 1380.8 | 6 | 122.8 | 91% |
 | 5 | I’m stuck Step Burrow | 7-5 | 1426.2 | 1438.6 | 4 | 126.4 | 94% |
@@ -44,7 +44,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Possible** · Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.2 pts/week for you, -0.2 for them.
+- **Possible** · Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.1 pts/week for you, -0.2 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 13 | Wk 14 | Wk 15 | Wk 16 |
