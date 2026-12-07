@@ -1,5 +1,5 @@
 {
- "content_hash": "e2b9043ec32c65ef096ddce0d4fbc6c5050b6ec1",
+ "content_hash": "29d27c1fc516ccd5a4ebe4f4b1875d4f0f684f19",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -160,15 +160,6 @@
    "team": "BUF"
   },
   {
-   "adds_24h": 13716,
-   "name": "Jordan Addison",
-   "pos": "WR",
-   "proj_4wk": 38.5,
-   "proj_this_week": 8.33,
-   "status": null,
-   "team": "MIN"
-  },
-  {
    "adds_24h": 0,
    "name": "Jacoby Brissett",
    "pos": "QB",
@@ -176,6 +167,15 @@
    "proj_this_week": 0.0,
    "status": null,
    "team": "BAL"
+  },
+  {
+   "adds_24h": 13716,
+   "name": "Jordan Addison",
+   "pos": "WR",
+   "proj_4wk": 37.3,
+   "proj_this_week": 7.08,
+   "status": "Questionable",
+   "team": "MIN"
   },
   {
    "adds_24h": 0,
@@ -512,21 +512,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Andre Szmyt",
-   "pos": "K",
-   "proj_4wk": 28.6,
-   "proj_this_week": 6.7,
-   "status": null,
-   "team": "CLE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Tre Tucker",
    "pos": "WR",
    "proj_4wk": 28.6,
    "proj_this_week": 0.0,
    "status": null,
    "team": "LV"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Andre Szmyt",
+   "pos": "K",
+   "proj_4wk": 28.6,
+   "proj_this_week": 6.7,
+   "status": null,
+   "team": "CLE"
   },
   {
    "adds_24h": 0,
@@ -844,7 +844,7 @@
    "team": "JAX"
   }
  ],
- "generated_at": "2026-12-07T23:36:48Z",
+ "generated_at": "2026-12-07T23:41:52Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
