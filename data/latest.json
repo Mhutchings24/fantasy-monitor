@@ -1,5 +1,5 @@
 {
- "content_hash": "5d544b6f7c8c7d70557387862eb986d823e4af06",
+ "content_hash": "ada04170ee4487c455113d2b1704eb8bb0406b7f",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -511,15 +511,6 @@
    "team": "IND"
   },
   {
-   "adds_24h": 65317,
-   "name": "Jake Elliott",
-   "pos": "K",
-   "proj_4wk": 28.7,
-   "proj_this_week": 7.6,
-   "status": null,
-   "team": "PHI"
-  },
-  {
    "adds_24h": 0,
    "name": "Andre Szmyt",
    "pos": "K",
@@ -527,6 +518,15 @@
    "proj_this_week": 6.7,
    "status": null,
    "team": "CLE"
+  },
+  {
+   "adds_24h": 65317,
+   "name": "Jake Elliott",
+   "pos": "K",
+   "proj_4wk": 28.7,
+   "proj_this_week": 7.6,
+   "status": null,
+   "team": "PHI"
   },
   {
    "adds_24h": 0,
@@ -871,7 +871,7 @@
    "team": "BUF"
   }
  ],
- "generated_at": "2026-12-07T01:13:27Z",
+ "generated_at": "2026-12-07T01:18:31Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
