@@ -1,5 +1,5 @@
 {
- "content_hash": "96da41316b1e4a91377d4554cab0e2943df9f363",
+ "content_hash": "ca10a1d54422610f638b3f0c319576315361a32c",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -127,8 +127,8 @@
    "adds_24h": 0,
    "name": "Mason Rudolph",
    "pos": "QB",
-   "proj_4wk": 47.7,
-   "proj_this_week": 11.43,
+   "proj_4wk": 47.9,
+   "proj_this_week": 11.57,
    "status": null,
    "team": "PIT"
   },
@@ -236,7 +236,7 @@
    "name": "Dalton Schultz",
    "pos": "TE",
    "proj_4wk": 32.6,
-   "proj_this_week": 7.71,
+   "proj_this_week": 7.73,
    "status": null,
    "team": "HOU"
   },
@@ -278,6 +278,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Tank Dell",
+   "pos": "WR",
+   "proj_4wk": 31.8,
+   "proj_this_week": 7.57,
+   "status": null,
+   "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
    "name": "Ryan Fitzgerald",
    "pos": "K",
    "proj_4wk": 31.8,
@@ -296,19 +305,10 @@
   },
   {
    "adds_24h": 0,
-   "name": "Tank Dell",
-   "pos": "WR",
-   "proj_4wk": 31.8,
-   "proj_this_week": 7.5,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Chris Boswell",
    "pos": "K",
-   "proj_4wk": 31.5,
-   "proj_this_week": 7.91,
+   "proj_4wk": 31.6,
+   "proj_this_week": 7.95,
    "status": null,
    "team": "PIT"
   },
@@ -344,7 +344,7 @@
    "name": "Woody Marks",
    "pos": "RB",
    "proj_4wk": 31.0,
-   "proj_this_week": 7.06,
+   "proj_this_week": 7.05,
    "status": null,
    "team": "HOU"
   },
@@ -404,21 +404,21 @@
   },
   {
    "adds_24h": 0,
+   "name": "Germie Bernard",
+   "pos": "WR",
+   "proj_4wk": 30.3,
+   "proj_this_week": 7.2,
+   "status": null,
+   "team": "PIT"
+  },
+  {
+   "adds_24h": 0,
    "name": "Wil Lutz",
    "pos": "K",
    "proj_4wk": 30.3,
    "proj_this_week": 8.08,
    "status": null,
    "team": "DEN"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Germie Bernard",
-   "pos": "WR",
-   "proj_4wk": 30.2,
-   "proj_this_week": 7.11,
-   "status": null,
-   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -440,21 +440,21 @@
   },
   {
    "adds_24h": 0,
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "proj_4wk": 30.0,
+   "proj_this_week": 7.07,
+   "status": null,
+   "team": "PIT"
+  },
+  {
+   "adds_24h": 0,
    "name": "Charlie Smyth",
    "pos": "K",
    "proj_4wk": 30.0,
    "proj_this_week": 7.18,
    "status": null,
    "team": "NO"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Pat Freiermuth",
-   "pos": "TE",
-   "proj_4wk": 29.9,
-   "proj_this_week": 6.98,
-   "status": null,
-   "team": "PIT"
   },
   {
    "adds_24h": 59850,
@@ -511,15 +511,6 @@
    "team": "IND"
   },
   {
-   "adds_24h": 0,
-   "name": "Andre Szmyt",
-   "pos": "K",
-   "proj_4wk": 28.7,
-   "proj_this_week": 6.7,
-   "status": null,
-   "team": "CLE"
-  },
-  {
    "adds_24h": 65359,
    "name": "Jake Elliott",
    "pos": "K",
@@ -527,6 +518,15 @@
    "proj_this_week": 7.6,
    "status": null,
    "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Andre Szmyt",
+   "pos": "K",
+   "proj_4wk": 28.7,
+   "proj_this_week": 6.7,
+   "status": null,
+   "team": "CLE"
   },
   {
    "adds_24h": 0,
@@ -578,7 +578,7 @@
    "name": "HOU D/ST",
    "pos": "DEF",
    "proj_4wk": 27.8,
-   "proj_this_week": 7.55,
+   "proj_this_week": 7.59,
    "status": null,
    "team": "HOU"
   },
@@ -677,7 +677,7 @@
    "name": "Michael Pittman Jr.",
    "pos": "WR",
    "proj_4wk": 25.9,
-   "proj_this_week": 6.11,
+   "proj_this_week": 6.14,
    "status": null,
    "team": "PIT"
   },
@@ -695,7 +695,7 @@
    "name": "Marvin Harrison Jr.",
    "pos": "WR",
    "proj_4wk": 25.7,
-   "proj_this_week": 6.07,
+   "proj_this_week": 6.08,
    "status": null,
    "team": "HOU"
   },
@@ -871,7 +871,7 @@
    "team": "BUF"
   }
  ],
- "generated_at": "2026-12-07T01:23:35Z",
+ "generated_at": "2026-12-07T01:28:39Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1077,7 +1077,7 @@
   },
   "standings": [
    {
-    "first_seed_odds": 0.37,
+    "first_seed_odds": 0.369,
     "losses": 4,
     "mine": false,
     "pa": 1558.22,
@@ -1098,7 +1098,7 @@
     "wins": 8
    },
    {
-    "first_seed_odds": 0.54,
+    "first_seed_odds": 0.542,
     "losses": 4,
     "mine": false,
     "pa": 1538.22,
@@ -1107,7 +1107,7 @@
     "power_rank": 1,
     "proj_avg": 137.1,
     "proj_by_week": {
-     "13": 125.21,
+     "13": 125.39,
      "14": 142.0,
      "15": 139.55,
      "16": 141.63
@@ -1128,7 +1128,7 @@
     "power_rank": 3,
     "proj_avg": 130.6,
     "proj_by_week": {
-     "13": 122.5,
+     "13": 122.53,
      "14": 136.78,
      "15": 128.6,
      "16": 134.4
@@ -1149,7 +1149,7 @@
     "power_rank": 6,
     "proj_avg": 122.8,
     "proj_by_week": {
-     "13": 115.84,
+     "13": 115.87,
      "14": 122.89,
      "15": 123.56,
      "16": 128.93
@@ -1170,7 +1170,7 @@
     "power_rank": 5,
     "proj_avg": 126.4,
     "proj_by_week": {
-     "13": 119.43,
+     "13": 119.47,
      "14": 123.29,
      "15": 132.1,
      "16": 130.62
@@ -1446,7 +1446,7 @@
    "pid": "7021",
    "pos": "RB",
    "proj_by_week": {
-    "13": 8.81,
+    "13": 8.9,
     "14": 8.27,
     "15": 7.76,
     "16": 9.71
@@ -1605,7 +1605,7 @@
    "partner_roster_id": 6,
    "summary": "Give Rico Dowdle, get George Pickens from Never Going Go Scottsdale: +1.1 pts/week for you, -0.2 for them.",
    "their_gain_per_week": -0.2,
-   "value_ratio": 1.28,
+   "value_ratio": 1.27,
    "why_them": [
     "Rico Dowdle would start 0 of 5 weeks for them"
    ],

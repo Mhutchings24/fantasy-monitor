@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 13 · record 3-9 · updated 2026-12-07T01:23:35Z UTC
+Week 13 · record 3-9 · updated 2026-12-07T01:28:39Z UTC
 
 ## Lineup check
 Current lineup projects **114.2**, best possible **116.3**.
@@ -61,7 +61,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | DJ Moore | WR | BUF | starter |  | 13.1 | 12.5 | 13.9 | 12.7 |
 | Stefon Diggs | WR | WAS | starter |  | 12.7 | 12.6 | 13.0 | 12.1 |
 | Jordan Mason | RB | MIN | bench |  | 11.3 | 10.0 | 10.2 | 9.3 |
-| Rico Dowdle | RB | PIT | bench |  | 8.8 | 8.3 | 7.8 | 9.7 |
+| Rico Dowdle | RB | PIT | bench |  | 8.9 | 8.3 | 7.8 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 5.2 | 4.9 | 4.0 | 4.4 |
 | Jordyn Tyson | WR | NO | bench |  | 9.7 | 10.3 | 11.0 | 12.2 |
 | Keenan Allen | WR | SF | bench | Questionable | 7.9 | 6.1 | 7.2 | 6.2 |
