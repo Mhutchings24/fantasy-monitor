@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 13
+- [Sun Dec 6 · Flash 18:04](2026/week-13/2026-12-06-flash-1804.md) — Judkins tagged Questionable after his game (medical tent in Q4, returned). No move tonight; Week 13 locked. Wk 14: Mason if Judkins isn't full by Thu practice (Mason locks Thu 6:15 PM MT).
 - [Sun Dec 6 · PM](2026/week-13/2026-12-06-pm.md) — Week 13 locked; nothing to do. Est. ~85–95 pts (Evans, Jacobs, Diggs low), loss likely. Allen 7-99-1 on bench. Wk 14: PHI D/ST for LAR ($1–5); lean Allen over Diggs if Samuel out.
 - [Sun Dec 6 · Flash 13:03](2026/week-13/2026-12-06-flash-1303.md) — Keenan Allen (bench) left at NYG with an undisclosed injury, then returned. No impact; lineup is final. Watch his Week 14 practice reports.
 - [Sun Dec 6 · Game day 12:53](2026/week-13/2026-12-06-gameday-1253.md) — No changes; lineup is final. DJ Moore (4:25 ET, locks 2:25 PM MT) has no tag, Bills fully healthy. No WR pivot exists; Mason/Dowdle can't enter (RB slots locked). Nothing for SNF/MNF.
