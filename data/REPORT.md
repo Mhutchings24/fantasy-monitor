@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-08T20:40:14Z UTC
+Week 14 · record 3-10 · updated 2026-12-08T20:45:17Z UTC
 
 ## Lineup check
 Current lineup projects **108.8**, best possible **108.8**.
@@ -13,10 +13,10 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Ladd McConkey | WR | LAC | Corey Kiner | +3.0 | +1.2 | 0 |
+| Ladd McConkey | WR | LAC | Corey Kiner | +3.7 | +1.2 | 0 |
 | Geno Smith | QB | NYJ | Corey Kiner | +1.9 | +0.0 | 0 |
-| Bo Nix | QB | DEN | Corey Kiner | +1.7 | +0.0 | 47,466 |
-| Bryce Young | QB | CAR | Corey Kiner | +1.5 | +0.0 | 91,760 |
+| Bo Nix | QB | DEN | Corey Kiner | +1.7 | +0.0 | 47,748 |
+| Bryce Young | QB | CAR | Corey Kiner | +1.5 | +0.0 | 92,504 |
 | Matthew Stafford (Questionable) | QB | LAR | Corey Kiner | +1.0 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.7 | +0.0 | 0 |
 
