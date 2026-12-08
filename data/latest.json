@@ -1,5 +1,5 @@
 {
- "content_hash": "4f69b0a1c8151fd91b98cc29aaf4d533cd23822f",
+ "content_hash": "69af62e625e2c45679d0dfc06953709144cf908a",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -127,7 +127,7 @@
    "adds_24h": 0,
    "name": "Ladd McConkey",
    "pos": "WR",
-   "proj_4wk": 51.7,
+   "proj_4wk": 53.2,
    "proj_this_week": 13.21,
    "status": null,
    "team": "LAC"
@@ -457,15 +457,6 @@
    "team": "CHI"
   },
   {
-   "adds_24h": 60980,
-   "name": "Xavier Restrepo",
-   "pos": "WR",
-   "proj_4wk": 30.2,
-   "proj_this_week": 7.58,
-   "status": null,
-   "team": "TEN"
-  },
-  {
    "adds_24h": 0,
    "name": "Eddy Pineiro",
    "pos": "K",
@@ -473,6 +464,15 @@
    "proj_this_week": 7.91,
    "status": null,
    "team": "SF"
+  },
+  {
+   "adds_24h": 60980,
+   "name": "Xavier Restrepo",
+   "pos": "WR",
+   "proj_4wk": 30.2,
+   "proj_this_week": 7.58,
+   "status": null,
+   "team": "TEN"
   },
   {
    "adds_24h": 42831,
@@ -638,21 +638,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Michael Pittman Jr.",
-   "pos": "WR",
-   "proj_4wk": 27.6,
-   "proj_this_week": 6.68,
-   "status": null,
-   "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
    "name": "Jake Moody",
    "pos": "K",
    "proj_4wk": 27.6,
    "proj_this_week": 5.69,
    "status": null,
    "team": "ATL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Michael Pittman Jr.",
+   "pos": "WR",
+   "proj_4wk": 27.6,
+   "proj_this_week": 6.68,
+   "status": null,
+   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -799,7 +799,7 @@
    "team": "ARI"
   }
  ],
- "generated_at": "2026-12-08T20:45:17Z",
+ "generated_at": "2026-12-08T20:50:20Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1066,7 +1066,7 @@
     "proj_avg": 124.9,
     "proj_by_week": {
      "14": 121.07,
-     "15": 123.03,
+     "15": 123.04,
      "16": 128.47,
      "17": 126.91
     },
@@ -1108,7 +1108,7 @@
     "proj_avg": 128.8,
     "proj_by_week": {
      "14": 120.4,
-     "15": 132.85,
+     "15": 132.84,
      "16": 132.06,
      "17": 129.98
     },
@@ -1192,7 +1192,7 @@
     "proj_avg": 113.3,
     "proj_by_week": {
      "14": 108.8,
-     "15": 114.11,
+     "15": 114.13,
      "16": 113.13,
      "17": 117.24
     },
@@ -1318,7 +1318,7 @@
    "pos": "WR",
    "proj_by_week": {
     "14": 12.38,
-    "15": 13.32,
+    "15": 13.34,
     "16": 12.63,
     "17": 14.67
    },
@@ -1642,15 +1642,15 @@
    "drop": "12491",
    "drop_name": "Corey Kiner",
    "gain_this_week": 1.2,
-   "gain_window": 3.74,
+   "gain_window": 3.92,
    "name": "Ladd McConkey",
    "pid": "11635",
    "pos": "WR",
    "proj_by_week": {
     "14": 13.21,
-    "15": 12.35,
+    "15": 13.08,
     "16": 14.64,
-    "17": 11.51
+    "17": 12.22
    },
    "status": null,
    "stream": false,
