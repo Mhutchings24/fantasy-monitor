@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 13
+- [Mon Dec 7 · PM](2026/week-13/2026-12-07-pm.md) — Claim McConkey for Kiner ($15–25) and PHI D/ST ($1–5). Daniels' MRI clean, so Diggs is back in FLEX play: McConkey > Allen (if Samuel out) ≈ Diggs. Judkins over Mason unless limited by Thu.
 - [Mon Dec 7 · Game day 16:52](2026/week-13/2026-12-07-gameday-1652.md) — No changes needed: tonight is DAL @ SEA and none of your players are in it. Week 13 is final (est. ~86). Wk 14: McConkey and PHI D/ST claims stand.
 - [Mon Dec 7 · AM](2026/week-13/2026-12-07-am.md) — Wk 13 est. ~86 pts, loss likely. Claim McConkey (6-112) for Kiner, $15–25; PHI D/ST for LAR $1–5. Daniels ankle hurts Diggs: FLEX McConkey > Allen > Diggs. Judkins over Mason unless he's limited by Thu.
 - [Mon Dec 7 · Flash 03:05](2026/week-13/2026-12-07-flash-0305.md) — Dowdle (bench) concussed SNF, now in protocol and tagged Out. No impact; Week 13 locked. Keep him as Wk 14 depth (PIT plays MNF); Kiner is the first cut. Mason/Judkins plan unchanged.
