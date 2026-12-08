@@ -3,6 +3,9 @@
 Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
+## 2026 · Week 14
+- [Tue Dec 8 · Weekly](2026/week-14/2026-12-08-weekly.md) — Claim CHI D/ST for LAR ($10–15; CHI -17.5 at MIA), McConkey for Kiner ($3–8, insurance). Lineup as set is optimal; 64% vs Bradsbacon. Judkins over Mason unless limited Wed–Thu (Mason locks Thu 6:15 PM MT).
+
 ## 2026 · Week 13
 - [Mon Dec 7 · PM](2026/week-13/2026-12-07-pm.md) — Claim McConkey for Kiner ($15–25) and PHI D/ST ($1–5). Daniels' MRI clean, so Diggs is back in FLEX play: McConkey > Allen (if Samuel out) ≈ Diggs. Judkins over Mason unless limited by Thu.
 - [Mon Dec 7 · Game day 16:52](2026/week-13/2026-12-07-gameday-1652.md) — No changes needed: tonight is DAL @ SEA and none of your players are in it. Week 13 is final (est. ~86). Wk 14: McConkey and PHI D/ST claims stand.
