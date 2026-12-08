@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-08T21:05:29Z UTC
+Week 14 · record 3-10 · updated 2026-12-08T21:10:33Z UTC
 
 ## Lineup check
 Current lineup projects **108.5**, best possible **108.5**.
@@ -41,7 +41,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 7 | Glizzy Globbler  | 6-7 | 1700.0 | 1641.0 | 2 | 137.0 | 40% |
 | 8 | Bradsbaconisundercooked | 5-8 | 1496.4 | 1690.4 | 8 | 118.1 | 0% |
 | 9 | DeshaunDontTouchdownThere | 4-9 | 1526.7 | 1543.2 | 9 | 116.3 | 0% |
-| 10 | **Conorrhea ** | 3-10 | 1388.0 | 1694.1 | 10 | 113.3 | 0% |
+| 10 | **Conorrhea ** | 3-10 | 1388.0 | 1694.1 | 10 | 113.2 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -58,7 +58,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jake Bates | K | DET | starter |  | 8.9 | 7.9 | 8.7 | 7.3 |
 | Jared Goff | QB | DET | starter |  | 19.2 | 17.2 | 19.6 | 19.9 |
 | Josh Jacobs | RB | GB | starter |  | 12.3 | 12.8 | 14.8 | 13.1 |
-| Quinshon Judkins | RB | CLE | starter | Questionable | 9.9 | 10.8 | 9.4 | 12.2 |
+| Quinshon Judkins | RB | CLE | starter | Questionable | 9.8 | 10.8 | 9.4 | 12.2 |
 | George Kittle | TE | SF | starter |  | 13.6 | 15.8 | 13.9 | 14.7 |
 | Mike Evans | WR | SF | starter |  | 14.6 | 16.9 | 14.9 | 15.8 |
 | DJ Moore | WR | BUF | starter |  | 12.4 | 13.3 | 12.6 | 14.7 |
