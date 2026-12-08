@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-08T20:55:23Z UTC
+Week 14 · record 3-10 · updated 2026-12-08T21:00:26Z UTC
 
 ## Lineup check
-Current lineup projects **108.8**, best possible **108.8**.
+Current lineup projects **108.5**, best possible **108.5**.
 
 - ✅ Your lineup is already the best one available.
 
@@ -22,32 +22,32 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 
 **DEF stream this week:** add CHI D/ST for LAR D/ST (+6.9 pts this week)
 
-**K stream this week:** add Matt Gay for Jake Bates (+0.2 pts this week)
+**K stream this week:** add Matt Gay for Jake Bates (+0.3 pts this week)
 
 ## This week's matchup
-vs **Bradsbaconisundercooked** (5-8): you **108.8** – 95.3 projected · win chance **65%**
+vs **Bradsbaconisundercooked** (5-8): you **108.5** – 94.9 projected · win chance **65%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 1 | 137.8 | 100% |
+| 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 1 | 137.7 | 100% |
 | 2 | Gibbs me Nabers 😵‍💫 | 8-5 | 1754.8 | 1609.5 | 3 | 133.5 | 100% |
 | 3 | Bradsgay | 8-5 | 1744.8 | 1651.7 | 6 | 124.7 | 100% |
 | 4 | Monangynecologist | 8-5 | 1553.6 | 1456.3 | 5 | 124.9 | 100% |
 | 5 | Never Going Go Scottsdale | 7-6 | 1590.5 | 1553.6 | 7 | 119.8 | 82% |
-| 6 | I’m stuck Step Burrow | 7-6 | 1524.8 | 1558.3 | 4 | 128.8 | 78% |
+| 6 | I’m stuck Step Burrow | 7-6 | 1524.8 | 1558.3 | 4 | 128.9 | 78% |
 | 7 | Glizzy Globbler  | 6-7 | 1700.0 | 1641.0 | 2 | 137.0 | 40% |
-| 8 | Bradsbaconisundercooked | 5-8 | 1496.4 | 1690.4 | 8 | 118.2 | 0% |
+| 8 | Bradsbaconisundercooked | 5-8 | 1496.4 | 1690.4 | 8 | 118.1 | 0% |
 | 9 | DeshaunDontTouchdownThere | 4-9 | 1526.7 | 1543.2 | 9 | 116.3 | 0% |
 | 10 | **Conorrhea ** | 3-10 | 1388.0 | 1694.1 | 10 | 113.3 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Possible** · Give Jordan Mason + Jordyn Tyson, get Patrick Mahomes from Bradsgay: +1.8 pts/week for you, +0.1 for them.
-- **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +1.7 pts/week for you, -0.2 for them.
+- **Likely** · Give Quinshon Judkins + Jordyn Tyson, get Patrick Mahomes from Bradsgay: +1.0 pts/week for you, +0.7 for them.
+- **Possible** · Give Jordan Mason + Jordyn Tyson, get Patrick Mahomes from Bradsgay: +1.9 pts/week for you, +0.1 for them.
 - **Possible** · Give Jordan Mason, get George Pickens from Never Going Go Scottsdale: +1.4 pts/week for you, -0.3 for them.
 - **Possible** · Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.4 pts/week for you, -0.3 for them.
 
@@ -55,8 +55,8 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Player | Pos | Team | Spot | Status | Wk 14 | Wk 15 | Wk 16 | Wk 17 |
 |---|---|---|---|---|---|---|---|---|
 | LAR D/ST | DEF | LAR | starter |  | 5.5 | 6.4 | 6.5 | 6.7 |
-| Jake Bates | K | DET | starter |  | 9.1 | 7.9 | 8.7 | 7.3 |
-| Jared Goff | QB | DET | starter |  | 19.4 | 17.2 | 19.6 | 19.9 |
+| Jake Bates | K | DET | starter |  | 8.9 | 7.9 | 8.7 | 7.3 |
+| Jared Goff | QB | DET | starter |  | 19.2 | 17.2 | 19.6 | 19.9 |
 | Josh Jacobs | RB | GB | starter |  | 12.3 | 12.8 | 14.8 | 13.1 |
 | Quinshon Judkins | RB | CLE | starter | Questionable | 9.9 | 10.8 | 9.4 | 12.2 |
 | George Kittle | TE | SF | starter |  | 13.6 | 15.8 | 13.9 | 14.7 |
