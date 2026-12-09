@@ -1,5 +1,5 @@
 {
- "content_hash": "bdec0333dbb6f5f72e7fbb309a3958c78c188066",
+ "content_hash": "78924703ceb52e447e7929fbcfb1caab5729e622",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -241,15 +241,6 @@
    "team": "CLE"
   },
   {
-   "adds_24h": 129168,
-   "name": "Justin Tucker",
-   "pos": "K",
-   "proj_4wk": 33.5,
-   "proj_this_week": 8.32,
-   "status": null,
-   "team": "KC"
-  },
-  {
    "adds_24h": 0,
    "name": "Elic Ayomanor",
    "pos": "WR",
@@ -257,6 +248,15 @@
    "proj_this_week": 7.47,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 129168,
+   "name": "Justin Tucker",
+   "pos": "K",
+   "proj_4wk": 33.5,
+   "proj_this_week": 8.32,
+   "status": null,
+   "team": "KC"
   },
   {
    "adds_24h": 508314,
@@ -449,21 +449,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Charlie Smyth",
-   "pos": "K",
-   "proj_4wk": 30.0,
-   "proj_this_week": 6.99,
-   "status": null,
-   "team": "NO"
-  },
-  {
-   "adds_24h": 0,
    "name": "Gunnar Helm",
    "pos": "TE",
    "proj_4wk": 30.0,
    "proj_this_week": 7.51,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Charlie Smyth",
+   "pos": "K",
+   "proj_4wk": 30.0,
+   "proj_this_week": 6.99,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 58518,
@@ -637,15 +637,6 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 65284,
-   "name": "Marvin Harrison Jr.",
-   "pos": "WR",
-   "proj_4wk": 27.5,
-   "proj_this_week": 7.24,
-   "status": null,
-   "team": "HOU"
-  },
-  {
    "adds_24h": 0,
    "name": "David Njoku",
    "pos": "TE",
@@ -653,6 +644,15 @@
    "proj_this_week": 7.01,
    "status": null,
    "team": "LAC"
+  },
+  {
+   "adds_24h": 65284,
+   "name": "Marvin Harrison Jr.",
+   "pos": "WR",
+   "proj_4wk": 27.5,
+   "proj_this_week": 7.24,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 274386,
@@ -790,7 +790,7 @@
    "team": "WAS"
   }
  ],
- "generated_at": "2026-12-09T05:11:40Z",
+ "generated_at": "2026-12-09T05:16:44Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
