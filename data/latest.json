@@ -1,5 +1,5 @@
 {
- "content_hash": "37921b1c8a38a748b8ec245f3ae21556e7a7d591",
+ "content_hash": "374f50ad36fbb8f33eb9bc932414b1ac6dce810e",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -241,15 +241,6 @@
    "team": "CLE"
   },
   {
-   "adds_24h": 0,
-   "name": "Elic Ayomanor",
-   "pos": "WR",
-   "proj_4wk": 33.5,
-   "proj_this_week": 7.47,
-   "status": null,
-   "team": "TEN"
-  },
-  {
    "adds_24h": 128490,
    "name": "Justin Tucker",
    "pos": "K",
@@ -257,6 +248,15 @@
    "proj_this_week": 8.32,
    "status": null,
    "team": "KC"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "proj_4wk": 33.5,
+   "proj_this_week": 7.47,
+   "status": null,
+   "team": "TEN"
   },
   {
    "adds_24h": 522897,
@@ -449,21 +449,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Charlie Smyth",
-   "pos": "K",
-   "proj_4wk": 30.0,
-   "proj_this_week": 6.99,
-   "status": null,
-   "team": "NO"
-  },
-  {
-   "adds_24h": 0,
    "name": "Gunnar Helm",
    "pos": "TE",
    "proj_4wk": 30.0,
    "proj_this_week": 7.51,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Charlie Smyth",
+   "pos": "K",
+   "proj_4wk": 30.0,
+   "proj_this_week": 6.99,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 58761,
@@ -637,15 +637,6 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 66348,
-   "name": "Marvin Harrison Jr.",
-   "pos": "WR",
-   "proj_4wk": 27.5,
-   "proj_this_week": 7.24,
-   "status": null,
-   "team": "HOU"
-  },
-  {
    "adds_24h": 0,
    "name": "David Njoku",
    "pos": "TE",
@@ -653,6 +644,15 @@
    "proj_this_week": 7.01,
    "status": null,
    "team": "LAC"
+  },
+  {
+   "adds_24h": 66348,
+   "name": "Marvin Harrison Jr.",
+   "pos": "WR",
+   "proj_4wk": 27.5,
+   "proj_this_week": 7.24,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 276402,
@@ -790,7 +790,7 @@
    "team": "WAS"
   }
  ],
- "generated_at": "2026-12-09T05:52:10Z",
+ "generated_at": "2026-12-09T05:57:13Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
