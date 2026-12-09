@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-09T19:40:21Z UTC
+Week 14 · record 3-10 · updated 2026-12-09T19:45:25Z UTC
 
 ## Lineup check
-Current lineup projects **108.5**, best possible **108.6**.
+Current lineup projects **106.3**, best possible **106.4**.
 
 - 🔁 Start Jordan Mason (RB, MIN) (9.7) over Quinshon Judkins (RB, CLE) (9.6)
 
@@ -17,12 +17,12 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 | Jayden Daniels (Questionable) | QB | WAS | Corey Kiner | +3.9 | +0.0 | 0 |
 | Matthew Stafford (Questionable) | QB | LAR | Corey Kiner | +3.1 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.0 | +0.0 | 0 |
-| Bryce Young | QB | CAR | Corey Kiner | +2.6 | +0.0 | 117,048 |
+| Bryce Young | QB | CAR | Corey Kiner | +2.6 | +0.0 | 117,600 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.4 | +0.0 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.9 | +0.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +0.8 | +0.0 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 123,136 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 419,624 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 123,776 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 422,368 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +0.2 | +0.0 | 0 |
 
 **DEF stream this week:** add SEA D/ST for LAR D/ST (+2.9 pts this week)
@@ -30,7 +30,7 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 **K stream this week:** add Matt Gay for Jake Bates (+0.2 pts this week)
 
 ## This week's matchup
-vs **Bradsbaconisundercooked** (5-8): you **108.5** – 98.3 projected · win chance **61%**
+vs **Bradsbaconisundercooked** (5-8): you **106.3** – 98.3 projected · win chance **59%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
@@ -46,7 +46,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 7 | Glizzy Globbler  | 6-7 | 1700.0 | 1641.0 | 2 | 139.9 | 49% |
 | 8 | Bradsbaconisundercooked | 5-8 | 1496.4 | 1690.4 | 8 | 117.3 | 0% |
 | 9 | DeshaunDontTouchdownThere | 4-9 | 1526.7 | 1543.2 | 9 | 116.1 | 0% |
-| 10 | **Conorrhea ** | 3-10 | 1388.0 | 1694.1 | 10 | 112.5 | 0% |
+| 10 | **Conorrhea ** | 3-10 | 1388.0 | 1694.1 | 10 | 112.0 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -67,7 +67,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Josh Jacobs | RB | GB | starter |  | 12.3 | 14.1 | 14.8 | 13.1 |
 | Quinshon Judkins | RB | CLE | starter | Questionable | 9.6 | 10.6 | 9.4 | 12.2 |
 | George Kittle | TE | SF | starter |  | 13.6 | 14.6 | 13.9 | 14.7 |
-| Mike Evans | WR | SF | starter |  | 14.6 | 15.7 | 14.9 | 15.8 |
+| Mike Evans | WR | SF | starter | Questionable | 12.4 | 15.7 | 14.9 | 15.8 |
 | DJ Moore | WR | BUF | starter |  | 12.3 | 13.1 | 12.6 | 14.7 |
 | Stefon Diggs | WR | WAS | starter |  | 11.9 | 12.6 | 12.1 | 12.8 |
 | Jordan Mason | RB | MIN | bench |  | 9.7 | 9.6 | 9.2 | 9.3 |
