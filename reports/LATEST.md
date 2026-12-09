@@ -1,26 +1,23 @@
-# Flash: Judkins in concussion protocol
-_Conorrhea · No Fun League · Week 14 · Wed Dec 9, 12:04 PM MT · data as of 12:02 PM MT (fresh monitor run succeeded)_
+# Flash: Mike Evans tagged Questionable (Achilles rest day)
+_Conorrhea · No Fun League · Week 14 · Wed Dec 9, 1:03 PM MT · data as of 1:02 PM MT (fresh monitor run succeeded)_
 
 ## What changed
-- **Quinshon Judkins (your RB2) has a concussion.** He was not expected to practice Wednesday and sat out. He'll "look to work his way through the league's concussion protocol over the next few days" (NBC, Dec 9). This is probably from the Week 13 medical-tent visit. Sleeper tagged him Questionable again at 11:59 AM MT, which reverses this morning's clearance.
-- He must pass all five protocol steps by Sunday (ATL @ CLE, 1:00 ET). Doing that in one short week is hard (Yahoo, Dec 9). **My estimate: ~35% he plays** (was ~95%).
-- **Dylan Sampson (CLE) is a free agent.** He projects 8.4 as the backup, and his adds are climbing (89k in 24 hours). If Judkins sits, Rotoworld calls Sampson "a top-24 option against Atlanta." ATL allows the 4th-most RB points. If he's the lead back, I'd put him around 11–13.
-- Not new: LAR D/ST is still your starter. The SEA D/ST add from this morning's report hasn't happened yet.
+- **Mike Evans (your WR1, SF) didn't practice Wednesday, and Sleeper now lists him as Questionable.** He has Achilles tendinitis. SF calls Wednesday a maintenance day, and he's expected to sit out most practices for the rest of the season (NBC/Rotoworld, citing Schefter, Dec 9). Of the three 49ers who sat Wednesday, SI says Evans is the least worrying. He can miss Thursday too, as long as he practices before the game.
+- Evans played through this last week (4 catches, 54 yards on 6 targets vs NYG). It's an ongoing management issue, not a new injury. **My estimate: ~85% he plays Sunday vs LAR.** If he plays, he may be a little less effective. The monitor still projects him at 12.4.
+- **Your built-in hedge: Keenan Allen (bench, SF, 7.8) plays in the same game.** If Evans is ruled out, Allen's targets should go up, and you can swap him in up until that game locks. Jordyn Tyson (NO, 7.3) is your other bench WR.
+- The best free-agent WRs are Jordan Addison (MIN, 9.6, plays Thursday) and Tre Tucker (LV, 9.4). Neither is worth adding unless Evans gets ruled out.
+- Nothing else is new. The Judkins/Sampson and SEA D/ST moves from the 12:04 flash still stand.
 
 ## What to do
-1. **Add Dylan Sampson now and drop Corey Kiner (High).** Kiner projects 4.8 and is useless. If Sleeper shows a waiver clock on Sampson, bid **$10–20** of your $78. FAAB is worthless after Sunday.
-2. **If you get Sampson:** leave Judkins in the RB2 slot for now and bench Mason.
-   - **Fri/Sat:** if Judkins hasn't cleared the protocol or is ruled out, move **Sampson into RB2**. Both play at 1:00 ET Sunday, so you can wait until Sunday morning.
-   - If Judkins clears and is off the report, start him. He and Mason are a coin flip: 9.6 vs 9.7.
-3. **If you can't get Sampson by Thu 6:15 PM MT:** move **Mason into RB2 before he locks** (MIN @ NE, Thursday night, 9.7). Don't risk an empty RB slot on a concussion.
-4. **Still do it: add SEA D/ST and drop LAR D/ST (High).** NYG @ SEA, SEA -7.5. That's +2.9.
-5. No other changes: Diggs stays at FLEX, with the same Daniels/Samuel rules as the AM report.
+1. **Keep Evans in your lineup. No move today.**
+2. **Check SF's Friday injury report.** If Evans is limited or practices at all, leave him in. If he gets downgraded to Doubtful or Out, put **Keenan Allen** at WR. If you'd rather have someone with a higher projection, add Tre Tucker for Corey Kiner and start him (but Kiner may already be gone for Sampson. If so, drop Rico Dowdle).
+3. **Sunday, 90 minutes before the SF–LAR kickoff:** check the inactives list. If Evans is inactive, swap in Allen.
+4. **Still do the moves from the 12:04 flash:** add Dylan Sampson for Kiner, and add SEA D/ST for LAR D/ST. If you have no Sampson, start Mason before Thursday at 6:15 PM MT.
 
-**Matchup:** you're still the favorite vs Bradsbaconisundercooked (monitor: about 108.5 vs 98). With SEA added and either Sampson or Mason at RB2, the RB2 hit is less than a point.
+**Matchup:** monitor has you at 106.3 vs 97.9 for Bradsbaconisundercooked (59% win). The Evans news doesn't change that unless he sits.
 
 ## Sources
-- [Judkins (concussion) doesn't practice Wednesday – NBC Sports, Dec 9](https://www.nbcsports.com/fantasy/football/player-news/2026-12-09/judkins-concussion-doesnt-practice-wednesday)
-- [Browns get worrying Judkins, Fannin news for Week 14 – Yahoo Sports](https://sports.yahoo.com/nfl/articles/browns-worrying-quinshon-judkins-harold-175024897.html)
-- [Judkins in concussion protocol – RotoWire](https://www.rotowire.com/football/headlines/quinshon-judkins-injury-in-concussion-protocol-652235)
-- [Judkins placed in concussion protocol – FantasyPros](https://www.fantasypros.com/nfl/news/625287/quinshon-judkins-placed-concussion-protocol.php)
-- Monitor data `data/latest.json` (generated 2026-12-09T19:02Z): roster, free agents, streams
+- [Mike Evans (Achilles) not practicing on Wednesday – NBC Sports, Dec 9](https://www.nbcsports.com/fantasy/football/player-news/2026-12-09/mike-evans-achilles-not-practicing-on-wednesday)
+- [3 Crucial 49ers Miss First Week 14 Practice Against Rams – SI, Dec 9](https://www.si.com/nfl/49ers/onsi/3-crucial-49ers-miss-first-practice-against-rams)
+- [49ers' Mike Evans: DNP on Wednesday – CBS Sports](https://www.cbssports.com/fantasy/football/news/49ers-mike-evans-dnp-on-wednesday/)
+- Monitor data `data/latest.json` (generated 2026-12-09T20:02Z): roster, lineup, free agents, matchup

@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 14
+- [Wed Dec 9 · Flash 1:03](2026/week-14/2026-12-09-flash-1303.md) — Evans (WR1) Questionable after an Achilles rest-day DNP (~85% to play). Keep him in; if Fri/Sun news turns bad, start Keenan Allen (same game). Sampson/SEA moves from 12:04 still stand.
 - [Wed Dec 9 · Flash 12:04](2026/week-14/2026-12-09-flash-1204.md) — Judkins (RB2) in concussion protocol, DNP Wed (~35% to play). Add Dylan Sampson for Kiner now ($10–20) and swap him in if Judkins sits; if no Sampson, start Mason before Thu 6:15 PM MT. SEA for LAR still pending.
 - [Wed Dec 9 · AM](2026/week-14/2026-12-09-am.md) — CHI/McConkey claims failed (both taken; $78 left). Add SEA D/ST now for LAR (NYG @ SEA, -7.5). Judkins tag cleared, keep over Mason. Diggs stays FLEX. 63% vs Bradsbacon.
 - [Tue Dec 8 · PM](2026/week-14/2026-12-08-pm.md) — Raise CHI D/ST claim to $25–35 (adds doubled); McConkey for Kiner $5–10 and start him over Diggs if claimed. Judkins over Mason (Penix out for ATL). 65% vs Bradsbacon.
