@@ -1,5 +1,5 @@
 {
- "content_hash": "7d1558980c6ebc7cb9eba02eeecbaa8c29954cb3",
+ "content_hash": "c6a28cac3b4b173def120af65ebe87fff6062343",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -521,21 +521,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "proj_4wk": 29.0,
-   "proj_this_week": 6.43,
-   "status": null,
-   "team": "NO"
-  },
-  {
-   "adds_24h": 0,
    "name": "DeMario Douglas",
    "pos": "WR",
    "proj_4wk": 29.0,
    "proj_this_week": 6.67,
    "status": "Questionable",
    "team": "NE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "proj_4wk": 29.0,
+   "proj_this_week": 6.43,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -592,15 +592,6 @@
    "team": "ATL"
   },
   {
-   "adds_24h": 248376,
-   "name": "JAX D/ST",
-   "pos": "DEF",
-   "proj_4wk": 27.8,
-   "proj_this_week": 8.14,
-   "status": null,
-   "team": "JAX"
-  },
-  {
    "adds_24h": 0,
    "name": "Tre' Harris",
    "pos": "WR",
@@ -608,6 +599,15 @@
    "proj_this_week": 7.59,
    "status": null,
    "team": "LAC"
+  },
+  {
+   "adds_24h": 248376,
+   "name": "JAX D/ST",
+   "pos": "DEF",
+   "proj_4wk": 27.8,
+   "proj_this_week": 8.14,
+   "status": null,
+   "team": "JAX"
   },
   {
    "adds_24h": 77068,
@@ -772,7 +772,7 @@
    "team": "IND"
   }
  ],
- "generated_at": "2026-12-09T19:04:59Z",
+ "generated_at": "2026-12-09T19:10:02Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
