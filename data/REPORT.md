@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-09T19:45:25Z UTC
+Week 14 · record 3-10 · updated 2026-12-09T19:50:28Z UTC
 
 ## Lineup check
 Current lineup projects **106.3**, best possible **106.4**.
@@ -30,7 +30,7 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 **K stream this week:** add Matt Gay for Jake Bates (+0.2 pts this week)
 
 ## This week's matchup
-vs **Bradsbaconisundercooked** (5-8): you **106.3** – 98.3 projected · win chance **59%**
+vs **Bradsbaconisundercooked** (5-8): you **106.3** – 97.9 projected · win chance **59%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
