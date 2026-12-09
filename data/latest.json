@@ -1,5 +1,5 @@
 {
- "content_hash": "4d998e038e6a6258c837b31a73b85beb6a2aaaf8",
+ "content_hash": "79306342206450e34a66c7b7703797e866a0327f",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -521,21 +521,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "proj_4wk": 29.0,
-   "proj_this_week": 6.43,
-   "status": null,
-   "team": "NO"
-  },
-  {
-   "adds_24h": 0,
    "name": "DeMario Douglas",
    "pos": "WR",
    "proj_4wk": 29.0,
    "proj_this_week": 6.67,
    "status": "Questionable",
    "team": "NE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "proj_4wk": 29.0,
+   "proj_this_week": 6.43,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -592,15 +592,6 @@
    "team": "ATL"
   },
   {
-   "adds_24h": 249690,
-   "name": "JAX D/ST",
-   "pos": "DEF",
-   "proj_4wk": 27.8,
-   "proj_this_week": 8.14,
-   "status": null,
-   "team": "JAX"
-  },
-  {
    "adds_24h": 0,
    "name": "Tre' Harris",
    "pos": "WR",
@@ -608,6 +599,15 @@
    "proj_this_week": 7.59,
    "status": null,
    "team": "LAC"
+  },
+  {
+   "adds_24h": 249690,
+   "name": "JAX D/ST",
+   "pos": "DEF",
+   "proj_4wk": 27.8,
+   "proj_this_week": 8.14,
+   "status": null,
+   "team": "JAX"
   },
   {
    "adds_24h": 77428,
@@ -656,21 +656,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "HOU D/ST",
-   "pos": "DEF",
-   "proj_4wk": 27.5,
-   "proj_this_week": 7.6,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Mason Taylor",
    "pos": "TE",
    "proj_4wk": 27.5,
    "proj_this_week": 6.53,
    "status": null,
    "team": "NYJ"
+  },
+  {
+   "adds_24h": 0,
+   "name": "HOU D/ST",
+   "pos": "DEF",
+   "proj_4wk": 27.5,
+   "proj_this_week": 7.6,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 405750,
@@ -772,7 +772,7 @@
    "team": "IND"
   }
  ],
- "generated_at": "2026-12-09T19:15:05Z",
+ "generated_at": "2026-12-09T19:20:08Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
