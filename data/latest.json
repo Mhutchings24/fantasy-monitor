@@ -1,5 +1,5 @@
 {
- "content_hash": "ad61fdd451f2d1eaf6fabd85df8927f8d26be07a",
+ "content_hash": "24f0ae478cba5cef4772cc6f8ab457502dee8f76",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -592,15 +592,6 @@
    "team": "ATL"
   },
   {
-   "adds_24h": 251016,
-   "name": "JAX D/ST",
-   "pos": "DEF",
-   "proj_4wk": 27.8,
-   "proj_this_week": 8.14,
-   "status": null,
-   "team": "JAX"
-  },
-  {
    "adds_24h": 0,
    "name": "Tre' Harris",
    "pos": "WR",
@@ -608,6 +599,15 @@
    "proj_this_week": 7.59,
    "status": null,
    "team": "LAC"
+  },
+  {
+   "adds_24h": 251016,
+   "name": "JAX D/ST",
+   "pos": "DEF",
+   "proj_4wk": 27.8,
+   "proj_this_week": 8.14,
+   "status": null,
+   "team": "JAX"
   },
   {
    "adds_24h": 77804,
@@ -656,21 +656,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "HOU D/ST",
-   "pos": "DEF",
-   "proj_4wk": 27.5,
-   "proj_this_week": 7.6,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Mason Taylor",
    "pos": "TE",
    "proj_4wk": 27.5,
    "proj_this_week": 6.53,
    "status": null,
    "team": "NYJ"
+  },
+  {
+   "adds_24h": 0,
+   "name": "HOU D/ST",
+   "pos": "DEF",
+   "proj_4wk": 27.5,
+   "proj_this_week": 7.6,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 408156,
@@ -772,7 +772,7 @@
    "team": "IND"
   }
  ],
- "generated_at": "2026-12-09T19:25:11Z",
+ "generated_at": "2026-12-09T19:30:14Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
