@@ -1,5 +1,5 @@
 {
- "content_hash": "ac765a99a9182c6ab7c0e33b4ba3022256f46a81",
+ "content_hash": "de87e7377d87c392cf48e63b42bdbfff431a32ce",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -241,15 +241,6 @@
    "team": "CLE"
   },
   {
-   "adds_24h": 130368,
-   "name": "Justin Tucker",
-   "pos": "K",
-   "proj_4wk": 33.5,
-   "proj_this_week": 8.32,
-   "status": null,
-   "team": "KC"
-  },
-  {
    "adds_24h": 0,
    "name": "Elic Ayomanor",
    "pos": "WR",
@@ -257,6 +248,15 @@
    "proj_this_week": 7.47,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 130368,
+   "name": "Justin Tucker",
+   "pos": "K",
+   "proj_4wk": 33.5,
+   "proj_this_week": 8.32,
+   "status": null,
+   "team": "KC"
   },
   {
    "adds_24h": 519372,
@@ -287,21 +287,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Hunter Henry",
-   "pos": "TE",
-   "proj_4wk": 32.3,
-   "proj_this_week": 7.79,
-   "status": null,
-   "team": "NE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Dalton Schultz",
    "pos": "TE",
    "proj_4wk": 32.3,
    "proj_this_week": 7.9,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "proj_4wk": 32.3,
+   "proj_this_week": 7.79,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -790,7 +790,7 @@
    "team": "WAS"
   }
  ],
- "generated_at": "2026-12-09T05:31:55Z",
+ "generated_at": "2026-12-09T05:36:59Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
