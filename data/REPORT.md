@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-09T19:50:28Z UTC
+Week 14 · record 3-10 · updated 2026-12-09T20:02:52Z UTC
 
 ## Lineup check
 Current lineup projects **106.3**, best possible **106.4**.
@@ -17,12 +17,12 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 | Jayden Daniels (Questionable) | QB | WAS | Corey Kiner | +3.9 | +0.0 | 0 |
 | Matthew Stafford (Questionable) | QB | LAR | Corey Kiner | +3.1 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.0 | +0.0 | 0 |
-| Bryce Young | QB | CAR | Corey Kiner | +2.6 | +0.0 | 117,600 |
+| Bryce Young | QB | CAR | Corey Kiner | +2.6 | +0.0 | 118,512 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.4 | +0.0 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.9 | +0.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +0.8 | +0.0 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 123,776 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 422,368 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 124,784 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 426,752 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +0.2 | +0.0 | 0 |
 
 **DEF stream this week:** add SEA D/ST for LAR D/ST (+2.9 pts this week)
@@ -38,14 +38,14 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 1 | 140.7 | 100% |
-| 2 | Gibbs me Nabers 😵‍💫 | 8-5 | 1754.8 | 1609.5 | 3 | 132.0 | 100% |
+| 2 | Gibbs me Nabers 😵‍💫 | 8-5 | 1754.8 | 1609.5 | 3 | 131.9 | 100% |
 | 3 | Bradsgay | 8-5 | 1744.8 | 1651.7 | 5 | 123.9 | 100% |
 | 4 | Monangynecologist | 8-5 | 1553.6 | 1456.3 | 6 | 123.6 | 100% |
-| 5 | Never Going Go Scottsdale | 7-6 | 1590.5 | 1553.6 | 7 | 122.1 | 77% |
-| 6 | I’m stuck Step Burrow | 7-6 | 1524.8 | 1558.3 | 4 | 127.6 | 74% |
-| 7 | Glizzy Globbler  | 6-7 | 1700.0 | 1641.0 | 2 | 139.9 | 49% |
+| 5 | Never Going Go Scottsdale | 7-6 | 1590.5 | 1553.6 | 7 | 122.0 | 77% |
+| 6 | I’m stuck Step Burrow | 7-6 | 1524.8 | 1558.3 | 4 | 127.5 | 74% |
+| 7 | Glizzy Globbler  | 6-7 | 1700.0 | 1641.0 | 2 | 140.0 | 49% |
 | 8 | Bradsbaconisundercooked | 5-8 | 1496.4 | 1690.4 | 8 | 117.3 | 0% |
-| 9 | DeshaunDontTouchdownThere | 4-9 | 1526.7 | 1543.2 | 9 | 116.1 | 0% |
+| 9 | DeshaunDontTouchdownThere | 4-9 | 1526.7 | 1543.2 | 9 | 116.0 | 0% |
 | 10 | **Conorrhea ** | 3-10 | 1388.0 | 1694.1 | 10 | 112.0 | 0% |
 
 ## Trade ideas
