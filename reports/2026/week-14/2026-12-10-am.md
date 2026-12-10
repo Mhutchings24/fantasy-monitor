@@ -7,7 +7,7 @@ _Conorrhea · No Fun League · record 3-10 · data as of 7:36 AM MT Dec 10 (fres
   - **Add SEA D/ST, drop LAR D/ST (High).** +2.9 this week. SEA is a 7-point favorite over McCarthy's Giants.
 - **RB2 tonight:** if you haven't added Sampson by 6:15 PM MT, **start Jordan Mason over Judkins (High)**. If you have Sampson, bench Mason and use whichever CLE back starts on Sunday (Medium).
 - **Judkins (concussion):** no new news since Wednesday's DNP. Still **~30% to play (est.)**. Thursday's practice report comes this afternoon.
-- **Correction:** yesterday's 6:03 PM flash called Emanuel Wilson a Green Bay handcuff for Jacobs. **He plays for Seattle now.** Don't add him. Green Bay's backup is MarShawn Lloyd, and he's on another roster.
+- **Correction:** yesterday's 6:03 PM flash called Emanuel Wilson a Green Bay handcuff for Jacobs. **He plays for Seattle now.** Don't add him. Green Bay's backup is MarShawn Lloyd, and he isn't among the free agents the monitor lists.
 - **Jacobs, Evans and Diggs:** no change. Keep all three. Friday's reports decide them.
 
 ## Recommended lineup
