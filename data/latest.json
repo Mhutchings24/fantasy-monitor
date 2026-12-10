@@ -1,5 +1,5 @@
 {
- "content_hash": "ec081139912d08306951d8e2cd2097e67718cdfe",
+ "content_hash": "6a06b9a10e5a37650f89f6d49cc1b2c4587b0a1e",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -268,15 +268,6 @@
    "team": "JAX"
   },
   {
-   "adds_24h": 142698,
-   "name": "Justin Tucker",
-   "pos": "K",
-   "proj_4wk": 33.4,
-   "proj_this_week": 8.25,
-   "status": null,
-   "team": "KC"
-  },
-  {
    "adds_24h": 105640,
    "name": "Dylan Sampson",
    "pos": "RB",
@@ -284,6 +275,15 @@
    "proj_this_week": 8.38,
    "status": null,
    "team": "CLE"
+  },
+  {
+   "adds_24h": 142698,
+   "name": "Justin Tucker",
+   "pos": "K",
+   "proj_4wk": 33.4,
+   "proj_this_week": 8.25,
+   "status": null,
+   "team": "KC"
   },
   {
    "adds_24h": 0,
@@ -323,21 +323,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "proj_4wk": 32.2,
-   "proj_this_week": 7.74,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Hunter Henry",
    "pos": "TE",
    "proj_4wk": 32.2,
    "proj_this_week": 7.79,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "proj_4wk": 32.2,
+   "proj_this_week": 7.74,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -620,21 +620,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Mason Taylor",
-   "pos": "TE",
-   "proj_4wk": 27.5,
-   "proj_this_week": 6.53,
-   "status": null,
-   "team": "NYJ"
-  },
-  {
-   "adds_24h": 0,
    "name": "HOU D/ST",
    "pos": "DEF",
    "proj_4wk": 27.5,
    "proj_this_week": 7.6,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Mason Taylor",
+   "pos": "TE",
+   "proj_4wk": 27.5,
+   "proj_this_week": 6.53,
+   "status": null,
+   "team": "NYJ"
   },
   {
    "adds_24h": 52360,
@@ -781,7 +781,7 @@
    "team": "LAC"
   }
  ],
- "generated_at": "2026-12-10T08:54:22Z",
+ "generated_at": "2026-12-10T08:59:25Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
