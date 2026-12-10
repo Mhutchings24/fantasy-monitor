@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-10T08:34:10Z UTC
+Week 14 · record 3-10 · updated 2026-12-10T08:44:15Z UTC
 
 ## Lineup check
 Current lineup projects **104.9**, best possible **105.1**.
@@ -17,12 +17,12 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 | Jayden Daniels (Questionable) | QB | WAS | Corey Kiner | +4.1 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +3.1 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.0 | +0.0 | 0 |
-| Bryce Young | QB | CAR | Corey Kiner | +2.5 | +0.0 | 80,072 |
+| Bryce Young | QB | CAR | Corey Kiner | +2.5 | +0.0 | 80,152 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.4 | +0.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +0.8 | +0.0 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.0 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 72,040 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 325,848 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 72,072 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 326,208 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +0.2 | +0.0 | 0 |
 
 **DEF stream this week:** add SEA D/ST for LAR D/ST (+2.9 pts this week)
