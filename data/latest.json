@@ -1,5 +1,5 @@
 {
- "content_hash": "46e5138f79ebf703030340091ac0cc79bd286092",
+ "content_hash": "f81305a5fb45e6ec385b2edacc5f42684c166a58",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -28,8 +28,8 @@
    "adds_24h": 47864,
    "name": "Bryce Young",
    "pos": "QB",
-   "proj_4wk": 70.3,
-   "proj_this_week": 18.28,
+   "proj_4wk": 70.4,
+   "proj_this_week": 18.36,
    "status": null,
    "team": "CAR"
   },
@@ -118,8 +118,8 @@
    "adds_24h": 38840,
    "name": "Spencer Rattler",
    "pos": "QB",
-   "proj_4wk": 57.1,
-   "proj_this_week": 12.95,
+   "proj_4wk": 57.2,
+   "proj_this_week": 13.03,
    "status": null,
    "team": "NO"
   },
@@ -146,7 +146,7 @@
    "name": "Mason Rudolph",
    "pos": "QB",
    "proj_4wk": 51.7,
-   "proj_this_week": 11.83,
+   "proj_this_week": 11.82,
    "status": null,
    "team": "PIT"
   },
@@ -277,15 +277,6 @@
    "team": "NE"
   },
   {
-   "adds_24h": 90920,
-   "name": "Dylan Sampson",
-   "pos": "RB",
-   "proj_4wk": 33.4,
-   "proj_this_week": 8.37,
-   "status": null,
-   "team": "CLE"
-  },
-  {
    "adds_24h": 124908,
    "name": "Justin Tucker",
    "pos": "K",
@@ -293,6 +284,15 @@
    "proj_this_week": 8.25,
    "status": null,
    "team": "KC"
+  },
+  {
+   "adds_24h": 90920,
+   "name": "Dylan Sampson",
+   "pos": "RB",
+   "proj_4wk": 33.4,
+   "proj_this_week": 8.37,
+   "status": null,
+   "team": "CLE"
   },
   {
    "adds_24h": 0,
@@ -317,7 +317,7 @@
    "name": "Audric Estime",
    "pos": "RB",
    "proj_4wk": 33.0,
-   "proj_this_week": 9.09,
+   "proj_this_week": 9.01,
    "status": null,
    "team": "NO"
   },
@@ -344,7 +344,7 @@
    "name": "Germie Bernard",
    "pos": "WR",
    "proj_4wk": 32.0,
-   "proj_this_week": 7.39,
+   "proj_this_week": 7.38,
    "status": null,
    "team": "PIT"
   },
@@ -514,8 +514,8 @@
    "adds_24h": 0,
    "name": "Juwan Johnson",
    "pos": "TE",
-   "proj_4wk": 29.0,
-   "proj_this_week": 6.45,
+   "proj_4wk": 29.1,
+   "proj_this_week": 6.57,
    "status": null,
    "team": "NO"
   },
@@ -629,21 +629,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Mason Taylor",
-   "pos": "TE",
-   "proj_4wk": 27.5,
-   "proj_this_week": 6.53,
-   "status": null,
-   "team": "NYJ"
-  },
-  {
-   "adds_24h": 0,
    "name": "HOU D/ST",
    "pos": "DEF",
    "proj_4wk": 27.5,
    "proj_this_week": 7.6,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Mason Taylor",
+   "pos": "TE",
+   "proj_4wk": 27.5,
+   "proj_this_week": 6.53,
+   "status": null,
+   "team": "NYJ"
   },
   {
    "adds_24h": 30352,
@@ -790,7 +790,7 @@
    "team": "WAS"
   }
  ],
- "generated_at": "2026-12-11T02:20:34Z",
+ "generated_at": "2026-12-11T02:25:37Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -974,11 +974,11 @@
   },
   "matchup": {
    "my_proj": 105.1,
-   "opp_best_possible": 102.61,
-   "opp_proj": 100.8,
+   "opp_best_possible": 102.79,
+   "opp_proj": 101.0,
    "opponent": "Bradsbaconisundercooked",
    "opponent_record": "5-8",
-   "win_prob": 0.548
+   "win_prob": 0.546
   },
   "playoff": {
    "playoff_teams": 6,
@@ -1039,9 +1039,9 @@
     "pf": 1744.8,
     "playoff_odds": 1.0,
     "power_rank": 5,
-    "proj_avg": 124.5,
+    "proj_avg": 124.6,
     "proj_by_week": {
-     "14": 111.52,
+     "14": 111.66,
      "15": 128.33,
      "16": 131.55,
      "17": 126.77
@@ -1079,11 +1079,11 @@
     "mine": false,
     "pa": 1553.62,
     "pf": 1590.5,
-    "playoff_odds": 0.753,
+    "playoff_odds": 0.755,
     "power_rank": 7,
     "proj_avg": 120.7,
     "proj_by_week": {
-     "14": 115.02,
+     "14": 115.09,
      "15": 120.42,
      "16": 122.54,
      "17": 124.71
@@ -1100,7 +1100,7 @@
     "mine": false,
     "pa": 1558.3,
     "pf": 1524.76,
-    "playoff_odds": 0.713,
+    "playoff_odds": 0.712,
     "power_rank": 4,
     "proj_avg": 128.5,
     "proj_by_week": {
@@ -1121,11 +1121,11 @@
     "mine": false,
     "pa": 1641.02,
     "pf": 1700.04,
-    "playoff_odds": 0.534,
+    "playoff_odds": 0.532,
     "power_rank": 2,
     "proj_avg": 139.8,
     "proj_by_week": {
-     "14": 129.01,
+     "14": 128.89,
      "15": 147.57,
      "16": 143.58,
      "17": 138.96
@@ -1146,7 +1146,7 @@
     "power_rank": 8,
     "proj_avg": 117.1,
     "proj_by_week": {
-     "14": 102.61,
+     "14": 102.79,
      "15": 119.25,
      "16": 123.76,
      "17": 122.66
@@ -1165,9 +1165,9 @@
     "pf": 1526.72,
     "playoff_odds": 0.0,
     "power_rank": 9,
-    "proj_avg": 115.0,
+    "proj_avg": 115.1,
     "proj_by_week": {
-     "14": 102.86,
+     "14": 103.0,
      "15": 119.78,
      "16": 118.13,
      "17": 119.42
@@ -1389,7 +1389,7 @@
    "pid": "13281",
    "pos": "WR",
    "proj_by_week": {
-    "14": 6.83,
+    "14": 6.95,
     "15": 8.08,
     "16": 9.24,
     "17": 8.34
@@ -1564,7 +1564,7 @@
      "name": "Jordyn Tyson",
      "pid": "13281",
      "pos": "WR",
-     "ros_per_week": 8.1,
+     "ros_per_week": 8.2,
      "status": null,
      "team": "NO"
     }
@@ -1746,7 +1746,7 @@
    "pid": "9228",
    "pos": "QB",
    "proj_by_week": {
-    "14": 18.28,
+    "14": 18.36,
     "15": 18.43,
     "16": 17.68,
     "17": 15.9
