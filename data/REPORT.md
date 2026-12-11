@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-11T02:30:40Z UTC
+Week 14 · record 3-10 · updated 2026-12-11T14:36:49Z UTC
 
 ## Lineup check
 Current lineup projects **105.1**, best possible **105.3**.
@@ -17,35 +17,35 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 | Jayden Daniels | QB | WAS | Corey Kiner | +3.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +3.1 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.0 | +0.0 | 0 |
-| Bryce Young | QB | CAR | Corey Kiner | +2.7 | +0.0 | 48,124 |
+| Bryce Young | QB | CAR | Corey Kiner | +2.5 | +0.0 | 40,864 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.4 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.0 | 0 |
+| Sam Darnold | QB | SEA | Corey Kiner | +0.9 | +0.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +0.8 | +0.0 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 27,440 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 214,416 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 0 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 188,192 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +0.1 | +0.0 | 0 |
 
-**DEF stream this week:** add SEA D/ST for LAR D/ST (+2.9 pts this week)
+**DEF stream this week:** add JAX D/ST for LAR D/ST (+2.6 pts this week)
 
 **K stream this week:** add Spencer Shrader for Jake Bates (+0.2 pts this week)
 
 ## This week's matchup
-vs **Bradsbaconisundercooked** (5-8): you **105.1** – 101.0 projected · win chance **55%**
+vs **Bradsbaconisundercooked** (5-8): you **105.1** – 101.1 projected · win chance **55%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 1 | 140.4 | 100% |
-| 2 | Gibbs me Nabers 😵‍💫 | 8-5 | 1754.8 | 1609.5 | 3 | 132.2 | 100% |
-| 3 | Bradsgay | 8-5 | 1744.8 | 1651.7 | 5 | 124.6 | 100% |
-| 4 | Monangynecologist | 8-5 | 1553.6 | 1456.3 | 6 | 123.2 | 100% |
-| 5 | Never Going Go Scottsdale | 7-6 | 1590.5 | 1553.6 | 7 | 120.7 | 76% |
-| 6 | I’m stuck Step Burrow | 7-6 | 1524.8 | 1558.3 | 4 | 128.5 | 71% |
-| 7 | Glizzy Globbler  | 6-7 | 1700.0 | 1641.0 | 2 | 139.8 | 53% |
+| 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 1 | 140.5 | 100% |
+| 2 | Gibbs me Nabers 😵‍💫 | 8-5 | 1754.8 | 1609.5 | 3 | 132.1 | 100% |
+| 3 | Bradsgay | 8-5 | 1744.8 | 1651.7 | 5 | 124.5 | 100% |
+| 4 | Monangynecologist | 8-5 | 1553.6 | 1456.3 | 6 | 123.1 | 100% |
+| 5 | Never Going Go Scottsdale | 7-6 | 1590.5 | 1553.6 | 7 | 120.6 | 76% |
+| 6 | I’m stuck Step Burrow | 7-6 | 1524.8 | 1558.3 | 4 | 128.4 | 72% |
+| 7 | Glizzy Globbler  | 6-7 | 1700.0 | 1641.0 | 2 | 139.8 | 51% |
 | 8 | Bradsbaconisundercooked | 5-8 | 1496.4 | 1690.4 | 8 | 117.1 | 0% |
-| 9 | DeshaunDontTouchdownThere | 4-9 | 1526.7 | 1543.2 | 9 | 115.1 | 0% |
+| 9 | DeshaunDontTouchdownThere | 4-9 | 1526.7 | 1543.2 | 9 | 116.8 | 0% |
 | 10 | **Conorrhea ** | 3-10 | 1388.0 | 1694.1 | 10 | 111.7 | 0% |
 
 ## Trade ideas
@@ -68,7 +68,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | George Kittle | TE | SF | starter |  | 13.6 | 14.6 | 13.9 | 14.7 |
 | Mike Evans | WR | SF | starter | Questionable | 12.4 | 15.6 | 14.9 | 15.8 |
 | DJ Moore | WR | BUF | starter |  | 12.4 | 13.0 | 12.6 | 14.7 |
-| Stefon Diggs | WR | WAS | starter |  | 11.9 | 12.5 | 12.1 | 12.8 |
+| Stefon Diggs | WR | WAS | starter |  | 11.9 | 12.6 | 12.1 | 12.8 |
 | Jordan Mason | RB | MIN | bench |  | 9.8 | 9.6 | 9.2 | 9.3 |
 | Rico Dowdle | RB | PIT | bench | Questionable | 6.7 | 8.5 | 9.9 | 9.6 |
 | Corey Kiner | RB | NE | bench |  | 4.8 | 1.8 | 2.1 | 2.0 |
