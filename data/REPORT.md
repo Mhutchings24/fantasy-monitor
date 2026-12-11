@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-11T00:36:53Z UTC
+Week 14 · record 3-10 · updated 2026-12-11T01:40:11Z UTC
 
 ## Lineup check
 Current lineup projects **105.1**, best possible **105.3**.
@@ -17,12 +17,12 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 | Jayden Daniels | QB | WAS | Corey Kiner | +3.9 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +3.1 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.0 | +0.0 | 0 |
-| Bryce Young | QB | CAR | Corey Kiner | +2.7 | +0.0 | 45,844 |
+| Bryce Young | QB | CAR | Corey Kiner | +2.7 | +0.0 | 46,324 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.4 | +0.0 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +0.8 | +0.0 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 27,872 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 198,968 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 26,688 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 205,696 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +0.1 | +0.0 | 0 |
 
 **DEF stream this week:** add SEA D/ST for LAR D/ST (+2.9 pts this week)
@@ -46,7 +46,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | 7 | Glizzy Globbler  | 6-7 | 1700.0 | 1641.0 | 2 | 139.8 | 53% |
 | 8 | Bradsbaconisundercooked | 5-8 | 1496.4 | 1690.4 | 8 | 117.1 | 0% |
 | 9 | DeshaunDontTouchdownThere | 4-9 | 1526.7 | 1543.2 | 9 | 115.0 | 0% |
-| 10 | **Conorrhea ** | 3-10 | 1388.0 | 1694.1 | 10 | 111.8 | 0% |
+| 10 | **Conorrhea ** | 3-10 | 1388.0 | 1694.1 | 10 | 111.7 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -63,11 +63,11 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | LAR D/ST | DEF | LAR | starter |  | 5.6 | 7.2 | 6.5 | 6.7 |
 | Jake Bates | K | DET | starter |  | 9.1 | 7.7 | 8.7 | 7.3 |
 | Jared Goff | QB | DET | starter |  | 19.7 | 15.7 | 19.6 | 19.9 |
-| Josh Jacobs | RB | GB | starter | Questionable | 10.9 | 14.1 | 14.8 | 13.1 |
-| Quinshon Judkins | RB | CLE | starter | Questionable | 9.6 | 10.8 | 9.4 | 12.2 |
+| Josh Jacobs | RB | GB | starter | Questionable | 10.9 | 14.2 | 14.8 | 13.1 |
+| Quinshon Judkins | RB | CLE | starter | Questionable | 9.6 | 10.7 | 9.4 | 12.2 |
 | George Kittle | TE | SF | starter |  | 13.6 | 14.6 | 13.9 | 14.7 |
 | Mike Evans | WR | SF | starter | Questionable | 12.4 | 15.6 | 14.9 | 15.8 |
-| DJ Moore | WR | BUF | starter |  | 12.4 | 13.1 | 12.6 | 14.7 |
+| DJ Moore | WR | BUF | starter |  | 12.4 | 13.0 | 12.6 | 14.7 |
 | Stefon Diggs | WR | WAS | starter |  | 11.9 | 12.5 | 12.1 | 12.8 |
 | Jordan Mason | RB | MIN | bench |  | 9.8 | 9.6 | 9.2 | 9.3 |
 | Rico Dowdle | RB | PIT | bench | Questionable | 6.7 | 8.5 | 9.9 | 9.6 |
