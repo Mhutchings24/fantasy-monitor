@@ -1,5 +1,5 @@
 {
- "content_hash": "4a4cc7bb063715305a1c73b967bfff2e3772f52a",
+ "content_hash": "851310e3ab042273c0c9ebc800825db5fd6fd5db",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -277,15 +277,6 @@
    "team": "NE"
   },
   {
-   "adds_24h": 121422,
-   "name": "Justin Tucker",
-   "pos": "K",
-   "proj_4wk": 33.4,
-   "proj_this_week": 8.25,
-   "status": null,
-   "team": "KC"
-  },
-  {
    "adds_24h": 88800,
    "name": "Dylan Sampson",
    "pos": "RB",
@@ -293,6 +284,15 @@
    "proj_this_week": 8.37,
    "status": null,
    "team": "CLE"
+  },
+  {
+   "adds_24h": 121422,
+   "name": "Justin Tucker",
+   "pos": "K",
+   "proj_4wk": 33.4,
+   "proj_this_week": 8.25,
+   "status": null,
+   "team": "KC"
   },
   {
    "adds_24h": 0,
@@ -629,21 +629,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "HOU D/ST",
-   "pos": "DEF",
-   "proj_4wk": 27.5,
-   "proj_this_week": 7.6,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Mason Taylor",
    "pos": "TE",
    "proj_4wk": 27.5,
    "proj_this_week": 6.53,
    "status": null,
    "team": "NYJ"
+  },
+  {
+   "adds_24h": 0,
+   "name": "HOU D/ST",
+   "pos": "DEF",
+   "proj_4wk": 27.5,
+   "proj_this_week": 7.6,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 29720,
@@ -790,7 +790,7 @@
    "team": "WAS"
   }
  ],
- "generated_at": "2026-12-11T01:50:17Z",
+ "generated_at": "2026-12-11T01:55:20Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
