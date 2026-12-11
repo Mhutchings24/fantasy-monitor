@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 14
+- [Fri Dec 11 · AM](2026/week-14/2026-12-11-am.md) — Mason scored 11.0 on the bench (swap missed; Kiner locked). Add Sampson, drop Tyson, start Sampson over Judkins (~15%). JAX D/ST for LAR (SEA gone). Keep Jacobs/Evans pending Fri reports. ~62% with moves.
 - [Thu Dec 10 · PM](2026/week-14/2026-12-10-pm.md) — By 6:15 PM MT: start Mason over Judkins (DNP Thu, ~20%), add Sampson for Kiner (Dowdle after kickoff). SEA for LAR by Sunday. Thu reports fine: Jacobs limited, Evans rest DNP, Daniels full. ~60% with moves.
 - [Thu Dec 10 · Game day 16:52](2026/week-14/2026-12-10-gameday-1652.md) — By 6:15 PM MT: start Mason over Judkins (DNP Thu, ~20%). Add Sampson, drop Kiner before kickoff (Kiner locks at kickoff). SEA for LAR still pending. Mason active.
 - [Thu Dec 10 · AM](2026/week-14/2026-12-10-am.md) — Moves still not made: add Sampson for Kiner and SEA D/ST for LAR. No Sampson by Thu 6:15 PM MT → start Mason at RB2. Judkins ~30%, no new news. Correction: Emanuel Wilson is on SEA, not a Jacobs handcuff. ~62–65% vs Bradsbacon.
