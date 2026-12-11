@@ -1,5 +1,5 @@
 {
- "content_hash": "af2b48f5d30dfcb0fc5592c28c8812b895ce6a08",
+ "content_hash": "37fc38a12557c4f119bb4d144dbd9fdfd7271585",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -277,15 +277,6 @@
    "team": "NE"
   },
   {
-   "adds_24h": 120096,
-   "name": "Justin Tucker",
-   "pos": "K",
-   "proj_4wk": 33.4,
-   "proj_this_week": 8.25,
-   "status": null,
-   "team": "KC"
-  },
-  {
    "adds_24h": 88015,
    "name": "Dylan Sampson",
    "pos": "RB",
@@ -293,6 +284,15 @@
    "proj_this_week": 8.37,
    "status": null,
    "team": "CLE"
+  },
+  {
+   "adds_24h": 120096,
+   "name": "Justin Tucker",
+   "pos": "K",
+   "proj_4wk": 33.4,
+   "proj_this_week": 8.25,
+   "status": null,
+   "team": "KC"
   },
   {
    "adds_24h": 0,
@@ -350,21 +350,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Pat Freiermuth",
-   "pos": "TE",
-   "proj_4wk": 31.8,
-   "proj_this_week": 7.66,
-   "status": null,
-   "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
    "name": "Trey Smack",
    "pos": "K",
    "proj_4wk": 31.8,
    "proj_this_week": 8.02,
    "status": null,
    "team": "GB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "proj_4wk": 31.8,
+   "proj_this_week": 7.66,
+   "status": null,
+   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -602,21 +602,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Colby Parkinson",
-   "pos": "TE",
-   "proj_4wk": 27.7,
-   "proj_this_week": 6.8,
-   "status": null,
-   "team": "LAR"
-  },
-  {
-   "adds_24h": 0,
    "name": "Michael Pittman Jr.",
    "pos": "WR",
    "proj_4wk": 27.7,
    "proj_this_week": 6.45,
    "status": null,
    "team": "PIT"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Colby Parkinson",
+   "pos": "TE",
+   "proj_4wk": 27.7,
+   "proj_this_week": 6.8,
+   "status": null,
+   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -790,7 +790,7 @@
    "team": "WAS"
   }
  ],
- "generated_at": "2026-12-11T01:40:11Z",
+ "generated_at": "2026-12-11T01:45:14Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
