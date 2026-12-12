@@ -1,5 +1,5 @@
 {
- "content_hash": "af3eff843558da63b1d834088285ce9920ab5517",
+ "content_hash": "98b9e1886761b2db483c1ca6d417414ad299ee9e",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -46,7 +46,7 @@
    "adds_24h": 0,
    "name": "Cam Ward",
    "pos": "QB",
-   "proj_4wk": 67.3,
+   "proj_4wk": 67.4,
    "proj_this_week": 16.63,
    "status": null,
    "team": "TEN"
@@ -64,7 +64,7 @@
    "adds_24h": 0,
    "name": "J.J. McCarthy",
    "pos": "QB",
-   "proj_4wk": 62.3,
+   "proj_4wk": 62.2,
    "proj_this_week": 12.38,
    "status": null,
    "team": "NYG"
@@ -133,6 +133,15 @@
    "team": "NE"
   },
   {
+   "adds_24h": 0,
+   "name": "Mason Rudolph",
+   "pos": "QB",
+   "proj_4wk": 51.8,
+   "proj_this_week": 11.81,
+   "status": null,
+   "team": "PIT"
+  },
+  {
    "adds_24h": 8588,
    "name": "Joe Milton",
    "pos": "QB",
@@ -140,15 +149,6 @@
    "proj_this_week": 15.7,
    "status": null,
    "team": "PHI"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Mason Rudolph",
-   "pos": "QB",
-   "proj_4wk": 51.7,
-   "proj_this_week": 11.81,
-   "status": null,
-   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -163,7 +163,7 @@
    "adds_24h": 0,
    "name": "Andy Dalton",
    "pos": "QB",
-   "proj_4wk": 49.8,
+   "proj_4wk": 49.9,
    "proj_this_week": 10.07,
    "status": null,
    "team": "ATL"
@@ -190,7 +190,7 @@
    "adds_24h": 0,
    "name": "Caleb Douglas",
    "pos": "WR",
-   "proj_4wk": 41.7,
+   "proj_4wk": 41.6,
    "proj_this_week": 8.96,
    "status": null,
    "team": "MIA"
@@ -253,7 +253,7 @@
    "adds_24h": 0,
    "name": "Chig Okonkwo",
    "pos": "TE",
-   "proj_4wk": 36.8,
+   "proj_4wk": 37.0,
    "proj_this_week": 9.08,
    "status": null,
    "team": "WAS"
@@ -280,7 +280,7 @@
    "adds_24h": 0,
    "name": "Elic Ayomanor",
    "pos": "WR",
-   "proj_4wk": 33.9,
+   "proj_4wk": 34.0,
    "proj_this_week": 8.03,
    "status": null,
    "team": "TEN"
@@ -350,21 +350,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Trey Smack",
-   "pos": "K",
-   "proj_4wk": 31.8,
-   "proj_this_week": 8.02,
-   "status": null,
-   "team": "GB"
-  },
-  {
-   "adds_24h": 0,
    "name": "Pat Freiermuth",
    "pos": "TE",
    "proj_4wk": 31.8,
    "proj_this_week": 7.66,
    "status": null,
    "team": "PIT"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Trey Smack",
+   "pos": "K",
+   "proj_4wk": 31.8,
+   "proj_this_week": 8.02,
+   "status": null,
+   "team": "GB"
   },
   {
    "adds_24h": 0,
@@ -404,21 +404,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Tank Dell",
-   "pos": "WR",
-   "proj_4wk": 30.9,
-   "proj_this_week": 6.7,
-   "status": "Questionable",
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Joey Slye",
    "pos": "K",
    "proj_4wk": 30.9,
    "proj_this_week": 7.58,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Tank Dell",
+   "pos": "WR",
+   "proj_4wk": 30.9,
+   "proj_this_week": 6.7,
+   "status": "Questionable",
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -541,7 +541,7 @@
    "adds_24h": 0,
    "name": "Jahan Dotson",
    "pos": "WR",
-   "proj_4wk": 28.7,
+   "proj_4wk": 28.8,
    "proj_this_week": 6.11,
    "status": null,
    "team": "ATL"
@@ -604,7 +604,7 @@
    "adds_24h": 0,
    "name": "Michael Pittman Jr.",
    "pos": "WR",
-   "proj_4wk": 27.6,
+   "proj_4wk": 27.7,
    "proj_this_week": 6.44,
    "status": null,
    "team": "PIT"
@@ -629,21 +629,21 @@
   },
   {
    "adds_24h": 0,
+   "name": "Laquon Treadwell",
+   "pos": "WR",
+   "proj_4wk": 27.6,
+   "proj_this_week": 6.2,
+   "status": null,
+   "team": "IND"
+  },
+  {
+   "adds_24h": 0,
    "name": "HOU D/ST",
    "pos": "DEF",
    "proj_4wk": 27.5,
    "proj_this_week": 7.6,
    "status": null,
    "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Laquon Treadwell",
-   "pos": "WR",
-   "proj_4wk": 27.5,
-   "proj_this_week": 6.2,
-   "status": null,
-   "team": "IND"
   },
   {
    "adds_24h": 0,
@@ -775,7 +775,7 @@
    "adds_24h": 16863,
    "name": "Anthony Gould",
    "pos": "WR",
-   "proj_4wk": 24.5,
+   "proj_4wk": 24.6,
    "proj_this_week": 6.95,
    "status": null,
    "team": "IND"
@@ -793,13 +793,13 @@
    "adds_24h": 14224,
    "name": "Treylon Burks",
    "pos": "WR",
-   "proj_4wk": 25.1,
+   "proj_4wk": 25.2,
    "proj_this_week": 8.03,
    "status": null,
    "team": "WAS"
   }
  ],
- "generated_at": "2026-12-12T08:47:16Z",
+ "generated_at": "2026-12-12T08:52:20Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1012,11 +1012,11 @@
     "pa": 1625.26,
     "pf": 1743.84,
     "playoff_odds": 1.0,
-    "power_rank": 1,
+    "power_rank": 2,
     "proj_avg": 140.5,
     "proj_by_week": {
      "14": 136.74,
-     "15": 141.78,
+     "15": 141.75,
      "16": 142.53,
      "17": 140.92
     },
@@ -1058,7 +1058,7 @@
     "proj_avg": 125.0,
     "proj_by_week": {
      "14": 113.69,
-     "15": 128.11,
+     "15": 128.03,
      "16": 131.55,
      "17": 126.77
     },
@@ -1079,7 +1079,7 @@
     "proj_avg": 123.6,
     "proj_by_week": {
      "14": 118.75,
-     "15": 122.17,
+     "15": 122.15,
      "16": 127.46,
      "17": 125.94
     },
@@ -1100,7 +1100,7 @@
     "proj_avg": 121.6,
     "proj_by_week": {
      "14": 118.57,
-     "15": 120.55,
+     "15": 120.56,
      "16": 122.54,
      "17": 124.71
     },
@@ -1121,7 +1121,7 @@
     "proj_avg": 129.1,
     "proj_by_week": {
      "14": 124.84,
-     "15": 132.06,
+     "15": 131.99,
      "16": 131.45,
      "17": 128.13
     },
@@ -1138,11 +1138,11 @@
     "pa": 1641.02,
     "pf": 1700.04,
     "playoff_odds": 0.508,
-    "power_rank": 2,
-    "proj_avg": 140.4,
+    "power_rank": 1,
+    "proj_avg": 140.5,
     "proj_by_week": {
      "14": 131.68,
-     "15": 147.55,
+     "15": 147.58,
      "16": 143.58,
      "17": 138.96
     },
@@ -1160,10 +1160,10 @@
     "pf": 1496.4,
     "playoff_odds": 0.0,
     "power_rank": 9,
-    "proj_avg": 117.1,
+    "proj_avg": 117.2,
     "proj_by_week": {
      "14": 102.79,
-     "15": 119.32,
+     "15": 119.4,
      "16": 123.76,
      "17": 122.66
     },
@@ -1184,7 +1184,7 @@
     "proj_avg": 117.4,
     "proj_by_week": {
      "14": 108.3,
-     "15": 120.71,
+     "15": 120.68,
      "16": 119.61,
      "17": 120.96
     },
@@ -1205,7 +1205,7 @@
     "proj_avg": 111.7,
     "proj_by_week": {
      "14": 105.03,
-     "15": 111.28,
+     "15": 111.51,
      "16": 113.13,
      "17": 117.24
     },
@@ -1271,7 +1271,7 @@
    "pos": "RB",
    "proj_by_week": {
     "14": 10.88,
-    "15": 14.15,
+    "15": 14.18,
     "16": 14.78,
     "17": 13.13
    },
@@ -1286,7 +1286,7 @@
    "pos": "RB",
    "proj_by_week": {
     "14": 0.0,
-    "15": 10.69,
+    "15": 10.7,
     "16": 9.37,
     "17": 12.2
    },
@@ -1346,7 +1346,7 @@
    "pos": "WR",
    "proj_by_week": {
     "14": 11.95,
-    "15": 12.6,
+    "15": 12.79,
     "16": 12.1,
     "17": 12.82
    },
@@ -1406,7 +1406,7 @@
    "pos": "WR",
    "proj_by_week": {
     "14": 6.96,
-    "15": 8.08,
+    "15": 8.06,
     "16": 9.24,
     "17": 8.34
    },
@@ -1497,7 +1497,7 @@
      "name": "Patrick Mahomes",
      "pid": "4046",
      "pos": "QB",
-     "ros_per_week": 20.3,
+     "ros_per_week": 20.2,
      "status": null,
      "team": "KC"
     }
@@ -1589,7 +1589,7 @@
    "likelihood": "Possible",
    "partner": "Never Going Go Scottsdale",
    "partner_roster_id": 6,
-   "summary": "Give Rico Dowdle, get George Pickens from Never Going Go Scottsdale: +1.3 pts/week for you, -0.4 for them.",
+   "summary": "Give Rico Dowdle, get George Pickens from Never Going Go Scottsdale: +1.2 pts/week for you, -0.4 for them.",
    "their_gain_per_week": -0.4,
    "value_ratio": 1.23,
    "why_them": [
@@ -1600,7 +1600,7 @@
     "George Pickens would start 3 of 4 weeks for you",
     "Rico Dowdle starts only 1 of 4 weeks for you"
    ],
-   "your_gain_per_week": 1.3
+   "your_gain_per_week": 1.2
   },
   {
    "get": [
@@ -1701,13 +1701,13 @@
    "drop": "12491",
    "drop_name": "Corey Kiner",
    "gain_this_week": 0.0,
-   "gain_window": 3.98,
+   "gain_window": 4.0,
    "name": "Jayden Daniels",
    "pid": "11566",
    "pos": "QB",
    "proj_by_week": {
     "14": 17.61,
-    "15": 19.69,
+    "15": 19.71,
     "16": 17.52,
     "17": 18.13
    },
@@ -1739,13 +1739,13 @@
    "drop": "12491",
    "drop_name": "Corey Kiner",
    "gain_this_week": 0.0,
-   "gain_window": 2.97,
+   "gain_window": 2.98,
    "name": "Cam Ward",
    "pid": "12522",
    "pos": "QB",
    "proj_by_week": {
     "14": 16.63,
-    "15": 18.68,
+    "15": 18.69,
     "16": 17.71,
     "17": 14.33
    },
@@ -1758,13 +1758,13 @@
    "drop": "12491",
    "drop_name": "Corey Kiner",
    "gain_this_week": 0.0,
-   "gain_window": 2.72,
+   "gain_window": 2.71,
    "name": "Bryce Young",
    "pid": "9228",
    "pos": "QB",
    "proj_by_week": {
     "14": 18.38,
-    "15": 18.43,
+    "15": 18.42,
     "16": 17.68,
     "17": 15.9
    },
@@ -1815,32 +1815,13 @@
    "drop": "12491",
    "drop_name": "Corey Kiner",
    "gain_this_week": 0.0,
-   "gain_window": 0.84,
-   "name": "Baker Mayfield",
-   "pid": "4892",
-   "pos": "QB",
-   "proj_by_week": {
-    "14": 14.92,
-    "15": 16.55,
-    "16": 15.08,
-    "17": 12.98
-   },
-   "status": null,
-   "stream": false,
-   "team": "TB",
-   "trending_adds_24h": 0
-  },
-  {
-   "drop": "12491",
-   "drop_name": "Corey Kiner",
-   "gain_this_week": 0.0,
-   "gain_window": 0.82,
+   "gain_window": 0.81,
    "name": "Sam Darnold",
    "pid": "4943",
    "pos": "QB",
    "proj_by_week": {
     "14": 15.16,
-    "15": 16.53,
+    "15": 16.52,
     "16": 13.99,
     "17": 16.0
    },
@@ -1853,13 +1834,32 @@
    "drop": "12491",
    "drop_name": "Corey Kiner",
    "gain_this_week": 0.0,
+   "gain_window": 0.78,
+   "name": "Baker Mayfield",
+   "pid": "4892",
+   "pos": "QB",
+   "proj_by_week": {
+    "14": 14.92,
+    "15": 16.49,
+    "16": 15.08,
+    "17": 12.98
+   },
+   "status": null,
+   "stream": false,
+   "team": "TB",
+   "trending_adds_24h": 0
+  },
+  {
+   "drop": "12491",
+   "drop_name": "Corey Kiner",
+   "gain_this_week": 0.0,
    "gain_window": 0.44,
    "name": "Caleb Douglas",
    "pid": "13296",
    "pos": "WR",
    "proj_by_week": {
     "14": 8.96,
-    "15": 9.75,
+    "15": 9.72,
     "16": 12.54,
     "17": 10.41
    },

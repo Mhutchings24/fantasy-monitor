@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-12T08:47:16Z UTC
+Week 14 · record 3-10 · updated 2026-12-12T08:52:20Z UTC
 
 ## Lineup check
 Current lineup projects **95.2**, best possible **105.0**.
@@ -21,8 +21,8 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 | Bryce Young | QB | CAR | Corey Kiner | +2.7 | +0.0 | 10,312 |
 | Dylan Sampson | RB | CLE | Corey Kiner | +2.5 | +2.5 | 265,595 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.4 | +0.0 | 0 |
-| Baker Mayfield | QB | TB | Corey Kiner | +0.8 | +0.0 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.0 | 0 |
+| Baker Mayfield | QB | TB | Corey Kiner | +0.8 | +0.0 | 0 |
 | Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 0 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 51,720 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +0.1 | +0.0 | 0 |
@@ -39,14 +39,14 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 1 | 140.5 | 100% |
+| 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 2 | 140.5 | 100% |
 | 2 | Gibbs me Nabers 😵‍💫 | 8-5 | 1754.8 | 1609.5 | 3 | 132.3 | 100% |
 | 3 | Bradsgay | 8-5 | 1744.8 | 1651.7 | 5 | 125.0 | 100% |
 | 4 | Monangynecologist | 8-5 | 1553.6 | 1456.3 | 6 | 123.6 | 100% |
 | 5 | Never Going Go Scottsdale | 7-6 | 1590.5 | 1553.6 | 7 | 121.6 | 77% |
 | 6 | I’m stuck Step Burrow | 7-6 | 1524.8 | 1558.3 | 4 | 129.1 | 72% |
-| 7 | Glizzy Globbler  | 6-7 | 1700.0 | 1641.0 | 2 | 140.4 | 51% |
-| 8 | Bradsbaconisundercooked | 5-8 | 1496.4 | 1690.4 | 9 | 117.1 | 0% |
+| 7 | Glizzy Globbler  | 6-7 | 1700.0 | 1641.0 | 1 | 140.5 | 51% |
+| 8 | Bradsbaconisundercooked | 5-8 | 1496.4 | 1690.4 | 9 | 117.2 | 0% |
 | 9 | DeshaunDontTouchdownThere | 4-9 | 1526.7 | 1543.2 | 8 | 117.4 | 0% |
 | 10 | **Conorrhea ** | 3-10 | 1388.0 | 1694.1 | 10 | 111.7 | 0% |
 
@@ -55,7 +55,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 
 - **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +1.6 pts/week for you, -0.1 for them.
 - **Possible** · Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.4 pts/week for you, -0.4 for them.
-- **Possible** · Give Rico Dowdle, get George Pickens from Never Going Go Scottsdale: +1.3 pts/week for you, -0.4 for them.
+- **Possible** · Give Rico Dowdle, get George Pickens from Never Going Go Scottsdale: +1.2 pts/week for you, -0.4 for them.
 - **Possible** · Give Jordan Mason, get Omarion Hampton from Glizzy Globbler : +1.1 pts/week for you, -0.1 for them.
 - **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +1.1 pts/week for you, -0.1 for them.
 
@@ -70,7 +70,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | George Kittle | TE | SF | starter |  | 13.4 | 14.6 | 13.9 | 14.7 |
 | DJ Moore | WR | BUF | starter |  | 12.4 | 13.1 | 12.6 | 14.7 |
 | Mike Evans | WR | SF | starter | Questionable | 12.3 | 15.6 | 14.9 | 15.8 |
-| Stefon Diggs | WR | WAS | starter |  | 11.9 | 12.6 | 12.1 | 12.8 |
+| Stefon Diggs | WR | WAS | starter |  | 11.9 | 12.8 | 12.1 | 12.8 |
 | Jordan Mason | RB | MIN | bench |  | 9.8 | 9.6 | 9.2 | 9.3 |
 | Rico Dowdle | RB | PIT | bench | Questionable | 6.7 | 8.5 | 9.9 | 9.6 |
 | Corey Kiner | RB | NE | bench |  | 4.8 | 1.8 | 2.1 | 2.0 |
