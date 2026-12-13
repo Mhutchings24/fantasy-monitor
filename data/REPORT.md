@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-13T00:36:40Z UTC
+Week 14 · record 3-10 · updated 2026-12-13T01:01:37Z UTC
 
 ## Lineup check
 Current lineup projects **95.0**, best possible **104.8**.
@@ -18,13 +18,13 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 | Jayden Daniels | QB | WAS | Corey Kiner | +4.1 | +0.0 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +3.1 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.1 | +0.0 | 0 |
-| Bryce Young | QB | CAR | Corey Kiner | +2.6 | +0.0 | 8,028 |
-| Dylan Sampson | RB | CLE | Corey Kiner | +2.5 | +2.5 | 222,855 |
+| Bryce Young | QB | CAR | Corey Kiner | +2.6 | +0.0 | 0 |
+| Dylan Sampson | RB | CLE | Corey Kiner | +2.5 | +2.5 | 213,290 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.4 | +0.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +1.1 | +0.0 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.9 | +0.0 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 13,112 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 43,040 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 13,448 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 41,816 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +0.2 | +0.0 | 0 |
 
 **DEF stream this week:** add JAX D/ST for LAR D/ST (+2.5 pts this week)
@@ -40,7 +40,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 1 | 140.7 | 100% |
-| 2 | Gibbs me Nabers 😵‍💫 | 8-5 | 1754.8 | 1609.5 | 3 | 130.8 | 100% |
+| 2 | Gibbs me Nabers 😵‍💫 | 8-5 | 1754.8 | 1609.5 | 3 | 130.9 | 100% |
 | 3 | Bradsgay | 8-5 | 1744.8 | 1651.7 | 5 | 125.4 | 100% |
 | 4 | Monangynecologist | 8-5 | 1553.6 | 1456.3 | 6 | 123.9 | 100% |
 | 5 | Never Going Go Scottsdale | 7-6 | 1590.5 | 1553.6 | 7 | 121.7 | 76% |
@@ -72,7 +72,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Mike Evans | WR | SF | starter | Questionable | 12.2 | 15.6 | 14.9 | 15.8 |
 | Stefon Diggs | WR | WAS | starter |  | 12.0 | 12.7 | 12.1 | 12.8 |
 | Jordan Mason | RB | MIN | bench |  | 9.8 | 9.6 | 9.2 | 9.3 |
-| Rico Dowdle | RB | PIT | bench | Questionable | 6.5 | 8.5 | 9.9 | 9.6 |
+| Rico Dowdle | RB | PIT | bench | Questionable | 6.5 | 8.6 | 9.9 | 9.6 |
 | Corey Kiner | RB | NE | bench |  | 4.8 | 1.8 | 2.1 | 2.0 |
 | Jordyn Tyson | WR | NO | bench |  | 7.0 | 8.2 | 9.2 | 8.3 |
 | Keenan Allen | WR | SF | bench |  | 6.7 | 7.0 | 6.3 | 6.8 |
