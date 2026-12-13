@@ -1,46 +1,35 @@
-# Week 14 game-day check · Sun 9:48 AM MT
-_Conorrhea · No Fun League · record 3-10 · data as of 9:42 AM MT Dec 13 (fresh monitor run succeeded)_
+# Week 14 game-day check · Sun 12:46 PM MT
+_Conorrhea · No Fun League · record 3-10 · data as of 12:46 PM MT Dec 13 (fresh monitor run succeeded)_
 
-> **Lineup change: Judkins (OUT, 0 pts) is still in your RB2 slot. The 1 PM ET games lock at 11:00 AM MT.** Dylan Sampson is **no longer a free agent** (he's gone from the monitor's free-agent list as of 9:42 AM MT). Add **Raheim Sanders** instead.
+> **The morning moves were not made.** Judkins (inactive) is still at RB2, and the 1 PM ET games have kicked off, so that slot is **locked at 0**. Nothing can fix it now. Ignore the monitor's "start Mason" tip: Mason played Thursday and is locked too. **One move is still worth making before 2:25 PM MT.**
 
 ## Make these moves now
-1. **By 11:00 AM MT (1:00 PM ET kickoff, ATL @ CLE): add Raheim Sanders (RB, CLE), drop Jordyn Tyson, start Sanders at RB2 in place of Judkins. (High)**
-   - Sanders is a free agent (876,000 adds in 24h, projected 9.0). He's not on the Browns' inactive list, which so far shows only Judkins.
-   - Coach Monken says Sampson and Sanders will both get a "heavy dose" with Judkins out (CBS/RotoWire, Dec 11). Floor ~4, median ~8, ceiling ~16.
-   - **If Sanders is gone too:** add **Isiah Pacheco** (DET, free agent, 9.0; 1:00 PM ET, locks 11:00 AM MT). Gibbs is officially inactive (NBC, 16:32 UTC today). Vaki leads the backfield, and Pacheco mixes in as a heavy home favorite. Anyone active beats a 0.
-   - If Sampson somehow still shows as a free agent in your app, take him first (projected 12.0).
-2. **Add JAX D/ST, drop LAR D/ST (High).** About +2.5. Do it now, together with move 1. JAX plays Monday 8:15 PM ET.
-3. **No other changes.** Keep Goff, Bates and Diggs (1:00 PM ET) and Evans, Kittle, Moore and Jacobs (later games).
+1. **By 2:25 PM MT (4:25 PM ET, LAR @ SF kickoff): add JAX D/ST, drop LAR D/ST. (High)** JAX was still a free agent at 12:46 PM MT. It's worth about +2.5 (JAX 8.1 vs LAR 5.6). JAX is −6.5 at home vs PIT on Monday. Once LAR kicks off, it locks and you can't drop it.
+2. **Keep Evans and Kittle in (High).** Evans "will play" (Niners Wire via Yahoo, 2:00 PM ET). Official SF inactives come out at **12:55 PM MT**. **Only if Evans is inactive:** start Keenan Allen in his place before **2:25 PM MT**.
+3. **No other changes.** Moore and Jacobs (SNF) stay in.
 
 ## Inactives and late news
 | Player | Game (ET) | Status | Source, time |
 |---|---|---|---|
-| Quinshon Judkins (CLE) | ATL @ CLE 1:00 | **INACTIVE** (concussion) | Yahoo/Falcons inactives, 11:30 AM ET; FantasyPros |
-| Raheim Sanders (CLE) | ATL @ CLE 1:00 | Active (not on the inactive list) | Yahoo, 11:30 AM ET. Browns' full list was still "TBD" there |
-| Jared Goff (DET) | TEN @ DET 1:00 | Active, no tag | — |
-| Jahmyr Gibbs (DET, affects Goff/Bates) | TEN @ DET 1:00 | **INACTIVE** | NBC Sports, 11:32 AM ET |
-| Jake Bates (DET) | TEN @ DET 1:00 | Active, no tag | — |
-| Stefon Diggs (WAS) | HOU @ WAS 1:00 | **Active** (not on the inactive list) | Commanders.com inactives, 11:31 AM ET |
-| Jayden Daniels (WAS) | HOU @ WAS 1:00 | **Active**, "no limitations" | Commanders.com, 11:31 AM ET |
-| Mike Evans (SF) | LAR @ SF 4:25 | Questionable, **expected to play** | Schefter via NBC, 7:51 AM ET |
-| Deebo Samuel (SF) | LAR @ SF 4:25 | Questionable, expected to play | Schefter via NBC, 7:51 AM ET |
+| Quinshon Judkins (CLE) | ATL @ CLE 1:00 | **INACTIVE**. Locked in your RB2 slot, 0 pts | Yahoo/Falcons inactives, 11:30 AM ET |
+| Mike Evans (SF) | LAR @ SF 4:25 | Questionable (Achilles), **will play** | Niners Wire via Yahoo, 2:00 PM ET; Schefter via NBC, 7:55 AM ET. Official list due 2:55 PM ET |
+| Deebo Samuel (SF) | LAR @ SF 4:25 | Questionable, will play | Same as above |
 | George Kittle (SF) | LAR @ SF 4:25 | No tag | — |
-| Josh Jacobs (GB) | BUF @ GB 8:20 | Questionable, **expected to play** | Rapoport/Pelissero, Dec 13 AM |
+| Keenan Allen (SF, bench) | LAR @ SF 4:25 | No tag. Evans hedge | — |
+| Josh Jacobs (GB) | BUF @ GB 8:20 | Questionable, **"good to go"** | CBS Sports / Yahoo, Dec 13 |
 | DJ Moore (BUF) | BUF @ GB 8:20 | No tag | — |
-| Rico Dowdle (PIT) | PIT @ JAX Mon 8:15 | Questionable (illness) | Steelers.com, Dec 12. No newer news found |
+| Rico Dowdle (PIT, bench) | PIT @ JAX Mon 8:15 | Questionable (Steelers.com, Dec 12). No newer news found | — |
 
 ## Still to decide
-- **Evans → Allen:** SF inactives come out at **2:55 PM ET / 12:55 PM MT**. If Evans is inactive, start Keenan Allen (same game, locks 4:25 PM ET / 2:25 PM MT). Expected: no change.
-- **Jacobs → Dowdle:** GB inactives come out at **6:50 PM ET / 4:50 PM MT**. If Jacobs is out, start Dowdle (Monday). If Dowdle is then out at about 6:45 PM ET Monday, add any active PIT or JAX RB before **8:15 PM ET / 6:15 PM MT Monday**.
-- **Win chance:** monitor 97.7 vs 93.7 (55%), with Judkins counted at 0. With Sanders (+9.0) and JAX (+2.5): **~109 vs ~94, about 68% (est.)**. Without the moves, it's a coin flip.
+- **Evans → Allen:** check SF inactives at **12:55 PM MT**. Expected: no change (~95% Evans plays, est.).
+- **Jacobs → Dowdle:** GB inactives come out at **6:50 PM ET / 4:50 PM MT**. Jacobs is "good to go," so this is unlikely (~95% he plays, est.). If he's out, start Dowdle (Monday). If Dowdle is then inactive Monday at ~4:45 PM MT, add any active PIT or JAX RB before **6:15 PM MT Monday**.
+- **Win chance:** monitor has **97.7 vs 93.8 (54%)**, counting Judkins at 0. With JAX: **~100 vs ~94, about 57% (est.)**. The lost RB2 slot cost about 9 points and roughly 12 points of win chance.
 
 ## Sources
-- [Jahmyr Gibbs officially inactive vs. Titans – NBC Sports, Dec 13](https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/jahmyr-gibbs-officially-inactive-vs-titans)
-- [Commanders inactives vs. Texans – Commanders.com, Dec 13](https://www.commanders.com/news/inactives-commanders-vs-texans-week-14)
-- [Falcons list inactives vs. Browns – Yahoo Sports, Dec 13](https://sports.yahoo.com/nfl/articles/falcons-list-inactives-vs-browns-163042818.html): Judkins out, Browns list pending
-- [Browns' Raheim Sanders: Taking over RB2 role – CBS Sports, Dec 11](https://www.cbssports.com/fantasy/football/news/browns-raheim-sanders-taking-over-rb2-role/): "heavy dose" for Sampson and Sanders
-- [Deebo Samuel and Mike Evans expected to play – NBC Sports, Dec 13](https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/deebo-samuel-and-mike-evans-are-expected-to-play)
-- [Fantasy football Week 14 inactives – ESPN](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active): Jacobs and Evans expected to play, Daniels expected to play
-- [NFL Week 14 inactives tracker – CBS Sports, Dec 13](https://www.cbssports.com/nfl/news/nfl-week-14-inactives-injury-tracker-latest-news-updates/live/)
-- [2026 NFL Inactives – FantasyPros](https://www.fantasypros.com/nfl/players/inactives.php)
-- Monitor data: `data/latest.json` (generated 2026-12-13T16:42Z). Previous report: `2026-12-13-am.md`
+- [49ers vs. Rams live updates – Yahoo Sports, Dec 13](https://sports.yahoo.com/nfl/articles/49ers-vs-rams-live-updates-190054501.html): Evans and Samuel "will both play" (2:00 PM ET)
+- [49ers expecting Mike Evans (Achilles) to play – NBC Sports, Dec 13](https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/49ers-expecting-mike-evans-achilles-to-play)
+- [Packers' Josh Jacobs: "Good to go" for Week 14 – CBS Sports](https://www.cbssports.com/fantasy/football/news/packers-josh-jacobs-good-to-go-for-week-14/)
+- [Josh Jacobs good to go vs. Bills – Yahoo Sports](https://sports.yahoo.com/nfl/articles/josh-jacobs-good-vs-bills-115304025.html)
+- [Fantasy football Week 14 inactives – ESPN](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active)
+- [Rico Dowdle limited in practice ahead of Week 14 – FanDuel Research, Dec 11](https://fanduel.com/research/nfl/player-news/injuries/rico-dowdle-limited-in-practice-ahead-of-week-14-against-jaguars-december-14-2026)
+- Monitor data: `data/latest.json` (generated 2026-12-13T19:46Z). Previous report: `2026-12-13-gameday-0948.md`

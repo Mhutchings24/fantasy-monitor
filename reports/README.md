@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 14
+- [Sun Dec 13 · Game day 12:46](2026/week-14/2026-12-13-gameday-1246.md) — Morning moves missed: Judkins (inactive) locked at RB2 for 0. By 2:25 PM MT add JAX D/ST, drop LAR. Evans will play (SF inactives 12:55 MT; Allen if not). Jacobs good to go. ~57% with JAX.
 - [Sun Dec 13 · Game day 9:48](2026/week-14/2026-12-13-gameday-0948.md) — Lineup change by 11:00 AM MT: Judkins (OUT) still at RB2 and Sampson is gone. Add Raheim Sanders, drop Tyson, start Sanders (Pacheco if Sanders is gone). JAX D/ST for LAR. Diggs/Goff active; Gibbs inactive. ~68% with moves.
 - [Sun Dec 13 · AM](2026/week-14/2026-12-13-am.md) — By 11:00 AM MT: add Sampson, drop Tyson, start Sampson over Judkins (OUT, 0 pts). JAX D/ST for LAR. Jacobs and Evans both reported expected to play; keep them. ~70% with moves.
 - [Sat Dec 12 · PM](2026/week-14/2026-12-12-pm.md) — Still to do: Judkins (OUT) in RB2. Add Sampson, drop Tyson, start Sampson; JAX D/ST for LAR. Ignore monitor's Mason swap (locked Thu). Dowdle now Q with illness (~60%), a weaker Jacobs pivot. ~68% with moves.
