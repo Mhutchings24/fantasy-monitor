@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-13T14:39:06Z UTC
+Week 14 · record 3-10 · updated 2026-12-13T14:44:09Z UTC
 
 ## Lineup check
 Current lineup projects **98.1**, best possible **107.9**.
@@ -19,12 +19,12 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 | Matthew Stafford | QB | LAR | Corey Kiner | +3.1 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.0 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +2.6 | +0.0 | 0 |
-| Dylan Sampson | RB | CLE | Corey Kiner | +2.1 | +2.1 | 248,715 |
+| Dylan Sampson | RB | CLE | Corey Kiner | +2.1 | +2.1 | 252,460 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.4 | +0.0 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +1.0 | +0.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +0.8 | +0.0 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 19,848 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 58,440 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 20,192 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 59,816 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +0.1 | +0.0 | 0 |
 
 **DEF stream this week:** add JAX D/ST for LAR D/ST (+2.5 pts this week)
@@ -39,7 +39,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 2 | 140.5 | 100% |
+| 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 2 | 140.3 | 100% |
 | 2 | Gibbs me Nabers 😵‍💫 | 8-5 | 1754.8 | 1609.5 | 3 | 130.2 | 100% |
 | 3 | Bradsgay | 8-5 | 1744.8 | 1651.7 | 6 | 125.4 | 100% |
 | 4 | Monangynecologist | 8-5 | 1553.6 | 1456.3 | 5 | 126.0 | 100% |
