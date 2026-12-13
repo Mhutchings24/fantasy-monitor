@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-13T15:19:29Z UTC
+Week 14 · record 3-10 · updated 2026-12-13T16:42:12Z UTC
 
 ## Lineup check
-Current lineup projects **97.9**, best possible **107.7**.
+Current lineup projects **97.7**, best possible **107.5**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - 🔁 Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)
@@ -19,36 +19,35 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 | Matthew Stafford | QB | LAR | Corey Kiner | +3.1 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.0 | +0.0 | 0 |
 | Bryce Young | QB | CAR | Corey Kiner | +2.6 | +0.0 | 0 |
-| Dylan Sampson | RB | CLE | Corey Kiner | +2.1 | +2.1 | 265,045 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.4 | +0.0 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +1.0 | +0.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +0.8 | +0.0 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 21,448 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 64,808 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.0 | 25,648 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +0.4 | +0.0 | 85,712 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +0.1 | +0.0 | 0 |
 
 **DEF stream this week:** add JAX D/ST for LAR D/ST (+2.5 pts this week)
 
-**K stream this week:** add Matt Gay for Jake Bates (+0.2 pts this week)
+**K stream this week:** add Matt Gay for Jake Bates (+0.3 pts this week)
 
 ## This week's matchup
-vs **Bradsbaconisundercooked** (5-8): you **97.9** – 93.7 projected · win chance **55%**
+vs **Bradsbaconisundercooked** (5-8): you **97.7** – 93.7 projected · win chance **55%**
 
 ## League overview
 Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seasons using projections.
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 2 | 140.2 | 100% |
+| 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 2 | 140.3 | 100% |
 | 2 | Gibbs me Nabers 😵‍💫 | 8-5 | 1754.8 | 1609.5 | 4 | 129.5 | 100% |
 | 3 | Bradsgay | 8-5 | 1744.8 | 1651.7 | 5 | 125.4 | 100% |
 | 4 | Monangynecologist | 8-5 | 1553.6 | 1456.3 | 6 | 125.3 | 100% |
-| 5 | Never Going Go Scottsdale | 7-6 | 1590.5 | 1553.6 | 7 | 121.7 | 71% |
+| 5 | Never Going Go Scottsdale | 7-6 | 1590.5 | 1553.6 | 7 | 121.7 | 72% |
 | 6 | I’m stuck Step Burrow | 7-6 | 1524.8 | 1558.3 | 3 | 130.3 | 74% |
-| 7 | Glizzy Globbler  | 6-7 | 1700.0 | 1641.0 | 1 | 140.6 | 56% |
+| 7 | Glizzy Globbler  | 6-7 | 1700.0 | 1641.0 | 1 | 140.6 | 54% |
 | 8 | Bradsbaconisundercooked | 5-8 | 1496.4 | 1690.4 | 8 | 117.4 | 0% |
-| 9 | DeshaunDontTouchdownThere | 4-9 | 1526.7 | 1543.2 | 9 | 116.5 | 0% |
-| 10 | **Conorrhea ** | 3-10 | 1388.0 | 1694.1 | 10 | 112.4 | 0% |
+| 9 | DeshaunDontTouchdownThere | 4-9 | 1526.7 | 1543.2 | 9 | 117.4 | 0% |
+| 10 | **Conorrhea ** | 3-10 | 1388.0 | 1694.1 | 10 | 112.3 | 0% |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -63,14 +62,14 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Player | Pos | Team | Spot | Status | Wk 14 | Wk 15 | Wk 16 | Wk 17 |
 |---|---|---|---|---|---|---|---|---|
 | LAR D/ST | DEF | LAR | starter |  | 5.6 | 7.2 | 6.5 | 6.7 |
-| Jake Bates | K | DET | starter |  | 9.1 | 7.7 | 8.7 | 7.3 |
-| Jared Goff | QB | DET | starter |  | 22.1 | 15.7 | 19.6 | 19.9 |
+| Jake Bates | K | DET | starter |  | 9.0 | 7.7 | 8.7 | 7.3 |
+| Jared Goff | QB | DET | starter |  | 21.8 | 15.7 | 19.6 | 19.9 |
 | Josh Jacobs | RB | GB | starter | Questionable | 11.0 | 14.2 | 14.8 | 13.1 |
 | Quinshon Judkins | RB | CLE | starter | Out | 0.0 | 10.6 | 9.4 | 12.2 |
 | George Kittle | TE | SF | starter |  | 13.4 | 14.5 | 13.9 | 14.7 |
 | DJ Moore | WR | BUF | starter |  | 12.6 | 13.2 | 12.6 | 14.7 |
 | Mike Evans | WR | SF | starter | Questionable | 12.2 | 15.6 | 14.9 | 15.8 |
-| Stefon Diggs | WR | WAS | starter |  | 12.0 | 12.7 | 12.1 | 12.8 |
+| Stefon Diggs | WR | WAS | starter |  | 12.1 | 12.7 | 12.1 | 12.8 |
 | Jordan Mason | RB | MIN | bench |  | 9.8 | 9.6 | 9.2 | 9.3 |
 | Rico Dowdle | RB | PIT | bench | Questionable | 6.5 | 8.6 | 9.9 | 9.6 |
 | Corey Kiner | RB | NE | bench |  | 4.8 | 1.8 | 2.1 | 2.0 |
