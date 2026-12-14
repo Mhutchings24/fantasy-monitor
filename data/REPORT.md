@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-14T05:42:17Z UTC
+Week 14 · record 3-10 · updated 2026-12-14T05:47:20Z UTC
 
 ## Lineup check
 Current lineup projects **101.8**, best possible **111.6**.
@@ -22,7 +22,7 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 | Bo Nix | QB | DEN | Corey Kiner | +1.6 | +0.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +1.3 | +0.0 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +1.0 | +0.0 | 0 |
-| Isiah Pacheco | RB | DET | Corey Kiner | +0.8 | +0.8 | 962,640 |
+| Isiah Pacheco | RB | DET | Corey Kiner | +0.8 | +0.8 | 963,240 |
 | Caleb Douglas (Questionable) | WR | MIA | Corey Kiner | +0.4 | +0.0 | 0 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +0.3 | +0.0 | 120,792 |
 
