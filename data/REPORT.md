@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-14T05:47:20Z UTC
+Week 14 · record 3-10 · updated 2026-12-14T05:52:23Z UTC
 
 ## Lineup check
 Current lineup projects **101.8**, best possible **111.6**.
@@ -21,7 +21,7 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 | Cam Ward | QB | TEN | Corey Kiner | +2.1 | +0.0 | 0 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.6 | +0.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +1.3 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +1.0 | +0.0 | 0 |
+| Sam Darnold | QB | SEA | Corey Kiner | +0.9 | +0.0 | 0 |
 | Isiah Pacheco | RB | DET | Corey Kiner | +0.8 | +0.8 | 963,240 |
 | Caleb Douglas (Questionable) | WR | MIA | Corey Kiner | +0.4 | +0.0 | 0 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +0.3 | +0.0 | 120,792 |
@@ -38,7 +38,7 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 2 | 140.6 | 100% |
+| 1 | Atticus Dean | 9-4 | 1743.8 | 1625.3 | 2 | 140.5 | 100% |
 | 2 | Gibbs me Nabers 😵‍💫 | 8-5 | 1754.8 | 1609.5 | 4 | 129.5 | 100% |
 | 3 | Bradsgay | 8-5 | 1744.8 | 1651.7 | 5 | 126.4 | 100% |
 | 4 | Monangynecologist | 8-5 | 1553.6 | 1456.3 | 6 | 124.6 | 100% |
@@ -52,8 +52,8 @@ Top 6 make the playoffs (starting week 15). Odds come from 4,000 simulated seaso
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Possible** · Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.4 pts/week for you, -0.4 for them.
-- **Possible** · Give Rico Dowdle, get George Pickens from Never Going Go Scottsdale: +1.3 pts/week for you, -0.4 for them.
+- **Possible** · Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.4 pts/week for you, -0.5 for them.
+- **Possible** · Give Rico Dowdle, get George Pickens from Never Going Go Scottsdale: +1.3 pts/week for you, -0.5 for them.
 - **Possible** · Give Jordan Mason, get Omarion Hampton from Glizzy Globbler : +1.3 pts/week for you, -0.3 for them.
 - **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +1.3 pts/week for you, -0.3 for them.
 
