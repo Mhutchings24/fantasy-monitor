@@ -55,7 +55,7 @@ _Conorrhea · No Fun League · record 3-10 · data as of 5:36 PM MT Dec 13 (fres
 Skip. You're eliminated, and the playoff trade deadline has effectively passed for you. The engine's ideas (Tyson for Pickens, Mason for Hampton, Dowdle plus Tyson for Mahomes) add at most about 1.4 pts/week, all in post-season weeks.
 
 ## Kicker & defense
-Both are locked for Week 14. LAR D/ST had a rough day. For Week 15, JAX D/ST (6.7) still projects ahead of LAR (7.8 per the monitor, but LAR just allowed 27). That gets revisited Tuesday.
+Both are locked for Week 14. LAR D/ST had a rough day. For Week 15, the monitor projects LAR at 7.8 and JAX at 6.7, so there's no stream to make yet. That gets revisited Tuesday.
 
 ## Looking ahead
 - The playoffs start in Week 15 without you. Weeks 15–17 matter only for a consolation bracket.
