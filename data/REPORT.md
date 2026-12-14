@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 14 · record 3-10 · updated 2026-12-14T05:27:08Z UTC
+Week 14 · record 3-10 · updated 2026-12-14T05:32:11Z UTC
 
 ## Lineup check
 Current lineup projects **101.8**, best possible **111.6**.
@@ -26,7 +26,7 @@ Gain = extra projected starting points over weeks 14–17 after the swap.
 | Caleb Douglas (Questionable) | WR | MIA | Corey Kiner | +0.4 | +0.0 | 0 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +0.3 | +0.0 | 123,072 |
 
-**DEF stream this week:** add JAX D/ST for LAR D/ST (+2.5 pts this week)
+**DEF stream this week:** add JAX D/ST for LAR D/ST (+2.4 pts this week)
 
 **K stream this week:** add Matt Gay for Jake Bates (+0.3 pts this week)
 
@@ -55,7 +55,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give Jordyn Tyson, get George Pickens from Never Going Go Scottsdale: +1.4 pts/week for you, -0.4 for them.
 - **Possible** · Give Rico Dowdle, get George Pickens from Never Going Go Scottsdale: +1.3 pts/week for you, -0.4 for them.
 - **Possible** · Give Jordan Mason, get Omarion Hampton from Glizzy Globbler : +1.3 pts/week for you, -0.3 for them.
-- **Possible** · Give Jordyn Tyson, get Omarion Hampton from Glizzy Globbler : +1.3 pts/week for you, -0.3 for them.
+- **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +1.3 pts/week for you, -0.3 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 14 | Wk 15 | Wk 16 | Wk 17 |
@@ -70,7 +70,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | DJ Moore | WR | BUF | starter |  | 12.6 | 13.3 | 12.6 | 14.7 |
 | Stefon Diggs | WR | WAS | starter |  | 11.9 | 12.6 | 12.1 | 12.8 |
 | Jordan Mason | RB | MIN | bench |  | 9.8 | 9.8 | 9.2 | 9.3 |
-| Rico Dowdle | RB | PIT | bench | Questionable | 6.5 | 8.6 | 9.9 | 9.6 |
+| Rico Dowdle | RB | PIT | bench | Questionable | 6.7 | 8.6 | 9.9 | 9.6 |
 | Corey Kiner | RB | NE | bench |  | 4.8 | 1.7 | 2.1 | 2.0 |
 | Jordyn Tyson | WR | NO | bench |  | 7.3 | 8.7 | 9.8 | 8.9 |
 | Keenan Allen | WR | SF | bench |  | 6.7 | 7.1 | 6.3 | 6.8 |
