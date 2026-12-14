@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 14
+- [Mon Dec 14 · Game day 4:51](2026/week-14/2026-12-14-gameday-1651.md) — No changes needed: every starter is locked. Only Dowdle (bench) plays tonight in PIT @ JAX. Next lock: Evans/Kittle, Thu 6:15 PM MT.
 - [Mon Dec 14 · AM](2026/week-14/2026-12-14-am.md) — Week 14 is locked; no moves (Dowdle on bench for MNF). Est. ~96–99 vs Bradsbacon's 93.8 proj, ~55%. Eliminated. If consolation counts: claim Daniels ($1–5, drop Kiner). Wk 15 locks Thu (Evans/Kittle) and Sat (Moore).
 - [Sun Dec 13 · Flash 6:05](2026/week-14/2026-12-13-flash-1805.md) — Routine: Sleeper cleared Jacobs' and Evans' Q tags (Evans played; Jacobs active for SNF). No moves. Ignore the monitor's Mason swap (locked).
 - [Sun Dec 13 · PM](2026/week-14/2026-12-13-pm.md) — No moves left: Jacobs officially active, keep Jacobs and Moore in for SNF. JAX swap missed (LAR locked). Est. ~87–100 final; ~50% vs Bradsbacon (est.). Eliminated; no FAAB adds worth making.
