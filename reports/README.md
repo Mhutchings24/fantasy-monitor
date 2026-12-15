@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 15
+- [Tue Dec 15 · Flash 8:03](2026/week-15/2026-12-15-flash-0803.md) — Judkins Out and still starting at RB2: start Mason (9.8) over him now. No new news since the weekly; GB D/ST claim only if consolation counts.
 - [Tue Dec 15 · Weekly](2026/week-15/2026-12-15-weekly.md) — Start Mason over Judkins (still in protocol, Out) now. Lost Wk 14 97.5–108.8 (19.8 bench pts). Eliminated; if consolation counts: Daniels $1–5 (drop Kiner), GB D/ST $1 (drop LAR), Sanders $15–25 (drop Dowdle). Evans in unless out/doubtful by Thu 6:15 PM MT.
 
 ## 2026 · Week 14
