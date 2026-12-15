@@ -1,5 +1,5 @@
 {
- "content_hash": "00abaa800d5612d6cef31d0468a98a4f67fb4d33",
+ "content_hash": "1fa135efa272e844c1e532465b78d364479169af",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -29,7 +29,7 @@
    "name": "Fernando Mendoza",
    "pos": "QB",
    "proj_4wk": 52.9,
-   "proj_this_week": 16.08,
+   "proj_this_week": 16.12,
    "status": null,
    "team": "LV"
   },
@@ -467,21 +467,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Xavier Restrepo",
-   "pos": "WR",
-   "proj_4wk": 22.6,
-   "proj_this_week": 7.56,
-   "status": null,
-   "team": "TEN"
-  },
-  {
-   "adds_24h": 0,
    "name": "Juwan Johnson",
    "pos": "TE",
    "proj_4wk": 22.6,
    "proj_this_week": 7.25,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Xavier Restrepo",
+   "pos": "WR",
+   "proj_4wk": 22.6,
+   "proj_this_week": 7.56,
+   "status": null,
+   "team": "TEN"
   },
   {
    "adds_24h": 0,
@@ -853,7 +853,7 @@
    "team": "NYG"
   }
  ],
- "generated_at": "2026-12-15T17:31:44Z",
+ "generated_at": "2026-12-15T17:36:47Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1044,7 +1044,7 @@
   },
   "matchup": {
    "my_proj": 100.6,
-   "opp_best_possible": 139.42,
+   "opp_best_possible": 139.48,
    "opp_proj": 127.2,
    "opponent": "Atticus Dean",
    "opponent_record": "9-5",
@@ -1078,7 +1078,7 @@
     "power_rank": 1,
     "proj_avg": 140.9,
     "proj_by_week": {
-     "15": 139.42,
+     "15": 139.48,
      "16": 141.62,
      "17": 141.55
     },
@@ -1769,13 +1769,13 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 0.5,
-   "gain_window": 0.5,
+   "gain_this_week": 0.54,
+   "gain_window": 0.54,
    "name": "Fernando Mendoza",
    "pid": "13269",
    "pos": "QB",
    "proj_by_week": {
-    "15": 16.08,
+    "15": 16.12,
     "16": 17.32,
     "17": 19.46
    },
