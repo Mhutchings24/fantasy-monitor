@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-15T14:36:52Z UTC
+Week 15 · record 3-11 · updated 2026-12-15T15:03:00Z UTC
 
 ## Lineup check
 Current lineup projects **100.0**, best possible **109.8**.
@@ -14,38 +14,38 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Geno Smith | QB | NYJ | Corey Kiner | +4.2 | +4.2 | 28,948 |
+| Geno Smith | QB | NYJ | Corey Kiner | +4.2 | +4.2 | 31,312 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +4.2 | +4.2 | 0 |
-| Bryce Young | QB | CAR | Corey Kiner | +3.9 | +3.9 | 19,940 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +3.6 | +3.6 | 28,611 |
+| Bryce Young | QB | CAR | Corey Kiner | +3.9 | +3.9 | 21,056 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +3.6 | +3.6 | 31,374 |
 | Cam Ward | QB | TEN | Corey Kiner | +2.9 | +2.9 | 0 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.1 | +2.1 | 0 |
 | Jawhar Jordan | RB | HOU | Corey Kiner | +1.9 | +0.0 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +1.6 | +1.6 | 22,137 |
+| Sam Darnold | QB | SEA | Corey Kiner | +1.6 | +1.6 | 23,526 |
 | Baker Mayfield | QB | TB | Corey Kiner | +1.2 | +1.2 | 0 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.2 | +1.2 | 0 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +0.5 | +0.5 | 0 |
-| Caleb Douglas (Questionable) | WR | MIA | Corey Kiner | +0.4 | +0.0 | 16,464 |
+| Caleb Douglas (Questionable) | WR | MIA | Corey Kiner | +0.4 | +0.0 | 18,040 |
 
 **DEF stream this week:** add GB D/ST for LAR D/ST (+3.5 pts this week)
 
 **K stream this week:** add Spencer Shrader for Jake Bates (+2.5 pts this week)
 
 ## This week's matchup
-vs **Atticus Dean** (9-5): you **100.0** – 127.8 projected · win chance **22%**
+vs **Atticus Dean** (9-5): you **100.0** – 127.3 projected · win chance **22%**
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 4 | 129.4 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 141.5 | — |
-| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 125.1 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 128.6 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 131.6 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 141.2 | — |
+| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 125.0 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 128.5 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 131.4 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 142.8 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 120.0 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 7 | 121.7 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 118.3 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 118.4 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 113.8 | — |
 
 ## Trade ideas
