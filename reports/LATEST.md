@@ -1,108 +1,73 @@
-# Week 14 · Mon Dec 14 PM report
-_Conorrhea · No Fun League · record 3-10 · data as of 5:36 PM MT Dec 14 (fresh monitor run succeeded)_
+# Week 15 check-in · Tue Dec 15
+_Conorrhea · No Fun League · record 3-11 · 10th · playoff odds 0% (eliminated) · data as of 7:36 AM MT Dec 15 (fresh monitor run succeeded)_
 
-> **Week 14 is locked and nothing you do can change it.** This report covers Week 15. Ignore the monitor's "start Mason over Judkins" tip, because both players are locked for Week 14.
+> **Do this now, whatever else you decide:** Judkins (still in the concussion protocol, listed Out on Sleeper) is still in your RB2 slot. **Start Jordan Mason over Judkins today.** Mason plays Sunday night, so you lose nothing by moving early. Last week this exact swap was skipped and cost 11 points, enough to lose the game.
 
-## Bottom line
-- **New today: Judkins is still in the concussion protocol, and Raheim Sanders broke out (24-107-2).** Plan on **Mason at RB2 for Week 15 (Medium).** Judkins only goes back in if he clears protocol and practices fully by Friday.
-- **Waivers, Tuesday night (only if your league plays consolation games):** claim **Jayden Daniels ($1–5, drop Kiner)**. As a second claim, add **Raheim Sanders ($10–20, drop Tyson)** as Judkins insurance. Expect competition for Sanders: he had 389k adds on Sleeper.
-- **Evans (Achilles) did not practice Monday, but the team is managing him and expects him to play.** Keep him at WR2. **Check by Thu 6:15 PM MT:** if he's ruled out or listed doubtful, start Keenan Allen (same game).
-- **Week 14:** your estimated total is about 96–99. Bradsbacon's projection rose to 100.6, which points to a player in tonight's PIT @ JAX game. **Win chance about 45% (est., Low).** Dowdle is active tonight but on your bench, so his points don't count.
+## Last week
+**Lost 97.5–108.8 to Bradsbaconisundercooked.**
+- **Carried you:** Goff 25.8, Moore 20.0, Jacobs 18.1.
+- **Let you down:** Judkins 0 (inactive, left in the lineup), Evans 2.8, LAR D/ST 2.0.
+- **Bench points left on the table: 19.8.** Mason 11.0 on the bench vs Judkins 0 (+11.0). Tyson 11.6 on the bench vs Evans 2.8 (+8.8). With both swaps you score ~117 and **win**.
+- **Lesson:** when a starter is in the concussion protocol and the backup locks first (Mason played Thursday), make the swap before the backup's kickoff. Don't wait for Friday's ruling.
 
-## Recommended lineup
-This is the Week 15 plan. Projections are from Sleeper via the monitor. Lines are from Covers (Dec 14).
+## Where you stand
+- **10th of 10, 4 games behind the 6th and final playoff spot.** The playoffs started this week, so you're out. Top six: Gibbs me Nabers, Atticus Dean, Monangynecologist (all 9-5), Bradsgay, I'm stuck Step Burrow (8-6), Glizzy Globbler (7-7).
+- **Sleeper lists Atticus Dean (9-5, 2nd seed) as your Week 15 opponent.** A 2-seed facing the 10-seed in a playoff week usually means Sleeper is pairing teams that aren't playing real games (a bye team plus a non-playoff team). **The rest of this report only matters if your league plays a consolation bracket or toilet bowl.** Check League → Playoffs (bracket) in Sleeper. If you're not in any bracket, make no adds and just set a valid lineup.
+
+## This week
+**vs Atticus Dean (9-5):** 109.8 (with Mason) vs 127.8 projected. **Win chance ~31%.** That rises to ~39% with the Daniels and GB D/ST adds below (estimate from the monitor's model). As an underdog, lean toward ceiling.
 
 | Slot | Player | Game (ET) | Proj | Plays? | Confidence | Why |
 |---|---|---|---|---|---|---|
-| QB | Jared Goff (or Daniels if claimed) | DET @ MIN, Sun 8:20 PM | 15.8 | ~97% | Medium | Low projection: DET +2.5, total 45.5. Daniels (19.7) is the upgrade if consolation games count. |
-| RB | Josh Jacobs | MIA @ GB, Sun 1:00 | 15.7 | ~95% | High | GB −13.5, so a run-heavy game script. 19 carries in Week 14. |
-| RB | Jordan Mason | DET @ MIN, Sun 8:20 PM | 9.8 | ~97% | Medium | Judkins is uncertain and now splits work with Sanders. Mason plays last, so he's also the pivot slot. |
-| WR | DJ Moore | CHI @ BUF, **Sat 8:20 PM** | 13.2 | ~95% | High | Highest total on your slate (52.5). 7-98-1 on Sunday. |
-| WR | Mike Evans | SF @ LAC, **Thu 8:15 PM** | 15.7 | ~80% (est.) | Medium | DNP Monday (estimated report) with Achilles tendinitis. Expected to play. SF −12.5. |
-| TE | George Kittle | SF @ LAC, **Thu 8:15 PM** | 14.7 | ~97% | High | Not on the report. |
-| FLEX | Stefon Diggs | ATL @ WAS, Sun 1:00 | 12.6 | ~97% | Medium | Low total (40.5), but he's the best of what's left. Allen (7.1), Tyson (8.3) and Dowdle (8.6) all trail him. |
-| K | Jake Bates | DET @ MIN, Sun 8:20 PM | 7.7 | ~99% | Medium | The Matt Gay stream gains only +0.8. Not worth a move. |
-| DEF | LAR D/ST | DAL @ LAR, Sun 4:25 | 6.5 | — | Low | DAL game has a 51.5 total. JAX (6.4, vs HOU) is no better. Hold. |
+| QB | Jared Goff → **Jayden Daniels** if claimed | DET @ MIN Sun 8:20 PM / ATL @ WAS Sun 1:00 | 15.5 / 19.8 | ~97% / ~95% | Medium | Daniels practiced fully last week and is a home favorite with a rushing floor. Goff is the fallback. |
+| RB | Josh Jacobs | MIA @ GB Sun 1:00 | 15.6 | ~95% | High | GB is a 13.5-point favorite, so expect heavy rushing. Two games back from finger surgery with no tag. |
+| RB | **Jordan Mason** (swap in now) | DET @ MIN Sun 8:20 PM | 9.8 | ~97% | High | Judkins is still in protocol and Sleeper lists him Out. Mason plays last, so this slot stays flexible all weekend. |
+| WR | DJ Moore | CHI @ BUF **Sat 8:20 PM** | 13.6 | ~95% | High | Highest total on your slate (52.5). 7-98-1 last week, no tag. |
+| WR | Mike Evans | SF @ LAC **Thu 8:15 PM** | 13.6 | ~80% (est.) | Medium | DNP Monday (estimated report, Achilles tendinitis). SF expects him to play. See the decisions below. |
+| TE | George Kittle | SF @ LAC **Thu 8:15 PM** | 14.9 | ~97% | High | Not on the report. |
+| FLEX | Stefon Diggs | ATL @ WAS Sun 1:00 | 12.7 | ~97% | Medium | Low total (40.5). Last week's DNP was a veteran rest day. Still beats Tyson (8.1) and Allen (7.2). |
+| K | Jake Bates | DET @ MIN Sun 8:20 PM | 7.7 | ~99% | Low | Spencer Shrader (IND, 10.1) is an optional +2.5 stream. |
+| DEF | LAR D/ST → **GB D/ST** if added | vs DAL Sun 4:25 / vs MIA Sun 1:00 | 6.5 / 9.9 | — | Medium | GB is a 13.5-point home favorite. +3.5. |
 
-**Bench:** Allen (Evans hedge, Thu), Dowdle, Tyson, Judkins (if not cleared), Kiner. Adams on IR.
+**Decisions to revisit:**
+- **Evans (locks Thu 6:15 PM MT).** Keep him in unless he's **ruled out or doubtful**, or DNP all three days. If he's a surprise inactive at kickoff, he's locked, but **Tyson (NO, Sunday) is your unlocked pivot**. Swap Tyson in for Evans after Thursday's inactives only if Evans is inactive. Allen (same game) works only if you decide before 6:15 PM MT Thursday.
+- **Judkins.** Swap him back over Mason only if he clears the protocol, practices fully with no game status on Friday, **and** Browns reporters say he'll lead the backfield. Even then, a three-way split with Sanders and Sampson (40 touches and 208 yards between those two last week) caps him at ~8–10. Lean Mason either way.
+- **Dowdle:** downgraded. He had ~6 carries to Warren's 13 on Monday night in a 27-9 loss with Rudolph at QB (4.5 pts). Bench.
 
-## This week's matchup
-**Week 14 vs Bradsbaconisundercooked (5-8). Locked.**
-- **You: ~96–99 (est.).** Goff ~25.8, Moore ~20.0, Jacobs 18.1, Kittle 11.0, Bates ~9, Diggs 8.8, Evans 2.8, LAR ~0–3, Judkins 0.
-- **Them: projected 100.6** (it was 93.8 this morning). The monitor can't see their roster. The higher projection most likely includes a PIT or JAX player still to play tonight.
-- **Win chance ~45% (est., Low).** No action possible. Check Sleeper after MNF (~9:30 PM MT).
-- **Week 15:** you're eliminated (0% playoff odds), and the playoffs start in Week 15. Your games matter only if the league plays a consolation bracket. Check League → Settings → Playoffs.
+## Waiver plan
+$78 FAAB left, and it has no value after this season. **Only claim if a consolation game counts.** Otherwise make no claims.
 
-## Key decisions
-### RB2 for Week 15: Mason, Judkins or Dowdle
-- **Judkins (CLE @ NYG, Sun 1:00):** Monken said Monday that he is **still in the concussion protocol**. He didn't practice at all last week. Monken also said "we're not there yet" on who gets the work once he's cleared ([NBC Sports, Dec 14](https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/monken-judkins-still-in-concussion-protocol)). Meanwhile Sanders ran 24-107-2 vs ATL ([Heavy, Dec 14](https://heavy.com/sports/nfl/cleveland-browns/quinshon-judkins-injury-raheim-sanders-starter-todd-monken/)). **Chance to play: ~45% (est.)**, down from 65%. Even if he plays, a split with Sanders caps him at about 8–10. Low total (39.5).
-- **Mason (DET @ MIN, Sun 8:20 PM):** projects 9.8. He plays in the last game of the week, so you can see Sunday's news first.
-- **Dowdle (BAL @ PIT, Sun 1:00):** active tonight after a concussion and illness week ([ClutchPoints, Dec 14](https://clutchpoints.com/nfl/pittsburgh-steelers/steelers-news-rico-dowdle-officially-active-mnf-clash-jaguars)). He shares the work with Jaylen Warren, in a game with a 39.5 total. Projects 8.6.
-- **Call: start Mason (Medium).** Swap Judkins in only if he clears protocol, practices fully and has no game status on Friday, **and** Browns reporters expect him to lead the backfield. Tonight's MNF usage will tell us more about Dowdle.
-
-### WR2: Evans, with Allen as the hedge (Thursday lock)
-- Evans was listed **DNP (Achilles)** on Monday's estimated report and was tagged Questionable. This is the same tendinitis SF has managed all season, and he played through limited weeks before. Reports expect him to play Thursday ([Yahoo, Dec 14](https://sports.yahoo.com/nfl/articles/mike-evans-deommodore-lenoir-listed-231028971.html)).
-- His recent role is weak: 1-18 on 3 targets Sunday, though he led SF in routes. Game script also cuts against him, since SF is a 12.5-point favorite and should be running late. Floor ~4, median ~11, ceiling ~22.
-- **Allen** scored 22.9 in Week 13 but projects only 7.1.
-- **Call: start Evans (Medium).** You can bench him for Allen (or Tyson) before **Thu 6:15 PM MT**, but only if he's **ruled out or listed doubtful**, or if he's DNP all three days. A Questionable tag after a limited Wednesday doesn't change the call.
-
-### QB: Goff or Daniels (only if consolation counts)
-- **Goff** at MIN: 15.8 projected, DET +2.5, total 45.5.
-- **Daniels** vs ATL at home: 19.7 projected. WAS −5.5. The total is low (40.5), but his rushing floor makes up for it. He's healthy after leading the overtime win in Week 14 ([Washington Post, Dec 13](https://www.washingtonpost.com/sports/nfl/2026/12/13/texans-commanders-score/2e1196f8-f73c-11f1-bec4-04625276562d_story.html)).
-- **Others:** Geno Smith (20.1) has thrown 39 or fewer attempts and passed for under 250 yards in each of his last four games ([Jets game log](https://www.newyorkjets.com/team/players-roster/geno-smith/logs/2026/reg/)). Stafford (19.4) is playing through a right-shoulder injury ([Bleacher Report, Dec 4](https://bleacherreport.com/articles/25541237-matthew-stafford-injured-latest-news-rams-qb-and-status-week-14-vs-49ers)).
-- **Call: Daniels over Goff (Medium).** Keep Goff as the Sunday-night fallback.
-
-## Injury watch
-| Player | Status | Latest news (date) | Chance to play | Next update |
+| Priority | Add | Drop | Bid | Why |
 |---|---|---|---|---|
-| Quinshon Judkins (RB, CLE) | Concussion protocol | Still in protocol per Monken; RB rotation undecided (NBC/Heavy, Dec 14) | Wk 15: ~45% (est.) | Wed practice report |
-| Mike Evans (WR, SF) | Q, Achilles tendinitis | DNP on Monday's estimated report; expected to play (Yahoo/Rotoworld, Dec 14) | ~80% (est.) | Tue/Wed reports; lock **Thu 6:15 PM MT** |
-| Rico Dowdle (RB, PIT, bench) | Active MNF | Left off the inactive list after a limited week (ClutchPoints, Dec 14) | Wk 15: ~85% (est.) | MNF usage tonight |
-| DJ Moore (WR, BUF) | No tag | Injury scare Sunday, returned and scored (Yahoo, Dec 14) | ~95% | Wed report; plays **Sat** |
-| Josh Jacobs (RB, GB) | No tag | Season-high 76 rush yds in his second game back from finger surgery (CBS, Dec 14) | ~95% | Wed report |
-| Davante Adams (WR, LAR, IR) | IR, hamstring | No practice window opened (AP, Dec 7) | Wk 15: ~10% (est.) | Rams Wed practice |
+| 1 | Jayden Daniels (QB, WAS) | Corey Kiner | $1–5 | 19.8 vs Goff's 15.5. Healthy (full practice Dec 11). Zero adds in 24h, so a small bid should win. |
+| 2 | GB D/ST | LAR D/ST | $1 | 9.9 vs 6.5 at home vs MIA. Heavily added (49k), so make it a claim, not a wait. |
+| 3 | Raheim Sanders (RB, CLE) | **Rico Dowdle** (changed from Tyson) | $15–25 | Judkins insurance. 24-107-2 in Week 14. Sleeper projects only 4.1 because it assumes Judkins returns. Most-added player on Sleeper (578k), so expect competition. Drop Dowdle, not Tyson: Tyson is your only unlocked Sunday pivot for Evans. |
+| — | Spencer Shrader (K, IND) | Jake Bates | $0 (optional) | +2.5. Low value; skip if you'd rather not bother. |
 
-## Waivers & FAAB
-$78 left, and FAAB has no value after the season. These claims are worth making only if consolation games count.
+**Reserve:** spending is fine since FAAB expires. This plan uses up to ~$31 and leaves ~$47.
+**Skip:** Geno Smith (low-volume passing lately), Stafford (playing through a shoulder injury), Bryce Young (no edge over Daniels), Pacheco (2.8 proj).
 
-| Add | Drop | Bid | Why |
-|---|---|---|---|
-| Jayden Daniels (QB, WAS) | Corey Kiner | $1–5 | 19.7 vs Goff's 15.8. Healthy, home favorite, rushing floor. |
-| Raheim Sanders (RB, CLE) | Jordyn Tyson | $10–20 | Judkins insurance. If Judkins sits, Sanders likely leads CLE's backfield vs NYG (~11–14 est.), beating Mason's 9.8. Tyson (8.3) is your third WR hedge behind Allen. |
+## Trade ideas
+_Ideas only._ The engine suggests **Mason or Dowdle for Cam Skattebo** (Gibbs me Nabers, +1.7 pts/week for you, −0.2 for them).
+- **Reject.** Gibbs me Nabers is the 1-seed in the playoffs and wouldn't give up a starter-capable RB to the last-place team for a projected loss. Skattebo also missed Week 13 with a calf injury. Sleeper leagues usually close trades before the playoffs anyway.
+- No other trade is worth sending.
 
-- **Skip:** Pacheco (2.8 proj; Gibbs is back). Jawhar Jordan (9.0, Sunday only; no clear role change). Geno and Stafford (see above).
-- **If there's no consolation bracket:** make no adds.
-
-## Trades
-Skip. You're eliminated. The engine's ideas (Dowdle or Tyson for Skattebo or Hampton) add only about 1.3–1.4 points a week, in weeks that probably don't count.
-
-## Kicker & defense
-No stream for Week 15. LAR D/ST (6.5, vs DAL in a 51.5-total game) and JAX D/ST (6.4, vs HOU) are a wash. Matt Gay gains only +0.8 over Bates.
-
-## Looking ahead
-- **Week 15 lock times:** Evans, Kittle and Allen **Thu 6:15 PM MT**. Moore **Sat 6:20 PM MT**. Jacobs, Judkins, Diggs, Dowdle and Tyson Sun 11:00 AM MT. LAR D/ST Sun 2:25 PM MT. Goff, Bates and Mason Sun 6:20 PM MT. Kiner Mon.
-- **Week 16:** Goff projects 19.6 and Jacobs 16.6. No byes this late in the season.
-- **Hold:** Judkins (strong Week 17 projection of 10.0), Mason, Dowdle. **First cut:** Kiner, then Tyson.
-
-## Changes since last report
-_Last report: Mon Dec 14 · Flash 5:03 PM (and the AM report)._
-- **Judkins' chance to play in Week 15 drops from ~65% to ~45% (est.).** He's still in protocol, and Sanders' breakout makes a shared backfield likely. **RB2 changes to Mason.**
-- **New waiver idea:** Sanders ($10–20, drop Tyson) as a second claim behind Daniels.
-- **Dowdle is active for MNF.** It doesn't affect Week 14 (he's on your bench), but his Week 15 outlook improves.
-- **The opponent's projection rose from 93.8 to 100.6.** Your Week 14 win chance falls from ~55% to ~45% (est.).
-- **Week 15 lines are out:** SF −12.5 at LAC, BUF −2.5 vs CHI (total 52.5), GB −13.5 vs MIA, DET +2.5 at MIN.
+## Roster health
+- **Hold for Weeks 16–17:** Jacobs, Moore, Kittle, Goff (19.6 projected in Week 16), Mason, Judkins (10.0 projected in Week 17 once cleared).
+- **Cut first:** Kiner, then Dowdle (now behind Warren with a weak PIT offense).
+- **Davante Adams (IR, hamstring):** no practice window reported. Week 15 ~10% (est.). Keep him on IR, where he costs you no roster spot.
+- **Evans:** the Achilles tendinitis is being managed week to week. Expect DNP or limited practices each week for the rest of the season.
 
 ## Sources
-- [Monken: Judkins still in concussion protocol – NBC Sports/Rotoworld, Dec 14](https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/monken-judkins-still-in-concussion-protocol)
-- [Browns make telling comments on RB room amid Sanders' star turn – Heavy, Dec 14](https://heavy.com/sports/nfl/cleveland-browns/quinshon-judkins-injury-raheim-sanders-starter-todd-monken/)
-- [Raheim Sanders player news – NBC Sports](https://www.nbcsports.com/raheim-sanders/00000188-9cf1-da6b-abd8-fcfdf6ba0398/news): 24-107-2 vs ATL
-- [Cleveland Browns news 12/12/26 – Cleveland 19, Dec 12](https://www.cleveland19.com/2026/12/12/cleveland-browns-news-rumors-121226-samp-rocket/)
-- [Steelers news: Rico Dowdle officially active for MNF vs Jaguars – ClutchPoints, Dec 14](https://clutchpoints.com/nfl/pittsburgh-steelers/steelers-news-rico-dowdle-officially-active-mnf-clash-jaguars)
-- [Mike Evans, Deommodore Lenoir listed on initial Week 15 injury report – Yahoo Sports, Dec 14](https://sports.yahoo.com/nfl/articles/mike-evans-deommodore-lenoir-listed-231028971.html)
-- [NFL Week 15 odds and opening lines – Covers, Dec 14](https://www.covers.com/nfl/week-15-odds-opening-lines-2026)
-- [Jayden Daniels leads Commanders' winning drive in OT – Washington Post, Dec 13](https://www.washingtonpost.com/sports/nfl/2026/12/13/texans-commanders-score/2e1196f8-f73c-11f1-bec4-04625276562d_story.html)
-- [Geno Smith 2026 game log – New York Jets](https://www.newyorkjets.com/team/players-roster/geno-smith/logs/2026/reg/)
-- [Matthew Stafford injury latest – Bleacher Report, Dec 4](https://bleacherreport.com/articles/25541237-matthew-stafford-injured-latest-news-rams-qb-and-status-week-14-vs-49ers)
-- [DJ Moore suffers injury scare, but returns in big way – Yahoo Sports, Dec 14](https://sports.yahoo.com/nfl/articles/dj-moore-injury-latest-news-025107138.html)
-- [Packers' Josh Jacobs: Season-high 76 rushing yards – CBS Sports, Dec 14](https://www.cbssports.com/fantasy/football/news/packers-josh-jacobs-season-high-76-rushing-yards-td-in-loss/)
-- Monitor data: `data/latest.json` (generated 2026-12-15T00:36Z). Previous reports: `2026-12-14-flash-1703.md`, `2026-12-14-am.md`
+- [Mike Evans (Achilles) listed as DNP on Monday – NBC Sports/Rotoworld, Dec 14](https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/mike-evans-achilles-listed-as-dnp-on-monday): expected to play Thu per Maiocco
+- [49ers face injury concerns ahead of Thursday matchup with Chargers – SportsNewsReport, Dec 14](https://sportsnewsreport.com/stories/49ers-face-injury-concerns-ahead-of-thursday-matchup-with-chargers-mxnwdm12-2fmc): Shanahan update due Tuesday
+- [Browns' Quinshon Judkins: Still in protocol heading into Week 15 – CBS Sports/RotoWire, Dec 14](https://www.cbssports.com/fantasy/football/news/browns-quinshon-judkins-still-in-protocol-heading-into-week-15/): Sampson/Sanders combined 40 touches, 208 yds
+- [Monken: Judkins still in concussion protocol – NBC Sports, Dec 14](https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/monken-judkins-still-in-concussion-protocol)
+- [Jaylen Warren: Scuffles to 66 scrimmage yards – RotoWire, Dec 14](https://www.rotowire.com/football/headlines/jaylen-warren-news-scuffles-to-66-scrimmage-yards-653355): Warren 13 carries vs Dowdle ~6
+- [How Steelers' 27-9 loss to Jaguars unfolded – Athlon, Dec 15](https://athlonsports.com/nfl/steelers-jaguars-week-14-game-brief)
+- [Waiver Wire Rankings & Pickups: Week 15 – FantasyPros, Dec 14](https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-rankings-pickups-week-15-2026/): Sanders priority add
+- [Falcons at Commanders injury report – TeamRankings](https://www.teamrankings.com/nfl/matchup/falcons-commanders-week-15-2026/injuries): Daniels full practice 12/11, Diggs rest DNP 12/9
+- [Cam Skattebo injury update, Week 14 – SI, Dec 13](https://www.si.com/betting/cam-skattebo-injury-update-betting-impact-for-giants-vs-seahawks-in-nfl-week-14-2026)
+- [NFL Week 15 odds and opening lines – Covers](https://www.covers.com/nfl/week-15-odds-opening-lines-2026)
+- [Chicago Bears vs Buffalo Bills, Dec 19 2026 – Fox Sports](https://www.foxsports.com/nfl/week-15-chicago-bears-vs-buffalo-bills-dec-19-2026-game-boxscore-11100): Saturday game confirmed
+- Monitor data: `data/latest.json` (generated 2026-12-15T14:36Z). Previous report: `2026/week-14/2026-12-14-pm.md`
