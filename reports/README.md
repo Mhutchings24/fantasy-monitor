@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 14
+- [Mon Dec 14 · PM](2026/week-14/2026-12-14-pm.md) — Wk 14 locked (~96–99 vs 100.6 proj, ~45%). Wk 15: Judkins still in protocol → Mason at RB2. If consolation counts: Daniels ($1–5, drop Kiner), Sanders ($10–20, drop Tyson). Evans stays in unless out/doubtful by Thu 6:15 PM MT.
 - [Mon Dec 14 · Flash 5:03](2026/week-14/2026-12-14-flash-1703.md) — Evans Q again for Week 15 (Achilles, DNP Mon est.); expected to play Thu at LAC. Watch Tue–Wed reports; if out/doubtful, start Keenan Allen before Thu 6:15 PM MT lock.
 - [Mon Dec 14 · Game day 4:51](2026/week-14/2026-12-14-gameday-1651.md) — No changes needed: every starter is locked. Only Dowdle (bench) plays tonight in PIT @ JAX. Next lock: Evans/Kittle, Thu 6:15 PM MT.
 - [Mon Dec 14 · AM](2026/week-14/2026-12-14-am.md) — Week 14 is locked; no moves (Dowdle on bench for MNF). Est. ~96–99 vs Bradsbacon's 93.8 proj, ~55%. Eliminated. If consolation counts: claim Daniels ($1–5, drop Kiner). Wk 15 locks Thu (Evans/Kittle) and Sat (Moore).
