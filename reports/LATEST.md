@@ -1,22 +1,18 @@
-# Week 14 game-day check · Mon 4:51 PM MT
-_Conorrhea · No Fun League · record 3-10 · data as of 4:47 PM MT Dec 14 (fresh monitor run succeeded)_
+# Flash: Evans tagged Questionable for Week 15 (Achilles)
+_Conorrhea · No Fun League · Week 14 → 15 · 5:03 PM MT Mon Dec 14 (fresh monitor run succeeded)_
 
-## Make these moves now
-**No changes needed (High).** All nine of your starters played Thursday or Sunday, so every slot is locked. Tonight's only game is PIT @ JAX (8:15 PM ET / 6:15 PM MT). Your one player in it is Rico Dowdle, and he's on your bench.
-- Ignore the monitor's "start Mason over Judkins" tip. Both played earlier and are locked. Judkins stays at 0.
-- The JAX D/ST stream is no longer possible. LAR D/ST locked Sunday.
+## What changed
+- **Sleeper put a Questionable tag back on Mike Evans (WR, SF).** It went on at 4:12 PM MT. This is for **Week 15**, not tonight. His Week 14 points are final (1 catch, 18 yards vs LAR).
+- On Monday the 49ers released an estimated practice report for the short Thursday week. Evans is listed as **DNP (Achilles)**. This is the same Achilles tendinitis the team has managed for weeks. Last week he sat out two of three practices and still played.
+- Matt Maiocco and Rotoworld expect him to **play Thursday at the Chargers**, barring a surprise. The risk is that it flares up again. He has averaged only about 5 targets over the last two games ([NBC Sports/Rotoworld](https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/mike-evans-achilles-listed-as-dnp-on-monday), [Yahoo/49ers Webzone](https://sports.yahoo.com/nfl/articles/mike-evans-deommodore-lenoir-listed-231028971.html)).
 
-## Inactives and late news
-| Player | Game (ET) | Status | Source, time |
-|---|---|---|---|
-| Rico Dowdle (PIT, bench) | PIT @ JAX 8:15 | Questionable (game-time decision). Limited in practice this week. PIT's official inactives (~6:45 PM ET) weren't out when this ran. This only matters for his Week 15 outlook. | [FanDuel Research, Dec 14](https://fanduel.com/research/nfl/player-news/injuries/rico-dowdle-limited-in-practice-ahead-of-week-14-against-jaguars-december-14-2026) |
-
-**Matchup:** your estimated total is ~96–99 (from this morning's report) vs Bradsbacon's 93.8 projected. The monitor doesn't track the opponent's roster, so it can't tell whether they have a PIT or JAX player still to play tonight. Check the live margin in Sleeper. Nothing you do can change it.
-
-## Still to decide
-- **Waivers (Tue night):** only if your league plays consolation games, claim Jayden Daniels ($1–5) and drop Kiner. See this morning's report.
-- **Week 15 Thursday lock:** Evans, Kittle and Allen play SF @ LAC **Thu 6:15 PM MT**. Watch Evans' (Achilles) practice reports Tue–Wed. If he's limited all week, start Allen or Tyson.
+## What to do
+- **Nothing tonight.** Week 14 is locked, and Evans' Q tag doesn't affect it.
+- **By Thu 6:15 PM MT (SF @ LAC kickoff):** check SF's Tuesday and Wednesday practice reports. Full or limited participation plus no game status = keep Evans in at WR2. If he's ruled out, or listed doubtful, start **Keenan Allen** (22.9 on your bench in Week 13; also SF, same Thursday lock) and use Jordyn Tyson as the next fallback.
+- Evans, Kittle and Allen all lock at that Thursday kickoff, so make the swap before then if one is needed. Daniels/Kiner waiver idea (consolation only) is unchanged from this morning's report.
 
 ## Sources
-- [Rico Dowdle limited in practice ahead of Week 14 against Jaguars – FanDuel Research, Dec 14](https://fanduel.com/research/nfl/player-news/injuries/rico-dowdle-limited-in-practice-ahead-of-week-14-against-jaguars-december-14-2026)
-- Monitor data: `data/latest.json` (generated 2026-12-14T23:47Z). Previous report: `2026-12-14-am.md`
+- [Mike Evans (Achilles) listed as DNP on Monday – NBC Sports/Rotoworld, Dec 14](https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/mike-evans-achilles-listed-as-dnp-on-monday)
+- [Mike Evans, Deommodore Lenoir listed on initial injury report for Week 15 vs. Chargers – Yahoo Sports](https://sports.yahoo.com/nfl/articles/mike-evans-deommodore-lenoir-listed-231028971.html)
+- [Mike Evans does not practice Monday – Yahoo Sports](https://sports.yahoo.com/nfl/articles/mike-evans-does-not-practice-224730550.html)
+- Monitor data: `data/events.json`, `data/latest.json` (generated 2026-12-14T23:57Z)
