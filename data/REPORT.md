@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-16T19:14:45Z UTC
+Week 15 · record 3-11 · updated 2026-12-16T19:19:49Z UTC
 
 ## Lineup check
 Current lineup projects **107.2**, best possible **109.7**.
@@ -13,17 +13,17 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Geno Smith | QB | NYJ | Corey Kiner | +4.1 | +4.1 | 73,668 |
-| Jayden Daniels | QB | WAS | Corey Kiner | +4.1 | +4.1 | 37,632 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +3.5 | +3.5 | 94,743 |
+| Geno Smith | QB | NYJ | Corey Kiner | +4.1 | +4.1 | 74,252 |
+| Jayden Daniels | QB | WAS | Corey Kiner | +4.1 | +4.1 | 37,896 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +3.5 | +3.5 | 95,454 |
 | Baker Mayfield | QB | TB | Corey Kiner | +3.2 | +3.2 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +3.1 | +3.1 | 44,568 |
+| Sam Darnold | QB | SEA | Corey Kiner | +3.1 | +3.1 | 44,886 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.0 | +3.0 | 0 |
-| Bo Nix | QB | DEN | Corey Kiner | +2.6 | +2.6 | 40,446 |
+| Bo Nix | QB | DEN | Corey Kiner | +2.6 | +2.6 | 40,626 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +1.6 | +1.0 | 0 |
 | Mason Rudolph | QB | PIT | Corey Kiner | +0.3 | +0.3 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.2 | +0.2 | 0 |
-| Josh Williams | RB | TB | Corey Kiner | +0.1 | +0.1 | 2,605,527 |
+| Josh Williams | RB | TB | Corey Kiner | +0.1 | +0.1 | 2,626,209 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+1.9 pts this week)
 
@@ -39,7 +39,7 @@ vs **Never Going Go Scottsdale** (7-7): you **107.2** – 118.0 projected · win
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 141.8 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 126.4 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 129.0 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 130.6 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 130.3 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 139.5 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 121.1 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 8 | 120.7 | — |
