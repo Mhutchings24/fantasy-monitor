@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-16T08:21:22Z UTC
+Week 15 · record 3-11 · updated 2026-12-16T08:26:25Z UTC
 
 ## Lineup check
-Current lineup projects **107.5**, best possible **109.8**.
+Current lineup projects **107.1**, best possible **109.5**.
 
 - 🔁 Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (7.5)
 
@@ -13,14 +13,14 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Bryce Young | QB | CAR | Corey Kiner | +4.3 | +4.3 | 48,180 |
+| Bryce Young | QB | CAR | Corey Kiner | +4.3 | +4.3 | 49,132 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +4.0 | +4.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +3.9 | +3.9 | 67,900 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +3.0 | +3.0 | 85,050 |
-| Bo Nix | QB | DEN | Corey Kiner | +2.1 | +2.1 | 35,232 |
+| Geno Smith | QB | NYJ | Corey Kiner | +3.9 | +3.9 | 69,328 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +3.0 | +3.0 | 86,769 |
+| Bo Nix | QB | DEN | Corey Kiner | +2.1 | +2.1 | 35,874 |
 | Cam Ward | QB | TEN | Corey Kiner | +2.0 | +2.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +1.9 | +1.9 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +1.8 | +1.8 | 45,828 |
+| Sam Darnold | QB | SEA | Corey Kiner | +1.8 | +1.8 | 46,569 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +1.7 | +0.8 | 0 |
 
 **DEF stream this week:** add KC D/ST for LAR D/ST (+2.8 pts this week)
@@ -28,7 +28,7 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 **K stream this week:** add Spencer Shrader for Jake Bates (+2.2 pts this week)
 
 ## This week's matchup
-vs **Never Going Go Scottsdale** (7-7): you **107.5** – 117.8 projected · win chance **38%**
+vs **Never Going Go Scottsdale** (7-7): you **107.1** – 117.8 projected · win chance **38%**
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
@@ -37,12 +37,12 @@ vs **Never Going Go Scottsdale** (7-7): you **107.5** – 117.8 projected · win
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 142.1 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 124.5 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 127.3 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 130.7 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 139.6 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 130.8 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 139.8 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 120.6 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 7 | 121.0 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 118.7 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 113.9 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 113.8 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -61,7 +61,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | LAR D/ST | DEF | LAR | starter |  | 6.1 | 5.8 | 6.8 |
 | Jake Bates | K | DET | starter |  | 7.6 | 9.5 | 7.3 |
 | Jared Goff | QB | DET | starter |  | 15.3 | 18.6 | 19.9 |
-| Josh Jacobs | RB | GB | starter |  | 16.5 | 16.3 | 14.8 |
+| Josh Jacobs | RB | GB | starter |  | 16.1 | 16.3 | 14.8 |
 | Quinshon Judkins | RB | CLE | starter | Questionable | 7.5 | 7.9 | 10.0 |
 | George Kittle | TE | SF | starter |  | 14.9 | 13.5 | 14.7 |
 | DJ Moore | WR | BUF | starter |  | 14.2 | 13.1 | 15.6 |
