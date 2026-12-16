@@ -1,5 +1,5 @@
 {
- "content_hash": "667391945c6a985d94dd91a6e97af3c618edf1bc",
+ "content_hash": "68c9fa6f5a0f5aa40113102359039cb568b50d70",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -125,6 +125,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Carson Beck",
+   "pos": "QB",
+   "proj_4wk": 40.9,
+   "proj_this_week": 11.76,
+   "status": "Questionable",
+   "team": "ARI"
+  },
+  {
+   "adds_24h": 0,
    "name": "Mason Rudolph",
    "pos": "QB",
    "proj_4wk": 40.6,
@@ -167,6 +176,15 @@
    "proj_this_week": 9.61,
    "status": null,
    "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Denzel Boston",
+   "pos": "WR",
+   "proj_4wk": 31.1,
+   "proj_this_week": 8.38,
+   "status": "Questionable",
+   "team": "CLE"
   },
   {
    "adds_24h": 87600,
@@ -212,15 +230,6 @@
    "proj_this_week": 9.54,
    "status": null,
    "team": "BUF"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Carson Beck",
-   "pos": "QB",
-   "proj_4wk": 29.1,
-   "proj_this_week": 0.0,
-   "status": "Out",
-   "team": "ARI"
   },
   {
    "adds_24h": 0,
@@ -350,6 +359,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Jake Ferguson",
+   "pos": "TE",
+   "proj_4wk": 24.7,
+   "proj_this_week": 7.03,
+   "status": "Questionable",
+   "team": "DAL"
+  },
+  {
+   "adds_24h": 0,
    "name": "Jason Myers",
    "pos": "K",
    "proj_4wk": 24.6,
@@ -464,15 +482,6 @@
    "proj_this_week": 7.33,
    "status": null,
    "team": "LAC"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Denzel Boston",
-   "pos": "WR",
-   "proj_4wk": 22.7,
-   "proj_this_week": 0.0,
-   "status": "Out",
-   "team": "CLE"
   },
   {
    "adds_24h": 0,
@@ -593,6 +602,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Dallas Goedert",
+   "pos": "TE",
+   "proj_4wk": 21.6,
+   "proj_this_week": 5.71,
+   "status": "Questionable",
+   "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
    "name": "Brandon McManus",
    "pos": "K",
    "proj_4wk": 21.6,
@@ -709,24 +727,6 @@
    "team": "HOU"
   },
   {
-   "adds_24h": 0,
-   "name": "Mason Taylor",
-   "pos": "TE",
-   "proj_4wk": 20.3,
-   "proj_this_week": 7.0,
-   "status": null,
-   "team": "NYJ"
-  },
-  {
-   "adds_24h": 172921,
-   "name": "Jonnu Smith",
-   "pos": "TE",
-   "proj_4wk": 20.1,
-   "proj_this_week": 7.11,
-   "status": null,
-   "team": "GB"
-  },
-  {
    "adds_24h": 4659075,
    "name": "Sean Tucker",
    "pos": "RB",
@@ -799,6 +799,15 @@
    "team": "HOU"
   },
   {
+   "adds_24h": 172921,
+   "name": "Jonnu Smith",
+   "pos": "TE",
+   "proj_4wk": 20.1,
+   "proj_this_week": 7.11,
+   "status": null,
+   "team": "GB"
+  },
+  {
    "adds_24h": 83079,
    "name": "Emanuel Wilson",
    "pos": "RB",
@@ -853,7 +862,7 @@
    "team": "NO"
   }
  ],
- "generated_at": "2026-12-16T08:11:16Z",
+ "generated_at": "2026-12-16T08:16:19Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -936,22 +945,15 @@
    }
   ],
   "best_projected": 109.79,
-  "current_projected": 99.95,
-  "gain": 9.84,
-  "problems": [
-   {
-    "pid": "12512",
-    "status": "Out",
-    "text": "Quinshon Judkins (RB, CLE) is Out",
-    "type": "injury"
-   }
-  ],
+  "current_projected": 107.45,
+  "gain": 2.34,
+  "problems": [],
   "source": "matchup week 15",
   "swaps": [
    {
     "bench": "12512",
     "start": "8408",
-    "text": "Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)"
+    "text": "Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (7.5)"
    }
   ],
   "week": 15
@@ -1043,12 +1045,12 @@
    "week": 14
   },
   "matchup": {
-   "my_proj": 100.0,
-   "opp_best_possible": 111.84,
-   "opp_proj": 110.7,
+   "my_proj": 107.5,
+   "opp_best_possible": 118.91,
+   "opp_proj": 117.8,
    "opponent": "Never Going Go Scottsdale",
    "opponent_record": "7-7",
-   "win_prob": 0.381
+   "win_prob": 0.385
   },
   "playoff": null,
   "standings": [
@@ -1057,10 +1059,10 @@
     "mine": false,
     "pa": 1736.3,
     "pf": 1898.98,
-    "power_rank": 4,
-    "proj_avg": 129.7,
+    "power_rank": 3,
+    "proj_avg": 131.8,
     "proj_by_week": {
-     "15": 118.34,
+     "15": 124.56,
      "16": 131.65,
      "17": 139.16
     },
@@ -1129,7 +1131,7 @@
     "mine": false,
     "pa": 1683.38,
     "pf": 1664.6,
-    "power_rank": 3,
+    "power_rank": 4,
     "proj_avg": 130.7,
     "proj_by_week": {
      "15": 133.04,
@@ -1166,9 +1168,9 @@
     "pa": 1676.02,
     "pf": 1675.98,
     "power_rank": 8,
-    "proj_avg": 118.3,
+    "proj_avg": 120.6,
     "proj_by_week": {
-     "15": 111.84,
+     "15": 118.91,
      "16": 118.76,
      "17": 124.25
     },
@@ -1202,9 +1204,9 @@
     "pa": 1694.7,
     "pf": 1663.32,
     "power_rank": 9,
-    "proj_avg": 117.9,
+    "proj_avg": 118.7,
     "proj_by_week": {
-     "15": 112.81,
+     "15": 115.23,
      "16": 120.84,
      "17": 119.97
     },
@@ -1298,12 +1300,12 @@
    "pid": "12512",
    "pos": "RB",
    "proj_by_week": {
-    "15": 0.0,
+    "15": 7.5,
     "16": 7.89,
     "17": 10.0
    },
    "slot": "starter",
-   "status": "Out",
+   "status": "Questionable",
    "team": "CLE"
   },
   {
@@ -1589,12 +1591,12 @@
    "likelihood": "Possible",
    "partner": "Gibbs me Nabers 😵‍💫",
    "partner_roster_id": 4,
-   "summary": "Give Jordan Mason, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.7 pts/week for you, -0.3 for them.",
-   "their_gain_per_week": -0.3,
+   "summary": "Give Jordan Mason, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.7 pts/week for you, +0.0 for them.",
+   "their_gain_per_week": 0.0,
    "value_ratio": 1.25,
    "why_them": [
     "Jordan Mason would start 0 of 3 weeks for them",
-    "Cam Skattebo only starts 1 of 3 weeks on their roster"
+    "Cam Skattebo only starts 0 of 3 weeks on their roster"
    ],
    "why_you": [
     "Cam Skattebo would start 2 of 3 weeks for you",
@@ -1700,12 +1702,12 @@
    "likelihood": "Possible",
    "partner": "Gibbs me Nabers 😵‍💫",
    "partner_roster_id": 4,
-   "summary": "Give Rico Dowdle, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.6 pts/week for you, -0.3 for them.",
-   "their_gain_per_week": -0.3,
+   "summary": "Give Rico Dowdle, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.6 pts/week for you, +0.0 for them.",
+   "their_gain_per_week": 0.0,
    "value_ratio": 1.23,
    "why_them": [
     "Rico Dowdle would start 0 of 3 weeks for them",
-    "Cam Skattebo only starts 1 of 3 weeks on their roster"
+    "Cam Skattebo only starts 0 of 3 weeks on their roster"
    ],
    "why_you": [
     "Cam Skattebo would start 3 of 3 weeks for you",

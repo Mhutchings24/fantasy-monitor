@@ -1,11 +1,10 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-16T08:11:16Z UTC
+Week 15 · record 3-11 · updated 2026-12-16T08:16:19Z UTC
 
 ## Lineup check
-Current lineup projects **100.0**, best possible **109.8**.
+Current lineup projects **107.5**, best possible **109.8**.
 
-- ⚠️ Quinshon Judkins (RB, CLE) is Out
-- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (7.5)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -29,20 +28,20 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 **K stream this week:** add Spencer Shrader for Jake Bates (+2.2 pts this week)
 
 ## This week's matchup
-vs **Never Going Go Scottsdale** (7-7): you **100.0** – 110.7 projected · win chance **38%**
+vs **Never Going Go Scottsdale** (7-7): you **107.5** – 117.8 projected · win chance **38%**
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 4 | 129.7 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 131.8 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 142.1 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 124.5 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 127.3 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 130.7 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 130.7 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 132.2 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 118.3 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 120.6 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 7 | 121.0 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 117.9 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 118.7 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 113.9 | — |
 
 ## Trade ideas
@@ -50,10 +49,10 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 
 - **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +2.0 pts/week for you, +0.0 for them.
 - **Possible** · Give Jordan Mason, get Omarion Hampton from Glizzy Globbler : +2.0 pts/week for you, +0.0 for them.
-- **Possible** · Give Jordan Mason, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.7 pts/week for you, -0.3 for them.
+- **Possible** · Give Jordan Mason, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.7 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Travis Etienne Jr. from I’m stuck Step Burrow: +1.7 pts/week for you, +0.0 for them.
 - **Possible** · Give Jordan Mason, get Travis Etienne Jr. from I’m stuck Step Burrow: +1.7 pts/week for you, +0.0 for them.
-- **Possible** · Give Rico Dowdle, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.6 pts/week for you, -0.3 for them.
+- **Possible** · Give Rico Dowdle, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.6 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +1.0 pts/week for you, +0.0 for them.
 
 ## Roster
@@ -63,7 +62,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jake Bates | K | DET | starter |  | 7.6 | 9.5 | 7.3 |
 | Jared Goff | QB | DET | starter |  | 15.3 | 18.6 | 19.9 |
 | Josh Jacobs | RB | GB | starter |  | 16.5 | 16.3 | 14.8 |
-| Quinshon Judkins | RB | CLE | starter | Out | 0.0 | 7.9 | 10.0 |
+| Quinshon Judkins | RB | CLE | starter | Questionable | 7.5 | 7.9 | 10.0 |
 | George Kittle | TE | SF | starter |  | 14.9 | 13.5 | 14.7 |
 | DJ Moore | WR | BUF | starter |  | 14.2 | 13.1 | 15.6 |
 | Mike Evans | WR | SF | starter | Questionable | 13.6 | 14.7 | 15.8 |
