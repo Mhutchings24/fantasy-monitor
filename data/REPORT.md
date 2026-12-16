@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-16T19:29:54Z UTC
+Week 15 · record 3-11 · updated 2026-12-16T19:39:59Z UTC
 
 ## Lineup check
 Current lineup projects **106.8**, best possible **109.2**.
@@ -23,8 +23,8 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 | Fernando Mendoza | QB | LV | Corey Kiner | +1.9 | +1.4 | 0 |
 | Mason Rudolph | QB | PIT | Corey Kiner | +0.7 | +0.7 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.5 | +0.5 | 0 |
-| Josh Williams | RB | TB | Corey Kiner | +0.4 | +0.4 | 2,645,820 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +0.3 | +0.3 | 0 |
+| J.J. McCarthy | QB | NYG | Corey Kiner | +0.1 | +0.1 | 0 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+1.9 pts this week)
 
@@ -36,11 +36,11 @@ vs **Never Going Go Scottsdale** (7-7): you **106.8** – 118.0 projected · win
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 131.5 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 131.4 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 141.8 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 126.3 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 129.2 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 130.2 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 130.3 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 139.4 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 121.1 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 8 | 120.8 | — |

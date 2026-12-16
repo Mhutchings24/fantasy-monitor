@@ -1,5 +1,5 @@
 {
- "content_hash": "1c1f0a4452b4795404019e4c1221b39b8ebd0274",
+ "content_hash": "dd203da56b95bb45a5a28d45672d0cdd6702d11a",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -74,7 +74,7 @@
    "name": "Baker Mayfield",
    "pos": "QB",
    "proj_4wk": 46.6,
-   "proj_this_week": 18.32,
+   "proj_this_week": 18.38,
    "status": null,
    "team": "TB"
   },
@@ -113,15 +113,6 @@
    "proj_this_week": 18.62,
    "status": null,
    "team": "LAR"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Carson Beck",
-   "pos": "QB",
-   "proj_4wk": 41.5,
-   "proj_this_week": 11.95,
-   "status": "Questionable",
-   "team": "ARI"
   },
   {
    "adds_24h": 0,
@@ -215,6 +206,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Carson Beck",
+   "pos": "QB",
+   "proj_4wk": 29.5,
+   "proj_this_week": 0.0,
+   "status": "Questionable",
+   "team": "ARI"
+  },
+  {
+   "adds_24h": 0,
    "name": "Dalton Kincaid",
    "pos": "TE",
    "proj_4wk": 29.2,
@@ -226,8 +226,8 @@
    "adds_24h": 0,
    "name": "Harrison Wallace III",
    "pos": "WR",
-   "proj_4wk": 28.8,
-   "proj_this_week": 9.33,
+   "proj_4wk": 28.7,
+   "proj_this_week": 9.21,
    "status": null,
    "team": "ARI"
   },
@@ -253,8 +253,8 @@
    "adds_24h": 0,
    "name": "Tyler Allgeier",
    "pos": "RB",
-   "proj_4wk": 27.4,
-   "proj_this_week": 8.53,
+   "proj_4wk": 27.3,
+   "proj_this_week": 8.47,
    "status": null,
    "team": "ARI"
   },
@@ -424,8 +424,8 @@
    "adds_24h": 757932,
    "name": "Ted Hurst III",
    "pos": "WR",
-   "proj_4wk": 23.6,
-   "proj_this_week": 8.98,
+   "proj_4wk": 23.4,
+   "proj_this_week": 8.86,
    "status": null,
    "team": "TB"
   },
@@ -533,7 +533,7 @@
    "name": "Reggie Virgil",
    "pos": "WR",
    "proj_4wk": 22.4,
-   "proj_this_week": 7.24,
+   "proj_this_week": 7.18,
    "status": null,
    "team": "ARI"
   },
@@ -730,8 +730,8 @@
    "adds_24h": 2645820,
    "name": "Josh Williams",
    "pos": "RB",
-   "proj_4wk": 16.5,
-   "proj_this_week": 10.19,
+   "proj_4wk": 16.0,
+   "proj_this_week": 9.74,
    "status": null,
    "team": "TB"
   },
@@ -826,7 +826,7 @@
    "team": "NYG"
   }
  ],
- "generated_at": "2026-12-16T19:29:54Z",
+ "generated_at": "2026-12-16T19:39:59Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1024,9 +1024,9 @@
     "pa": 1736.3,
     "pf": 1898.98,
     "power_rank": 3,
-    "proj_avg": 131.5,
+    "proj_avg": 131.4,
     "proj_by_week": {
-     "15": 124.91,
+     "15": 124.85,
      "16": 130.02,
      "17": 139.43
     },
@@ -1096,9 +1096,9 @@
     "pa": 1683.38,
     "pf": 1664.6,
     "power_rank": 4,
-    "proj_avg": 130.2,
+    "proj_avg": 130.3,
     "proj_by_week": {
-     "15": 131.1,
+     "15": 131.35,
      "16": 130.58,
      "17": 128.88
     },
@@ -1116,7 +1116,7 @@
     "power_rank": 2,
     "proj_avg": 139.4,
     "proj_by_week": {
-     "15": 138.83,
+     "15": 138.71,
      "16": 139.07,
      "17": 140.36
     },
@@ -1819,13 +1819,13 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 3.58,
-   "gain_window": 3.58,
+   "gain_this_week": 3.64,
+   "gain_window": 3.64,
    "name": "Baker Mayfield",
    "pid": "4892",
    "pos": "QB",
    "proj_by_week": {
-    "15": 18.32,
+    "15": 18.38,
     "16": 15.12,
     "17": 13.13
    },
@@ -1945,24 +1945,6 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 0.37,
-   "gain_window": 0.37,
-   "name": "Josh Williams",
-   "pid": "12787",
-   "pos": "RB",
-   "proj_by_week": {
-    "15": 10.19,
-    "16": 5.78,
-    "17": 0.52
-   },
-   "status": null,
-   "stream": false,
-   "team": "TB",
-   "trending_adds_24h": 2645820
-  },
-  {
-   "drop": "12491",
-   "drop_name": "Corey Kiner",
    "gain_this_week": 0.35,
    "gain_window": 0.35,
    "name": "Anthony Richardson Sr.",
@@ -1976,6 +1958,24 @@
    "status": null,
    "stream": false,
    "team": "IND",
+   "trending_adds_24h": 0
+  },
+  {
+   "drop": "12491",
+   "drop_name": "Corey Kiner",
+   "gain_this_week": 0.13,
+   "gain_window": 0.13,
+   "name": "J.J. McCarthy",
+   "pid": "11565",
+   "pos": "QB",
+   "proj_by_week": {
+    "15": 14.87,
+    "16": 16.49,
+    "17": 18.65
+   },
+   "status": null,
+   "stream": false,
+   "team": "NYG",
    "trending_adds_24h": 0
   }
  ],
