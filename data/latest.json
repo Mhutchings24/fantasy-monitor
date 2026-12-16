@@ -1,5 +1,5 @@
 {
- "content_hash": "106f0dc6b1d1b626d44a747264f758ebe51afaea",
+ "content_hash": "ea79aa2e4809addc5a5dd6b0dc68a58059e09d1f",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -530,21 +530,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "DeMario Douglas",
-   "pos": "WR",
-   "proj_4wk": 22.2,
-   "proj_this_week": 7.1,
-   "status": null,
-   "team": "NE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Reggie Virgil",
    "pos": "WR",
    "proj_4wk": 22.2,
    "proj_this_week": 7.18,
    "status": null,
    "team": "ARI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "proj_4wk": 22.2,
+   "proj_this_week": 7.1,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -583,15 +583,6 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 763200,
-   "name": "Ted Hurst III",
-   "pos": "WR",
-   "proj_4wk": 21.9,
-   "proj_this_week": 7.93,
-   "status": null,
-   "team": "TB"
-  },
-  {
    "adds_24h": 0,
    "name": "KC D/ST",
    "pos": "DEF",
@@ -599,6 +590,15 @@
    "proj_this_week": 8.94,
    "status": null,
    "team": "KC"
+  },
+  {
+   "adds_24h": 763200,
+   "name": "Ted Hurst III",
+   "pos": "WR",
+   "proj_4wk": 21.9,
+   "proj_this_week": 7.93,
+   "status": null,
+   "team": "TB"
   },
   {
    "adds_24h": 0,
@@ -853,7 +853,7 @@
    "team": "NO"
   }
  ],
- "generated_at": "2026-12-16T08:26:25Z",
+ "generated_at": "2026-12-16T08:31:28Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
