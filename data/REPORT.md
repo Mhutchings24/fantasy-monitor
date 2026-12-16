@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-16T08:16:19Z UTC
+Week 15 · record 3-11 · updated 2026-12-16T08:21:22Z UTC
 
 ## Lineup check
 Current lineup projects **107.5**, best possible **109.8**.
@@ -13,17 +13,17 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Bryce Young | QB | CAR | Corey Kiner | +4.3 | +4.3 | 47,516 |
+| Bryce Young | QB | CAR | Corey Kiner | +4.3 | +4.3 | 48,180 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +4.0 | +4.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +3.9 | +3.9 | 67,012 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +3.0 | +3.0 | 83,934 |
-| Bo Nix | QB | DEN | Corey Kiner | +2.1 | +2.1 | 34,770 |
+| Geno Smith | QB | NYJ | Corey Kiner | +3.9 | +3.9 | 67,900 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +3.0 | +3.0 | 85,050 |
+| Bo Nix | QB | DEN | Corey Kiner | +2.1 | +2.1 | 35,232 |
 | Cam Ward | QB | TEN | Corey Kiner | +2.0 | +2.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +1.9 | +1.9 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +1.8 | +1.8 | 45,300 |
+| Sam Darnold | QB | SEA | Corey Kiner | +1.8 | +1.8 | 45,828 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +1.7 | +0.8 | 0 |
 
-**DEF stream this week:** add GB D/ST for LAR D/ST (+3.2 pts this week)
+**DEF stream this week:** add KC D/ST for LAR D/ST (+2.8 pts this week)
 
 **K stream this week:** add Spencer Shrader for Jake Bates (+2.2 pts this week)
 
@@ -38,7 +38,7 @@ vs **Never Going Go Scottsdale** (7-7): you **107.5** – 117.8 projected · win
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 124.5 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 127.3 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 130.7 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 132.2 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 139.6 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 120.6 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 7 | 121.0 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 118.7 | — |
