@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-16T07:56:07Z UTC
+Week 15 · record 3-11 · updated 2026-12-16T08:01:10Z UTC
 
 ## Lineup check
 Current lineup projects **100.0**, best possible **109.8**.
@@ -14,14 +14,14 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Bryce Young | QB | CAR | Corey Kiner | +4.3 | +4.3 | 47,236 |
+| Bryce Young | QB | CAR | Corey Kiner | +4.3 | +4.3 | 47,408 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +4.0 | +4.0 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +3.9 | +3.9 | 66,680 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +3.0 | +3.0 | 83,529 |
-| Bo Nix | QB | DEN | Corey Kiner | +2.1 | +2.1 | 34,584 |
+| Geno Smith | QB | NYJ | Corey Kiner | +3.9 | +3.9 | 66,880 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +3.0 | +3.0 | 83,808 |
+| Bo Nix | QB | DEN | Corey Kiner | +2.1 | +2.1 | 34,704 |
 | Cam Ward | QB | TEN | Corey Kiner | +2.0 | +2.0 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +1.9 | +1.9 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +1.8 | +1.8 | 45,024 |
+| Sam Darnold | QB | SEA | Corey Kiner | +1.8 | +1.8 | 45,198 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +1.7 | +0.8 | 0 |
 
 **DEF stream this week:** add GB D/ST for LAR D/ST (+3.2 pts this week)
