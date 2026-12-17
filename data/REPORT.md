@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-17T19:16:30Z UTC
+Week 15 · record 3-11 · updated 2026-12-17T19:21:32Z UTC
 
 ## Lineup check
 Current lineup projects **104.3**, best possible **106.7**.
@@ -13,18 +13,18 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Geno Smith | QB | NYJ | Corey Kiner | +4.6 | +4.6 | 41,892 |
+| Geno Smith | QB | NYJ | Corey Kiner | +4.6 | +4.6 | 42,152 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +4.4 | +4.4 | 0 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +3.9 | +3.9 | 54,540 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +3.9 | +3.9 | 54,864 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.6 | +3.6 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +3.6 | +3.6 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +3.2 | +3.2 | 24,198 |
+| Sam Darnold | QB | SEA | Corey Kiner | +3.2 | +3.2 | 24,306 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.9 | +2.9 | 0 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +1.9 | +1.4 | 0 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.3 | +1.3 | 0 |
 | Mason Rudolph | QB | PIT | Corey Kiner | +0.9 | +0.9 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.7 | +0.7 | 0 |
-| Kedon Slovis | QB | ARI | Corey Kiner | +0.1 | +0.1 | 33,068 |
+| Kedon Slovis | QB | ARI | Corey Kiner | +0.1 | +0.1 | 33,256 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+2.0 pts this week)
 
