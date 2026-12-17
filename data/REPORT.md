@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-17T19:41:39Z UTC
+Week 15 · record 3-11 · updated 2026-12-17T19:51:43Z UTC
 
 ## Lineup check
 Current lineup projects **104.3**, best possible **106.7**.
@@ -13,18 +13,18 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Geno Smith | QB | NYJ | Corey Kiner | +4.6 | +4.6 | 39,744 |
+| Geno Smith | QB | NYJ | Corey Kiner | +4.6 | +4.6 | 40,032 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +4.4 | +4.4 | 0 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +3.9 | +3.9 | 51,327 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +3.9 | +3.9 | 51,651 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.6 | +3.6 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +3.6 | +3.6 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +3.2 | +3.2 | 22,620 |
+| Sam Darnold | QB | SEA | Corey Kiner | +3.2 | +3.2 | 22,731 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.9 | +2.9 | 0 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +1.9 | +1.4 | 0 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.3 | +1.3 | 0 |
 | Mason Rudolph | QB | PIT | Corey Kiner | +0.9 | +0.9 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.7 | +0.7 | 0 |
-| Kedon Slovis | QB | ARI | Corey Kiner | +0.1 | +0.1 | 31,532 |
+| Kedon Slovis | QB | ARI | Corey Kiner | +0.1 | +0.1 | 31,746 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+2.0 pts this week)
 
@@ -37,12 +37,12 @@ vs **Never Going Go Scottsdale** (7-7): you **104.3** – 118.1 projected · win
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 131.0 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 141.0 | — |
-| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 126.5 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 140.9 | — |
+| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 126.4 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 4 | 129.6 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 5 | 127.5 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 5 | 127.4 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 139.3 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 121.3 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 121.2 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 8 | 121.0 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 119.7 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 113.1 | — |
