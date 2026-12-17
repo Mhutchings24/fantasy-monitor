@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 15
+- [Wed Dec 16 · PM](2026/week-15/2026-12-16-pm.md) — Judkins DNP again (~15%): start Mason now. Keep Evans (limited Wed, Q) and use Tyson if he's inactive Thu ~4:45 PM MT. Jacobs is now Q (quad, ~90%); keep him. KC D/ST is gone, so stream NYJ D/ST. If consolation counts: Daniels (drop Kiner), Sanders (drop Dowdle). ~37–43%.
 - [Wed Dec 16 · AM](2026/week-15/2026-12-16-am.md) — Start Mason over Judkins (Q tag, still in protocol) now. Keep Evans unless DNP Wed or out/doubtful by Thu 6:15 PM MT. New DEF stream: KC D/ST for LAR (Maye out). If consolation counts: Daniels (drop Kiner), Sanders (drop Dowdle). ~40% vs Never Going Go Scottsdale.
 - [Wed Dec 16 · Flash 2:03](2026/week-15/2026-12-16-flash-0203.md) — Judkins Out→Questionable is a routine tag change (still in protocol, no practice yet). Still in RB2: start Mason now. Opponent now shows as Never Going Go Scottsdale (38%).
 - [Tue Dec 15 · PM](2026/week-15/2026-12-15-pm.md) — Judkins (Out) still in RB2: start Mason now. Evans limited Tue, Shanahan says Thu "realistic"; keep him unless out/doubtful by Thu 6:15 PM MT. If consolation counts: Daniels $1–5 (drop Kiner), GB D/ST $1–3, Sanders $15–25 (drop Dowdle).
