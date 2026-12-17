@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-17T07:24:46Z UTC
+Week 15 · record 3-11 · updated 2026-12-17T07:34:50Z UTC
 
 ## Lineup check
 Current lineup projects **104.2**, best possible **106.6**.
@@ -13,12 +13,12 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Geno Smith | QB | NYJ | Corey Kiner | +4.5 | +4.5 | 69,988 |
-| Jayden Daniels | QB | WAS | Corey Kiner | +4.4 | +4.4 | 31,312 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +3.9 | +3.9 | 90,144 |
+| Geno Smith | QB | NYJ | Corey Kiner | +4.5 | +4.5 | 68,808 |
+| Jayden Daniels | QB | WAS | Corey Kiner | +4.4 | +4.4 | 30,464 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +3.9 | +3.9 | 88,344 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.6 | +3.6 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +3.6 | +3.6 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +3.5 | +3.5 | 37,815 |
+| Sam Darnold | QB | SEA | Corey Kiner | +3.4 | +3.4 | 36,840 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.9 | +2.9 | 0 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +1.9 | +1.4 | 0 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.3 | +1.3 | 0 |
@@ -31,7 +31,7 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 **K stream this week:** add Trey Smack for Jake Bates (+1.2 pts this week)
 
 ## This week's matchup
-vs **Never Going Go Scottsdale** (7-7): you **104.2** – 118.4 projected · win chance **34%**
+vs **Never Going Go Scottsdale** (7-7): you **104.2** – 118.3 projected · win chance **34%**
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
@@ -44,7 +44,7 @@ vs **Never Going Go Scottsdale** (7-7): you **104.2** – 118.4 projected · win
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 140.2 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 121.2 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 8 | 121.1 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 118.5 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 119.5 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 112.8 | — |
 
 ## Trade ideas
