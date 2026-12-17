@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-17T22:49:58Z UTC
+Week 15 · record 3-11 · updated 2026-12-17T22:55:01Z UTC
 
 ## Lineup check
 Current lineup projects **104.1**, best possible **106.5**.
@@ -36,16 +36,16 @@ vs **Never Going Go Scottsdale** (7-7): you **104.1** – 111.2 projected · win
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 130.5 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 130.1 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 140.2 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 126.5 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 128.4 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 128.5 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 129.2 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 139.4 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 9 | 118.8 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 7 | 121.0 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 8 | 120.2 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 113.0 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 113.1 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -66,13 +66,13 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jared Goff | QB | DET | starter |  | 14.7 | 18.8 | 19.6 |
 | Josh Jacobs | RB | GB | starter | Questionable | 14.0 | 16.6 | 15.0 |
 | Quinshon Judkins | RB | CLE | starter | Questionable | 7.4 | 7.8 | 9.9 |
-| George Kittle | TE | SF | starter |  | 14.9 | 13.4 | 14.9 |
+| George Kittle | TE | SF | starter |  | 14.9 | 13.6 | 14.9 |
 | DJ Moore | WR | BUF | starter |  | 14.2 | 13.0 | 15.7 |
-| Mike Evans | WR | SF | starter | Questionable | 13.5 | 14.4 | 15.8 |
+| Mike Evans | WR | SF | starter | Questionable | 13.5 | 14.5 | 15.8 |
 | Stefon Diggs | WR | WAS | starter |  | 11.8 | 11.8 | 12.8 |
 | Jordan Mason | RB | MIN | bench |  | 9.8 | 9.3 | 9.5 |
-| Rico Dowdle | RB | PIT | bench |  | 8.4 | 11.2 | 9.7 |
+| Rico Dowdle | RB | PIT | bench |  | 8.4 | 11.1 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 1.8 | 2.1 | 1.9 |
 | Jordyn Tyson | WR | NO | bench |  | 8.0 | 8.9 | 8.5 |
-| Keenan Allen | WR | SF | bench |  | 7.3 | 6.3 | 7.0 |
+| Keenan Allen | WR | SF | bench |  | 7.3 | 6.4 | 7.0 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 | 0.0 |
