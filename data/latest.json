@@ -1,5 +1,5 @@
 {
- "content_hash": "59d418909d78c9b8adc8864c8554ecccd2137458",
+ "content_hash": "4c7e0264258f6f1054f8865d233d33de4632b9e9",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -647,21 +647,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Mack Hollins",
-   "pos": "WR",
-   "proj_4wk": 21.2,
-   "proj_this_week": 6.83,
-   "status": null,
-   "team": "NE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Dallas Goedert",
    "pos": "TE",
    "proj_4wk": 21.2,
    "proj_this_week": 5.64,
    "status": "Questionable",
    "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Mack Hollins",
+   "pos": "WR",
+   "proj_4wk": 21.2,
+   "proj_this_week": 6.83,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -700,15 +700,6 @@
    "team": "PHI"
   },
   {
-   "adds_24h": 170338,
-   "name": "Jonnu Smith",
-   "pos": "TE",
-   "proj_4wk": 20.6,
-   "proj_this_week": 7.01,
-   "status": null,
-   "team": "GB"
-  },
-  {
    "adds_24h": 0,
    "name": "Mason Taylor",
    "pos": "TE",
@@ -716,6 +707,15 @@
    "proj_this_week": 7.1,
    "status": null,
    "team": "NYJ"
+  },
+  {
+   "adds_24h": 170338,
+   "name": "Jonnu Smith",
+   "pos": "TE",
+   "proj_4wk": 20.6,
+   "proj_this_week": 7.01,
+   "status": null,
+   "team": "GB"
   },
   {
    "adds_24h": 38448,
@@ -826,7 +826,7 @@
    "team": "NYG"
   }
  ],
- "generated_at": "2026-12-17T00:59:49Z",
+ "generated_at": "2026-12-17T01:02:43Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
