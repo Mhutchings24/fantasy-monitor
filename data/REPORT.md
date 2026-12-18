@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-18T19:46:41Z UTC
+Week 15 · record 3-11 · updated 2026-12-18T19:51:44Z UTC
 
 ## Lineup check
 Current lineup projects **83.0**, best possible **101.3**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)
-- 🔁 Start Keenan Allen (WR, SF) (8.5) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Keenan Allen (WR, SF) (8.5) over Quinshon Judkins (RB, CLE) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -16,17 +16,17 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Geno Smith | QB | NYJ | Corey Kiner | +4.5 | +4.5 | 55,788 |
-| Jayden Daniels | QB | WAS | Corey Kiner | +4.4 | +4.4 | 14,784 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +3.8 | +3.8 | 64,809 |
+| Jayden Daniels | QB | WAS | Corey Kiner | +4.4 | +4.4 | 14,888 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +3.8 | +3.8 | 65,232 |
 | Baker Mayfield | QB | TB | Corey Kiner | +3.6 | +3.6 | 0 |
+| Geno Smith | QB | NYJ | Corey Kiner | +3.6 | +3.6 | 56,156 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.5 | +3.5 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +3.2 | +3.2 | 21,231 |
-| Bo Nix | QB | DEN | Corey Kiner | +2.9 | +2.9 | 14,922 |
-| Tommy Tremble | TE | CAR | Corey Kiner | +2.0 | +2.0 | 440,536 |
+| Sam Darnold | QB | SEA | Corey Kiner | +3.2 | +3.2 | 21,336 |
+| Bo Nix | QB | DEN | Corey Kiner | +2.9 | +2.9 | 15,042 |
+| Tommy Tremble | TE | CAR | Corey Kiner | +2.0 | +2.0 | 443,372 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +1.9 | +1.4 | 0 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.9 | +1.9 | 0 |
-| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.8 | +1.8 | 30,128 |
+| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.8 | +1.8 | 30,304 |
 | Pat Freiermuth | TE | PIT | Corey Kiner | +1.5 | +1.5 | 0 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+2.0 pts this week)
@@ -40,7 +40,7 @@ vs **Never Going Go Scottsdale** (7-7): you **83.0** – 111.0 projected · win 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 130.3 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 139.8 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 140.0 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 126.7 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.1 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 130.1 | — |
