@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 15
+- [Thu Dec 17 · PM](2026/week-15/2026-12-17-pm.md) — Judkins DNP again (~7%): start Mason now. Evans active; Evans/Kittle set. Jacobs DNP with illness (~85%): check Friday. If consolation counts: add Sanders (drop Kiner), Daniels (drop Keenan Allen before 6:15 PM MT tonight), HOU D/ST. ~44%.
 - [Thu Dec 17 · Game day 4:55](2026/week-15/2026-12-17-gameday-1655.md) — Evans ACTIVE: keep him and Kittle in tonight (lock 6:15 PM MT). Judkins DNP again: start Mason (by Sun 11 AM MT). New: Jacobs DNP with illness (~85%); Dowdle is the fallback, so don't drop him. HOU D/ST now the preferred stream.
 - [Thu Dec 17 · AM](2026/week-15/2026-12-17-am.md) — Judkins still hasn't practiced (Monken: "difficult"), ~12%: start Mason now. Keep Evans/Kittle (lock 6:15 PM MT); Tyson if Evans inactive. Lions now missing top 3 tackles: if consolation counts, Daniels over Goff (drop Kiner). NYJ D/ST still the stream (Med-Low). ~37–43%.
 - [Wed Dec 16 · Flash 6:03](2026/week-15/2026-12-16-flash-1803.md) — Routine: Sleeper added Jacobs' Q tag (finger/quad, limited Wed; played through it Wks 13–14, ~90%). Keep him in. Still start Mason over Judkins now.
