@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 15
+- [Fri Dec 18 · Flash 1:03](2026/week-15/2026-12-18-flash-1303.md) — Judkins officially OUT and still in RB2: start Mason by Sun 11 AM MT. Jacobs back at practice (~93%), keep him in. Ignore the monitor's Evans/Allen swap (locked). ~43%.
 - [Fri Dec 18 · AM](2026/week-15/2026-12-18-am.md) — Start Mason over Judkins (~5%) by Sun 11 AM MT; ignore the monitor's Evans/Allen swaps (locked). Check Jacobs' Friday status (~85%). Start Moore Sat. If consolation counts: Daniels (drop Kiner), HOU D/ST. Hold Evans and Keenan Allen. ~43%.
 - [Fri Dec 18 · Flash 2:03](2026/week-15/2026-12-18-flash-0203.md) — Evans hurt his left Achilles Thu (could miss weeks), but his ~15.6 pts count and he's locked. Ignore the monitor's Evans/Allen swaps. Only move: Mason over Judkins by Sun 11 AM MT. Don't drop Evans yet. ~43%.
 - [Thu Dec 17 · Flash 6:03](2026/week-15/2026-12-17-flash-1803.md) — Routine: Sleeper removed Evans' Q tag; he's active, so no move tonight. Still start Mason over Judkins (by Sun 11 AM MT). Check Jacobs Friday.
