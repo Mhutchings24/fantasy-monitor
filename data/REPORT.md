@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-18T02:25:23Z UTC
+Week 15 · record 3-11 · updated 2026-12-18T02:30:25Z UTC
 
 ## Lineup check
-Current lineup projects **105.8**, best possible **108.2**.
+Current lineup projects **105.7**, best possible **108.1**.
 
 - 🔁 Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (7.4)
 
@@ -13,25 +13,25 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Geno Smith | QB | NYJ | Corey Kiner | +4.6 | +4.6 | 44,952 |
+| Geno Smith | QB | NYJ | Corey Kiner | +4.6 | +4.6 | 43,360 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +4.4 | +4.4 | 0 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +3.8 | +3.8 | 56,232 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +3.8 | +3.8 | 53,964 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.6 | +3.6 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +3.6 | +3.6 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +3.2 | +3.2 | 22,242 |
+| Sam Darnold | QB | SEA | Corey Kiner | +3.2 | +3.2 | 21,237 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.9 | +2.9 | 0 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +1.9 | +1.4 | 0 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.3 | +1.3 | 0 |
 | Mason Rudolph | QB | PIT | Corey Kiner | +0.7 | +0.7 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.5 | +0.5 | 0 |
-| Kedon Slovis | QB | ARI | Corey Kiner | +0.1 | +0.1 | 30,100 |
+| Kedon Slovis | QB | ARI | Corey Kiner | +0.1 | +0.1 | 28,730 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+2.0 pts this week)
 
 **K stream this week:** add Trey Smack for Jake Bates (+1.1 pts this week)
 
 ## This week's matchup
-vs **Never Going Go Scottsdale** (7-7): you **105.8** – 111.0 projected · win chance **44%**
+vs **Never Going Go Scottsdale** (7-7): you **105.7** – 111.0 projected · win chance **44%**
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
@@ -70,7 +70,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | George Kittle | TE | SF | starter |  | 14.6 | 13.4 | 14.9 |
 | Mike Evans | WR | SF | starter |  | 15.5 | 14.3 | 15.8 |
 | DJ Moore | WR | BUF | starter |  | 14.2 | 13.0 | 15.7 |
-| Stefon Diggs | WR | WAS | starter |  | 11.8 | 11.8 | 12.8 |
+| Stefon Diggs | WR | WAS | starter |  | 11.7 | 11.8 | 12.8 |
 | Jordan Mason | RB | MIN | bench |  | 9.8 | 9.3 | 9.5 |
 | Rico Dowdle | RB | PIT | bench |  | 8.5 | 11.1 | 9.7 |
 | Corey Kiner | RB | NE | bench |  | 1.8 | 2.1 | 1.9 |
