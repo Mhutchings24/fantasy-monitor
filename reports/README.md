@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 15
+- [Fri Dec 18 · Flash 2:03](2026/week-15/2026-12-18-flash-0203.md) — Evans hurt his left Achilles Thu (could miss weeks), but his ~15.6 pts count and he's locked. Ignore the monitor's Evans/Allen swaps. Only move: Mason over Judkins by Sun 11 AM MT. Don't drop Evans yet. ~43%.
 - [Thu Dec 17 · Flash 6:03](2026/week-15/2026-12-17-flash-1803.md) — Routine: Sleeper removed Evans' Q tag; he's active, so no move tonight. Still start Mason over Judkins (by Sun 11 AM MT). Check Jacobs Friday.
 - [Thu Dec 17 · PM](2026/week-15/2026-12-17-pm.md) — Judkins DNP again (~7%): start Mason now. Evans active; Evans/Kittle set. Jacobs DNP with illness (~85%): check Friday. If consolation counts: add Sanders (drop Kiner), Daniels (drop Keenan Allen before 6:15 PM MT tonight), HOU D/ST. ~44%.
 - [Thu Dec 17 · Game day 4:55](2026/week-15/2026-12-17-gameday-1655.md) — Evans ACTIVE: keep him and Kittle in tonight (lock 6:15 PM MT). Judkins DNP again: start Mason (by Sun 11 AM MT). New: Jacobs DNP with illness (~85%); Dowdle is the fallback, so don't drop him. HOU D/ST now the preferred stream.
