@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-18T08:43:37Z UTC
+Week 15 · record 3-11 · updated 2026-12-18T08:53:41Z UTC
 
 ## Lineup check
 Current lineup projects **90.4**, best possible **101.3**.
@@ -15,17 +15,17 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Geno Smith | QB | NYJ | Corey Kiner | +4.6 | +4.6 | 43,560 |
+| Geno Smith | QB | NYJ | Corey Kiner | +4.6 | +4.6 | 43,604 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +4.4 | +4.4 | 0 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +3.8 | +3.8 | 53,586 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +3.8 | +3.8 | 53,622 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.6 | +3.6 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +3.6 | +3.6 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +3.2 | +3.2 | 19,890 |
+| Sam Darnold | QB | SEA | Corey Kiner | +3.2 | +3.2 | 19,899 |
 | Bo Nix | QB | DEN | Corey Kiner | +2.9 | +2.9 | 0 |
-| Tommy Tremble | TE | CAR | Corey Kiner | +2.0 | +2.0 | 343,784 |
+| Tommy Tremble | TE | CAR | Corey Kiner | +2.0 | +2.0 | 344,368 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +1.9 | +1.4 | 0 |
-| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.8 | +1.8 | 37,480 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.4 | +1.4 | 21,936 |
+| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.8 | +1.8 | 37,488 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.4 | +1.4 | 21,960 |
 | Pat Freiermuth | TE | PIT | Corey Kiner | +1.3 | +1.3 | 0 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+2.0 pts this week)
@@ -39,7 +39,7 @@ vs **Never Going Go Scottsdale** (7-7): you **90.4** – 111.1 projected · win 
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 4 | 130.2 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 140.1 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 140.0 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 126.9 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 129.0 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 130.3 | — |
