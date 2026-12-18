@@ -1,5 +1,5 @@
 {
- "content_hash": "490dfc70168404979409f042cf2d362b4bf2e4f5",
+ "content_hash": "fc4481afe9be97863fc46cc8444cc4cbd7b36f66",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -566,21 +566,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Chad Ryland",
-   "pos": "K",
-   "proj_4wk": 21.3,
-   "proj_this_week": 6.98,
-   "status": null,
-   "team": "ARI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Chris Godwin Jr.",
    "pos": "WR",
    "proj_4wk": 21.3,
    "proj_this_week": 8.07,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Chad Ryland",
+   "pos": "K",
+   "proj_4wk": 21.3,
+   "proj_this_week": 6.98,
+   "status": null,
+   "team": "ARI"
   },
   {
    "adds_24h": 0,
@@ -656,21 +656,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "DeMario Douglas",
-   "pos": "WR",
-   "proj_4wk": 20.5,
-   "proj_this_week": 5.38,
-   "status": "Questionable",
-   "team": "NE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Mason Taylor",
    "pos": "TE",
    "proj_4wk": 20.5,
    "proj_this_week": 7.06,
    "status": null,
    "team": "NYJ"
+  },
+  {
+   "adds_24h": 0,
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "proj_4wk": 20.5,
+   "proj_this_week": 5.38,
+   "status": "Questionable",
+   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -700,13 +700,13 @@
    "team": "ARI"
   },
   {
-   "adds_24h": 0,
-   "name": "BUF D/ST",
-   "pos": "DEF",
+   "adds_24h": 19131,
+   "name": "Anthony Gould",
+   "pos": "WR",
    "proj_4wk": 20.0,
-   "proj_this_week": 5.92,
+   "proj_this_week": 7.32,
    "status": null,
-   "team": "BUF"
+   "team": "IND"
   },
   {
    "adds_24h": 13280,
@@ -718,13 +718,13 @@
    "team": "NO"
   },
   {
-   "adds_24h": 19131,
-   "name": "Anthony Gould",
-   "pos": "WR",
+   "adds_24h": 0,
+   "name": "BUF D/ST",
+   "pos": "DEF",
    "proj_4wk": 20.0,
-   "proj_this_week": 7.32,
+   "proj_this_week": 5.92,
    "status": null,
-   "team": "IND"
+   "team": "BUF"
   },
   {
    "adds_24h": 420336,
@@ -799,7 +799,7 @@
    "team": "DET"
   }
  ],
- "generated_at": "2026-12-18T23:53:19Z",
+ "generated_at": "2026-12-18T23:58:22Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
