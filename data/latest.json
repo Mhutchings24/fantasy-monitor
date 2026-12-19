@@ -1,5 +1,5 @@
 {
- "content_hash": "31c310561bcab981ef0e9437b823c1e217c41dbc",
+ "content_hash": "fe6730806a79e19248e669a0a0bb9c35477d6323",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -109,8 +109,8 @@
    "adds_24h": 7007,
    "name": "Malik Willis",
    "pos": "QB",
-   "proj_4wk": 44.0,
-   "proj_this_week": 12.64,
+   "proj_4wk": 44.3,
+   "proj_this_week": 12.97,
    "status": null,
    "team": "MIA"
   },
@@ -172,8 +172,8 @@
    "adds_24h": 14280,
    "name": "Caleb Douglas",
    "pos": "WR",
-   "proj_4wk": 31.5,
-   "proj_this_week": 9.78,
+   "proj_4wk": 32.0,
+   "proj_this_week": 10.28,
    "status": null,
    "team": "MIA"
   },
@@ -397,8 +397,8 @@
    "adds_24h": 8020,
    "name": "Trey Smack",
    "pos": "K",
-   "proj_4wk": 23.8,
-   "proj_this_week": 8.69,
+   "proj_4wk": 23.7,
+   "proj_this_week": 8.65,
    "status": null,
    "team": "GB"
   },
@@ -629,21 +629,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Mark Andrews",
-   "pos": "TE",
-   "proj_4wk": 21.2,
-   "proj_this_week": 6.33,
-   "status": null,
-   "team": "BAL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Gunnar Helm",
    "pos": "TE",
    "proj_4wk": 21.2,
    "proj_this_week": 6.7,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Mark Andrews",
+   "pos": "TE",
+   "proj_4wk": 21.2,
+   "proj_this_week": 6.33,
+   "status": null,
+   "team": "BAL"
   },
   {
    "adds_24h": 228504,
@@ -785,7 +785,7 @@
    "name": "Jonnu Smith",
    "pos": "TE",
    "proj_4wk": 19.6,
-   "proj_this_week": 6.06,
+   "proj_this_week": 6.03,
    "status": null,
    "team": "GB"
   },
@@ -808,7 +808,7 @@
    "team": "NYG"
   }
  ],
- "generated_at": "2026-12-19T18:54:17Z",
+ "generated_at": "2026-12-19T18:59:19Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -844,7 +844,7 @@
    {
     "name": "Josh Jacobs",
     "pid": "5850",
-    "proj": 16.83,
+    "proj": 16.61,
     "slot": "RB"
    },
    {
@@ -890,8 +890,8 @@
     "slot": "DEF"
    }
   ],
-  "best_projected": 104.2,
-  "current_projected": 85.41,
+  "best_projected": 103.98,
+  "current_projected": 85.19,
   "gain": 18.79,
   "problems": [
    {
@@ -1009,12 +1009,12 @@
    "week": 14
   },
   "matchup": {
-   "my_proj": 85.4,
+   "my_proj": 85.2,
    "opp_best_possible": 112.99,
    "opp_proj": 111.7,
    "opponent": "Never Going Go Scottsdale",
    "opponent_record": "7-7",
-   "win_prob": 0.228
+   "win_prob": 0.227
   },
   "playoff": null,
   "standings": [
@@ -1096,9 +1096,9 @@
     "pa": 1683.38,
     "pf": 1664.6,
     "power_rank": 4,
-    "proj_avg": 130.6,
+    "proj_avg": 130.5,
     "proj_by_week": {
-     "15": 132.93,
+     "15": 132.74,
      "16": 130.42,
      "17": 128.49
     },
@@ -1114,9 +1114,9 @@
     "pa": 1777.62,
     "pf": 1851.52,
     "power_rank": 2,
-    "proj_avg": 139.0,
+    "proj_avg": 138.8,
     "proj_by_week": {
-     "15": 143.35,
+     "15": 142.77,
      "16": 136.33,
      "17": 137.3
     },
@@ -1186,9 +1186,9 @@
     "pa": 1802.9,
     "pf": 1485.56,
     "power_rank": 10,
-    "proj_avg": 111.8,
+    "proj_avg": 111.7,
     "proj_by_week": {
-     "15": 104.2,
+     "15": 103.98,
      "16": 112.94,
      "17": 118.25
     },
@@ -1250,7 +1250,7 @@
    "pid": "5850",
    "pos": "RB",
    "proj_by_week": {
-    "15": 16.83,
+    "15": 16.61,
     "16": 15.84,
     "17": 15.02
    },
@@ -1435,13 +1435,13 @@
   {
    "drop": "11539",
    "drop_name": "Jake Bates",
-   "gain_this_week": 1.17,
-   "gain_window": 1.17,
+   "gain_this_week": 1.13,
+   "gain_window": 1.13,
    "name": "Trey Smack",
    "pid": "13545",
    "pos": "K",
    "proj_by_week": {
-    "15": 8.69,
+    "15": 8.65,
     "16": 7.23,
     "17": 7.84
    },
@@ -1955,6 +1955,24 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
+   "gain_this_week": 1.31,
+   "gain_window": 1.31,
+   "name": "Caleb Douglas",
+   "pid": "13296",
+   "pos": "WR",
+   "proj_by_week": {
+    "15": 10.28,
+    "16": 11.42,
+    "17": 10.35
+   },
+   "status": null,
+   "stream": false,
+   "team": "MIA",
+   "trending_adds_24h": 14280
+  },
+  {
+   "drop": "12491",
+   "drop_name": "Corey Kiner",
    "gain_this_week": 1.25,
    "gain_window": 1.25,
    "name": "Omar Cooper Jr.",
@@ -1969,24 +1987,6 @@
    "stream": false,
    "team": "NYJ",
    "trending_adds_24h": 15976
-  },
-  {
-   "drop": "12491",
-   "drop_name": "Corey Kiner",
-   "gain_this_week": 0.9,
-   "gain_window": 0.9,
-   "name": "Harrison Wallace III",
-   "pid": "13670",
-   "pos": "WR",
-   "proj_by_week": {
-    "15": 9.87,
-    "16": 9.54,
-    "17": 9.97
-   },
-   "status": null,
-   "stream": false,
-   "team": "ARI",
-   "trending_adds_24h": 0
   }
  ],
  "week": 15,
