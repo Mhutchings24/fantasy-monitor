@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 15
+- [Sat Dec 19 · AM](2026/week-15/2026-12-19-am.md) — Start Mason over Judkins (out) by Sun 11 AM MT. Moore plays tonight: check inactives ~4:50 PM MT, Tyson if scratched. If consolation counts: Cam Ward (drop Kiner) over Goff, NYJ D/ST (now just ahead of HOU) for LAR. Hold Evans (Wk 16 ~40%). ~47%, ~54% with both adds.
 - [Fri Dec 18 · PM](2026/week-15/2026-12-18-pm.md) — Judkins out: start Mason by Sun 11 AM MT. Jacobs and Moore cleared. If consolation counts: Cam Ward (new top add, drop Kiner) over Goff, HOU D/ST for LAR. Ignore the monitor's Evans swap (locked). ~47%, ~54% with both adds.
 - [Fri Dec 18 · Flash 5:03](2026/week-15/2026-12-18-flash-1703.md) — Jacobs cleared (~97%), keep him in. Still start Mason over Judkins by Sun 11 AM MT. Ignore the monitor's Evans/Dowdle swap (locked). Evans: tendinitis, no tear, so hold. ~46%.
 - [Fri Dec 18 · Flash 1:03](2026/week-15/2026-12-18-flash-1303.md) — Judkins officially OUT and still in RB2: start Mason by Sun 11 AM MT. Jacobs back at practice (~93%), keep him in. Ignore the monitor's Evans/Allen swap (locked). ~43%.
