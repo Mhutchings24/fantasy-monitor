@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-19T22:27:51Z UTC
+Week 15 · record 3-11 · updated 2026-12-19T22:32:54Z UTC
 
 ## Lineup check
-Current lineup projects **85.3**, best possible **104.1**.
+Current lineup projects **85.4**, best possible **104.2**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -34,7 +34,7 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 **K stream this week:** add Trey Smack for Jake Bates (+1.2 pts this week)
 
 ## This week's matchup
-vs **Never Going Go Scottsdale** (7-7): you **85.3** – 112.0 projected · win chance **22%**
+vs **Never Going Go Scottsdale** (7-7): you **85.4** – 112.0 projected · win chance **23%**
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
@@ -43,12 +43,12 @@ vs **Never Going Go Scottsdale** (7-7): you **85.3** – 112.0 projected · win 
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 140.2 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 124.8 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.6 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 130.7 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 130.6 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 139.1 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 119.4 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 7 | 121.7 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 118.7 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 111.7 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 111.8 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -68,7 +68,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | LAR D/ST | DEF | LAR | starter |  | 6.1 | 5.9 | 6.8 |
 | Jake Bates | K | DET | starter |  | 7.5 | 9.5 | 7.3 |
 | Jared Goff | QB | DET | starter |  | 14.5 | 18.6 | 19.6 |
-| Josh Jacobs | RB | GB | starter |  | 16.7 | 15.8 | 15.0 |
+| Josh Jacobs | RB | GB | starter |  | 16.8 | 15.8 | 15.0 |
 | Quinshon Judkins | RB | CLE | starter | Out | 0.0 | 7.8 | 9.9 |
 | George Kittle | TE | SF | starter |  | 14.6 | 13.4 | 14.9 |
 | DJ Moore | WR | BUF | starter |  | 14.1 | 13.1 | 15.7 |

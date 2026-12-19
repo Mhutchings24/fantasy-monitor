@@ -1,5 +1,5 @@
 {
- "content_hash": "659f945060eb62f83dfc41731e67dae9e344a76e",
+ "content_hash": "509c1308ec912032a29a106423a4ecb07d961a92",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -83,7 +83,7 @@
    "name": "Anthony Richardson Sr.",
    "pos": "QB",
    "proj_4wk": 47.6,
-   "proj_this_week": 17.64,
+   "proj_this_week": 17.65,
    "status": null,
    "team": "IND"
   },
@@ -119,7 +119,7 @@
    "name": "Malik Willis",
    "pos": "QB",
    "proj_4wk": 42.7,
-   "proj_this_week": 11.23,
+   "proj_this_week": 11.22,
    "status": "Questionable",
    "team": "MIA"
   },
@@ -173,7 +173,7 @@
    "name": "Caleb Douglas",
    "pos": "WR",
    "proj_4wk": 32.9,
-   "proj_this_week": 10.39,
+   "proj_this_week": 10.36,
    "status": null,
    "team": "MIA"
   },
@@ -227,7 +227,7 @@
    "name": "Dalton Kincaid",
    "pos": "TE",
    "proj_4wk": 29.4,
-   "proj_this_week": 9.55,
+   "proj_this_week": 9.54,
    "status": null,
    "team": "BUF"
   },
@@ -335,7 +335,7 @@
    "name": "Elic Ayomanor",
    "pos": "WR",
    "proj_4wk": 25.5,
-   "proj_this_week": 8.42,
+   "proj_this_week": 8.43,
    "status": null,
    "team": "TEN"
   },
@@ -566,15 +566,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Tyler Loop",
-   "pos": "K",
-   "proj_4wk": 22.1,
-   "proj_this_week": 7.09,
-   "status": null,
-   "team": "BAL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Xavier Restrepo",
    "pos": "WR",
    "proj_4wk": 22.0,
@@ -632,7 +623,7 @@
    "name": "Gunnar Helm",
    "pos": "TE",
    "proj_4wk": 21.2,
-   "proj_this_week": 6.7,
+   "proj_this_week": 6.71,
    "status": null,
    "team": "TEN"
   },
@@ -662,6 +653,15 @@
    "proj_this_week": 10.5,
    "status": null,
    "team": "CAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Tyler Loop",
+   "pos": "K",
+   "proj_4wk": 21.1,
+   "proj_this_week": 6.03,
+   "status": "Questionable",
+   "team": "BAL"
   },
   {
    "adds_24h": 0,
@@ -722,7 +722,7 @@
    "name": "Greg Dulcich",
    "pos": "TE",
    "proj_4wk": 20.3,
-   "proj_this_week": 6.5,
+   "proj_this_week": 6.48,
    "status": null,
    "team": "MIA"
   },
@@ -817,7 +817,7 @@
    "team": "NO"
   }
  ],
- "generated_at": "2026-12-19T22:27:51Z",
+ "generated_at": "2026-12-19T22:32:54Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -853,7 +853,7 @@
    {
     "name": "Josh Jacobs",
     "pid": "5850",
-    "proj": 16.71,
+    "proj": 16.81,
     "slot": "RB"
    },
    {
@@ -899,8 +899,8 @@
     "slot": "DEF"
    }
   ],
-  "best_projected": 104.07,
-  "current_projected": 85.28,
+  "best_projected": 104.17,
+  "current_projected": 85.38,
   "gain": 18.79,
   "problems": [
    {
@@ -919,14 +919,14 @@
   "source": "matchup week 15",
   "swaps": [
    {
-    "bench": "12512",
+    "bench": "2216",
     "start": "8408",
-    "text": "Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)"
+    "text": "Start Jordan Mason (RB, MIN) (9.8) over Mike Evans (WR, SF) (0.0)"
    },
    {
-    "bench": "2216",
+    "bench": "12512",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)"
    }
   ],
   "week": 15
@@ -1018,12 +1018,12 @@
    "week": 14
   },
   "matchup": {
-   "my_proj": 85.3,
+   "my_proj": 85.4,
    "opp_best_possible": 113.22,
    "opp_proj": 112.0,
    "opponent": "Never Going Go Scottsdale",
    "opponent_record": "7-7",
-   "win_prob": 0.225
+   "win_prob": 0.226
   },
   "playoff": null,
   "standings": [
@@ -1071,7 +1071,7 @@
     "power_rank": 6,
     "proj_avg": 124.8,
     "proj_by_week": {
-     "15": 128.35,
+     "15": 128.34,
      "16": 125.55,
      "17": 120.46
     },
@@ -1089,7 +1089,7 @@
     "power_rank": 5,
     "proj_avg": 130.6,
     "proj_by_week": {
-     "15": 134.97,
+     "15": 135.03,
      "16": 129.28,
      "17": 127.58
     },
@@ -1105,9 +1105,9 @@
     "pa": 1683.38,
     "pf": 1664.6,
     "power_rank": 4,
-    "proj_avg": 130.7,
+    "proj_avg": 130.6,
     "proj_by_week": {
-     "15": 133.0,
+     "15": 132.98,
      "16": 130.46,
      "17": 128.49
     },
@@ -1125,7 +1125,7 @@
     "power_rank": 2,
     "proj_avg": 139.1,
     "proj_by_week": {
-     "15": 143.69,
+     "15": 143.65,
      "16": 136.26,
      "17": 137.3
     },
@@ -1195,9 +1195,9 @@
     "pa": 1802.9,
     "pf": 1485.56,
     "power_rank": 10,
-    "proj_avg": 111.7,
+    "proj_avg": 111.8,
     "proj_by_week": {
-     "15": 104.07,
+     "15": 104.17,
      "16": 112.88,
      "17": 118.25
     },
@@ -1259,7 +1259,7 @@
    "pid": "5850",
    "pos": "RB",
    "proj_by_week": {
-    "15": 16.71,
+    "15": 16.81,
     "16": 15.84,
     "17": 15.02
    },
@@ -1865,13 +1865,13 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 3.12,
-   "gain_window": 3.12,
+   "gain_this_week": 3.13,
+   "gain_window": 3.13,
    "name": "Anthony Richardson Sr.",
    "pid": "9229",
    "pos": "QB",
    "proj_by_week": {
-    "15": 17.64,
+    "15": 17.65,
     "16": 16.22,
     "17": 13.72
    },
@@ -1973,13 +1973,13 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 1.42,
-   "gain_window": 1.42,
+   "gain_this_week": 1.39,
+   "gain_window": 1.39,
    "name": "Caleb Douglas",
    "pid": "13296",
    "pos": "WR",
    "proj_by_week": {
-    "15": 10.39,
+    "15": 10.36,
     "16": 11.8,
     "17": 10.69
    },
