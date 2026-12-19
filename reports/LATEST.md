@@ -1,27 +1,27 @@
-# Flash: Judkins ruled out, start Mason
-_Conorrhea · No Fun League · Week 15 · 1:03 PM MT Fri Dec 18 · data as of 1:02 PM MT (fresh monitor run succeeded)_
+# Flash: Jacobs cleared for Sunday
+_Conorrhea · No Fun League · Week 15 · 5:03 PM MT Fri Dec 18 · data as of 5:02 PM MT (fresh monitor run succeeded)_
 
-> **One move: Jordan Mason into Judkins' RB2 slot.** Judkins is still in your lineup and will score zero. Ignore the monitor's Keenan Allen for Evans swap: both played Thursday, so both are locked.
+> **Jacobs is good to go, so no change there. The one move is still Jordan Mason into Judkins' RB2 slot.** Ignore the monitor's Rico Dowdle and Evans swap: Evans played Thursday and is locked.
 
 ## What changed
-- **Judkins is officially out** for Sunday's game against the Giants (concussion). Coach Todd Monken announced it today. It's his second straight missed game, and he didn't practice Wednesday or Thursday.
-- **Good news on Jacobs.** He was back at practice today after Thursday's illness. RotoWire expects him to play. I put him at **~93%** (est.), up from ~85%. I couldn't confirm his official game status, and a Questionable tag wouldn't change the plan.
-- **Mason looks healthy.** He wasn't listed in the coverage I found of Minnesota's Thursday injury report. I couldn't confirm the final report.
-- **Evans:** I found no test results yet. His ~15.6 points still count.
+- **Jacobs has no game status** on Green Bay's final injury report (finger, quad, illness). He missed Thursday with the illness and was limited today. I put him at **~97%** (est.), up from ~93%. NBC Sports calls him a strong RB2 and expects a run-heavy game against Miami. Sleeper now projects 16.6, up from 14.0 this morning.
+- **Mason is clear too.** Neither he nor Aaron Jones is on Minnesota's final injury report. Detroit ruled out backs Isiah Pacheco and Sione Vaki, but Jahmyr Gibbs has no game status.
+- **Better news on Evans:** left Achilles tendinitis, no tear. Coach Kyle Shanahan said it "doesn't seem as bad as the last one," which cost him three games. Week 16 at Kansas City (Dec 27) is undecided. I'd put him at **~35%** (est.), up from ~15%.
 
-**Your matchup:** the monitor's 83.0 – 111.0 (21%) counts Evans as zero. With Mason in, this morning's estimate still holds: about **107–108 – 111.0**, win chance **~43%** (est.).
+**Your matchup:** the monitor's 85.2 – 111.8 (23%) counts Evans and Judkins as zero. With Evans' ~15.6 points, Kittle's ~13.8 and Mason in, it's about **110 – 112**, win chance **~46%** (est.), up from ~43%.
 
 ## What to do
-1. **Start Mason (9.8 projected) over Judkins now.** High confidence. Do it by **Sun 11:00 AM MT**, when Judkins' game locks. Mason plays Sunday night.
-2. **Keep Jacobs in.** Check inactives around 9:30 AM MT Sunday. If he's out, start **Rico Dowdle** (8.4) before 11:00 AM MT.
-3. **Leave Evans and Kittle alone.** Both are locked.
-4. **Don't drop Judkins.** A Week 16 return is possible but depends on clearing the protocol.
-5. **Only if a consolation game counts:** Raheim Sanders (CLE) and Dylan Sampson should split Judkins' work. Sanders had 24 carries, 107 yards and 2 TDs last week, but he's a coin flip with Mason. With Jacobs trending up, I'd still use Corey Kiner's spot on Jayden Daniels first ($0–3).
+1. **Start Mason (9.8 projected) over Judkins**, who is out. High confidence. Deadline: **Sun 11:00 AM MT**, when Judkins' game locks.
+2. **Keep Jacobs in.** High confidence. Glance at inactives around 9:30 AM MT Sunday. If he's a surprise scratch, start **Rico Dowdle** (9.0) before 11:00 AM MT.
+3. **Don't touch Evans or Kittle.** Both are locked for this week.
+4. **Hold Evans.** The no-tear news makes dropping him a mistake. Still plan a Week 16 replacement: Dowdle (11.7) is the first choice.
 
 ## Sources
+- [Packers' final injury report – Packers.com, Dec 18](https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report)
+- [Jacobs to play in Week 15 – NBC Sports, Dec 18](https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/jacobs-finger-quad-illness-to-play-in-week-15)
+- [Packers-Dolphins final report – SI, Dec 18](https://www.si.com/nfl/packers/onsi/packers-dolphins-final-injury-report-the-big-quarterback-mystery-continues)
+- [Vikings final injury report – Yardbarker](https://www.yardbarker.com/nfl/articles/vikings_final_injury_report_lions_have_a_brutal_depth_issue_that_could_cost_them_the_game/s1_17313_44732385)
+- [Lions injury report – DetroitLions.com, Dec 18](https://detroitlions.com/news/lions-at-vikings-injury-report-dec-18-gibbs-rakestraw-miller)
+- [Evans has tendinitis in other Achilles – NFL.com](https://www.nfl.com/news/mike-evans-has-tendinitis-in-other-achilles-but-49ers-optimistic-it-s-not-as-severe)
 - [Browns rule out Judkins – NBC Sports, Dec 18](https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/browns-rule-out-quinshon-judkins-concussion)
-- [Browns rule out two for Week 15 – NFL Trade Rumors, Dec 18](https://nfltraderumors.co/browns-officially-rule-out-two-for-week-15-including-rb-quinshon-judkins/)
-- [Jacobs returns to practice Friday – RotoWire, Dec 18](https://www.rotowire.com/football/headlines/josh-jacobs-injury-returns-to-practice-friday-653858)
-- [Packers' Dec 18 practice report – Yahoo](https://sports.yahoo.com/nfl/articles/green-bay-packers-brandon-cisse-182146085.html)
-- [Vikings Thursday injury report – Yahoo, Dec 17](https://sports.yahoo.com/nfl/articles/thursday-injury-report-vikings-week-035544997.html)
-- [Week 15 AM report, Dec 18](https://github.com/Mhutchings24/fantasy-monitor/blob/main/reports/2026/week-15/2026-12-18-am.md): win chance, Sanders and Daniels analysis
+- [Week 15 AM report](https://github.com/Mhutchings24/fantasy-monitor/blob/main/reports/2026/week-15/2026-12-18-am.md): Evans' and Kittle's approximate points
