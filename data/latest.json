@@ -1,5 +1,5 @@
 {
- "content_hash": "d3e751c8a20d27ec7e30a27cb40f0628d2f60559",
+ "content_hash": "14aec8ab33489aadccf64e93c3bf2f34b15141c8",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -52,6 +52,15 @@
    "team": "DEN"
   },
   {
+   "adds_24h": 13194,
+   "name": "Sam Darnold",
+   "pos": "QB",
+   "proj_4wk": 48.6,
+   "proj_this_week": 16.63,
+   "status": null,
+   "team": "SEA"
+  },
+  {
    "adds_24h": 36376,
    "name": "Geno Smith",
    "pos": "QB",
@@ -59,15 +68,6 @@
    "proj_this_week": 18.17,
    "status": null,
    "team": "NYJ"
-  },
-  {
-   "adds_24h": 13194,
-   "name": "Sam Darnold",
-   "pos": "QB",
-   "proj_4wk": 48.5,
-   "proj_this_week": 16.53,
-   "status": null,
-   "team": "SEA"
   },
   {
    "adds_24h": 0,
@@ -145,8 +145,8 @@
    "adds_24h": 0,
    "name": "Joe Milton",
    "pos": "QB",
-   "proj_4wk": 34.6,
-   "proj_this_week": 10.56,
+   "proj_4wk": 34.7,
+   "proj_this_week": 10.65,
    "status": null,
    "team": "PHI"
   },
@@ -371,7 +371,7 @@
    "name": "Jason Myers",
    "pos": "K",
    "proj_4wk": 24.5,
-   "proj_this_week": 7.9,
+   "proj_this_week": 7.93,
    "status": null,
    "team": "SEA"
   },
@@ -538,6 +538,15 @@
    "team": "NO"
   },
   {
+   "adds_24h": 0,
+   "name": "AJ Barner",
+   "pos": "TE",
+   "proj_4wk": 22.2,
+   "proj_this_week": 7.3,
+   "status": null,
+   "team": "SEA"
+  },
+  {
    "adds_24h": 25545,
    "name": "HOU D/ST",
    "pos": "DEF",
@@ -545,15 +554,6 @@
    "proj_this_week": 7.92,
    "status": null,
    "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
-   "name": "AJ Barner",
-   "pos": "TE",
-   "proj_4wk": 22.1,
-   "proj_this_week": 7.23,
-   "status": null,
-   "team": "SEA"
   },
   {
    "adds_24h": 0,
@@ -584,21 +584,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Chris Godwin Jr.",
-   "pos": "WR",
-   "proj_4wk": 21.3,
-   "proj_this_week": 8.07,
-   "status": null,
-   "team": "TB"
-  },
-  {
-   "adds_24h": 0,
    "name": "Chad Ryland",
    "pos": "K",
    "proj_4wk": 21.3,
    "proj_this_week": 6.98,
    "status": null,
    "team": "ARI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Chris Godwin Jr.",
+   "pos": "WR",
+   "proj_4wk": 21.3,
+   "proj_this_week": 8.07,
+   "status": null,
+   "team": "TB"
   },
   {
    "adds_24h": 0,
@@ -686,7 +686,7 @@
    "name": "Makai Lemon",
    "pos": "WR",
    "proj_4wk": 20.4,
-   "proj_this_week": 6.02,
+   "proj_this_week": 6.03,
    "status": null,
    "team": "PHI"
   },
@@ -718,13 +718,13 @@
    "team": "BUF"
   },
   {
-   "adds_24h": 10140,
-   "name": "NO D/ST",
-   "pos": "DEF",
+   "adds_24h": 14483,
+   "name": "Anthony Gould",
+   "pos": "WR",
    "proj_4wk": 20.0,
-   "proj_this_week": 5.52,
+   "proj_this_week": 7.32,
    "status": null,
-   "team": "NO"
+   "team": "IND"
   },
   {
    "adds_24h": 235548,
@@ -781,13 +781,13 @@
    "team": "GB"
   },
   {
-   "adds_24h": 14483,
-   "name": "Anthony Gould",
-   "pos": "WR",
+   "adds_24h": 10140,
+   "name": "NO D/ST",
+   "pos": "DEF",
    "proj_4wk": 20.0,
-   "proj_this_week": 7.32,
+   "proj_this_week": 5.52,
    "status": null,
-   "team": "IND"
+   "team": "NO"
   },
   {
    "adds_24h": 10085,
@@ -808,7 +808,7 @@
    "team": "NYG"
   }
  ],
- "generated_at": "2026-12-19T09:24:45Z",
+ "generated_at": "2026-12-19T09:29:48Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1010,7 +1010,7 @@
   },
   "matchup": {
    "my_proj": 85.2,
-   "opp_best_possible": 113.01,
+   "opp_best_possible": 113.06,
    "opp_proj": 111.7,
    "opponent": "Never Going Go Scottsdale",
    "opponent_record": "7-7",
@@ -1044,7 +1044,7 @@
     "power_rank": 1,
     "proj_avg": 139.2,
     "proj_by_week": {
-     "15": 134.84,
+     "15": 134.93,
      "16": 141.63,
      "17": 141.12
     },
@@ -1131,10 +1131,10 @@
     "mine": false,
     "pa": 1676.02,
     "pf": 1675.98,
-    "power_rank": 9,
+    "power_rank": 8,
     "proj_avg": 119.3,
     "proj_by_week": {
-     "15": 113.01,
+     "15": 113.06,
      "16": 119.08,
      "17": 125.82
     },
@@ -1167,10 +1167,10 @@
     "mine": false,
     "pa": 1694.7,
     "pf": 1663.32,
-    "power_rank": 8,
-    "proj_avg": 119.8,
+    "power_rank": 9,
+    "proj_avg": 118.8,
     "proj_by_week": {
-     "15": 121.56,
+     "15": 118.6,
      "16": 118.83,
      "17": 118.98
     },
@@ -1930,13 +1930,13 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 2.01,
-   "gain_window": 2.01,
+   "gain_this_week": 2.11,
+   "gain_window": 2.11,
    "name": "Sam Darnold",
    "pid": "4943",
    "pos": "QB",
    "proj_by_week": {
-    "15": 16.53,
+    "15": 16.63,
     "16": 15.03,
     "17": 16.94
    },
