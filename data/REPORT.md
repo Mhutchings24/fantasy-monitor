@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-19T22:42:59Z UTC
+Week 15 · record 3-11 · updated 2026-12-19T22:48:02Z UTC
 
 ## Lineup check
 Current lineup projects **85.4**, best possible **104.2**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Mike Evans (WR, SF) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -18,16 +18,16 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 |---|---|---|---|---|---|---|
 | Baker Mayfield | QB | TB | Corey Kiner | +3.8 | +3.8 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.7 | +3.7 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +3.5 | +3.5 | 14,032 |
+| Geno Smith | QB | NYJ | Corey Kiner | +3.5 | +3.5 | 14,200 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +3.5 | +3.5 | 0 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +3.1 | +3.1 | 0 |
-| Bo Nix | QB | DEN | Corey Kiner | +2.5 | +2.5 | 7,710 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +2.5 | +2.5 | 16,983 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +2.3 | +1.6 | 7,560 |
+| Bo Nix | QB | DEN | Corey Kiner | +2.5 | +2.5 | 7,812 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +2.5 | +2.5 | 17,226 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +2.3 | +1.6 | 7,688 |
 | Sam Darnold | QB | SEA | Corey Kiner | +2.3 | +2.3 | 0 |
-| Tommy Tremble | TE | CAR | Corey Kiner | +1.5 | +1.5 | 210,560 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.4 | +1.4 | 17,296 |
-| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 14,816 |
+| Tommy Tremble | TE | CAR | Corey Kiner | +1.5 | +1.5 | 212,588 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.4 | +1.4 | 17,544 |
+| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 14,880 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+1.9 pts this week)
 
