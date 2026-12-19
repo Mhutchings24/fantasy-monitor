@@ -1,5 +1,5 @@
 {
- "content_hash": "3849f883eb88d5f2629be38158a0ae3a35eacb50",
+ "content_hash": "5da17dff94c9037b054ad83ddabffeec2ea6d8a8",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -106,15 +106,6 @@
    "team": "LAC"
   },
   {
-   "adds_24h": 10388,
-   "name": "Malik Willis",
-   "pos": "QB",
-   "proj_4wk": 44.7,
-   "proj_this_week": 13.21,
-   "status": null,
-   "team": "MIA"
-  },
-  {
    "adds_24h": 17478,
    "name": "Matthew Stafford",
    "pos": "QB",
@@ -122,6 +113,15 @@
    "proj_this_week": 17.01,
    "status": null,
    "team": "LAR"
+  },
+  {
+   "adds_24h": 10388,
+   "name": "Malik Willis",
+   "pos": "QB",
+   "proj_4wk": 42.7,
+   "proj_this_week": 11.23,
+   "status": "Questionable",
+   "team": "MIA"
   },
   {
    "adds_24h": 0,
@@ -817,7 +817,7 @@
    "team": "NO"
   }
  ],
- "generated_at": "2026-12-19T22:07:40Z",
+ "generated_at": "2026-12-19T22:12:43Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -919,14 +919,14 @@
   "source": "matchup week 15",
   "swaps": [
    {
-    "bench": "2216",
+    "bench": "12512",
     "start": "8408",
-    "text": "Start Jordan Mason (RB, MIN) (9.8) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)"
    },
    {
-    "bench": "12512",
+    "bench": "2216",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)"
    }
   ],
   "week": 15
