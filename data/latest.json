@@ -1,5 +1,5 @@
 {
- "content_hash": "b06894eab564125b34176566f85724f0f48c911b",
+ "content_hash": "822b172870690533ac86bbd31e8f4ae213a68564",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -637,15 +637,6 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 0,
-   "name": "Mark Andrews",
-   "pos": "TE",
-   "proj_4wk": 21.1,
-   "proj_this_week": 6.33,
-   "status": null,
-   "team": "BAL"
-  },
-  {
    "adds_24h": 13602,
    "name": "NYJ D/ST",
    "pos": "DEF",
@@ -653,6 +644,15 @@
    "proj_this_week": 8.0,
    "status": null,
    "team": "NYJ"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Mark Andrews",
+   "pos": "TE",
+   "proj_4wk": 21.1,
+   "proj_this_week": 6.33,
+   "status": null,
+   "team": "BAL"
   },
   {
    "adds_24h": 221500,
@@ -817,7 +817,7 @@
    "team": "NO"
   }
  ],
- "generated_at": "2026-12-19T22:17:46Z",
+ "generated_at": "2026-12-19T22:22:48Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
