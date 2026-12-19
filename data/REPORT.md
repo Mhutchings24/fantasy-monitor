@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-18T23:58:22Z UTC
+Week 15 · record 3-11 · updated 2026-12-19T00:02:49Z UTC
 
 ## Lineup check
 Current lineup projects **85.2**, best possible **104.0**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Mike Evans (WR, SF) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -18,16 +18,16 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 |---|---|---|---|---|---|---|
 | Baker Mayfield | QB | TB | Corey Kiner | +3.8 | +3.8 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.7 | +3.7 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +3.6 | +3.6 | 51,116 |
-| Jayden Daniels | QB | WAS | Corey Kiner | +3.5 | +3.5 | 14,536 |
+| Geno Smith | QB | NYJ | Corey Kiner | +3.6 | +3.6 | 51,232 |
+| Jayden Daniels | QB | WAS | Corey Kiner | +3.5 | +3.5 | 14,568 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +3.1 | +3.1 | 0 |
-| Bo Nix | QB | DEN | Corey Kiner | +2.5 | +2.5 | 14,820 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +2.5 | +2.5 | 61,011 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +2.1 | +1.6 | 12,512 |
-| Sam Darnold | QB | SEA | Corey Kiner | +2.0 | +2.0 | 19,194 |
-| Tommy Tremble | TE | CAR | Corey Kiner | +1.5 | +1.5 | 419,428 |
-| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 25,504 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.9 | +0.9 | 21,360 |
+| Bo Nix | QB | DEN | Corey Kiner | +2.5 | +2.5 | 14,898 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +2.5 | +2.5 | 61,164 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +2.1 | +1.6 | 12,584 |
+| Sam Darnold | QB | SEA | Corey Kiner | +2.0 | +2.0 | 19,254 |
+| Tommy Tremble | TE | CAR | Corey Kiner | +1.5 | +1.5 | 421,368 |
+| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 25,688 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.9 | +0.9 | 21,472 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+2.0 pts this week)
 
