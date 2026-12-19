@@ -1,5 +1,5 @@
 {
- "content_hash": "710f7843cc4d2ab13290d06c63abff500d58051b",
+ "content_hash": "c9e85017e2bbda3772e1aaa6361ea6151798e2d9",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -584,21 +584,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Chad Ryland",
-   "pos": "K",
-   "proj_4wk": 21.3,
-   "proj_this_week": 6.98,
-   "status": null,
-   "team": "ARI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Chris Godwin Jr.",
    "pos": "WR",
    "proj_4wk": 21.3,
    "proj_this_week": 8.07,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Chad Ryland",
+   "pos": "K",
+   "proj_4wk": 21.3,
+   "proj_this_week": 6.98,
+   "status": null,
+   "team": "ARI"
   },
   {
    "adds_24h": 0,
@@ -709,15 +709,6 @@
    "team": "ARI"
   },
   {
-   "adds_24h": 14994,
-   "name": "Anthony Gould",
-   "pos": "WR",
-   "proj_4wk": 20.0,
-   "proj_this_week": 7.32,
-   "status": null,
-   "team": "IND"
-  },
-  {
    "adds_24h": 10275,
    "name": "NO D/ST",
    "pos": "DEF",
@@ -725,6 +716,15 @@
    "proj_this_week": 5.52,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 14994,
+   "name": "Anthony Gould",
+   "pos": "WR",
+   "proj_4wk": 20.0,
+   "proj_this_week": 7.32,
+   "status": null,
+   "team": "IND"
   },
   {
    "adds_24h": 215181,
@@ -799,7 +799,7 @@
    "team": "NYG"
   }
  ],
- "generated_at": "2026-12-19T15:13:06Z",
+ "generated_at": "2026-12-19T15:18:09Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -901,14 +901,14 @@
   "source": "matchup week 15",
   "swaps": [
    {
-    "bench": "2216",
+    "bench": "12512",
     "start": "8408",
-    "text": "Start Jordan Mason (RB, MIN) (9.8) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)"
    },
    {
-    "bench": "12512",
+    "bench": "2216",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)"
    }
   ],
   "week": 15
