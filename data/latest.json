@@ -1,5 +1,5 @@
 {
- "content_hash": "cffb9bf09699e6dbc8716e16d4a58483b0216794",
+ "content_hash": "f0680ad06189f01419bdbc01882b0fc3b25bd575",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -538,15 +538,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 0,
-   "name": "AJ Barner",
-   "pos": "TE",
-   "proj_4wk": 22.2,
-   "proj_this_week": 7.23,
-   "status": null,
-   "team": "SEA"
-  },
-  {
    "adds_24h": 27570,
    "name": "HOU D/ST",
    "pos": "DEF",
@@ -554,6 +545,15 @@
    "proj_this_week": 7.92,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
+   "name": "AJ Barner",
+   "pos": "TE",
+   "proj_4wk": 22.2,
+   "proj_this_week": 7.23,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 0,
@@ -584,21 +584,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Chad Ryland",
-   "pos": "K",
-   "proj_4wk": 21.3,
-   "proj_this_week": 6.98,
-   "status": null,
-   "team": "ARI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Chris Godwin Jr.",
    "pos": "WR",
    "proj_4wk": 21.3,
    "proj_this_week": 8.07,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Chad Ryland",
+   "pos": "K",
+   "proj_4wk": 21.3,
+   "proj_this_week": 6.98,
+   "status": null,
+   "team": "ARI"
   },
   {
    "adds_24h": 0,
@@ -718,13 +718,13 @@
    "team": "BUF"
   },
   {
-   "adds_24h": 16436,
-   "name": "Anthony Gould",
-   "pos": "WR",
+   "adds_24h": 12135,
+   "name": "NO D/ST",
+   "pos": "DEF",
    "proj_4wk": 20.0,
-   "proj_this_week": 7.32,
+   "proj_this_week": 5.52,
    "status": null,
-   "team": "IND"
+   "team": "NO"
   },
   {
    "adds_24h": 333999,
@@ -781,6 +781,15 @@
    "team": "GB"
   },
   {
+   "adds_24h": 16436,
+   "name": "Anthony Gould",
+   "pos": "WR",
+   "proj_4wk": 20.0,
+   "proj_this_week": 7.32,
+   "status": null,
+   "team": "IND"
+  },
+  {
    "adds_24h": 14712,
    "name": "NYG D/ST",
    "pos": "DEF",
@@ -788,18 +797,9 @@
    "proj_this_week": 7.99,
    "status": null,
    "team": "NYG"
-  },
-  {
-   "adds_24h": 12135,
-   "name": "NO D/ST",
-   "pos": "DEF",
-   "proj_4wk": 20.0,
-   "proj_this_week": 5.52,
-   "status": null,
-   "team": "NO"
   }
  ],
- "generated_at": "2026-12-19T02:33:24Z",
+ "generated_at": "2026-12-19T02:38:27Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -901,14 +901,14 @@
   "source": "matchup week 15",
   "swaps": [
    {
-    "bench": "2216",
+    "bench": "12512",
     "start": "8408",
-    "text": "Start Jordan Mason (RB, MIN) (9.8) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)"
    },
    {
-    "bench": "12512",
+    "bench": "2216",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)"
    }
   ],
   "week": 15
