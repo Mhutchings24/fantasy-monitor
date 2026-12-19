@@ -1,5 +1,5 @@
 {
- "content_hash": "c30832821b1c7282a6ce43f603728218c4a28184",
+ "content_hash": "37e32dba7b3529dc901bf4bfde4fef0636c83a0b",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -538,15 +538,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 0,
-   "name": "AJ Barner",
-   "pos": "TE",
-   "proj_4wk": 22.2,
-   "proj_this_week": 7.23,
-   "status": null,
-   "team": "SEA"
-  },
-  {
    "adds_24h": 26180,
    "name": "HOU D/ST",
    "pos": "DEF",
@@ -554,6 +545,15 @@
    "proj_this_week": 7.92,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
+   "name": "AJ Barner",
+   "pos": "TE",
+   "proj_4wk": 22.2,
+   "proj_this_week": 7.23,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 0,
@@ -718,13 +718,13 @@
    "team": "BUF"
   },
   {
-   "adds_24h": 11175,
-   "name": "NO D/ST",
-   "pos": "DEF",
+   "adds_24h": 15232,
+   "name": "Anthony Gould",
+   "pos": "WR",
    "proj_4wk": 20.0,
-   "proj_this_week": 5.52,
+   "proj_this_week": 7.32,
    "status": null,
-   "team": "NO"
+   "team": "IND"
   },
   {
    "adds_24h": 299547,
@@ -781,15 +781,6 @@
    "team": "GB"
   },
   {
-   "adds_24h": 15232,
-   "name": "Anthony Gould",
-   "pos": "WR",
-   "proj_4wk": 20.0,
-   "proj_this_week": 7.32,
-   "status": null,
-   "team": "IND"
-  },
-  {
    "adds_24h": 12536,
    "name": "NYG D/ST",
    "pos": "DEF",
@@ -797,9 +788,18 @@
    "proj_this_week": 7.99,
    "status": null,
    "team": "NYG"
+  },
+  {
+   "adds_24h": 11175,
+   "name": "NO D/ST",
+   "pos": "DEF",
+   "proj_4wk": 20.0,
+   "proj_this_week": 5.52,
+   "status": null,
+   "team": "NO"
   }
  ],
- "generated_at": "2026-12-19T02:43:29Z",
+ "generated_at": "2026-12-19T02:48:32Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -901,14 +901,14 @@
   "source": "matchup week 15",
   "swaps": [
    {
-    "bench": "12512",
+    "bench": "2216",
     "start": "8408",
-    "text": "Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)"
+    "text": "Start Jordan Mason (RB, MIN) (9.8) over Mike Evans (WR, SF) (0.0)"
    },
    {
-    "bench": "2216",
+    "bench": "12512",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)"
    }
   ],
   "week": 15
