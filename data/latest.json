@@ -1,5 +1,5 @@
 {
- "content_hash": "b46c1460f8c8578ad7c2e3c9942b18aeb2be50b6",
+ "content_hash": "f04e08912999fc6c712c3624ef8061fd2f260bde",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -190,7 +190,7 @@
    "adds_24h": 0,
    "name": "Denzel Boston",
    "pos": "WR",
-   "proj_4wk": 31.3,
+   "proj_4wk": 31.4,
    "proj_this_week": 8.47,
    "status": "Questionable",
    "team": "CLE"
@@ -538,15 +538,6 @@
    "team": "NE"
   },
   {
-   "adds_24h": 0,
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "proj_4wk": 22.2,
-   "proj_this_week": 7.0,
-   "status": null,
-   "team": "NO"
-  },
-  {
    "adds_24h": 22060,
    "name": "HOU D/ST",
    "pos": "DEF",
@@ -554,6 +545,15 @@
    "proj_this_week": 7.96,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "proj_4wk": 22.2,
+   "proj_this_week": 7.0,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -611,6 +611,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Mark Andrews",
+   "pos": "TE",
+   "proj_4wk": 21.3,
+   "proj_this_week": 6.33,
+   "status": null,
+   "team": "BAL"
+  },
+  {
+   "adds_24h": 0,
    "name": "Andre Szmyt",
    "pos": "K",
    "proj_4wk": 21.2,
@@ -626,15 +635,6 @@
    "proj_this_week": 6.71,
    "status": null,
    "team": "TEN"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Mark Andrews",
-   "pos": "TE",
-   "proj_4wk": 21.1,
-   "proj_this_week": 6.33,
-   "status": null,
-   "team": "BAL"
   },
   {
    "adds_24h": 13910,
@@ -808,7 +808,7 @@
    "team": "NO"
   }
  ],
- "generated_at": "2026-12-20T00:36:57Z",
+ "generated_at": "2026-12-20T00:44:52Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1011,10 +1011,10 @@
   "matchup": {
    "my_proj": 85.4,
    "opp_best_possible": 120.69,
-   "opp_proj": 112.1,
+   "opp_proj": 110.2,
    "opponent": "Never Going Go Scottsdale",
    "opponent_record": "7-7",
-   "win_prob": 0.225
+   "win_prob": 0.242
   },
   "playoff": null,
   "standings": [
@@ -1024,10 +1024,10 @@
     "pa": 1736.3,
     "pf": 1898.98,
     "power_rank": 3,
-    "proj_avg": 133.8,
+    "proj_avg": 133.2,
     "proj_by_week": {
-     "15": 129.6,
-     "16": 131.9,
+     "15": 127.77,
+     "16": 131.95,
      "17": 139.93
     },
     "rank": 1,
@@ -1168,10 +1168,10 @@
     "pa": 1694.7,
     "pf": 1663.32,
     "power_rank": 9,
-    "proj_avg": 118.7,
+    "proj_avg": 118.8,
     "proj_by_week": {
      "15": 118.81,
-     "16": 118.45,
+     "16": 118.53,
      "17": 118.98
     },
     "rank": 9,
@@ -1460,6 +1460,52 @@
   {
    "get": [
     {
+     "name": "DeVonta Smith",
+     "pid": "7525",
+     "pos": "WR",
+     "ros_per_week": 13.4,
+     "status": "Questionable",
+     "team": "PHI"
+    }
+   ],
+   "give": [
+    {
+     "name": "Jordan Mason",
+     "pid": "8408",
+     "pos": "RB",
+     "ros_per_week": 9.5,
+     "status": null,
+     "team": "MIN"
+    },
+    {
+     "name": "Jordyn Tyson",
+     "pid": "13281",
+     "pos": "WR",
+     "ros_per_week": 8.5,
+     "status": null,
+     "team": "NO"
+    }
+   ],
+   "likelihood": "Likely",
+   "partner": "Never Going Go Scottsdale",
+   "partner_roster_id": 6,
+   "summary": "Give Jordan Mason + Jordyn Tyson, get DeVonta Smith from Never Going Go Scottsdale: +1.9 pts/week for you, +0.5 for them.",
+   "their_gain_per_week": 0.5,
+   "value_ratio": 0.74,
+   "why_them": [
+    "Jordan Mason would start 1 of 3 weeks for them",
+    "Jordyn Tyson would start 0 of 3 weeks for them"
+   ],
+   "why_you": [
+    "DeVonta Smith would start 3 of 3 weeks for you",
+    "Jordan Mason starts only 1 of 3 weeks for you",
+    "Jordyn Tyson starts only 0 of 3 weeks for you"
+   ],
+   "your_gain_per_week": 1.9
+  },
+  {
+   "get": [
+    {
      "name": "Luther Burden III",
      "pid": "12519",
      "pos": "WR",
@@ -1486,11 +1532,11 @@
      "team": "NO"
     }
    ],
-   "likelihood": "Likely",
+   "likelihood": "Possible",
    "partner": "Never Going Go Scottsdale",
    "partner_roster_id": 6,
-   "summary": "Give Jordan Mason + Jordyn Tyson, get Luther Burden III from Never Going Go Scottsdale: +2.7 pts/week for you, +0.4 for them.",
-   "their_gain_per_week": 0.4,
+   "summary": "Give Jordan Mason + Jordyn Tyson, get Luther Burden III from Never Going Go Scottsdale: +2.7 pts/week for you, -0.2 for them.",
+   "their_gain_per_week": -0.2,
    "value_ratio": 0.79,
    "why_them": [
     "Jordan Mason would start 1 of 3 weeks for them",
@@ -1502,52 +1548,6 @@
     "Jordyn Tyson starts only 0 of 3 weeks for you"
    ],
    "your_gain_per_week": 2.7
-  },
-  {
-   "get": [
-    {
-     "name": "DeVonta Smith",
-     "pid": "7525",
-     "pos": "WR",
-     "ros_per_week": 14.0,
-     "status": null,
-     "team": "PHI"
-    }
-   ],
-   "give": [
-    {
-     "name": "Jordan Mason",
-     "pid": "8408",
-     "pos": "RB",
-     "ros_per_week": 9.5,
-     "status": null,
-     "team": "MIN"
-    },
-    {
-     "name": "Jordyn Tyson",
-     "pid": "13281",
-     "pos": "WR",
-     "ros_per_week": 8.5,
-     "status": null,
-     "team": "NO"
-    }
-   ],
-   "likelihood": "Likely",
-   "partner": "Never Going Go Scottsdale",
-   "partner_roster_id": 6,
-   "summary": "Give Jordan Mason + Jordyn Tyson, get DeVonta Smith from Never Going Go Scottsdale: +2.6 pts/week for you, +0.5 for them.",
-   "their_gain_per_week": 0.5,
-   "value_ratio": 0.78,
-   "why_them": [
-    "Jordan Mason would start 1 of 3 weeks for them",
-    "Jordyn Tyson would start 0 of 3 weeks for them"
-   ],
-   "why_you": [
-    "DeVonta Smith would start 3 of 3 weeks for you",
-    "Jordan Mason starts only 1 of 3 weeks for you",
-    "Jordyn Tyson starts only 0 of 3 weeks for you"
-   ],
-   "your_gain_per_week": 2.6
   },
   {
    "get": [
