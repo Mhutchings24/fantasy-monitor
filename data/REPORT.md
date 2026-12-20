@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-20T06:29:07Z UTC
+Week 15 · record 3-11 · updated 2026-12-20T06:34:10Z UTC
 
 ## Lineup check
 Current lineup projects **85.7**, best possible **104.5**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -16,18 +16,18 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Tyler Allgeier | RB | ARI | Corey Kiner | +4.0 | +4.0 | 13,530 |
+| Tyler Allgeier | RB | ARI | Corey Kiner | +4.0 | +4.0 | 13,620 |
 | Baker Mayfield | QB | TB | Corey Kiner | +3.5 | +3.5 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +3.4 | +3.4 | 16,616 |
+| Geno Smith | QB | NYJ | Corey Kiner | +3.4 | +3.4 | 16,684 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +3.3 | +3.3 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.2 | +3.2 | 0 |
-| Bo Nix | QB | DEN | Corey Kiner | +2.3 | +2.3 | 8,982 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +2.3 | +2.3 | 21,159 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +2.1 | +1.4 | 9,408 |
+| Bo Nix | QB | DEN | Corey Kiner | +2.3 | +2.3 | 9,012 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +2.3 | +2.3 | 21,231 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +2.1 | +1.4 | 9,432 |
 | Sam Darnold | QB | SEA | Corey Kiner | +2.1 | +2.1 | 0 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.9 | +1.9 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.9 | +1.5 | 24,656 |
-| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 15,600 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.9 | +1.5 | 24,760 |
+| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 15,632 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+1.9 pts this week)
 
