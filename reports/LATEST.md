@@ -1,51 +1,65 @@
-# Week 15 game-day check · Sun 9:50 AM MT
-_Conorrhea · No Fun League · record 3-11 · data as of 9:43 AM MT Dec 20 (fresh monitor run succeeded)_
+# Week 15 game-day check · Sun 1:04 PM MT
+_Conorrhea · No Fun League · record 3-11 · data as of 12:46 PM MT Dec 20 (fresh monitor run succeeded)_
 
-> **Lineup change: Judkins is inactive and still in your RB2 slot. He locks at 11:00 AM MT (1:00 PM ET), and then that slot is a zero.** Ignore the monitor's "Dowdle for Evans" swap. Evans played Thursday, so he's locked and his ~15.6 points count.
+> **Judkins was still in your RB2 slot when his game kicked off at 11:00 AM MT. That slot is now locked at zero.** Mason can't go in this week. This replaces the earlier advice on Mason and Allgeier.
 
 ## Make these moves now
-1. **By 11:00 AM MT: start Jordan Mason at RB2 over Quinshon Judkins. (High)** Mason plays Sunday night (DET @ MIN, 8:20 PM ET).
-2. **Keep Jacobs and Diggs in.** Neither is on his team's official inactive list. Both lock at 11:00 AM MT.
+**There's no fix left for RB2.** You can still change only QB, K and DEF. Both moves below are optional, because you're out of the playoffs. Make them only if this game counts for you.
 
-**Only if this game counts for you** (you're out of the playoffs):
+1. **By 2:05 PM MT (4:05 ET): add NYJ D/ST, drop LAR D/ST, and start the Jets. (Low)** About +2.
+2. **By 2:25 PM MT (4:25 ET): add Bo Nix (QB, DEN), drop Corey Kiner, and start Nix over Goff. (Low–Medium)** About +2 to +3.
 
-3. **By 11:00 AM MT: add Cam Ward (QB, TEN), drop Jordyn Tyson, start Ward over Goff. (Medium)** About +3 points (est.).
-4. **By 2:05 PM MT: add Tyler Allgeier (RB, ARI), drop Corey Kiner, start Allgeier over Mason. (Medium)** About +2 (est.). Put Mason in first anyway.
-5. **By 2:05 PM MT: add NYJ D/ST, drop LAR D/ST. (Low)** About +2.
+- **Don't add Allgeier.** You have no open RB or FLEX slot to play him in.
+- **Cam Ward is no longer an option.** His game has started.
+- **If Sleeper shows a player on waivers** instead of as a free agent, skip him. The claim may not clear in time.
+- **Ignore the monitor's Mason and Dowdle swaps.** Judkins, Evans and Dowdle are all locked. Evans' ~15.6 points from Thursday still count.
 
-If you add only one of Ward or Allgeier, drop Kiner. If Sleeper shows a player on waivers instead of as a free agent, skip him: the claim may not clear in time.
+### Why Nix over Goff
+| | Sleeper proj | ESPN proj | Athlon rank (Dec 19) | ClutchPoints rank (Dec 16) |
+|---|---|---|---|---|
+| **Bo Nix** @ LV | 16.7 | 18.9 | QB16 | QB15 |
+| Geno Smith @ ARI | 18.0 | 17.0 | QB19 | QB21 |
+| Jared Goff @ MIN | 15.1 | 15.0 | QB12 | QB19 |
+
+- **Goff's matchup is poor.** One start/sit column says Minnesota allows the fewest fantasy points to quarterbacks. He scored 9.0 there in Week 8, and his line is missing several starters. Jahmyr Gibbs is back, which helps.
+- **Nix's matchup is good.** The same column says the Raiders allow the fourth-most.
+- **It's close.** Athlon still prefers Goff, so keeping him is fine. **Don't drop Goff:** he projects for 18.0 and 19.6 the next two weeks.
 
 ## Inactives and late news
 | Player | Game (ET) | Status | Source, time |
 |---|---|---|---|
-| Quinshon Judkins (CLE) | CLE @ NYG 1:00 | **OUT** (concussion) | Ruled out Dec 18; FantasyPros |
-| Josh Jacobs (GB) | MIA @ GB 1:00 | **Active** (not on the inactive list) | Packers.com, today |
-| MarShawn Lloyd (GB RB) and Aaron Banks (GB G) | MIA @ GB 1:00 | **Inactive** | Packers.com, today |
-| Stefon Diggs (WAS) | ATL @ WAS 1:00 | **Active** (not on the inactive list) | Commanders.com, 11:31 AM ET |
-| Antonio Williams (WAS, affects Diggs) | ATL @ WAS 1:00 | **Active** | Commanders.com, 11:31 AM ET; Draft Sharks |
-| Cam Ward (TEN, free agent) | IND @ TEN 1:00 | Expected to start, no injury tag | ESPN. **I couldn't find the Titans' official list** |
-| JC Latham, Peter Skoronski (TEN line) | IND @ TEN 1:00 | Questionable, not confirmed | ESPN |
-| Jordyn Tyson (NO) | NO @ TB 1:00 | Active, but quarterback Tyler Shough is **inactive** | Saints.com, today |
-| Rico Dowdle (PIT) | BAL @ PIT 1:00 | No tag; official list not checked | Monitor data |
-| Jeremiyah Love (ARI, affects Allgeier) | NYJ @ ARI 4:05 | **Out** | NBC Sports, Dec 19 |
-
-- **Jacobs:** one less back behind him helps. Losing Banks hurts the blocking a little. No change.
-- **Diggs:** Williams' return may cost him some targets. He's still your best FLEX.
-- **Tyson:** with Shough out, he's an easier drop for Ward.
+| Quinshon Judkins (CLE) | CLE @ NYG 1:00 | **Out, locked in your lineup** | Yahoo, today; monitor data 12:46 PM MT |
+| Josh Jacobs (GB) | MIA @ GB 1:00 | Playing. 7 carries for 9 yards and a 23-yard catch early in Q2 | VAVEL, 1:45 PM ET (early snapshot) |
+| Stefon Diggs (WAS) | ATL @ WAS 1:00 | Active, no injury reported. I couldn't find a stat line | VAVEL, 1:34 PM ET |
+| NYJ D/ST | NYJ @ ARI 4:05 | LBs Trevin Wallace and Jaden Keller are **inactive** | NewYorkJets.com, 2:35 PM ET |
+| Kedon Slovis (ARI QB, faces the Jets) | NYJ @ ARI 4:05 | **Starting** over Carson Beck | SI, today |
+| Bo Nix (DEN, free agent) | DEN @ LV 4:25 | **Active** (not on the inactive list) | Raiders.com, today |
+| LAR D/ST: Myles Garrett (knee) | DAL @ LAR 4:25 | Expected to play. **I couldn't find the official list** | Wire Report, 7:05 AM ET |
+| Jake Ferguson (DAL, faces the Rams) | DAL @ LAR 4:25 | Unlikely to play | Yahoo, 2:39 PM ET |
+| Jared Goff, Jake Bates (DET) | DET @ MIN 8:20 | No injury tag on either | Monitor data |
 
 ## Still to decide
-- **Ward:** check that he's active in Sleeper before you swap him in. If he isn't, keep Goff.
-- **Allgeier and NYJ D/ST:** inactives come out around **12:35 PM MT**. If Allgeier is a surprise scratch, leave Mason in. Lock is 2:05 PM MT.
-- **Goff, Mason and Bates:** inactives come out around **4:50 PM MT**, lock 6:20 PM MT. No concerns now. If Mason were scratched, Dowdle and Tyson would already be locked, so you'd need Kiner (Monday night) or a free agent.
-- **Win chance (est.):** ~61% with Mason in, ~72% with all three adds. That's unchanged from this morning. The monitor's 26% counts Evans and Judkins as zero and has Moore at 14 instead of the ~29.3 he scored.
+- **Tonight, DET @ MIN (lock 6:20 PM MT):** inactives come out around 4:50 PM MT. Bates stays in. Goff stays in too if you skip Nix.
+- **If Goff were a surprise scratch,** Nix and the other afternoon quarterbacks would already be locked. That's one more small reason to take Nix now.
+- **If Bates were scratched,** add Justin Tucker (KC), who plays Monday at 6:15 PM MT.
+- **Monday, NE @ KC:** only Kiner is left, on your bench. Nothing to decide.
+
+**Win chance (est.):** ~45% as you stand, or ~53% with both adds. It was ~61% with Mason in. I can't see your opponent's live score, and this doesn't adjust for the games in progress. The monitor's 28% is too low: it counts Evans as zero and has Moore at 14 instead of ~29.3.
 
 ## Sources
-- [Packers-Dolphins inactives – Packers.com, Dec 20](https://packers.com/news/packers-dolphins-week-15-inactives-dec-20-2026)
-- [Commanders inactives vs. Falcons – Commanders.com, Dec 20](https://www.commanders.com/news/inactives-commanders-vs-falcons-week-15)
-- [Saints inactives vs. Buccaneers – NewOrleansSaints.com, Dec 20](https://www.neworleanssaints.com/news/new-orleans-saints-inactives-tampa-bay-buccaneers-2026-nfl-week-15)
-- [Colts inactives vs. Titans – Colts.com, Dec 20](https://www.colts.com/news/colts-announce-7-inactive-players-for-week-15-game-vs-tennessee-titans): Colts only
-- [Colts-Titans injuries – ESPN](https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans)
-- [Player news, Williams active – Draft Sharks](https://www.draftsharks.com/fantasy-football-news)
-- [2026 NFL inactives – FantasyPros](https://www.fantasypros.com/nfl/players/inactives.php)
-- [Love ruled out – NBC Sports, Dec 19](https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/jeremiyah-love-not-activated-ruled-out-for-sunday)
-- Monitor data: `data/latest.json` (2026-12-20T16:43Z). Previous report: `2026-12-20-am.md` (point estimates, win chances, final scores)
+- [Jets-Cardinals inactives – NewYorkJets.com, Dec 20](https://www.newyorkjets.com/news/jets-vs-cardinals-nfl-game-inactives-12-20-2026)
+- [Cardinals-Jets inactives, Slovis starting – SI](https://www.si.com/nfl/cardinals/onsi/arizona-cardinals-new-york-jets-week-15-inactives-whos-in-whos-out)
+- [Raiders-Broncos inactives – Raiders.com, Dec 20](https://www.raiders.com/news/las-vegas-raiders-week-15-inactives-vs-denver-broncos)
+- [Garrett expected to play – Wire Report, Dec 20](https://wire.report/article/rams-myles-garrett-expected-to-play-vs-cowboys-despite-knee-2026-12-20)
+- [Cowboys-Rams live updates, Ferguson – Yahoo, Dec 20](https://sports.yahoo.com/nfl/articles/cowboys-vs-rams-live-updates-193600856.html)
+- [Browns-Giants live, Judkins out – Yahoo, Dec 20](https://sports.yahoo.com/nfl/live/giants-browns-score-live-updates-highlights-stats-week-15-155311742.html)
+- [Dolphins-Packers live – VAVEL, Dec 20](https://www.vavel.com/en-us/nfl/2026/12/20/1284625-dolphins-vs-packers-live-nfl-score-updates-and-touchdowns.html)
+- [Falcons-Commanders live – VAVEL, Dec 20](https://vavel.com/en-us/nfl/2026/12/20/1284628-falcons-vs-commanders-live-nfl-score-updates-and-touchdowns.html)
+- [Week 15 projections – ESPN](https://www.espn.com/fantasy/football/story/_/id/50789151/fantasy-playbook-projections-lineup-locks-week-15-shadow)
+- [QB rankings – Athlon, Dec 19](https://athlonsports.com/fantasy/fantasy-football-quarterback-rankings-2026-nfl-week15)
+- [QB rankings – ClutchPoints, Dec 16](https://clutchpoints.com/fantasy-sports/fantasy-football-quarterback-rankings-week-15-2026)
+- [Start Nix, sit Goff – FantasySP, Dec 17](https://www.fantasysp.com/news/nfl/3057768/week-15-fantasy-football-quarterback-startsit)
+- [Lions-Vikings worksheet – Sharp Football](https://www.sharpfootballanalysis.com/fantasy/lions-vikings-week-15-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/)
+- [Gibbs has no game status – CBS Sports](https://www.cbssports.com/nfl/news/nfl-week-15-inactives-injury-tracker-latest-news-updates/live/)
+- [Kickoff times – FootballSchedule.info](https://footballschedule.info/nfl/week/15/)
+- Monitor data: `data/latest.json` (2026-12-20T19:46Z). Previous reports: `2026-12-20-am.md` and `2026-12-20-gameday-0950.md` (final scores, win-chance base)

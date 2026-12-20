@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 15
+- [Sun Dec 20 · Game day 1:04 PM](2026/week-15/2026-12-20-gameday-1304.md) — Judkins locked in RB2 at zero; Mason can't go in now. Only if it counts: NYJ D/ST for LAR by 2:05 PM MT, Bo Nix (drop Kiner) over Goff by 2:25 PM MT. Skip Allgeier. ~45%, ~53% with both adds.
 - [Sun Dec 20 · Game day 9:50](2026/week-15/2026-12-20-gameday-0950.md) — Start Mason over Judkins (inactive) by 11 AM MT. Jacobs and Diggs are active. If consolation counts: Ward (drop Tyson) by 11 AM, Allgeier (drop Kiner) and NYJ D/ST by 2:05 PM MT. ~61%, ~72% with all adds.
 - [Sun Dec 20 · AM](2026/week-15/2026-12-20-am.md) — Start Mason over Judkins (out) by 11 AM MT today. Moore scored ~29.3. If consolation counts: Ward (drop Tyson) by 11 AM, Allgeier (drop Kiner) and NYJ D/ST by 2:05 PM MT. ~61%, ~72% with all adds.
 - [Sat Dec 19 · PM](2026/week-15/2026-12-19-pm.md) — Start Mason over Judkins (out) by Sun 11 AM MT. Moore isn't on the inactive list: leave him in. Love ruled out, so Allgeier is the new top RB add. If consolation counts: Ward (drop Kiner), Allgeier (drop Tyson), NYJ D/ST. ~46%, ~55% with all adds.
