@@ -1,5 +1,5 @@
 {
- "content_hash": "5a3e27505805c7d68ca575088e2dba619648bc8e",
+ "content_hash": "136e870ba1e990d15772c657a0a2755c6ec0cc43",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -538,15 +538,6 @@
    "team": "NE"
   },
   {
-   "adds_24h": 0,
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "proj_4wk": 22.2,
-   "proj_this_week": 7.0,
-   "status": null,
-   "team": "NO"
-  },
-  {
    "adds_24h": 23830,
    "name": "HOU D/ST",
    "pos": "DEF",
@@ -554,6 +545,15 @@
    "proj_this_week": 7.96,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "proj_4wk": 22.2,
+   "proj_this_week": 7.0,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -808,7 +808,7 @@
    "team": "NO"
   }
  ],
- "generated_at": "2026-12-20T01:20:12Z",
+ "generated_at": "2026-12-20T01:25:15Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
