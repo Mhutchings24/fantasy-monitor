@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-20T16:38:53Z UTC
+Week 15 · record 3-11 · updated 2026-12-20T16:42:00Z UTC
 
 ## Lineup check
 Current lineup projects **86.8**, best possible **105.5**.
@@ -16,18 +16,18 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Tyler Allgeier | RB | ARI | Corey Kiner | +4.0 | +4.0 | 19,840 |
+| Tyler Allgeier | RB | ARI | Corey Kiner | +4.0 | +4.0 | 20,195 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +3.3 | +3.3 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.3 | +3.3 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +3.3 | +3.3 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.9 | +2.9 | 17,288 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.9 | +2.9 | 16,796 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.9 | +1.9 | 0 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +1.9 | +1.9 | 22,842 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.8 | +1.8 | 29,104 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +1.9 | +1.9 | 22,113 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.8 | +1.8 | 28,968 |
 | Sam Darnold | QB | SEA | Corey Kiner | +1.7 | +1.7 | 0 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.6 | +1.6 | 0 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +1.6 | +0.8 | 10,424 |
-| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 15,520 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +1.6 | +0.8 | 10,176 |
+| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 14,904 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+1.9 pts this week)
 
@@ -41,13 +41,13 @@ vs **Never Going Go Scottsdale** (7-7): you **86.8** – 110.0 projected · win 
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 133.4 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 140.1 | — |
-| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 124.7 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.6 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 131.2 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 139.7 | — |
+| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 124.2 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.4 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 131.6 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 139.5 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 119.8 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 8 | 119.7 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 118.9 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 119.2 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 112.3 | — |
 
 ## Trade ideas
@@ -60,7 +60,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give Jordan Mason, get Omarion Hampton from Glizzy Globbler : +1.8 pts/week for you, +0.0 for them.
 - **Possible** · Give Jordan Mason, get Travis Etienne Jr. from I’m stuck Step Burrow: +1.7 pts/week for you, +0.0 for them.
 - **Possible** · Give Jordan Mason, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.6 pts/week for you, +0.0 for them.
-- **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +1.5 pts/week for you, -0.3 for them.
+- **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +1.6 pts/week for you, -0.4 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 15 | Wk 16 | Wk 17 |
