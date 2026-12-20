@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-20T16:33:50Z UTC
+Week 15 · record 3-11 · updated 2026-12-20T16:38:53Z UTC
 
 ## Lineup check
 Current lineup projects **86.8**, best possible **105.5**.
@@ -45,8 +45,8 @@ vs **Never Going Go Scottsdale** (7-7): you **86.8** – 110.0 projected · win 
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.6 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 131.2 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 139.7 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 119.8 | — |
-| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 7 | 119.8 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 119.8 | — |
+| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 8 | 119.7 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 9 | 118.9 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 112.3 | — |
 
