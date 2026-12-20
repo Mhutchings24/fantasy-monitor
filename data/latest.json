@@ -1,5 +1,5 @@
 {
- "content_hash": "a57bde465ffbe05b4f0a57be8ef2bee6cc9fba07",
+ "content_hash": "fb4d62a7d536d98576c1ab3f0257cc8cf61d3fd8",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -88,15 +88,6 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 24464,
-   "name": "Spencer Rattler",
-   "pos": "QB",
-   "proj_4wk": 46.1,
-   "proj_this_week": 13.88,
-   "status": null,
-   "team": "NO"
-  },
-  {
    "adds_24h": 0,
    "name": "Justin Herbert",
    "pos": "QB",
@@ -104,6 +95,15 @@
    "proj_this_week": 15.23,
    "status": null,
    "team": "LAC"
+  },
+  {
+   "adds_24h": 24464,
+   "name": "Spencer Rattler",
+   "pos": "QB",
+   "proj_4wk": 46.1,
+   "proj_this_week": 13.88,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -709,15 +709,6 @@
    "team": "PHI"
   },
   {
-   "adds_24h": 22670,
-   "name": "NO D/ST",
-   "pos": "DEF",
-   "proj_4wk": 20.0,
-   "proj_this_week": 5.54,
-   "status": null,
-   "team": "NO"
-  },
-  {
    "adds_24h": 0,
    "name": "BUF D/ST",
    "pos": "DEF",
@@ -725,6 +716,15 @@
    "proj_this_week": 5.88,
    "status": null,
    "team": "BUF"
+  },
+  {
+   "adds_24h": 22670,
+   "name": "NO D/ST",
+   "pos": "DEF",
+   "proj_4wk": 20.0,
+   "proj_this_week": 5.54,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 188217,
@@ -790,7 +790,7 @@
    "team": "LAR"
   }
  ],
- "generated_at": "2026-12-20T23:37:10Z",
+ "generated_at": "2026-12-20T23:42:13Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
