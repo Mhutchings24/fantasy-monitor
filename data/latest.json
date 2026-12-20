@@ -1,5 +1,5 @@
 {
- "content_hash": "b8c0438d02abe44971771c890249c8abf27f6b75",
+ "content_hash": "6da323d594ebe837dcd08888e6688c5a1a078d6a",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -44,21 +44,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Anthony Richardson Sr.",
-   "pos": "QB",
-   "proj_4wk": 49.1,
-   "proj_this_week": 17.23,
-   "status": null,
-   "team": "IND"
-  },
-  {
-   "adds_24h": 0,
    "name": "Sam Darnold",
    "pos": "QB",
    "proj_4wk": 49.1,
    "proj_this_week": 16.81,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "proj_4wk": 49.1,
+   "proj_this_week": 17.23,
+   "status": null,
+   "team": "IND"
   },
   {
    "adds_24h": 0,
@@ -718,13 +718,13 @@
    "team": "ARI"
   },
   {
-   "adds_24h": 0,
-   "name": "BUF D/ST",
+   "adds_24h": 15010,
+   "name": "NO D/ST",
    "pos": "DEF",
    "proj_4wk": 20.0,
-   "proj_this_week": 5.88,
+   "proj_this_week": 5.54,
    "status": null,
-   "team": "BUF"
+   "team": "NO"
   },
   {
    "adds_24h": 166932,
@@ -772,15 +772,6 @@
    "team": "IND"
   },
   {
-   "adds_24h": 15010,
-   "name": "NO D/ST",
-   "pos": "DEF",
-   "proj_4wk": 20.0,
-   "proj_this_week": 5.54,
-   "status": null,
-   "team": "NO"
-  },
-  {
    "adds_24h": 14040,
    "name": "NYG D/ST",
    "pos": "DEF",
@@ -808,7 +799,7 @@
    "team": "DET"
   }
  ],
- "generated_at": "2026-12-20T20:15:09Z",
+ "generated_at": "2026-12-20T20:20:12Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
