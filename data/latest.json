@@ -1,5 +1,5 @@
 {
- "content_hash": "6c807c7548fad3ce994597dde272196fa62cfcf4",
+ "content_hash": "6331b0a1fa79296e95f06bfe9b32155a07927216",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -43,15 +43,6 @@
    "team": "NYG"
   },
   {
-   "adds_24h": 0,
-   "name": "Sam Darnold",
-   "pos": "QB",
-   "proj_4wk": 49.1,
-   "proj_this_week": 16.81,
-   "status": null,
-   "team": "SEA"
-  },
-  {
    "adds_24h": 8928,
    "name": "Bo Nix",
    "pos": "QB",
@@ -59,6 +50,15 @@
    "proj_this_week": 17.04,
    "status": null,
    "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Sam Darnold",
+   "pos": "QB",
+   "proj_4wk": 49.1,
+   "proj_this_week": 16.81,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 16448,
@@ -808,7 +808,7 @@
    "team": "NO"
   }
  ],
- "generated_at": "2026-12-20T11:59:26Z",
+ "generated_at": "2026-12-20T12:04:28Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -910,14 +910,14 @@
   "source": "matchup week 15",
   "swaps": [
    {
-    "bench": "2216",
+    "bench": "12512",
     "start": "8408",
-    "text": "Start Jordan Mason (RB, MIN) (9.8) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)"
    },
    {
-    "bench": "12512",
+    "bench": "2216",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)"
    }
   ],
   "week": 15
