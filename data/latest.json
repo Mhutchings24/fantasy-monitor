@@ -1,5 +1,5 @@
 {
- "content_hash": "42ec2440331062fc05d256485e3a9786360dc118",
+ "content_hash": "b814d2b4f4980ebf719b488a2872c2b83d60b34c",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -43,15 +43,6 @@
    "team": "NYG"
   },
   {
-   "adds_24h": 0,
-   "name": "Sam Darnold",
-   "pos": "QB",
-   "proj_4wk": 49.1,
-   "proj_this_week": 16.81,
-   "status": null,
-   "team": "SEA"
-  },
-  {
    "adds_24h": 8922,
    "name": "Bo Nix",
    "pos": "QB",
@@ -59,6 +50,15 @@
    "proj_this_week": 17.04,
    "status": null,
    "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Sam Darnold",
+   "pos": "QB",
+   "proj_4wk": 49.1,
+   "proj_this_week": 16.81,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 16416,
@@ -808,7 +808,7 @@
    "team": "NO"
   }
  ],
- "generated_at": "2026-12-20T11:49:20Z",
+ "generated_at": "2026-12-20T11:54:23Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
