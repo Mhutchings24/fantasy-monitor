@@ -1,5 +1,5 @@
 {
- "content_hash": "f5a6c8f8ce33702cbd1e22b14581939b7dc18dd9",
+ "content_hash": "6c99fb106c85be92b99eb42569ef5ce3f47ffa24",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -43,15 +43,6 @@
    "team": "NYG"
   },
   {
-   "adds_24h": 8928,
-   "name": "Bo Nix",
-   "pos": "QB",
-   "proj_4wk": 49.1,
-   "proj_this_week": 17.04,
-   "status": null,
-   "team": "DEN"
-  },
-  {
    "adds_24h": 0,
    "name": "Sam Darnold",
    "pos": "QB",
@@ -59,6 +50,15 @@
    "proj_this_week": 16.81,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 8928,
+   "name": "Bo Nix",
+   "pos": "QB",
+   "proj_4wk": 49.1,
+   "proj_this_week": 17.04,
+   "status": null,
+   "team": "DEN"
   },
   {
    "adds_24h": 16460,
@@ -602,21 +602,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Chris Godwin Jr.",
-   "pos": "WR",
-   "proj_4wk": 21.3,
-   "proj_this_week": 8.07,
-   "status": null,
-   "team": "TB"
-  },
-  {
-   "adds_24h": 0,
    "name": "Andre Szmyt",
    "pos": "K",
    "proj_4wk": 21.3,
    "proj_this_week": 7.16,
    "status": null,
    "team": "CLE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Chris Godwin Jr.",
+   "pos": "WR",
+   "proj_4wk": 21.3,
+   "proj_this_week": 8.07,
+   "status": null,
+   "team": "TB"
   },
   {
    "adds_24h": 14880,
@@ -808,7 +808,7 @@
    "team": "NO"
   }
  ],
- "generated_at": "2026-12-20T11:19:04Z",
+ "generated_at": "2026-12-20T11:24:07Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
