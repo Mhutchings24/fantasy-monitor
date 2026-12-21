@@ -1,5 +1,5 @@
 {
- "content_hash": "5c5bfcc64f2e627cd2175232a9fcf3779d00827d",
+ "content_hash": "af627028a0922092f7c88d36598523f88f4d85ad",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -136,7 +136,7 @@
    "adds_24h": 0,
    "name": "Jacoby Brissett",
    "pos": "QB",
-   "proj_4wk": 38.4,
+   "proj_4wk": 38.2,
    "proj_this_week": 12.55,
    "status": null,
    "team": "BAL"
@@ -298,7 +298,7 @@
    "adds_24h": 0,
    "name": "Mike Gesicki",
    "pos": "TE",
-   "proj_4wk": 26.0,
+   "proj_4wk": 25.8,
    "proj_this_week": 8.52,
    "status": null,
    "team": "CIN"
@@ -620,15 +620,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Mark Andrews",
-   "pos": "TE",
-   "proj_4wk": 21.1,
-   "proj_this_week": 6.31,
-   "status": null,
-   "team": "BAL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Jake Moody",
    "pos": "K",
    "proj_4wk": 21.1,
@@ -644,6 +635,15 @@
    "proj_this_week": 7.1,
    "status": null,
    "team": "CLE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Mark Andrews",
+   "pos": "TE",
+   "proj_4wk": 21.1,
+   "proj_this_week": 6.31,
+   "status": null,
+   "team": "BAL"
   },
   {
    "adds_24h": 0,
@@ -799,7 +799,7 @@
    "team": "IND"
   }
  ],
- "generated_at": "2026-12-21T02:52:51Z",
+ "generated_at": "2026-12-21T02:57:53Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1015,11 +1015,11 @@
     "pa": 1736.3,
     "pf": 1898.98,
     "power_rank": 3,
-    "proj_avg": 133.0,
+    "proj_avg": 132.9,
     "proj_by_week": {
      "15": 128.19,
      "16": 130.86,
-     "17": 140.08
+     "17": 139.77
     },
     "rank": 1,
     "roster_id": 4,
@@ -1073,7 +1073,7 @@
     "proj_by_week": {
      "15": 136.06,
      "16": 129.83,
-     "17": 127.86
+     "17": 127.71
     },
     "rank": 4,
     "roster_id": 9,
@@ -1087,11 +1087,11 @@
     "pa": 1683.38,
     "pf": 1664.6,
     "power_rank": 4,
-    "proj_avg": 132.8,
+    "proj_avg": 132.7,
     "proj_by_week": {
      "15": 135.86,
      "16": 132.39,
-     "17": 130.16
+     "17": 129.94
     },
     "rank": 5,
     "roster_id": 8,
@@ -1145,7 +1145,7 @@
     "proj_by_week": {
      "15": 101.51,
      "16": 122.18,
-     "17": 122.26
+     "17": 122.28
     },
     "rank": 8,
     "roster_id": 1,

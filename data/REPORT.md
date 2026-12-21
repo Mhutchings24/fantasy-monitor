@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-21T02:52:51Z UTC
+Week 15 · record 3-11 · updated 2026-12-21T02:57:53Z UTC
 
 ## Lineup check
 Current lineup projects **84.7**, best possible **103.6**.
@@ -39,11 +39,11 @@ vs **Never Going Go Scottsdale** (7-7): you **84.7** – 93.8 projected · win c
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 133.0 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 132.9 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 139.7 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 122.1 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 131.2 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.8 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.7 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 139.9 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 118.9 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 115.3 | — |
