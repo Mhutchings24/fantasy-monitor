@@ -6,7 +6,7 @@ _Conorrhea · No Fun League · record 3-11 · data as of 5:36 PM MT Dec 20 (fres
 ## Bottom line
 - **Leave Goff and Bates in.** They play tonight (DET @ MIN, lock 6:20 PM MT) and are your last two starters. Neither is on Detroit's inactive list.
 - **You have about 94 points banked** by my math, and I project a finish near 117. Judkins' RB2 slot is a zero.
-- **Make no pickups tonight.** Nobody available would help Week 15 now.
+- **Make no pickups tonight.** No available player who's still unlocked is a real upgrade for Week 15.
 - **Week 16 starts early for you.** Jacobs locks Friday, Dec 25 at 11:00 AM MT. Set your lineup by Friday morning.
 - **Good news on Evans:** he's reported to be "intent on playing" in Week 16. I've raised him to ~55%.
 
@@ -43,7 +43,7 @@ Points marked ~ are worked out from box scores. The Rams number is a rough estim
 - **The risk:** Cochran and Miller are both offensive linemen, and Penei Sewell is out too. Minnesota is favored by 3.5 with a total of 45.5.
 - **Floor–ceiling (est.):** Goff ~7 / 15 / 25. Bates ~2 / 8 / 14.
 - **Call: keep both.** High confidence, because there's no clearly better player left to add.
-- **What flips it:** a surprise scratch in warmups. For Goff, check whether Kirk Cousins (MIN) is available before 6:20 PM MT. For Bates, use Justin Tucker (KC, Mon 6:15 PM MT) if he's available.
+- **What flips it:** a surprise scratch in warmups. For Goff, check whether Kirk Cousins (MIN) is available before 6:20 PM MT. For Bates, use Justin Tucker (KC, Mon 6:15 PM MT) who is a free agent.
 
 ### Week 16 RB2: Dowdle or Mason
 - **Dowdle (CAR @ PIT, Sun Dec 27):** 12 carries for 38 yards and 3 catches for 20 today, or 8.8 points. Jaylen Warren out-snapped him 46–35. NBC calls him a "low-ceiling FLEX play."
@@ -74,21 +74,25 @@ If Jacobs is ruled out, start Dowdle or Mason in his slot before Friday 11:00 AM
 | Add | Drop | Bid | Why |
 |---|---|---|---|
 | Fernando Mendoza (QB, LV) | Corey Kiner | $1–3 | Had 2 passing TDs, 67 rushing yards and a rushing TD at last check today. Projects 18.7 vs TEN, against 18.0 for Goff. Backup only. |
+| HOU D/ST | LAR D/ST | $1–2 | Best Week 16 matchup among the available defenses I checked. |
 | Tyler Allgeier (RB, ARI) | Corey Kiner | $1–3 | Only if Jeremiyah Love isn't activated. Love's 21-day window closes around Dec 24. |
 
-- **Pick one, not both.** Kiner is the only easy drop.
+- **Pick Mendoza or Allgeier, not both.** Kiner is the only easy drop.
 - **I couldn't find Allgeier's final line** from the 35–14 loss to the Jets.
 - **Skip Caleb Douglas:** one target today. **Skip Denzel Boston:** one catch on five targets.
 - **Skip Cam Ward for now.** He had 249 yards and 2 TDs today, but Goff projects about the same next week.
 
 ## Kicker & defense
-Keep Bates for Week 16: he's at home indoors against the Giants and projects for 9.5. LAR D/ST visits Seattle on Christmas (6.0). NYJ D/ST vs New England is barely better at 6.7, so it isn't worth a claim on its own.
+Keep Bates for Week 16: he's at home indoors against the Giants and projects for 9.5. LAR D/ST visits Seattle on Christmas (6.0).
+
+**HOU D/ST is the Week 16 stream if your game counts.** Houston is available, favored by 8.5 at Philadelphia, and the total is only 40. Eagles quarterback Joe Milton III also left Saturday's game with an ankle injury. Bid $1–2 and drop LAR D/ST. They lock Thursday, Dec 24 at 6:15 PM MT.
 
 ## Looking ahead
 **Week 16 lock times (MT):**
 
 | When | Your players |
 |---|---|
+| Thu Dec 24, 6:15 PM | HOU D/ST, if added (@ PHI) |
 | Fri Dec 25, 11:00 AM | Jacobs (@ CHI) |
 | Fri Dec 25, 2:30 PM | Moore (@ DEN) |
 | Fri Dec 25, 6:15 PM | LAR D/ST (@ SEA) |
@@ -114,7 +118,7 @@ Keep Bates for Week 16: he's at home indoors against the Giants and projects for
 - [Lions-Vikings closing odds – Sports Betting Dime, Dec 20](https://www.sportsbettingdime.com/news/nfl/closing-odds-last-minute-picks-for-lions-vs-vikings-sunday-night-football/)
 - [Sewell out – SI](https://www.si.com/betting/lions-vs-vikings-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026)
 - [Jacobs' line and flu – RotoWire, Dec 20](https://www.rotowire.com/football/headlines/josh-jacobs-injury-totals-105-yards-td-despite-battling-flu-654324) (via the 5:03 PM flash report)
-- [Moore's 29.3 points – ESPN](https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026)
+- [Moore's 29.3 points, Milton's ankle – ESPN](https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026)
 - [Falcons-Commanders box score, Diggs – StatChasers](https://statchasers.com/nfl/atlanta-falcons-vs-washington-commanders/2026-week-15/)
 - [Rams beat Cowboys, defensive plays – Yahoo Sports, Dec 20](https://sports.yahoo.com/nfl/articles/rams-come-back-beat-cowboys-002244494.html)
 - [Rams 30, Cowboys 23 – StatMuse](https://www.statmuse.com/nfl/game/12-20-2026-dal-at-lar-19274)
