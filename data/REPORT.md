@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-21T19:49:04Z UTC
+Week 15 · record 3-11 · updated 2026-12-21T19:54:07Z UTC
 
 ## Lineup check
 Current lineup projects **84.7**, best possible **103.6**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Jordan Mason (RB, MIN) (9.9) over Mike Evans (WR, SF) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.9) over Quinshon Judkins (RB, CLE) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -20,14 +20,14 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 | Cam Ward | QB | TEN | Corey Kiner | +3.6 | +3.2 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +2.9 | +2.9 | 0 |
 | Geno Smith | QB | NYJ | Corey Kiner | +2.6 | +2.6 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +2.1 | +1.8 | 0 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +2.2 | +1.8 | 0 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +2.0 | +0.6 | 89,880 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.8 | +1.8 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +1.8 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +1.4 | +1.4 | 0 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.3 | +1.3 | 0 |
+| Harrison Wallace III | WR | ARI | Corey Kiner | +1.3 | +0.8 | 0 |
 | Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 0 |
-| Harrison Wallace III | WR | ARI | Corey Kiner | +1.2 | +0.8 | 0 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+1.9 pts this week)
 
@@ -46,15 +46,15 @@ vs **Never Going Go Scottsdale** (7-7): you **84.7** – 93.8 projected · win c
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 133.1 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 139.7 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 116.8 | — |
-| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 113.2 | — |
+| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 113.3 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 120.6 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 110.7 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Likely** · Give Stefon Diggs + Jordan Mason, get George Pickens from Never Going Go Scottsdale: +2.0 pts/week for you, +0.4 for them.
-- **Likely** · Give Rico Dowdle + Jordyn Tyson, get DeVonta Smith from Never Going Go Scottsdale: +1.8 pts/week for you, +0.4 for them.
+- **Likely** · Give Stefon Diggs + Jordan Mason, get George Pickens from Never Going Go Scottsdale: +2.0 pts/week for you, +0.3 for them.
+- **Likely** · Give Jordan Mason + Jordyn Tyson, get DeVonta Smith from Never Going Go Scottsdale: +2.0 pts/week for you, +0.3 for them.
 - **Possible** · Give Rico Dowdle, get Travis Etienne Jr. from I’m stuck Step Burrow: +2.5 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +2.4 pts/week for you, +0.0 for them.
 - **Possible** · Give Jordan Mason, get Travis Etienne Jr. from I’m stuck Step Burrow: +2.2 pts/week for you, +0.0 for them.
@@ -67,12 +67,12 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 |---|---|---|---|---|---|---|---|
 | LAR D/ST | DEF | LAR | starter |  | 6.1 | 6.0 | 6.8 |
 | Jake Bates | K | DET | starter |  | 7.7 | 9.4 | 7.3 |
-| Jared Goff | QB | DET | starter |  | 15.4 | 17.9 | 19.6 |
+| Jared Goff | QB | DET | starter |  | 15.4 | 17.8 | 19.6 |
 | Josh Jacobs | RB | GB | starter | Questionable | 14.9 | 15.5 | 15.0 |
 | Quinshon Judkins | RB | CLE | starter | Out | 0.0 | 5.5 | 7.2 |
 | George Kittle | TE | SF | starter |  | 14.6 | 13.4 | 14.9 |
 | DJ Moore | WR | BUF | starter |  | 14.0 | 13.6 | 15.7 |
-| Stefon Diggs | WR | WAS | starter |  | 11.9 | 11.4 | 12.5 |
+| Stefon Diggs | WR | WAS | starter |  | 11.9 | 11.3 | 12.5 |
 | Mike Evans | WR | SF | starter | Out | 0.0 | 13.0 | 15.8 |
 | Jordan Mason | RB | MIN | bench |  | 9.9 | 9.6 | 9.5 |
 | Rico Dowdle | RB | PIT | bench |  | 9.0 | 10.8 | 9.9 |
