@@ -1,5 +1,5 @@
 {
- "content_hash": "1cd6b172d864bd2de2f161b58bf5e29fe54aaa72",
+ "content_hash": "a47626afa2a39dc797dd02e9d29b95dcc5b6397f",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -88,15 +88,6 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 0,
-   "name": "Justin Herbert",
-   "pos": "QB",
-   "proj_4wk": 46.1,
-   "proj_this_week": 15.23,
-   "status": null,
-   "team": "LAC"
-  },
-  {
    "adds_24h": 25136,
    "name": "Spencer Rattler",
    "pos": "QB",
@@ -104,6 +95,15 @@
    "proj_this_week": 13.88,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Justin Herbert",
+   "pos": "QB",
+   "proj_4wk": 46.1,
+   "proj_this_week": 15.23,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -422,21 +422,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "proj_4wk": 23.0,
-   "proj_this_week": 7.51,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Juwan Johnson",
    "pos": "TE",
    "proj_4wk": 23.0,
    "proj_this_week": 7.28,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "proj_4wk": 23.0,
+   "proj_this_week": 7.51,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -709,15 +709,6 @@
    "team": "PHI"
   },
   {
-   "adds_24h": 0,
-   "name": "BUF D/ST",
-   "pos": "DEF",
-   "proj_4wk": 20.0,
-   "proj_this_week": 5.88,
-   "status": null,
-   "team": "BUF"
-  },
-  {
    "adds_24h": 24855,
    "name": "NO D/ST",
    "pos": "DEF",
@@ -725,6 +716,15 @@
    "proj_this_week": 5.54,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 0,
+   "name": "BUF D/ST",
+   "pos": "DEF",
+   "proj_4wk": 20.0,
+   "proj_this_week": 5.88,
+   "status": null,
+   "team": "BUF"
   },
   {
    "adds_24h": 193995,
@@ -790,7 +790,7 @@
    "team": "LAR"
   }
  ],
- "generated_at": "2026-12-21T00:02:57Z",
+ "generated_at": "2026-12-21T00:07:27Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
