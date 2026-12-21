@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-21T00:17:33Z UTC
+Week 15 · record 3-11 · updated 2026-12-21T00:22:35Z UTC
 
 ## Lineup check
 Current lineup projects **84.7**, best possible **103.5**.
@@ -16,17 +16,17 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Tyler Allgeier | RB | ARI | Corey Kiner | +4.0 | +4.0 | 26,675 |
+| Tyler Allgeier | RB | ARI | Corey Kiner | +4.0 | +4.0 | 26,705 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.2 | +3.2 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +2.9 | +2.9 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.6 | +2.6 | 17,976 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.9 | +1.8 | 30,584 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.6 | +2.6 | 17,988 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.9 | +1.8 | 30,616 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.8 | +1.8 | 0 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +1.8 | 24,228 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +1.8 | 24,282 |
 | Sam Darnold | QB | SEA | Corey Kiner | +1.4 | +1.4 | 0 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +1.4 | +0.7 | 31,008 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +1.4 | +0.7 | 32,784 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.3 | +1.3 | 0 |
-| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 17,472 |
+| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 17,512 |
 | Denzel Boston | WR | CLE | Corey Kiner | +0.9 | +0.9 | 0 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+1.9 pts this week)
@@ -44,7 +44,7 @@ vs **Never Going Go Scottsdale** (7-7): you **84.7** – 93.8 projected · win c
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 123.0 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 131.0 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.4 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 139.7 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 139.8 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 118.7 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 115.3 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 7 | 120.3 | — |
