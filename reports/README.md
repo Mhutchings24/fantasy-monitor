@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 15
+- [Sun Dec 20 · Flash 5:03 PM](2026/week-15/2026-12-20-flash-1703.md) — Jacobs tagged Questionable after playing through the flu (82 yds, TD). Nothing to do tonight. Watch GB practice reports; if he's out, start Dowdle by Fri Dec 25, 11 AM MT.
 - [Sun Dec 20 · Game day 1:04 PM](2026/week-15/2026-12-20-gameday-1304.md) — Judkins locked in RB2 at zero; Mason can't go in now. Only if it counts: NYJ D/ST for LAR by 2:05 PM MT, Bo Nix (drop Kiner) over Goff by 2:25 PM MT. Skip Allgeier. ~45%, ~53% with both adds.
 - [Sun Dec 20 · Game day 9:50](2026/week-15/2026-12-20-gameday-0950.md) — Start Mason over Judkins (inactive) by 11 AM MT. Jacobs and Diggs are active. If consolation counts: Ward (drop Tyson) by 11 AM, Allgeier (drop Kiner) and NYJ D/ST by 2:05 PM MT. ~61%, ~72% with all adds.
 - [Sun Dec 20 · AM](2026/week-15/2026-12-20-am.md) — Start Mason over Judkins (out) by 11 AM MT today. Moore scored ~29.3. If consolation counts: Ward (drop Tyson) by 11 AM, Allgeier (drop Kiner) and NYJ D/ST by 2:05 PM MT. ~61%, ~72% with all adds.
