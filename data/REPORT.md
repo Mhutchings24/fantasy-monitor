@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-21T20:29:28Z UTC
+Week 15 · record 3-11 · updated 2026-12-21T20:34:31Z UTC
 
 ## Lineup check
 Current lineup projects **84.7**, best possible **103.6**.
@@ -21,7 +21,7 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 | Baker Mayfield | QB | TB | Corey Kiner | +2.9 | +2.9 | 0 |
 | Geno Smith | QB | NYJ | Corey Kiner | +2.6 | +2.6 | 0 |
 | Caleb Douglas | WR | MIA | Corey Kiner | +2.2 | +1.8 | 0 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +2.0 | +0.6 | 92,040 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +2.0 | +0.6 | 92,872 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.8 | +1.8 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +1.8 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +1.4 | +1.4 | 0 |
