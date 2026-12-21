@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 15
+- [Mon Dec 21 · AM](2026/week-15/2026-12-21-am.md) — Week 15 is locked (~111 pts, ~50–55%). If Wk 16 counts: claim Emanuel Wilson $25–35 (drop Kiner), Mendoza $5–10 (drop Tyson), HOU D/ST. St. Brown's ribs are a worry for Goff. Dowdle over Judkins at RB2; set lineup by Fri Dec 25, 11 AM MT.
 - [Sun Dec 20 · PM](2026/week-15/2026-12-20-pm.md) — No moves tonight: keep Goff and Bates (lock 6:20 PM MT). ~94 pts banked, ~117 projected, ~60%. Evans up to ~55% for Wk 16. Set the Wk 16 lineup by Fri Dec 25, 11 AM MT.
 - [Sun Dec 20 · Flash 5:03 PM](2026/week-15/2026-12-20-flash-1703.md) — Jacobs tagged Questionable after playing through the flu (82 yds, TD). Nothing to do tonight. Watch GB practice reports; if he's out, start Dowdle by Fri Dec 25, 11 AM MT.
 - [Sun Dec 20 · Game day 1:04 PM](2026/week-15/2026-12-20-gameday-1304.md) — Judkins locked in RB2 at zero; Mason can't go in now. Only if it counts: NYJ D/ST for LAR by 2:05 PM MT, Bo Nix (drop Kiner) over Goff by 2:25 PM MT. Skip Allgeier. ~45%, ~53% with both adds.
