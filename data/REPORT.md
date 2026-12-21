@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-21T20:09:17Z UTC
+Week 15 · record 3-11 · updated 2026-12-21T20:19:22Z UTC
 
 ## Lineup check
 Current lineup projects **84.7**, best possible **103.6**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Jordan Mason (RB, MIN) (9.9) over Quinshon Judkins (RB, CLE) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.9) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -21,7 +21,7 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 | Baker Mayfield | QB | TB | Corey Kiner | +2.9 | +2.9 | 0 |
 | Geno Smith | QB | NYJ | Corey Kiner | +2.6 | +2.6 | 0 |
 | Caleb Douglas | WR | MIA | Corey Kiner | +2.2 | +1.8 | 0 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +2.0 | +0.6 | 91,184 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +2.0 | +0.6 | 92,040 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.8 | +1.8 | 0 |
 | Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +1.8 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +1.4 | +1.4 | 0 |
@@ -39,10 +39,10 @@ vs **Never Going Go Scottsdale** (7-7): you **84.7** – 93.8 projected · win c
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 4 | 133.0 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 5 | 130.1 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 139.0 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.4 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.3 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 4 | 130.3 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 133.1 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 139.7 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 116.8 | — |
