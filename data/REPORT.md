@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-21T02:47:48Z UTC
+Week 15 · record 3-11 · updated 2026-12-21T02:52:51Z UTC
 
 ## Lineup check
 Current lineup projects **84.7**, best possible **103.6**.
@@ -16,17 +16,17 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Tyler Allgeier | RB | ARI | Corey Kiner | +4.0 | +4.0 | 21,395 |
+| Tyler Allgeier | RB | ARI | Corey Kiner | +4.0 | +4.0 | 21,415 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.7 | +3.2 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +2.9 | +2.9 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.6 | +2.6 | 14,392 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.9 | +1.8 | 25,816 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.6 | +2.6 | 14,400 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +2.0 | +1.8 | 25,848 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.8 | +1.8 | 0 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +1.8 | 19,584 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +1.7 | +0.6 | 44,328 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +1.8 | 19,620 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +1.7 | +0.6 | 45,392 |
 | Sam Darnold | QB | SEA | Corey Kiner | +1.4 | +1.4 | 0 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.3 | +1.3 | 0 |
-| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 14,960 |
+| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 14,976 |
 | Denzel Boston | WR | CLE | Corey Kiner | +0.9 | +0.9 | 0 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+1.9 pts this week)
@@ -39,25 +39,25 @@ vs **Never Going Go Scottsdale** (7-7): you **84.7** – 93.8 projected · win c
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 133.1 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 139.8 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 133.0 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 139.7 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 122.1 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 131.2 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.8 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 140.0 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 139.9 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 118.9 | — |
-| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 115.4 | — |
+| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 115.3 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 7 | 120.2 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 110.9 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 110.8 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
 - **Likely** · Give Stefon Diggs + Jordan Mason, get Luther Burden III from Never Going Go Scottsdale: +1.6 pts/week for you, +0.5 for them.
 - **Possible** · Give Jordan Mason, get Carnell Tate from Never Going Go Scottsdale: +2.5 pts/week for you, -0.3 for them.
-- **Possible** · Give Rico Dowdle, get Travis Etienne Jr. from I’m stuck Step Burrow: +2.4 pts/week for you, +0.0 for them.
+- **Possible** · Give Rico Dowdle, get Travis Etienne Jr. from I’m stuck Step Burrow: +2.5 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +2.4 pts/week for you, +0.0 for them.
-- **Possible** · Give Jordan Mason, get Travis Etienne Jr. from I’m stuck Step Burrow: +2.1 pts/week for you, +0.0 for them.
+- **Possible** · Give Jordan Mason, get Travis Etienne Jr. from I’m stuck Step Burrow: +2.2 pts/week for you, +0.0 for them.
 - **Possible** · Give Jordan Mason, get Omarion Hampton from Glizzy Globbler : +2.1 pts/week for you, +0.0 for them.
 - **Possible** · Give Jordyn Tyson, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +2.0 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.8 pts/week for you, +0.0 for them.
@@ -72,7 +72,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Quinshon Judkins | RB | CLE | starter | Out | 0.0 | 5.5 | 7.2 |
 | George Kittle | TE | SF | starter |  | 14.6 | 13.6 | 14.9 |
 | DJ Moore | WR | BUF | starter |  | 14.0 | 13.2 | 15.7 |
-| Stefon Diggs | WR | WAS | starter |  | 11.9 | 11.6 | 12.5 |
+| Stefon Diggs | WR | WAS | starter |  | 11.9 | 11.5 | 12.5 |
 | Mike Evans | WR | SF | starter | Out | 0.0 | 13.1 | 15.8 |
 | Jordan Mason | RB | MIN | bench |  | 9.9 | 9.3 | 9.5 |
 | Rico Dowdle | RB | PIT | bench |  | 9.0 | 10.9 | 9.9 |
