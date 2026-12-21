@@ -1,5 +1,5 @@
 {
- "content_hash": "e479c4cb782d0a4c207a616923beb864954f10d8",
+ "content_hash": "cb2f7b0e943a32f141d9a6fe8df605eb13c57dc0",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -35,21 +35,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Anthony Richardson Sr.",
-   "pos": "QB",
-   "proj_4wk": 49.4,
-   "proj_this_week": 17.23,
-   "status": null,
-   "team": "IND"
-  },
-  {
-   "adds_24h": 0,
    "name": "J.J. McCarthy",
    "pos": "QB",
    "proj_4wk": 49.4,
    "proj_this_week": 14.57,
    "status": null,
    "team": "NYG"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "proj_4wk": 49.4,
+   "proj_this_week": 17.23,
+   "status": null,
+   "team": "IND"
   },
   {
    "adds_24h": 0,
@@ -431,21 +431,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cameron Dicker",
-   "pos": "K",
-   "proj_4wk": 23.0,
-   "proj_this_week": 7.64,
-   "status": null,
-   "team": "LAC"
-  },
-  {
-   "adds_24h": 0,
    "name": "Dalton Schultz",
    "pos": "TE",
    "proj_4wk": 23.0,
    "proj_this_week": 7.51,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cameron Dicker",
+   "pos": "K",
+   "proj_4wk": 23.0,
+   "proj_this_week": 7.64,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -592,15 +592,6 @@
    "team": "ARI"
   },
   {
-   "adds_24h": 0,
-   "name": "Chris Godwin Jr.",
-   "pos": "WR",
-   "proj_4wk": 21.3,
-   "proj_this_week": 8.09,
-   "status": null,
-   "team": "TB"
-  },
-  {
    "adds_24h": 39697,
    "name": "Gunnar Helm",
    "pos": "TE",
@@ -608,6 +599,15 @@
    "proj_this_week": 6.74,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Chris Godwin Jr.",
+   "pos": "WR",
+   "proj_4wk": 21.3,
+   "proj_this_week": 8.09,
+   "status": null,
+   "team": "TB"
   },
   {
    "adds_24h": 15576,
@@ -799,7 +799,7 @@
    "team": "IND"
   }
  ],
- "generated_at": "2026-12-21T03:23:09Z",
+ "generated_at": "2026-12-21T03:28:12Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
