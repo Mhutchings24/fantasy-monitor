@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-21T00:07:27Z UTC
+Week 15 · record 3-11 · updated 2026-12-21T00:12:30Z UTC
 
 ## Lineup check
 Current lineup projects **84.7**, best possible **103.5**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Mike Evans (WR, SF) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.8) over Quinshon Judkins (RB, CLE) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -16,17 +16,17 @@ Gain = extra projected starting points over weeks 15–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Tyler Allgeier | RB | ARI | Corey Kiner | +4.0 | +4.0 | 26,660 |
+| Tyler Allgeier | RB | ARI | Corey Kiner | +4.0 | +4.0 | 26,675 |
 | Cam Ward | QB | TEN | Corey Kiner | +3.2 | +3.2 | 0 |
 | Baker Mayfield | QB | TB | Corey Kiner | +2.9 | +2.9 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.6 | +2.6 | 17,960 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.9 | +1.8 | 30,496 |
+| Geno Smith | QB | NYJ | Corey Kiner | +2.6 | +2.6 | 17,976 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.9 | +1.8 | 30,584 |
 | Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.8 | +1.8 | 0 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +1.8 | 24,156 |
+| Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +1.8 | 24,228 |
 | Sam Darnold | QB | SEA | Corey Kiner | +1.4 | +1.4 | 0 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +1.4 | +0.7 | 29,272 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +1.4 | +0.7 | 31,008 |
 | Bo Nix | QB | DEN | Corey Kiner | +1.3 | +1.3 | 0 |
-| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 17,440 |
+| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 17,472 |
 | Denzel Boston | WR | CLE | Corey Kiner | +0.9 | +0.9 | 0 |
 
 **DEF stream this week:** add NYJ D/ST for LAR D/ST (+1.9 pts this week)
@@ -43,7 +43,7 @@ vs **Never Going Go Scottsdale** (7-7): you **84.7** – 93.8 projected · win c
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 139.7 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 123.0 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 131.0 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.0 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.4 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 139.7 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 118.7 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 115.3 | — |
