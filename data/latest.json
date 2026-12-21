@@ -1,5 +1,5 @@
 {
- "content_hash": "f43e1f54822d4d4a6fc30a889b68050cc3c65d3f",
+ "content_hash": "ca73571271f104c19e2d5b21d4e9421379ed653d",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -88,15 +88,6 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 0,
-   "name": "Justin Herbert",
-   "pos": "QB",
-   "proj_4wk": 46.1,
-   "proj_this_week": 15.23,
-   "status": null,
-   "team": "LAC"
-  },
-  {
    "adds_24h": 25296,
    "name": "Spencer Rattler",
    "pos": "QB",
@@ -104,6 +95,15 @@
    "proj_this_week": 13.88,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Justin Herbert",
+   "pos": "QB",
+   "proj_4wk": 46.1,
+   "proj_this_week": 15.23,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -790,7 +790,7 @@
    "team": "LAR"
   }
  ],
- "generated_at": "2026-12-21T00:12:30Z",
+ "generated_at": "2026-12-21T00:17:33Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
