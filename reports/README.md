@@ -3,6 +3,9 @@
 Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
+## 2026 · Week 16
+- [Tue Dec 22 · Flash 2:05 AM](2026/week-16/2026-12-22-flash-0205.md) — Sleeper tags Evans and Judkins Out. Start Dowdle over Judkins now. Park Keenan Allen in for Evans (same game); switch back only if Evans is active Sunday. Jacobs decision by Fri 11 AM MT.
+
 ## 2026 · Week 15
 - [Mon Dec 21 · PM](2026/week-15/2026-12-21-pm.md) — No moves tonight. If Wk 16 counts: Wilson $25–35 (drop Kiner; Mixon now a risk), Mendoza $5–10 (drop Tyson), HOU D/ST. New: Adams may return Fri; activate to bench (drop Mason). St. Brown improving, lean Goff.
 - [Mon Dec 21 · Game day 4:51 PM](2026/week-15/2026-12-21-gameday-1651.md) — No changes needed: all Week 15 starters have played. Tonight's NE @ KC game only has Kiner, who's on your bench. Week 16 plan unchanged.
