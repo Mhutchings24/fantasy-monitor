@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 16
+- [Tue Dec 22 · Weekly](2026/week-16/2026-12-22-weekly.md) — Lost Wk 15 consolation 113–134; Sleeper shows no Wk 16 opponent, so your season is likely over (check League → Playoffs). Free swaps anyway: Dowdle for Judkins, Allen for Evans. Claim HOU D/ST, Mendoza, Wallace only if a game counts.
 - [Tue Dec 22 · Flash 2:05 AM](2026/week-16/2026-12-22-flash-0205.md) — Sleeper tags Evans and Judkins Out. Start Dowdle over Judkins now. Park Keenan Allen in for Evans (same game); switch back only if Evans is active Sunday. Jacobs decision by Fri 11 AM MT.
 
 ## 2026 · Week 15
