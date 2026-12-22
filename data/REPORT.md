@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-22T16:48:53Z UTC
+Week 16 · record 3-11 · updated 2026-12-22T16:53:56Z UTC
 
 ## Lineup check
 Current lineup projects **85.2**, best possible **105.7**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Rico Dowdle (RB, PIT) (11.2) over Quinshon Judkins (RB, CLE) (0.0)
-- 🔁 Start Keenan Allen (WR, SF) (9.4) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (11.2) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Keenan Allen (WR, SF) (9.4) over Quinshon Judkins (RB, CLE) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -19,15 +19,15 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 | Caleb Douglas | WR | MIA | Corey Kiner | +2.4 | +2.4 | 0 |
 | Harrison Wallace III | WR | ARI | Corey Kiner | +2.3 | +2.3 | 0 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.6 | +1.6 | 0 |
-| Brenton Strange | TE | JAX | Corey Kiner | +1.4 | +1.4 | 25,137 |
+| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 25,137 |
 | Elic Ayomanor | WR | TEN | Corey Kiner | +0.8 | +0.8 | 212,724 |
 | Tyler Allgeier | RB | ARI | Corey Kiner | +0.8 | +0.8 | 0 |
 | Tre Tucker | WR | LV | Corey Kiner | +0.7 | +0.7 | 21,558 |
 | Fernando Mendoza | QB | LV | Corey Kiner | +0.6 | +0.6 | 197,920 |
-| Jakobi Meyers | WR | JAX | Corey Kiner | +0.3 | +0.3 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.2 | +0.2 | 0 |
 | Jawhar Jordan | RB | HOU | Corey Kiner | +0.2 | +0.2 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.1 | +0.1 | 0 |
+| Jakobi Meyers | WR | JAX | Corey Kiner | +0.1 | +0.1 | 0 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+2.5 pts this week)
 
@@ -38,13 +38,13 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 5 | 128.1 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 137.6 | — |
-| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 8 | 114.2 | — |
+| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 8 | 114.1 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 4 | 128.2 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 133.0 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 136.4 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 116.8 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 107.4 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 121.1 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 120.9 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 112.0 | — |
 
 ## Trade ideas
