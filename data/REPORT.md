@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-22T21:53:30Z UTC
+Week 16 · record 3-11 · updated 2026-12-22T21:58:32Z UTC
 
 ## Lineup check
-Current lineup projects **85.4**, best possible **105.7**.
+Current lineup projects **85.5**, best possible **105.8**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
@@ -16,17 +16,17 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Fernando Mendoza | QB | LV | Corey Kiner | +3.9 | +1.1 | 269,944 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +2.5 | +2.5 | 20,768 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +3.8 | +1.1 | 273,528 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +2.5 | +2.5 | 21,104 |
 | Harrison Wallace III | WR | ARI | Corey Kiner | +2.3 | +2.3 | 0 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.6 | +1.6 | 0 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.5 | +0.0 | 0 |
-| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 37,035 |
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.1 | +1.1 | 290,756 |
+| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 37,440 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.1 | +1.1 | 294,500 |
 | Tyler Allgeier | RB | ARI | Corey Kiner | +0.7 | +0.7 | 0 |
-| Tre Tucker | WR | LV | Corey Kiner | +0.6 | +0.6 | 27,978 |
+| Tre Tucker | WR | LV | Corey Kiner | +0.6 | +0.6 | 28,260 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.5 | +0.5 | 0 |
-| Justin Herbert | QB | LAC | Corey Kiner | +0.3 | +0.3 | 0 |
+| Justin Herbert | QB | LAC | Corey Kiner | +0.2 | +0.2 | 0 |
 | Jawhar Jordan | RB | HOU | Corey Kiner | +0.2 | +0.2 | 0 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+2.5 pts this week)
@@ -40,12 +40,12 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 135.1 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 8 | 112.2 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 4 | 128.1 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 132.2 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 131.0 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 135.8 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 117.1 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 106.3 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 120.6 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 111.6 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 111.7 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
