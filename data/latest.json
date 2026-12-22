@@ -1,5 +1,5 @@
 {
- "content_hash": "8a8fcb1305e5b5824719b2871291a715286f6174",
+ "content_hash": "9e6f43c7ebc8a1ad10fdff9dfb723fd9a837c656",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -476,21 +476,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cairo Santos",
-   "pos": "K",
-   "proj_4wk": 15.1,
-   "proj_this_week": 7.85,
-   "status": null,
-   "team": "CHI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Trey Smack",
    "pos": "K",
    "proj_4wk": 15.1,
    "proj_this_week": 7.29,
    "status": null,
    "team": "GB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cairo Santos",
+   "pos": "K",
+   "proj_4wk": 15.1,
+   "proj_this_week": 7.85,
+   "status": null,
+   "team": "CHI"
   },
   {
    "adds_24h": 0,
@@ -844,7 +844,7 @@
    "team": "GB"
   }
  ],
- "generated_at": "2026-12-22T16:38:47Z",
+ "generated_at": "2026-12-22T16:43:50Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -946,14 +946,14 @@
   "source": "matchup week 16",
   "swaps": [
    {
-    "bench": "2216",
+    "bench": "12512",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (11.2) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (11.2) over Quinshon Judkins (RB, CLE) (0.0)"
    },
    {
-    "bench": "12512",
+    "bench": "2216",
     "start": "1479",
-    "text": "Start Keenan Allen (WR, SF) (9.4) over Quinshon Judkins (RB, CLE) (0.0)"
+    "text": "Start Keenan Allen (WR, SF) (9.4) over Mike Evans (WR, SF) (0.0)"
    }
   ],
   "week": 16
