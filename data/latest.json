@@ -1,5 +1,5 @@
 {
- "content_hash": "ea8d90434e3d55958f39a06a743f748735a5b247",
+ "content_hash": "cf833782fa65726481427fd21c78de1c250013d3",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -7,11 +7,11 @@
  },
  "free_agents": [
   {
-   "adds_24h": 118832,
+   "adds_24h": 163568,
    "name": "Fernando Mendoza",
    "pos": "QB",
-   "proj_4wk": 38.5,
-   "proj_this_week": 19.21,
+   "proj_4wk": 38.0,
+   "proj_this_week": 18.71,
    "status": null,
    "team": "LV"
   },
@@ -19,8 +19,8 @@
    "adds_24h": 0,
    "name": "J.J. McCarthy",
    "pos": "QB",
-   "proj_4wk": 35.1,
-   "proj_this_week": 16.7,
+   "proj_4wk": 35.0,
+   "proj_this_week": 16.62,
    "status": null,
    "team": "NYG"
   },
@@ -28,8 +28,8 @@
    "adds_24h": 0,
    "name": "Cam Ward",
    "pos": "QB",
-   "proj_4wk": 33.6,
-   "proj_this_week": 18.81,
+   "proj_4wk": 33.2,
+   "proj_this_week": 18.33,
    "status": null,
    "team": "TEN"
   },
@@ -43,15 +43,6 @@
    "team": "DEN"
   },
   {
-   "adds_24h": 32264,
-   "name": "Spencer Rattler",
-   "pos": "QB",
-   "proj_4wk": 32.5,
-   "proj_this_week": 17.93,
-   "status": null,
-   "team": "NO"
-  },
-  {
    "adds_24h": 0,
    "name": "Anthony Richardson Sr.",
    "pos": "QB",
@@ -61,11 +52,20 @@
    "team": "IND"
   },
   {
+   "adds_24h": 48952,
+   "name": "Spencer Rattler",
+   "pos": "QB",
+   "proj_4wk": 32.1,
+   "proj_this_week": 17.49,
+   "status": null,
+   "team": "NO"
+  },
+  {
    "adds_24h": 0,
    "name": "Jayden Daniels",
    "pos": "QB",
    "proj_4wk": 31.7,
-   "proj_this_week": 13.95,
+   "proj_this_week": 13.91,
    "status": "Questionable",
    "team": "WAS"
   },
@@ -83,7 +83,7 @@
    "name": "Malik Willis",
    "pos": "QB",
    "proj_4wk": 31.3,
-   "proj_this_week": 16.64,
+   "proj_this_week": 16.65,
    "status": null,
    "team": "MIA"
   },
@@ -98,28 +98,28 @@
   },
   {
    "adds_24h": 0,
-   "name": "Baker Mayfield",
-   "pos": "QB",
-   "proj_4wk": 29.4,
-   "proj_this_week": 15.95,
-   "status": null,
-   "team": "TB"
-  },
-  {
-   "adds_24h": 0,
    "name": "Tommy DeVito",
    "pos": "QB",
-   "proj_4wk": 29.2,
-   "proj_this_week": 15.24,
+   "proj_4wk": 29.3,
+   "proj_this_week": 15.35,
    "status": null,
    "team": "NE"
   },
   {
    "adds_24h": 0,
+   "name": "Baker Mayfield",
+   "pos": "QB",
+   "proj_4wk": 29.2,
+   "proj_this_week": 15.77,
+   "status": null,
+   "team": "TB"
+  },
+  {
+   "adds_24h": 0,
    "name": "Geno Smith",
    "pos": "QB",
-   "proj_4wk": 28.9,
-   "proj_this_week": 15.88,
+   "proj_4wk": 29.0,
+   "proj_this_week": 15.93,
    "status": null,
    "team": "NYJ"
   },
@@ -127,8 +127,8 @@
    "adds_24h": 0,
    "name": "Carson Beck",
    "pos": "QB",
-   "proj_4wk": 28.5,
-   "proj_this_week": 13.78,
+   "proj_4wk": 28.3,
+   "proj_this_week": 13.64,
    "status": null,
    "team": "ARI"
   },
@@ -151,16 +151,7 @@
    "team": "LAR"
   },
   {
-   "adds_24h": 0,
-   "name": "Jacoby Brissett",
-   "pos": "QB",
-   "proj_4wk": 26.0,
-   "proj_this_week": 12.28,
-   "status": null,
-   "team": "BAL"
-  },
-  {
-   "adds_24h": 105850,
+   "adds_24h": 133675,
    "name": "Will Howard",
    "pos": "QB",
    "proj_4wk": 26.0,
@@ -170,10 +161,19 @@
   },
   {
    "adds_24h": 0,
+   "name": "Jacoby Brissett",
+   "pos": "QB",
+   "proj_4wk": 25.9,
+   "proj_this_week": 12.33,
+   "status": null,
+   "team": "BAL"
+  },
+  {
+   "adds_24h": 0,
    "name": "Harrison Wallace III",
    "pos": "WR",
-   "proj_4wk": 23.9,
-   "proj_this_week": 11.74,
+   "proj_4wk": 23.8,
+   "proj_this_week": 11.68,
    "status": null,
    "team": "ARI"
   },
@@ -181,8 +181,8 @@
    "adds_24h": 0,
    "name": "Denzel Boston",
    "pos": "WR",
-   "proj_4wk": 22.6,
-   "proj_this_week": 10.98,
+   "proj_4wk": 22.7,
+   "proj_this_week": 11.07,
    "status": null,
    "team": "CLE"
   },
@@ -196,31 +196,31 @@
    "team": "MIA"
   },
   {
-   "adds_24h": 10620,
+   "adds_24h": 18666,
    "name": "Brenton Strange",
    "pos": "TE",
    "proj_4wk": 20.9,
-   "proj_this_week": 10.78,
+   "proj_this_week": 10.74,
    "status": null,
    "team": "JAX"
   },
   {
-   "adds_24h": 12456,
-   "name": "Tre Tucker",
-   "pos": "WR",
-   "proj_4wk": 20.5,
-   "proj_this_week": 10.44,
-   "status": null,
-   "team": "LV"
-  },
-  {
-   "adds_24h": 31680,
+   "adds_24h": 49080,
    "name": "Tanner McKee",
    "pos": "QB",
-   "proj_4wk": 20.4,
-   "proj_this_week": 9.94,
+   "proj_4wk": 20.5,
+   "proj_this_week": 10.0,
    "status": null,
    "team": "PHI"
+  },
+  {
+   "adds_24h": 18774,
+   "name": "Tre Tucker",
+   "pos": "WR",
+   "proj_4wk": 20.1,
+   "proj_this_week": 10.01,
+   "status": null,
+   "team": "LV"
   },
   {
    "adds_24h": 0,
@@ -232,7 +232,16 @@
    "team": "BUF"
   },
   {
-   "adds_24h": 59150,
+   "adds_24h": 0,
+   "name": "Tyler Allgeier",
+   "pos": "RB",
+   "proj_4wk": 19.9,
+   "proj_this_week": 10.17,
+   "status": null,
+   "team": "ARI"
+  },
+  {
+   "adds_24h": 87230,
    "name": "Matt Gay",
    "pos": "K",
    "proj_4wk": 19.6,
@@ -242,19 +251,19 @@
   },
   {
    "adds_24h": 0,
-   "name": "Devaughn Vele",
-   "pos": "WR",
-   "proj_4wk": 18.8,
-   "proj_this_week": 9.48,
+   "name": "Jawhar Jordan",
+   "pos": "RB",
+   "proj_4wk": 18.9,
+   "proj_this_week": 9.59,
    "status": null,
-   "team": "NO"
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
    "name": "Jakobi Meyers",
    "pos": "WR",
    "proj_4wk": 18.8,
-   "proj_this_week": 9.66,
+   "proj_this_week": 9.68,
    "status": null,
    "team": "JAX"
   },
@@ -262,26 +271,26 @@
    "adds_24h": 0,
    "name": "Omar Cooper Jr.",
    "pos": "WR",
-   "proj_4wk": 18.6,
-   "proj_this_week": 9.13,
+   "proj_4wk": 18.7,
+   "proj_this_week": 9.21,
    "status": null,
    "team": "NYJ"
   },
   {
-   "adds_24h": 120380,
-   "name": "Elic Ayomanor",
+   "adds_24h": 0,
+   "name": "Devaughn Vele",
    "pos": "WR",
-   "proj_4wk": 18.5,
-   "proj_this_week": 10.29,
+   "proj_4wk": 18.6,
+   "proj_this_week": 9.31,
    "status": null,
-   "team": "TEN"
+   "team": "NO"
   },
   {
    "adds_24h": 0,
    "name": "Brandon Aubrey",
    "pos": "K",
    "proj_4wk": 18.5,
-   "proj_this_week": 9.76,
+   "proj_this_week": 9.8,
    "status": null,
    "team": "DAL"
   },
@@ -295,13 +304,22 @@
    "team": "ARI"
   },
   {
-   "adds_24h": 0,
-   "name": "Tyler Allgeier",
-   "pos": "RB",
-   "proj_4wk": 18.3,
-   "proj_this_week": 8.59,
+   "adds_24h": 169584,
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "proj_4wk": 18.4,
+   "proj_this_week": 10.17,
    "status": null,
-   "team": "ARI"
+   "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Tyrone Tracy Jr.",
+   "pos": "RB",
+   "proj_4wk": 18.4,
+   "proj_this_week": 8.62,
+   "status": null,
+   "team": "NYG"
   },
   {
    "adds_24h": 0,
@@ -313,40 +331,22 @@
    "team": "WAS"
   },
   {
-   "adds_24h": 0,
-   "name": "Jawhar Jordan",
-   "pos": "RB",
-   "proj_4wk": 17.9,
-   "proj_this_week": 8.58,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Tyrone Tracy Jr.",
-   "pos": "RB",
-   "proj_4wk": 17.9,
-   "proj_this_week": 8.08,
-   "status": null,
-   "team": "NYG"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Mike Gesicki",
-   "pos": "TE",
-   "proj_4wk": 17.5,
-   "proj_this_week": 8.71,
-   "status": null,
-   "team": "CIN"
-  },
-  {
-   "adds_24h": 10040,
+   "adds_24h": 14984,
    "name": "Chase McLaughlin",
    "pos": "K",
    "proj_4wk": 17.3,
    "proj_this_week": 9.02,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Mike Gesicki",
+   "pos": "TE",
+   "proj_4wk": 17.2,
+   "proj_this_week": 8.63,
+   "status": null,
+   "team": "CIN"
   },
   {
    "adds_24h": 0,
@@ -361,13 +361,13 @@
    "adds_24h": 0,
    "name": "Hunter Henry",
    "pos": "TE",
-   "proj_4wk": 16.5,
-   "proj_this_week": 8.44,
+   "proj_4wk": 16.6,
+   "proj_this_week": 8.52,
    "status": null,
    "team": "NE"
   },
   {
-   "adds_24h": 16765,
+   "adds_24h": 24540,
    "name": "Jason Myers",
    "pos": "K",
    "proj_4wk": 16.5,
@@ -377,15 +377,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Ryan Flournoy",
-   "pos": "WR",
-   "proj_4wk": 16.4,
-   "proj_this_week": 8.31,
-   "status": null,
-   "team": "DAL"
-  },
-  {
-   "adds_24h": 9966,
    "name": "Justin Tucker",
    "pos": "K",
    "proj_4wk": 16.4,
@@ -395,6 +386,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Ryan Flournoy",
+   "pos": "WR",
+   "proj_4wk": 16.4,
+   "proj_this_week": 8.27,
+   "status": null,
+   "team": "DAL"
+  },
+  {
+   "adds_24h": 13304,
    "name": "Charlie Smyth",
    "pos": "K",
    "proj_4wk": 16.4,
@@ -403,7 +403,7 @@
    "team": "NO"
   },
   {
-   "adds_24h": 37674,
+   "adds_24h": 48363,
    "name": "Quentin Johnston",
    "pos": "WR",
    "proj_4wk": 16.2,
@@ -412,20 +412,11 @@
    "team": "LAC"
   },
   {
-   "adds_24h": 23040,
-   "name": "Xavier Restrepo",
-   "pos": "WR",
-   "proj_4wk": 16.1,
-   "proj_this_week": 8.99,
-   "status": null,
-   "team": "TEN"
-  },
-  {
    "adds_24h": 0,
    "name": "Romeo Doubs",
    "pos": "WR",
-   "proj_4wk": 16.0,
-   "proj_this_week": 8.17,
+   "proj_4wk": 16.1,
+   "proj_this_week": 8.24,
    "status": null,
    "team": "NE"
   },
@@ -434,16 +425,25 @@
    "name": "Mack Hollins",
    "pos": "WR",
    "proj_4wk": 16.0,
-   "proj_this_week": 8.19,
+   "proj_this_week": 8.26,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 33896,
+   "name": "Xavier Restrepo",
+   "pos": "WR",
+   "proj_4wk": 16.0,
+   "proj_this_week": 8.87,
+   "status": null,
+   "team": "TEN"
   },
   {
    "adds_24h": 0,
    "name": "DeMario Douglas",
    "pos": "WR",
-   "proj_4wk": 15.6,
-   "proj_this_week": 7.97,
+   "proj_4wk": 15.7,
+   "proj_this_week": 8.1,
    "status": null,
    "team": "NE"
   },
@@ -485,6 +485,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Cairo Santos",
+   "pos": "K",
+   "proj_4wk": 15.1,
+   "proj_this_week": 7.85,
+   "status": null,
+   "team": "CHI"
+  },
+  {
+   "adds_24h": 0,
    "name": "Trey Smack",
    "pos": "K",
    "proj_4wk": 15.1,
@@ -494,28 +503,10 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cairo Santos",
-   "pos": "K",
-   "proj_4wk": 15.1,
-   "proj_this_week": 7.85,
-   "status": null,
-   "team": "CHI"
-  },
-  {
-   "adds_24h": 8914,
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "proj_4wk": 15.0,
-   "proj_this_week": 7.58,
-   "status": null,
-   "team": "NO"
-  },
-  {
-   "adds_24h": 0,
    "name": "Tyler Loop",
    "pos": "K",
-   "proj_4wk": 15.0,
-   "proj_this_week": 7.42,
+   "proj_4wk": 15.1,
+   "proj_this_week": 7.46,
    "status": null,
    "team": "BAL"
   },
@@ -529,11 +520,20 @@
    "team": "SF"
   },
   {
-   "adds_24h": 13140,
+   "adds_24h": 12508,
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "proj_4wk": 14.9,
+   "proj_this_week": 7.48,
+   "status": null,
+   "team": "NO"
+  },
+  {
+   "adds_24h": 16485,
    "name": "Jahan Dotson",
    "pos": "WR",
    "proj_4wk": 14.9,
-   "proj_this_week": 7.21,
+   "proj_this_week": 7.15,
    "status": null,
    "team": "ATL"
   },
@@ -541,7 +541,7 @@
    "adds_24h": 0,
    "name": "Mark Andrews",
    "pos": "TE",
-   "proj_4wk": 14.9,
+   "proj_4wk": 14.8,
    "proj_this_week": 6.99,
    "status": null,
    "team": "BAL"
@@ -556,16 +556,7 @@
    "team": "PIT"
   },
   {
-   "adds_24h": 0,
-   "name": "Ted Hurst III",
-   "pos": "WR",
-   "proj_4wk": 14.8,
-   "proj_this_week": 7.66,
-   "status": null,
-   "team": "TB"
-  },
-  {
-   "adds_24h": 142210,
+   "adds_24h": 237710,
    "name": "NO D/ST",
    "pos": "DEF",
    "proj_4wk": 14.7,
@@ -584,21 +575,21 @@
   },
   {
    "adds_24h": 0,
+   "name": "Ted Hurst III",
+   "pos": "WR",
+   "proj_4wk": 14.7,
+   "proj_this_week": 7.6,
+   "status": null,
+   "team": "TB"
+  },
+  {
+   "adds_24h": 0,
    "name": "AJ Barner",
    "pos": "TE",
    "proj_4wk": 14.6,
    "proj_this_week": 6.79,
    "status": null,
    "team": "SEA"
-  },
-  {
-   "adds_24h": 102459,
-   "name": "Gunnar Helm",
-   "pos": "TE",
-   "proj_4wk": 14.6,
-   "proj_this_week": 7.62,
-   "status": null,
-   "team": "TEN"
   },
   {
    "adds_24h": 0,
@@ -628,7 +619,16 @@
    "team": "DEN"
   },
   {
-   "adds_24h": 49855,
+   "adds_24h": 137774,
+   "name": "Gunnar Helm",
+   "pos": "TE",
+   "proj_4wk": 14.5,
+   "proj_this_week": 7.56,
+   "status": null,
+   "team": "TEN"
+  },
+  {
+   "adds_24h": 83725,
    "name": "HOU D/ST",
    "pos": "DEF",
    "proj_4wk": 14.3,
@@ -656,6 +656,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Makai Lemon",
+   "pos": "WR",
+   "proj_4wk": 14.1,
+   "proj_this_week": 6.67,
+   "status": null,
+   "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
    "name": "Laquon Treadwell",
    "pos": "WR",
    "proj_4wk": 14.1,
@@ -674,19 +683,10 @@
   },
   {
    "adds_24h": 0,
-   "name": "Makai Lemon",
-   "pos": "WR",
-   "proj_4wk": 14.0,
-   "proj_this_week": 6.6,
-   "status": null,
-   "team": "PHI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Andre Szmyt",
    "pos": "K",
    "proj_4wk": 14.0,
-   "proj_this_week": 6.71,
+   "proj_this_week": 6.74,
    "status": null,
    "team": "CLE"
   },
@@ -727,16 +727,16 @@
    "team": "CAR"
   },
   {
-   "adds_24h": 404361,
+   "adds_24h": 545319,
    "name": "Emanuel Wilson",
    "pos": "RB",
    "proj_4wk": 13.4,
-   "proj_this_week": 7.62,
+   "proj_this_week": 7.63,
    "status": null,
    "team": "SEA"
   },
   {
-   "adds_24h": 194772,
+   "adds_24h": 261420,
    "name": "Brian Robinson Jr.",
    "pos": "RB",
    "proj_4wk": 10.4,
@@ -745,25 +745,25 @@
    "team": "ATL"
   },
   {
-   "adds_24h": 26775,
-   "name": "Eli Raridon",
-   "pos": "TE",
-   "proj_4wk": 11.4,
-   "proj_this_week": 5.83,
-   "status": null,
-   "team": "NE"
-  },
-  {
-   "adds_24h": 26131,
+   "adds_24h": 46361,
    "name": "Tank Bigsby",
    "pos": "RB",
-   "proj_4wk": 9.0,
-   "proj_this_week": 6.21,
+   "proj_4wk": 9.1,
+   "proj_this_week": 6.29,
    "status": null,
    "team": "PHI"
   },
   {
-   "adds_24h": 19936,
+   "adds_24h": 36085,
+   "name": "Eli Raridon",
+   "pos": "TE",
+   "proj_4wk": 11.5,
+   "proj_this_week": 5.88,
+   "status": null,
+   "team": "NE"
+  },
+  {
+   "adds_24h": 25384,
    "name": "Isaac TeSlaa",
    "pos": "WR",
    "proj_4wk": 8.4,
@@ -772,25 +772,25 @@
    "team": "DET"
   },
   {
-   "adds_24h": 16335,
+   "adds_24h": 20604,
    "name": "Audric Estime",
    "pos": "RB",
-   "proj_4wk": 12.6,
-   "proj_this_week": 6.6,
+   "proj_4wk": 13.4,
+   "proj_this_week": 7.37,
    "status": null,
    "team": "NO"
   },
   {
-   "adds_24h": 15294,
-   "name": "Colby Parkinson",
-   "pos": "TE",
-   "proj_4wk": 12.6,
-   "proj_this_week": 5.69,
+   "adds_24h": 20493,
+   "name": "BAL D/ST",
+   "pos": "DEF",
+   "proj_4wk": 13.1,
+   "proj_this_week": 7.83,
    "status": null,
-   "team": "LAR"
+   "team": "BAL"
   },
   {
-   "adds_24h": 14320,
+   "adds_24h": 18096,
    "name": "Zachariah Branch",
    "pos": "WR",
    "proj_4wk": 11.5,
@@ -799,25 +799,16 @@
    "team": "ATL"
   },
   {
-   "adds_24h": 12423,
-   "name": "BAL D/ST",
-   "pos": "DEF",
-   "proj_4wk": 13.0,
-   "proj_this_week": 7.79,
+   "adds_24h": 16842,
+   "name": "Colby Parkinson",
+   "pos": "TE",
+   "proj_4wk": 12.6,
+   "proj_this_week": 5.69,
    "status": null,
-   "team": "BAL"
+   "team": "LAR"
   },
   {
-   "adds_24h": 11352,
-   "name": "Seth McGowan",
-   "pos": "RB",
-   "proj_4wk": 12.1,
-   "proj_this_week": 6.51,
-   "status": null,
-   "team": "IND"
-  },
-  {
-   "adds_24h": 11326,
+   "adds_24h": 15386,
    "name": "NE D/ST",
    "pos": "DEF",
    "proj_4wk": 12.8,
@@ -826,16 +817,34 @@
    "team": "NE"
   },
   {
-   "adds_24h": 10633,
+   "adds_24h": 14272,
+   "name": "Seth McGowan",
+   "pos": "RB",
+   "proj_4wk": 12.1,
+   "proj_this_week": 6.51,
+   "status": null,
+   "team": "IND"
+  },
+  {
+   "adds_24h": 13559,
    "name": "Savion Williams",
    "pos": "WR",
    "proj_4wk": 12.3,
    "proj_this_week": 6.27,
    "status": null,
    "team": "GB"
+  },
+  {
+   "adds_24h": 12653,
+   "name": "LAC D/ST",
+   "pos": "DEF",
+   "proj_4wk": 12.3,
+   "proj_this_week": 7.38,
+   "status": null,
+   "team": "LAC"
   }
  ],
- "generated_at": "2026-12-22T09:30:49Z",
+ "generated_at": "2026-12-22T14:36:47Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -877,7 +886,7 @@
    {
     "name": "Rico Dowdle",
     "pid": "7021",
-    "proj": 10.19,
+    "proj": 11.16,
     "slot": "RB"
    },
    {
@@ -889,19 +898,19 @@
    {
     "name": "Stefon Diggs",
     "pid": "2449",
-    "proj": 11.38,
+    "proj": 11.32,
     "slot": "WR"
    },
    {
     "name": "George Kittle",
     "pid": "4217",
-    "proj": 13.43,
+    "proj": 13.37,
     "slot": "TE"
    },
    {
-    "name": "Jordan Mason",
-    "pid": "8408",
-    "proj": 9.6,
+    "name": "Keenan Allen",
+    "pid": "1479",
+    "proj": 9.46,
     "slot": "FLEX"
    },
    {
@@ -917,9 +926,9 @@
     "slot": "DEF"
    }
   ],
-  "best_projected": 104.54,
-  "current_projected": 84.75,
-  "gain": 19.79,
+  "best_projected": 105.25,
+  "current_projected": 84.63,
+  "gain": 20.62,
   "problems": [
    {
     "pid": "12512",
@@ -937,14 +946,14 @@
   "source": "matchup week 16",
   "swaps": [
    {
-    "bench": "2216",
+    "bench": "12512",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (10.2) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (11.2) over Quinshon Judkins (RB, CLE) (0.0)"
    },
    {
-    "bench": "12512",
-    "start": "8408",
-    "text": "Start Jordan Mason (RB, MIN) (9.6) over Quinshon Judkins (RB, CLE) (0.0)"
+    "bench": "2216",
+    "start": "1479",
+    "text": "Start Keenan Allen (WR, SF) (9.5) over Mike Evans (WR, SF) (0.0)"
    }
   ],
   "week": 16
@@ -1044,10 +1053,10 @@
     "pa": 1736.3,
     "pf": 1898.98,
     "power_rank": 4,
-    "proj_avg": 128.2,
+    "proj_avg": 127.6,
     "proj_by_week": {
-     "16": 124.46,
-     "17": 132.01
+     "16": 123.46,
+     "17": 131.71
     },
     "rank": 1,
     "roster_id": 4,
@@ -1061,9 +1070,9 @@
     "pa": 1769.44,
     "pf": 1870.6,
     "power_rank": 1,
-    "proj_avg": 139.6,
+    "proj_avg": 138.5,
     "proj_by_week": {
-     "16": 138.02,
+     "16": 135.8,
      "17": 141.12
     },
     "rank": 2,
@@ -1078,9 +1087,9 @@
     "pa": 1541.78,
     "pf": 1675.98,
     "power_rank": 8,
-    "proj_avg": 115.5,
+    "proj_avg": 114.5,
     "proj_by_week": {
-     "16": 112.22,
+     "16": 110.31,
      "17": 118.7
     },
     "rank": 3,
@@ -1095,10 +1104,10 @@
     "pa": 1791.58,
     "pf": 1869.88,
     "power_rank": 5,
-    "proj_avg": 127.5,
+    "proj_avg": 127.6,
     "proj_by_week": {
-     "16": 127.72,
-     "17": 127.18
+     "16": 128.15,
+     "17": 127.04
     },
     "rank": 4,
     "roster_id": 9,
@@ -1112,10 +1121,10 @@
     "pa": 1683.38,
     "pf": 1664.6,
     "power_rank": 3,
-    "proj_avg": 132.0,
+    "proj_avg": 132.5,
     "proj_by_week": {
-     "16": 133.84,
-     "17": 130.15
+     "16": 135.07,
+     "17": 129.94
     },
     "rank": 5,
     "roster_id": 8,
@@ -1129,9 +1138,9 @@
     "pa": 1777.62,
     "pf": 1851.52,
     "power_rank": 2,
-    "proj_avg": 136.7,
+    "proj_avg": 137.0,
     "proj_by_week": {
-     "16": 136.55,
+     "16": 137.24,
      "17": 136.77
     },
     "rank": 6,
@@ -1146,9 +1155,9 @@
     "pa": 1676.02,
     "pf": 1675.98,
     "power_rank": 7,
-    "proj_avg": 115.8,
+    "proj_avg": 116.6,
     "proj_by_week": {
-     "16": 108.28,
+     "16": 109.92,
      "17": 123.24
     },
     "rank": 7,
@@ -1163,10 +1172,10 @@
     "pa": 1787.94,
     "pf": 1605.24,
     "power_rank": 10,
-    "proj_avg": 108.9,
+    "proj_avg": 108.3,
     "proj_by_week": {
-     "16": 96.61,
-     "17": 121.18
+     "16": 95.39,
+     "17": 121.19
     },
     "rank": 8,
     "roster_id": 1,
@@ -1180,9 +1189,9 @@
     "pa": 1694.7,
     "pf": 1663.32,
     "power_rank": 6,
-    "proj_avg": 121.2,
+    "proj_avg": 121.1,
     "proj_by_week": {
-     "16": 120.75,
+     "16": 120.54,
      "17": 121.56
     },
     "rank": 9,
@@ -1197,9 +1206,9 @@
     "pa": 1802.9,
     "pf": 1485.56,
     "power_rank": 9,
-    "proj_avg": 111.0,
+    "proj_avg": 111.3,
     "proj_by_week": {
-     "16": 104.54,
+     "16": 105.25,
      "17": 117.45
     },
     "rank": 10,
@@ -1283,7 +1292,7 @@
    "pid": "4217",
    "pos": "TE",
    "proj_by_week": {
-    "16": 13.43,
+    "16": 13.37,
     "17": 14.92
    },
    "slot": "starter",
@@ -1309,7 +1318,7 @@
    "pid": "2449",
    "pos": "WR",
    "proj_by_week": {
-    "16": 11.38,
+    "16": 11.32,
     "17": 12.51
    },
    "slot": "starter",
@@ -1335,7 +1344,7 @@
    "pid": "7021",
    "pos": "RB",
    "proj_by_week": {
-    "16": 10.19,
+    "16": 11.16,
     "17": 9.74
    },
    "slot": "bench",
@@ -1348,7 +1357,7 @@
    "pid": "8408",
    "pos": "RB",
    "proj_by_week": {
-    "16": 9.6,
+    "16": 9.15,
     "17": 9.48
    },
    "slot": "bench",
@@ -1361,7 +1370,7 @@
    "pid": "12491",
    "pos": "RB",
    "proj_by_week": {
-    "16": 2.08,
+    "16": 2.07,
     "17": 1.95
    },
    "slot": "bench",
@@ -1387,7 +1396,7 @@
    "pid": "13281",
    "pos": "WR",
    "proj_by_week": {
-    "16": 8.65,
+    "16": 8.54,
     "17": 8.54
    },
    "slot": "bench",
@@ -1424,7 +1433,7 @@
    "status": null,
    "stream": true,
    "team": "HOU",
-   "trending_adds_24h": 49855
+   "trending_adds_24h": 83725
   },
   {
    "drop": "11539",
@@ -1441,7 +1450,7 @@
    "status": null,
    "stream": true,
    "team": "LV",
-   "trending_adds_24h": 59150
+   "trending_adds_24h": 87230
   }
  ],
  "team": {
@@ -1450,135 +1459,6 @@
   "roster_id": 7
  },
  "trades": [
-  {
-   "get": [
-    {
-     "name": "DeVonta Smith",
-     "pid": "7525",
-     "pos": "WR",
-     "ros_per_week": 13.4,
-     "status": "Questionable",
-     "team": "PHI"
-    }
-   ],
-   "give": [
-    {
-     "name": "Rico Dowdle",
-     "pid": "7021",
-     "pos": "RB",
-     "ros_per_week": 10.0,
-     "status": null,
-     "team": "PIT"
-    },
-    {
-     "name": "Keenan Allen",
-     "pid": "1479",
-     "pos": "WR",
-     "ros_per_week": 8.2,
-     "status": null,
-     "team": "SF"
-    }
-   ],
-   "likelihood": "Likely",
-   "partner": "Never Going Go Scottsdale",
-   "partner_roster_id": 6,
-   "summary": "Give Rico Dowdle + Keenan Allen, get DeVonta Smith from Never Going Go Scottsdale: +1.9 pts/week for you, +0.4 for them.",
-   "their_gain_per_week": 0.4,
-   "value_ratio": 0.74,
-   "why_them": [
-    "Rico Dowdle would start 1 of 2 weeks for them",
-    "Keenan Allen would start 1 of 2 weeks for them"
-   ],
-   "why_you": [
-    "DeVonta Smith would start 2 of 2 weeks for you",
-    "Rico Dowdle starts 2 of 2 weeks for you",
-    "Keenan Allen starts only 0 of 2 weeks for you"
-   ],
-   "your_gain_per_week": 1.9
-  },
-  {
-   "get": [
-    {
-     "name": "Luther Burden III",
-     "pid": "12519",
-     "pos": "WR",
-     "ros_per_week": 14.3,
-     "status": null,
-     "team": "CHI"
-    }
-   ],
-   "give": [
-    {
-     "name": "Stefon Diggs",
-     "pid": "2449",
-     "pos": "WR",
-     "ros_per_week": 11.9,
-     "status": null,
-     "team": "WAS"
-    },
-    {
-     "name": "Rico Dowdle",
-     "pid": "7021",
-     "pos": "RB",
-     "ros_per_week": 10.0,
-     "status": null,
-     "team": "PIT"
-    }
-   ],
-   "likelihood": "Likely",
-   "partner": "Never Going Go Scottsdale",
-   "partner_roster_id": 6,
-   "summary": "Give Stefon Diggs + Rico Dowdle, get Luther Burden III from Never Going Go Scottsdale: +1.9 pts/week for you, +0.4 for them.",
-   "their_gain_per_week": 0.4,
-   "value_ratio": 0.65,
-   "why_them": [
-    "Stefon Diggs would start 1 of 2 weeks for them",
-    "Rico Dowdle would start 1 of 2 weeks for them"
-   ],
-   "why_you": [
-    "Luther Burden III would start 2 of 2 weeks for you",
-    "Stefon Diggs starts 2 of 2 weeks for you",
-    "Rico Dowdle starts 2 of 2 weeks for you"
-   ],
-   "your_gain_per_week": 1.9
-  },
-  {
-   "get": [
-    {
-     "name": "Travis Etienne Jr.",
-     "pid": "7543",
-     "pos": "RB",
-     "ros_per_week": 13.3,
-     "status": null,
-     "team": "NO"
-    }
-   ],
-   "give": [
-    {
-     "name": "Rico Dowdle",
-     "pid": "7021",
-     "pos": "RB",
-     "ros_per_week": 10.0,
-     "status": null,
-     "team": "PIT"
-    }
-   ],
-   "likelihood": "Possible",
-   "partner": "I’m stuck Step Burrow",
-   "partner_roster_id": 8,
-   "summary": "Give Rico Dowdle, get Travis Etienne Jr. from I’m stuck Step Burrow: +3.3 pts/week for you, +0.0 for them.",
-   "their_gain_per_week": 0.0,
-   "value_ratio": 1.33,
-   "why_them": [
-    "Rico Dowdle would start 0 of 2 weeks for them",
-    "Travis Etienne Jr. only starts 0 of 2 weeks on their roster"
-   ],
-   "why_you": [
-    "Travis Etienne Jr. would start 2 of 2 weeks for you",
-    "Rico Dowdle starts 2 of 2 weeks for you"
-   ],
-   "your_gain_per_week": 3.3
-  },
   {
    "get": [
     {
@@ -1595,7 +1475,7 @@
      "name": "Jordan Mason",
      "pid": "8408",
      "pos": "RB",
-     "ros_per_week": 9.5,
+     "ros_per_week": 9.3,
      "status": null,
      "team": "MIN"
     },
@@ -1603,7 +1483,7 @@
      "name": "Jordyn Tyson",
      "pid": "13281",
      "pos": "WR",
-     "ros_per_week": 8.6,
+     "ros_per_week": 8.5,
      "status": null,
      "team": "NO"
     }
@@ -1613,7 +1493,7 @@
    "partner_roster_id": 3,
    "summary": "Give Jordan Mason + Jordyn Tyson, get Pat Bryant from DeshaunDontTouchdownThere: +3.1 pts/week for you, -0.3 for them.",
    "their_gain_per_week": -0.3,
-   "value_ratio": 0.78,
+   "value_ratio": 0.79,
    "why_them": [
     "Jordan Mason would start 0 of 2 weeks for them",
     "Jordyn Tyson would start 0 of 2 weeks for them",
@@ -1621,7 +1501,7 @@
    ],
    "why_you": [
     "Pat Bryant would start 2 of 2 weeks for you",
-    "Jordan Mason starts only 1 of 2 weeks for you",
+    "Jordan Mason starts only 0 of 2 weeks for you",
     "Jordyn Tyson starts only 0 of 2 weeks for you"
    ],
    "your_gain_per_week": 3.1
@@ -1642,7 +1522,7 @@
      "name": "Jordan Mason",
      "pid": "8408",
      "pos": "RB",
-     "ros_per_week": 9.5,
+     "ros_per_week": 9.3,
      "status": null,
      "team": "MIN"
     },
@@ -1660,7 +1540,7 @@
    "partner_roster_id": 3,
    "summary": "Give Jordan Mason + Keenan Allen, get Pat Bryant from DeshaunDontTouchdownThere: +3.1 pts/week for you, -0.3 for them.",
    "their_gain_per_week": -0.3,
-   "value_ratio": 0.79,
+   "value_ratio": 0.8,
    "why_them": [
     "Jordan Mason would start 0 of 2 weeks for them",
     "Keenan Allen would start 0 of 2 weeks for them",
@@ -1668,8 +1548,8 @@
    ],
    "why_you": [
     "Pat Bryant would start 2 of 2 weeks for you",
-    "Jordan Mason starts only 1 of 2 weeks for you",
-    "Keenan Allen starts only 0 of 2 weeks for you"
+    "Jordan Mason starts only 0 of 2 weeks for you",
+    "Keenan Allen starts only 1 of 2 weeks for you"
    ],
    "your_gain_per_week": 3.1
   },
@@ -1689,7 +1569,7 @@
      "name": "Jordan Mason",
      "pid": "8408",
      "pos": "RB",
-     "ros_per_week": 9.5,
+     "ros_per_week": 9.3,
      "status": null,
      "team": "MIN"
     }
@@ -1697,18 +1577,92 @@
    "likelihood": "Possible",
    "partner": "Glizzy Globbler ",
    "partner_roster_id": 2,
-   "summary": "Give Jordan Mason, get Omarion Hampton from Glizzy Globbler : +2.8 pts/week for you, +0.0 for them.",
+   "summary": "Give Jordan Mason, get Omarion Hampton from Glizzy Globbler : +2.9 pts/week for you, +0.0 for them.",
    "their_gain_per_week": 0.0,
-   "value_ratio": 1.31,
+   "value_ratio": 1.34,
    "why_them": [
     "Jordan Mason would start 0 of 2 weeks for them",
     "Omarion Hampton only starts 0 of 2 weeks on their roster"
    ],
    "why_you": [
     "Omarion Hampton would start 2 of 2 weeks for you",
-    "Jordan Mason starts only 1 of 2 weeks for you"
+    "Jordan Mason starts only 0 of 2 weeks for you"
    ],
-   "your_gain_per_week": 2.8
+   "your_gain_per_week": 2.9
+  },
+  {
+   "get": [
+    {
+     "name": "Travis Etienne Jr.",
+     "pid": "7543",
+     "pos": "RB",
+     "ros_per_week": 12.8,
+     "status": null,
+     "team": "NO"
+    }
+   ],
+   "give": [
+    {
+     "name": "Rico Dowdle",
+     "pid": "7021",
+     "pos": "RB",
+     "ros_per_week": 10.4,
+     "status": null,
+     "team": "PIT"
+    }
+   ],
+   "likelihood": "Possible",
+   "partner": "I’m stuck Step Burrow",
+   "partner_roster_id": 8,
+   "summary": "Give Rico Dowdle, get Travis Etienne Jr. from I’m stuck Step Burrow: +2.3 pts/week for you, +0.0 for them.",
+   "their_gain_per_week": 0.0,
+   "value_ratio": 1.22,
+   "why_them": [
+    "Rico Dowdle would start 0 of 2 weeks for them",
+    "Travis Etienne Jr. only starts 0 of 2 weeks on their roster"
+   ],
+   "why_you": [
+    "Travis Etienne Jr. would start 2 of 2 weeks for you",
+    "Rico Dowdle starts 2 of 2 weeks for you"
+   ],
+   "your_gain_per_week": 2.3
+  },
+  {
+   "get": [
+    {
+     "name": "Cam Skattebo",
+     "pid": "12481",
+     "pos": "RB",
+     "ros_per_week": 11.8,
+     "status": null,
+     "team": "NYG"
+    }
+   ],
+   "give": [
+    {
+     "name": "Jordan Mason",
+     "pid": "8408",
+     "pos": "RB",
+     "ros_per_week": 9.3,
+     "status": null,
+     "team": "MIN"
+    }
+   ],
+   "likelihood": "Possible",
+   "partner": "Gibbs me Nabers 😵‍💫",
+   "partner_roster_id": 4,
+   "summary": "Give Jordan Mason, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +2.2 pts/week for you, +0.0 for them.",
+   "their_gain_per_week": 0.0,
+   "value_ratio": 1.26,
+   "why_them": [
+    "Jordan Mason would start 0 of 2 weeks for them",
+    "Cam Skattebo only starts 0 of 2 weeks on their roster"
+   ],
+   "why_you": [
+    "Cam Skattebo would start 2 of 2 weeks for you",
+    "Jordan Mason starts only 0 of 2 weeks for you"
+   ],
+   "your_gain_per_week": 2.2
   },
   {
    "get": [
@@ -1726,7 +1680,7 @@
      "name": "Rico Dowdle",
      "pid": "7021",
      "pos": "RB",
-     "ros_per_week": 10.0,
+     "ros_per_week": 10.4,
      "status": null,
      "team": "PIT"
     }
@@ -1734,9 +1688,9 @@
    "likelihood": "Possible",
    "partner": "Glizzy Globbler ",
    "partner_roster_id": 2,
-   "summary": "Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +2.5 pts/week for you, +0.0 for them.",
+   "summary": "Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +2.0 pts/week for you, +0.0 for them.",
    "their_gain_per_week": 0.0,
-   "value_ratio": 1.25,
+   "value_ratio": 1.19,
    "why_them": [
     "Rico Dowdle would start 0 of 2 weeks for them",
     "Omarion Hampton only starts 0 of 2 weeks on their roster"
@@ -1745,17 +1699,64 @@
     "Omarion Hampton would start 2 of 2 weeks for you",
     "Rico Dowdle starts 2 of 2 weeks for you"
    ],
-   "your_gain_per_week": 2.5
+   "your_gain_per_week": 2.0
   },
   {
    "get": [
     {
-     "name": "Cam Skattebo",
-     "pid": "12481",
+     "name": "Carnell Tate",
+     "pid": "13279",
+     "pos": "WR",
+     "ros_per_week": 7.9,
+     "status": "Out",
+     "team": "TEN"
+    },
+    {
+     "name": "Saquon Barkley",
+     "pid": "4866",
      "pos": "RB",
-     "ros_per_week": 11.5,
+     "ros_per_week": 5.9,
+     "status": "Out",
+     "team": "PHI"
+    }
+   ],
+   "give": [
+    {
+     "name": "Rico Dowdle",
+     "pid": "7021",
+     "pos": "RB",
+     "ros_per_week": 10.4,
      "status": null,
-     "team": "NYG"
+     "team": "PIT"
+    }
+   ],
+   "likelihood": "Possible",
+   "partner": "Never Going Go Scottsdale",
+   "partner_roster_id": 6,
+   "summary": "Give Rico Dowdle, get Carnell Tate + Saquon Barkley from Never Going Go Scottsdale: +1.7 pts/week for you, -0.0 for them.",
+   "their_gain_per_week": -0.0,
+   "value_ratio": 1.32,
+   "why_them": [
+    "Rico Dowdle would start 2 of 2 weeks for them",
+    "Carnell Tate only starts 1 of 2 weeks on their roster",
+    "Saquon Barkley only starts 1 of 2 weeks on their roster"
+   ],
+   "why_you": [
+    "Carnell Tate would start 1 of 2 weeks for you",
+    "Saquon Barkley would start 1 of 2 weeks for you",
+    "Rico Dowdle starts 2 of 2 weeks for you"
+   ],
+   "your_gain_per_week": 1.7
+  },
+  {
+   "get": [
+    {
+     "name": "Carnell Tate",
+     "pid": "13279",
+     "pos": "WR",
+     "ros_per_week": 7.9,
+     "status": "Out",
+     "team": "TEN"
     }
    ],
    "give": [
@@ -1763,34 +1764,34 @@
      "name": "Jordan Mason",
      "pid": "8408",
      "pos": "RB",
-     "ros_per_week": 9.5,
+     "ros_per_week": 9.3,
      "status": null,
      "team": "MIN"
     }
    ],
    "likelihood": "Possible",
-   "partner": "Gibbs me Nabers 😵‍💫",
-   "partner_roster_id": 4,
-   "summary": "Give Jordan Mason, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.9 pts/week for you, +0.0 for them.",
+   "partner": "Never Going Go Scottsdale",
+   "partner_roster_id": 6,
+   "summary": "Give Jordan Mason, get Carnell Tate from Never Going Go Scottsdale: +1.7 pts/week for you, +0.0 for them.",
    "their_gain_per_week": 0.0,
-   "value_ratio": 1.21,
+   "value_ratio": 0.85,
    "why_them": [
-    "Jordan Mason would start 0 of 2 weeks for them",
-    "Cam Skattebo only starts 0 of 2 weeks on their roster"
+    "Jordan Mason would start 1 of 2 weeks for them",
+    "Carnell Tate only starts 1 of 2 weeks on their roster"
    ],
    "why_you": [
-    "Cam Skattebo would start 2 of 2 weeks for you",
-    "Jordan Mason starts only 1 of 2 weeks for you"
+    "Carnell Tate would start 1 of 2 weeks for you",
+    "Jordan Mason starts only 0 of 2 weeks for you"
    ],
-   "your_gain_per_week": 1.9
+   "your_gain_per_week": 1.7
   }
  ],
  "waivers": [
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 2.17,
-   "gain_window": 2.17,
+   "gain_this_week": 2.31,
+   "gain_window": 2.31,
    "name": "Caleb Douglas",
    "pid": "13296",
    "pos": "WR",
@@ -1806,13 +1807,13 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 2.14,
-   "gain_window": 2.14,
+   "gain_this_week": 2.22,
+   "gain_window": 2.22,
    "name": "Harrison Wallace III",
    "pid": "13670",
    "pos": "WR",
    "proj_by_week": {
-    "16": 11.74,
+    "16": 11.68,
     "17": 12.15
    },
    "status": null,
@@ -1823,13 +1824,13 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 1.38,
-   "gain_window": 1.38,
+   "gain_this_week": 1.61,
+   "gain_window": 1.61,
    "name": "Denzel Boston",
    "pid": "13346",
    "pos": "WR",
    "proj_by_week": {
-    "16": 10.98,
+    "16": 11.07,
     "17": 11.66
    },
    "status": null,
@@ -1840,87 +1841,104 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 1.36,
-   "gain_window": 1.36,
-   "name": "Fernando Mendoza",
-   "pid": "13269",
-   "pos": "QB",
-   "proj_by_week": {
-    "16": 19.21,
-    "17": 19.31
-   },
-   "status": null,
-   "stream": false,
-   "team": "LV",
-   "trending_adds_24h": 118832
-  },
-  {
-   "drop": "12491",
-   "drop_name": "Corey Kiner",
-   "gain_this_week": 1.18,
-   "gain_window": 1.18,
+   "gain_this_week": 1.28,
+   "gain_window": 1.28,
    "name": "Brenton Strange",
    "pid": "9480",
    "pos": "TE",
    "proj_by_week": {
-    "16": 10.78,
+    "16": 10.74,
     "17": 10.17
    },
    "status": null,
    "stream": false,
    "team": "JAX",
-   "trending_adds_24h": 10620
+   "trending_adds_24h": 18666
   },
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 0.96,
-   "gain_window": 0.96,
+   "gain_this_week": 0.86,
+   "gain_window": 0.86,
+   "name": "Fernando Mendoza",
+   "pid": "13269",
+   "pos": "QB",
+   "proj_by_week": {
+    "16": 18.71,
+    "17": 19.31
+   },
+   "status": null,
+   "stream": false,
+   "team": "LV",
+   "trending_adds_24h": 163568
+  },
+  {
+   "drop": "12491",
+   "drop_name": "Corey Kiner",
+   "gain_this_week": 0.71,
+   "gain_window": 0.71,
+   "name": "Elic Ayomanor",
+   "pid": "12499",
+   "pos": "WR",
+   "proj_by_week": {
+    "16": 10.17,
+    "17": 8.25
+   },
+   "status": null,
+   "stream": false,
+   "team": "TEN",
+   "trending_adds_24h": 169584
+  },
+  {
+   "drop": "12491",
+   "drop_name": "Corey Kiner",
+   "gain_this_week": 0.71,
+   "gain_window": 0.71,
+   "name": "Tyler Allgeier",
+   "pid": "8132",
+   "pos": "RB",
+   "proj_by_week": {
+    "16": 10.17,
+    "17": 9.73
+   },
+   "status": null,
+   "stream": false,
+   "team": "ARI",
+   "trending_adds_24h": 0
+  },
+  {
+   "drop": "12491",
+   "drop_name": "Corey Kiner",
+   "gain_this_week": 0.55,
+   "gain_window": 0.55,
+   "name": "Tre Tucker",
+   "pid": "10213",
+   "pos": "WR",
+   "proj_by_week": {
+    "16": 10.01,
+    "17": 10.07
+   },
+   "status": null,
+   "stream": false,
+   "team": "LV",
+   "trending_adds_24h": 18774
+  },
+  {
+   "drop": "12491",
+   "drop_name": "Corey Kiner",
+   "gain_this_week": 0.48,
+   "gain_window": 0.48,
    "name": "Cam Ward",
    "pid": "12522",
    "pos": "QB",
    "proj_by_week": {
-    "16": 18.81,
+    "16": 18.33,
     "17": 14.83
    },
    "status": null,
    "stream": false,
    "team": "TEN",
    "trending_adds_24h": 0
-  },
-  {
-   "drop": "12491",
-   "drop_name": "Corey Kiner",
-   "gain_this_week": 0.84,
-   "gain_window": 0.84,
-   "name": "Tre Tucker",
-   "pid": "10213",
-   "pos": "WR",
-   "proj_by_week": {
-    "16": 10.44,
-    "17": 10.07
-   },
-   "status": null,
-   "stream": false,
-   "team": "LV",
-   "trending_adds_24h": 12456
-  },
-  {
-   "drop": "12491",
-   "drop_name": "Corey Kiner",
-   "gain_this_week": 0.69,
-   "gain_window": 0.69,
-   "name": "Elic Ayomanor",
-   "pid": "12499",
-   "pos": "WR",
-   "proj_by_week": {
-    "16": 10.29,
-    "17": 8.25
-   },
-   "status": null,
-   "stream": false,
-   "team": "TEN",
-   "trending_adds_24h": 120380
   },
   {
    "drop": "12491",
@@ -1942,35 +1960,35 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 0.08,
-   "gain_window": 0.08,
-   "name": "Spencer Rattler",
-   "pid": "11562",
-   "pos": "QB",
-   "proj_by_week": {
-    "16": 17.93,
-    "17": 14.58
-   },
-   "status": null,
-   "stream": false,
-   "team": "NO",
-   "trending_adds_24h": 32264
-  },
-  {
-   "drop": "12491",
-   "drop_name": "Corey Kiner",
-   "gain_this_week": 0.06,
-   "gain_window": 0.06,
+   "gain_this_week": 0.22,
+   "gain_window": 0.22,
    "name": "Jakobi Meyers",
    "pid": "5947",
    "pos": "WR",
    "proj_by_week": {
-    "16": 9.66,
+    "16": 9.68,
     "17": 9.1
    },
    "status": null,
    "stream": false,
    "team": "JAX",
+   "trending_adds_24h": 0
+  },
+  {
+   "drop": "12491",
+   "drop_name": "Corey Kiner",
+   "gain_this_week": 0.13,
+   "gain_window": 0.13,
+   "name": "Jawhar Jordan",
+   "pid": "11588",
+   "pos": "RB",
+   "proj_by_week": {
+    "16": 9.59,
+    "17": 9.31
+   },
+   "status": null,
+   "stream": false,
+   "team": "HOU",
    "trending_adds_24h": 0
   }
  ],
