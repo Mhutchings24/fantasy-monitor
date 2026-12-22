@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 15
+- [Mon Dec 21 · PM](2026/week-15/2026-12-21-pm.md) — No moves tonight. If Wk 16 counts: Wilson $25–35 (drop Kiner; Mixon now a risk), Mendoza $5–10 (drop Tyson), HOU D/ST. New: Adams may return Fri; activate to bench (drop Mason). St. Brown improving, lean Goff.
 - [Mon Dec 21 · Game day 4:51 PM](2026/week-15/2026-12-21-gameday-1651.md) — No changes needed: all Week 15 starters have played. Tonight's NE @ KC game only has Kiner, who's on your bench. Week 16 plan unchanged.
 - [Mon Dec 21 · AM](2026/week-15/2026-12-21-am.md) — Week 15 is locked (~111 pts, ~50–55%). If Wk 16 counts: claim Emanuel Wilson $25–35 (drop Kiner), Mendoza $5–10 (drop Tyson), HOU D/ST. St. Brown's ribs are a worry for Goff. Dowdle over Judkins at RB2; set lineup by Fri Dec 25, 11 AM MT.
 - [Sun Dec 20 · PM](2026/week-15/2026-12-20-pm.md) — No moves tonight: keep Goff and Bates (lock 6:20 PM MT). ~94 pts banked, ~117 projected, ~60%. Evans up to ~55% for Wk 16. Set the Wk 16 lineup by Fri Dec 25, 11 AM MT.
