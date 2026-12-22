@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-22T09:00:31Z UTC
+Week 16 · record 3-11 · updated 2026-12-22T09:02:54Z UTC
 
 ## Lineup check
 Current lineup projects **84.6**, best possible **104.4**.
@@ -18,14 +18,14 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 |---|---|---|---|---|---|---|
 | Caleb Douglas | WR | MIA | Corey Kiner | +2.2 | +2.2 | 0 |
 | Harrison Wallace III | WR | ARI | Corey Kiner | +2.1 | +2.1 | 0 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +1.5 | +1.5 | 116,344 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +1.5 | +1.5 | 117,168 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.4 | +1.4 | 0 |
-| Brenton Strange | TE | JAX | Corey Kiner | +1.2 | +1.2 | 10,224 |
+| Brenton Strange | TE | JAX | Corey Kiner | +1.2 | +1.2 | 10,377 |
 | Cam Ward | QB | TEN | Corey Kiner | +1.1 | +1.1 | 0 |
-| Tre Tucker | WR | LV | Corey Kiner | +0.8 | +0.8 | 12,102 |
-| Elic Ayomanor | WR | TEN | Corey Kiner | +0.7 | +0.7 | 117,896 |
+| Tre Tucker | WR | LV | Corey Kiner | +0.8 | +0.8 | 12,216 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +0.7 | +0.7 | 118,688 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.4 | +0.4 | 0 |
-| Spencer Rattler | QB | NO | Corey Kiner | +0.2 | +0.2 | 31,328 |
+| Spencer Rattler | QB | NO | Corey Kiner | +0.2 | +0.2 | 31,576 |
 | Jakobi Meyers | WR | JAX | Corey Kiner | +0.1 | +0.1 | 0 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+2.5 pts this week)
