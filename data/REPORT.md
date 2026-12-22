@@ -1,82 +1,78 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-22T02:44:47Z UTC
+Week 16 · record 3-11 · updated 2026-12-22T08:40:20Z UTC
 
 ## Lineup check
-Current lineup projects **84.7**, best possible **103.6**.
+Current lineup projects **84.6**, best possible **104.4**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Jordan Mason (RB, MIN) (9.9) over Quinshon Judkins (RB, CLE) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (10.2) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.6) over Quinshon Judkins (RB, CLE) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
 
-Gain = extra projected starting points over weeks 15–17 after the swap.
+Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Tyler Allgeier | RB | ARI | Corey Kiner | +4.0 | +4.0 | 0 |
-| Cam Ward | QB | TEN | Corey Kiner | +3.7 | +3.2 | 0 |
-| Baker Mayfield | QB | TB | Corey Kiner | +2.9 | +2.9 | 0 |
-| Geno Smith | QB | NYJ | Corey Kiner | +2.6 | +2.6 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +2.1 | +1.8 | 0 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +1.9 | +0.6 | 83,192 |
-| Anthony Richardson Sr. | QB | IND | Corey Kiner | +1.8 | +1.8 | 0 |
-| Matthew Stafford | QB | LAR | Corey Kiner | +1.8 | +1.8 | 0 |
-| Sam Darnold | QB | SEA | Corey Kiner | +1.4 | +1.4 | 0 |
-| Bo Nix | QB | DEN | Corey Kiner | +1.3 | +1.3 | 0 |
-| Omar Cooper Jr. | WR | NYJ | Corey Kiner | +1.3 | +1.3 | 0 |
-| Harrison Wallace III | WR | ARI | Corey Kiner | +1.2 | +0.8 | 0 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +2.2 | +2.2 | 0 |
+| Harrison Wallace III | WR | ARI | Corey Kiner | +2.1 | +2.1 | 0 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +1.5 | +1.5 | 114,408 |
+| Denzel Boston | WR | CLE | Corey Kiner | +1.4 | +1.4 | 0 |
+| Brenton Strange | TE | JAX | Corey Kiner | +1.2 | +1.2 | 9,981 |
+| Cam Ward | QB | TEN | Corey Kiner | +1.1 | +1.1 | 0 |
+| Tre Tucker | WR | LV | Corey Kiner | +0.8 | +0.8 | 11,760 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +0.7 | +0.7 | 116,000 |
+| Justin Herbert | QB | LAC | Corey Kiner | +0.4 | +0.4 | 0 |
+| Spencer Rattler | QB | NO | Corey Kiner | +0.2 | +0.2 | 30,800 |
+| Jakobi Meyers | WR | JAX | Corey Kiner | +0.1 | +0.1 | 0 |
 
-**DEF stream this week:** add NYJ D/ST for LAR D/ST (+1.9 pts this week)
+**DEF stream this week:** add HOU D/ST for LAR D/ST (+2.5 pts this week)
 
-**K stream this week:** add Trey Smack for Jake Bates (+1.1 pts this week)
-
-## This week's matchup
-vs **Never Going Go Scottsdale** (7-7): you **84.7** – 93.8 projected · win chance **40%**
+**K stream this week:** add Matt Gay for Jake Bates (+0.7 pts this week)
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 5 | 125.1 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 139.2 | — |
-| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.0 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 4 | 130.1 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 133.2 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 139.6 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 116.9 | — |
-| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 113.0 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 120.7 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 110.4 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 4 | 128.1 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 139.6 | — |
+| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 8 | 115.5 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 127.5 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 132.0 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 136.7 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 115.8 | — |
+| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 108.8 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 121.1 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 110.9 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Likely** · Give Stefon Diggs + Jordan Mason, get George Pickens from Never Going Go Scottsdale: +2.0 pts/week for you, +0.3 for them.
-- **Likely** · Give Jordan Mason + Jordyn Tyson, get DeVonta Smith from Never Going Go Scottsdale: +2.0 pts/week for you, +0.3 for them.
-- **Possible** · Give Rico Dowdle, get Travis Etienne Jr. from I’m stuck Step Burrow: +2.8 pts/week for you, +0.0 for them.
-- **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +2.7 pts/week for you, +0.0 for them.
-- **Possible** · Give Jordan Mason, get Travis Etienne Jr. from I’m stuck Step Burrow: +2.5 pts/week for you, +0.0 for them.
-- **Possible** · Give Jordan Mason, get Omarion Hampton from Glizzy Globbler : +2.4 pts/week for you, +0.0 for them.
-- **Possible** · Give Rico Dowdle, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +2.0 pts/week for you, +0.0 for them.
-- **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +1.8 pts/week for you, -0.3 for them.
+- **Likely** · Give Rico Dowdle + Keenan Allen, get DeVonta Smith from Never Going Go Scottsdale: +1.9 pts/week for you, +0.4 for them.
+- **Likely** · Give Stefon Diggs + Rico Dowdle, get Luther Burden III from Never Going Go Scottsdale: +1.9 pts/week for you, +0.4 for them.
+- **Possible** · Give Rico Dowdle, get Travis Etienne Jr. from I’m stuck Step Burrow: +3.3 pts/week for you, +0.0 for them.
+- **Possible** · Give Jordan Mason + Jordyn Tyson, get Pat Bryant from DeshaunDontTouchdownThere: +3.1 pts/week for you, -0.3 for them.
+- **Possible** · Give Jordan Mason + Keenan Allen, get Pat Bryant from DeshaunDontTouchdownThere: +3.1 pts/week for you, -0.3 for them.
+- **Possible** · Give Jordan Mason, get Omarion Hampton from Glizzy Globbler : +2.8 pts/week for you, +0.0 for them.
+- **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +2.5 pts/week for you, +0.0 for them.
+- **Possible** · Give Jordan Mason, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.9 pts/week for you, +0.0 for them.
 
 ## Roster
-| Player | Pos | Team | Spot | Status | Wk 15 | Wk 16 | Wk 17 |
-|---|---|---|---|---|---|---|---|
-| LAR D/ST | DEF | LAR | starter |  | 6.1 | 6.0 | 6.8 |
-| Jake Bates | K | DET | starter |  | 7.7 | 9.4 | 7.3 |
-| Jared Goff | QB | DET | starter |  | 15.4 | 17.8 | 19.6 |
-| Josh Jacobs | RB | GB | starter | Questionable | 14.9 | 15.5 | 15.0 |
-| Quinshon Judkins | RB | CLE | starter | Out | 0.0 | 5.5 | 7.2 |
-| George Kittle | TE | SF | starter |  | 14.6 | 13.4 | 14.9 |
-| DJ Moore | WR | BUF | starter |  | 14.0 | 13.7 | 15.7 |
-| Stefon Diggs | WR | WAS | starter |  | 11.9 | 11.4 | 12.5 |
-| Mike Evans | WR | SF | starter | Out | 0.0 | 13.0 | 15.8 |
-| Jordan Mason | RB | MIN | bench |  | 9.9 | 9.6 | 9.5 |
-| Rico Dowdle | RB | PIT | bench |  | 9.0 | 10.2 | 9.7 |
-| Corey Kiner | RB | NE | bench |  | 2.7 | 2.0 | 1.9 |
-| Keenan Allen | WR | SF | bench |  | 8.5 | 9.5 | 7.0 |
-| Jordyn Tyson | WR | NO | bench |  | 8.3 | 8.5 | 8.5 |
-| Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 | 0.0 |
+| Player | Pos | Team | Spot | Status | Wk 16 | Wk 17 |
+|---|---|---|---|---|---|---|
+| LAR D/ST | DEF | LAR | starter |  | 6.0 | 6.8 |
+| Jake Bates | K | DET | starter |  | 9.4 | 7.3 |
+| Jared Goff | QB | DET | starter |  | 17.8 | 19.6 |
+| Josh Jacobs | RB | GB | starter | Questionable | 13.2 | 15.0 |
+| Quinshon Judkins | RB | CLE | starter | Out | 0.0 | 7.2 |
+| George Kittle | TE | SF | starter |  | 13.4 | 14.9 |
+| DJ Moore | WR | BUF | starter |  | 13.5 | 15.7 |
+| Stefon Diggs | WR | WAS | starter |  | 11.4 | 12.5 |
+| Mike Evans | WR | SF | starter | Out | 0.0 | 15.8 |
+| Rico Dowdle | RB | PIT | bench |  | 10.2 | 9.7 |
+| Jordan Mason | RB | MIN | bench |  | 9.6 | 9.5 |
+| Corey Kiner | RB | NE | bench |  | 2.1 | 1.9 |
+| Keenan Allen | WR | SF | bench |  | 9.5 | 7.0 |
+| Jordyn Tyson | WR | NO | bench |  | 8.7 | 8.5 |
+| Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 |
