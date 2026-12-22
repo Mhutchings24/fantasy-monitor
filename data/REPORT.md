@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-22T09:05:34Z UTC
+Week 16 · record 3-11 · updated 2026-12-22T09:10:37Z UTC
 
 ## Lineup check
 Current lineup projects **84.6**, best possible **104.4**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Rico Dowdle (RB, PIT) (10.2) over Quinshon Judkins (RB, CLE) (0.0)
-- 🔁 Start Jordan Mason (RB, MIN) (9.6) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (10.2) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.6) over Quinshon Judkins (RB, CLE) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
