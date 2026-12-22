@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-22T16:13:32Z UTC
+Week 16 · record 3-11 · updated 2026-12-22T16:18:36Z UTC
 
 ## Lineup check
 Current lineup projects **85.3**, best possible **105.9**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Rico Dowdle (RB, PIT) (11.2) over Quinshon Judkins (RB, CLE) (0.0)
-- 🔁 Start Keenan Allen (WR, SF) (9.5) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (11.2) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Keenan Allen (WR, SF) (9.5) over Quinshon Judkins (RB, CLE) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -18,12 +18,12 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 |---|---|---|---|---|---|---|
 | Caleb Douglas | WR | MIA | Corey Kiner | +2.3 | +2.3 | 0 |
 | Harrison Wallace III | WR | ARI | Corey Kiner | +2.2 | +2.2 | 0 |
-| Denzel Boston | WR | CLE | Corey Kiner | +1.6 | +1.6 | 0 |
-| Brenton Strange | TE | JAX | Corey Kiner | +1.3 | +1.3 | 23,148 |
-| Elic Ayomanor | WR | TEN | Corey Kiner | +0.7 | +0.7 | 200,252 |
+| Denzel Boston | WR | CLE | Corey Kiner | +1.5 | +1.5 | 0 |
+| Brenton Strange | TE | JAX | Corey Kiner | +1.3 | +1.3 | 23,562 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +0.7 | +0.7 | 204,340 |
 | Tyler Allgeier | RB | ARI | Corey Kiner | +0.7 | +0.7 | 0 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +0.6 | +0.6 | 188,336 |
-| Tre Tucker | WR | LV | Corey Kiner | +0.6 | +0.6 | 20,772 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +0.6 | +0.6 | 191,712 |
+| Tre Tucker | WR | LV | Corey Kiner | +0.6 | +0.6 | 21,054 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.2 | +0.2 | 0 |
 | Jakobi Meyers | WR | JAX | Corey Kiner | +0.2 | +0.2 | 0 |
 | Jawhar Jordan | RB | HOU | Corey Kiner | +0.1 | +0.1 | 0 |
