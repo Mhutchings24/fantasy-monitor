@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 15 · record 3-11 · updated 2026-12-22T02:39:44Z UTC
+Week 15 · record 3-11 · updated 2026-12-22T02:44:47Z UTC
 
 ## Lineup check
 Current lineup projects **84.7**, best possible **103.6**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Jordan Mason (RB, MIN) (9.9) over Mike Evans (WR, SF) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.9) over Quinshon Judkins (RB, CLE) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -43,7 +43,7 @@ vs **Never Going Go Scottsdale** (7-7): you **84.7** – 93.8 projected · win c
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 139.2 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.0 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 4 | 130.1 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 133.3 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 133.2 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 139.6 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 116.9 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 113.0 | — |

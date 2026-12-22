@@ -1,5 +1,5 @@
 {
- "content_hash": "261a8a6ba815918ceb2be998da283f4586cef2f2",
+ "content_hash": "7c94b0616677ab3e748c724c37de917093f3f6c4",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -835,7 +835,7 @@
    "team": "BAL"
   }
  ],
- "generated_at": "2026-12-22T02:39:44Z",
+ "generated_at": "2026-12-22T02:44:47Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -937,14 +937,14 @@
   "source": "matchup week 15",
   "swaps": [
    {
-    "bench": "2216",
+    "bench": "12512",
     "start": "8408",
-    "text": "Start Jordan Mason (RB, MIN) (9.9) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Jordan Mason (RB, MIN) (9.9) over Quinshon Judkins (RB, CLE) (0.0)"
    },
    {
-    "bench": "12512",
+    "bench": "2216",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Quinshon Judkins (RB, CLE) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (9.0) over Mike Evans (WR, SF) (0.0)"
    }
   ],
   "week": 15
@@ -1055,7 +1055,7 @@
     "proj_by_week": {
      "15": 119.48,
      "16": 123.9,
-     "17": 132.02
+     "17": 131.99
     },
     "rank": 1,
     "roster_id": 4,
@@ -1109,7 +1109,7 @@
     "proj_by_week": {
      "15": 135.49,
      "16": 127.72,
-     "17": 127.19
+     "17": 127.16
     },
     "rank": 4,
     "roster_id": 9,
@@ -1123,11 +1123,11 @@
     "pa": 1683.38,
     "pf": 1664.6,
     "power_rank": 3,
-    "proj_avg": 133.3,
+    "proj_avg": 133.2,
     "proj_by_week": {
      "15": 135.86,
      "16": 133.8,
-     "17": 130.16
+     "17": 130.08
     },
     "rank": 5,
     "roster_id": 8,
@@ -1181,7 +1181,7 @@
     "proj_by_week": {
      "15": 101.51,
      "16": 116.35,
-     "17": 121.17
+     "17": 121.18
     },
     "rank": 8,
     "roster_id": 1,
