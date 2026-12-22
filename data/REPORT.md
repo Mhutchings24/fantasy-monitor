@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-22T22:03:35Z UTC
+Week 16 · record 3-11 · updated 2026-12-22T22:08:39Z UTC
 
 ## Lineup check
 Current lineup projects **85.5**, best possible **105.8**.
@@ -16,15 +16,15 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Fernando Mendoza | QB | LV | Corey Kiner | +3.8 | +1.1 | 273,528 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +2.5 | +2.5 | 21,104 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +3.8 | +1.1 | 276,984 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +2.5 | +2.5 | 21,376 |
 | Harrison Wallace III | WR | ARI | Corey Kiner | +2.3 | +2.3 | 0 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.6 | +1.6 | 0 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.5 | +0.0 | 0 |
-| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 37,440 |
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.1 | +1.1 | 294,500 |
+| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 37,935 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.1 | +1.1 | 298,016 |
 | Tyler Allgeier | RB | ARI | Corey Kiner | +0.7 | +0.7 | 0 |
-| Tre Tucker | WR | LV | Corey Kiner | +0.6 | +0.6 | 28,260 |
+| Tre Tucker | WR | LV | Corey Kiner | +0.6 | +0.6 | 28,572 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.5 | +0.5 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.2 | +0.2 | 0 |
 | Jawhar Jordan | RB | HOU | Corey Kiner | +0.2 | +0.2 | 0 |
@@ -56,8 +56,8 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +1.9 pts/week for you, +0.0 for them.
 - **Possible** · Give Jordan Mason, get Cam Skattebo from Gibbs me Nabers 😵‍💫: +1.8 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +1.6 pts/week for you, -0.3 for them.
-- **Possible** · Give Jordan Mason, get Harold Fannin Jr. from I’m stuck Step Burrow: +1.5 pts/week for you, -0.4 for them.
 - **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.3 pts/week for you, -0.3 for them.
+- **Possible** · Give Stefon Diggs + Keenan Allen, get DeVonta Smith from Never Going Go Scottsdale: +1.1 pts/week for you, -0.3 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 16 | Wk 17 |
