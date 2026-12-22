@@ -1,5 +1,5 @@
 {
- "content_hash": "9a07d7f184cffda4aadfc611a35c3912612664c4",
+ "content_hash": "3f0219e2d8603061f2b91307d5c3b09920c7287d",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -349,15 +349,6 @@
    "team": "BUF"
   },
   {
-   "adds_24h": 39690,
-   "name": "Jason Myers",
-   "pos": "K",
-   "proj_4wk": 16.8,
-   "proj_this_week": 8.37,
-   "status": null,
-   "team": "SEA"
-  },
-  {
    "adds_24h": 23224,
    "name": "Chase McLaughlin",
    "pos": "K",
@@ -365,6 +356,15 @@
    "proj_this_week": 9.02,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 39690,
+   "name": "Jason Myers",
+   "pos": "K",
+   "proj_4wk": 16.8,
+   "proj_this_week": 8.37,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 72051,
@@ -835,7 +835,7 @@
    "team": "LAR"
   }
  ],
- "generated_at": "2026-12-22T21:48:26Z",
+ "generated_at": "2026-12-22T21:53:30Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -937,14 +937,14 @@
   "source": "matchup week 16",
   "swaps": [
    {
-    "bench": "12512",
+    "bench": "2216",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (10.9) over Quinshon Judkins (RB, CLE) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (10.9) over Mike Evans (WR, SF) (0.0)"
    },
    {
-    "bench": "2216",
+    "bench": "12512",
     "start": "1479",
-    "text": "Start Keenan Allen (WR, SF) (9.4) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Keenan Allen (WR, SF) (9.4) over Quinshon Judkins (RB, CLE) (0.0)"
    }
   ],
   "week": 16
