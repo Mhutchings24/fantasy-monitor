@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-22T09:25:46Z UTC
+Week 16 · record 3-11 · updated 2026-12-22T09:30:49Z UTC
 
 ## Lineup check
-Current lineup projects **84.6**, best possible **104.4**.
+Current lineup projects **84.8**, best possible **104.5**.
 
 - ⚠️ Quinshon Judkins (RB, CLE) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Rico Dowdle (RB, PIT) (10.2) over Quinshon Judkins (RB, CLE) (0.0)
-- 🔁 Start Jordan Mason (RB, MIN) (9.6) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (10.2) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Jordan Mason (RB, MIN) (9.6) over Quinshon Judkins (RB, CLE) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -18,14 +18,14 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 |---|---|---|---|---|---|---|
 | Caleb Douglas | WR | MIA | Corey Kiner | +2.2 | +2.2 | 0 |
 | Harrison Wallace III | WR | ARI | Corey Kiner | +2.1 | +2.1 | 0 |
-| Fernando Mendoza | QB | LV | Corey Kiner | +1.5 | +1.5 | 118,832 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.4 | +1.4 | 0 |
+| Fernando Mendoza | QB | LV | Corey Kiner | +1.4 | +1.4 | 118,832 |
 | Brenton Strange | TE | JAX | Corey Kiner | +1.2 | +1.2 | 10,620 |
-| Cam Ward | QB | TEN | Corey Kiner | +1.1 | +1.1 | 0 |
+| Cam Ward | QB | TEN | Corey Kiner | +1.0 | +1.0 | 0 |
 | Tre Tucker | WR | LV | Corey Kiner | +0.8 | +0.8 | 12,456 |
 | Elic Ayomanor | WR | TEN | Corey Kiner | +0.7 | +0.7 | 120,380 |
-| Justin Herbert | QB | LAC | Corey Kiner | +0.4 | +0.4 | 0 |
-| Spencer Rattler | QB | NO | Corey Kiner | +0.2 | +0.2 | 32,264 |
+| Justin Herbert | QB | LAC | Corey Kiner | +0.3 | +0.3 | 0 |
+| Spencer Rattler | QB | NO | Corey Kiner | +0.1 | +0.1 | 32,264 |
 | Jakobi Meyers | WR | JAX | Corey Kiner | +0.1 | +0.1 | 0 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+2.5 pts this week)
@@ -35,16 +35,16 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 4 | 128.1 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 4 | 128.2 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 1 | 139.6 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 8 | 115.5 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 127.5 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 132.0 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 136.7 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 115.8 | — |
-| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 108.8 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 121.1 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 110.9 | — |
+| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 108.9 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 121.2 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 111.0 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -63,7 +63,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 |---|---|---|---|---|---|---|
 | LAR D/ST | DEF | LAR | starter |  | 6.0 | 6.8 |
 | Jake Bates | K | DET | starter |  | 9.4 | 7.3 |
-| Jared Goff | QB | DET | starter |  | 17.8 | 19.6 |
+| Jared Goff | QB | DET | starter |  | 17.9 | 19.6 |
 | Josh Jacobs | RB | GB | starter | Questionable | 13.2 | 15.0 |
 | Quinshon Judkins | RB | CLE | starter | Out | 0.0 | 7.2 |
 | George Kittle | TE | SF | starter |  | 13.4 | 14.9 |
