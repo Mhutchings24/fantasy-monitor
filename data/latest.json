@@ -1,5 +1,5 @@
 {
- "content_hash": "f225234dd9b57348d42a2590ce420dbcdd704805",
+ "content_hash": "f8ad6904200e09c6d2d0550a9a489159f4b80b97",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -340,15 +340,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 44840,
-   "name": "Chase McLaughlin",
-   "pos": "K",
-   "proj_4wk": 16.8,
-   "proj_this_week": 9.02,
-   "status": null,
-   "team": "TB"
-  },
-  {
    "adds_24h": 71500,
    "name": "Jason Myers",
    "pos": "K",
@@ -356,6 +347,15 @@
    "proj_this_week": 8.37,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 44840,
+   "name": "Chase McLaughlin",
+   "pos": "K",
+   "proj_4wk": 16.8,
+   "proj_this_week": 9.02,
+   "status": null,
+   "team": "TB"
   },
   {
    "adds_24h": 121492,
@@ -817,7 +817,7 @@
    "team": "GB"
   }
  ],
- "generated_at": "2026-12-23T16:31:03Z",
+ "generated_at": "2026-12-23T16:36:05Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
