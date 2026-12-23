@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-23T21:41:36Z UTC
+Week 16 · record 3-11 · updated 2026-12-23T21:46:38Z UTC
 
 ## Lineup check
 Current lineup projects **100.4**, best possible **106.5**.
@@ -13,13 +13,13 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Caleb Douglas | WR | MIA | Corey Kiner | +2.4 | +2.4 | 63,736 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +2.4 | +2.4 | 64,680 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.4 | +0.0 | 0 |
-| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 87,903 |
+| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 89,046 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.1 | +1.1 | 0 |
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.0 | +1.0 | 400,136 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.0 | +1.0 | 402,364 |
 | Tyler Allgeier | RB | ARI | Corey Kiner | +0.6 | +0.6 | 0 |
-| Tre Tucker | WR | LV | Corey Kiner | +0.5 | +0.5 | 42,018 |
+| Tre Tucker | WR | LV | Corey Kiner | +0.5 | +0.5 | 42,456 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.3 | +0.3 | 0 |
 | Jawhar Jordan | RB | HOU | Corey Kiner | +0.1 | +0.1 | 0 |
@@ -48,8 +48,8 @@ vs **Bradsbaconisundercooked** (6-8): you **100.4** – 101.0 projected · win c
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Likely** · Give Stefon Diggs + Rico Dowdle, get Luther Burden III from Never Going Go Scottsdale: +1.5 pts/week for you, +0.3 for them.
-- **Likely** · Give Rico Dowdle + Jordyn Tyson, get Luther Burden III from Never Going Go Scottsdale: +1.5 pts/week for you, +0.3 for them.
+- **Likely** · Give Stefon Diggs + Rico Dowdle, get Luther Burden III from Never Going Go Scottsdale: +1.5 pts/week for you, +0.4 for them.
+- **Likely** · Give Rico Dowdle + Jordyn Tyson, get Luther Burden III from Never Going Go Scottsdale: +1.5 pts/week for you, +0.4 for them.
 - **Possible** · Give Rico Dowdle, get Bhayshul Tuten from I’m stuck Step Burrow: +2.6 pts/week for you, -0.3 for them.
 - **Possible** · Give Stefon Diggs, get Pat Bryant from DeshaunDontTouchdownThere: +2.6 pts/week for you, +0.0 for them.
 - **Possible** · Give Stefon Diggs + Jordan Mason, get Pat Bryant from DeshaunDontTouchdownThere: +2.6 pts/week for you, +0.0 for them.
