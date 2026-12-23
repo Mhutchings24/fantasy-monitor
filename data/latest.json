@@ -1,5 +1,5 @@
 {
- "content_hash": "fc27b425cb574c6a3147afed6ee2010f0353fc6b",
+ "content_hash": "6415498c89faf9374fad0236206c8654331c4f75",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -331,15 +331,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 55408,
-   "name": "Chase McLaughlin",
-   "pos": "K",
-   "proj_4wk": 16.8,
-   "proj_this_week": 9.02,
-   "status": null,
-   "team": "TB"
-  },
-  {
    "adds_24h": 80215,
    "name": "Jason Myers",
    "pos": "K",
@@ -347,6 +338,15 @@
    "proj_this_week": 8.37,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 55408,
+   "name": "Chase McLaughlin",
+   "pos": "K",
+   "proj_4wk": 16.8,
+   "proj_this_week": 9.02,
+   "status": null,
+   "team": "TB"
   },
   {
    "adds_24h": 0,
@@ -394,15 +394,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 0,
-   "name": "Mike Gesicki",
-   "pos": "TE",
-   "proj_4wk": 16.3,
-   "proj_this_week": 8.0,
-   "status": null,
-   "team": "CIN"
-  },
-  {
    "adds_24h": 34326,
    "name": "Hunter Henry",
    "pos": "TE",
@@ -410,6 +401,15 @@
    "proj_this_week": 8.56,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Mike Gesicki",
+   "pos": "TE",
+   "proj_4wk": 16.3,
+   "proj_this_week": 8.0,
+   "status": null,
+   "team": "CIN"
   },
   {
    "adds_24h": 0,
@@ -575,21 +575,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Jake Moody",
-   "pos": "K",
-   "proj_4wk": 14.6,
-   "proj_this_week": 6.88,
-   "status": null,
-   "team": "ATL"
-  },
-  {
-   "adds_24h": 0,
    "name": "AJ Barner",
    "pos": "TE",
    "proj_4wk": 14.6,
    "proj_this_week": 6.93,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jake Moody",
+   "pos": "K",
+   "proj_4wk": 14.6,
+   "proj_this_week": 6.88,
+   "status": null,
+   "team": "ATL"
   },
   {
    "adds_24h": 0,
@@ -808,7 +808,7 @@
    "team": "GB"
   }
  ],
- "generated_at": "2026-12-23T21:56:44Z",
+ "generated_at": "2026-12-23T22:01:47Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
