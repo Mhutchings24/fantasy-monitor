@@ -1,5 +1,5 @@
 {
- "content_hash": "7e0c44e8dba5b8b0043be52e4b607a3dd4f7be22",
+ "content_hash": "c14637e53d101d2ed11bdd59b135e89c97bb9b84",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -394,15 +394,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 33714,
-   "name": "Hunter Henry",
-   "pos": "TE",
-   "proj_4wk": 16.3,
-   "proj_this_week": 8.56,
-   "status": null,
-   "team": "NE"
-  },
-  {
    "adds_24h": 0,
    "name": "Mike Gesicki",
    "pos": "TE",
@@ -410,6 +401,15 @@
    "proj_this_week": 8.0,
    "status": null,
    "team": "CIN"
+  },
+  {
+   "adds_24h": 33714,
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "proj_4wk": 16.3,
+   "proj_this_week": 8.56,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -566,21 +566,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Jake Moody",
-   "pos": "K",
-   "proj_4wk": 14.6,
-   "proj_this_week": 6.88,
-   "status": null,
-   "team": "ATL"
-  },
-  {
-   "adds_24h": 0,
    "name": "AJ Barner",
    "pos": "TE",
    "proj_4wk": 14.6,
    "proj_this_week": 6.93,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jake Moody",
+   "pos": "K",
+   "proj_4wk": 14.6,
+   "proj_this_week": 6.88,
+   "status": null,
+   "team": "ATL"
   },
   {
    "adds_24h": 0,
@@ -817,7 +817,7 @@
    "team": "GB"
   }
  ],
- "generated_at": "2026-12-23T21:36:33Z",
+ "generated_at": "2026-12-23T21:41:36Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
