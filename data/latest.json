@@ -1,5 +1,5 @@
 {
- "content_hash": "95cd635a0e54fea4e5f356595dd326ce1e694177",
+ "content_hash": "3d8672adb77998aead746e9123d08918a9551bad",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -80,21 +80,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Bo Nix",
-   "pos": "QB",
-   "proj_4wk": 31.1,
-   "proj_this_week": 16.12,
-   "status": null,
-   "team": "DEN"
-  },
-  {
-   "adds_24h": 0,
    "name": "Malik Willis",
    "pos": "QB",
    "proj_4wk": 31.1,
    "proj_this_week": 16.98,
    "status": null,
    "team": "MIA"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Bo Nix",
+   "pos": "QB",
+   "proj_4wk": 31.1,
+   "proj_this_week": 16.12,
+   "status": null,
+   "team": "DEN"
   },
   {
    "adds_24h": 0,
@@ -349,15 +349,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 46060,
-   "name": "Jason Myers",
-   "pos": "K",
-   "proj_4wk": 16.8,
-   "proj_this_week": 8.37,
-   "status": null,
-   "team": "SEA"
-  },
-  {
    "adds_24h": 26272,
    "name": "Chase McLaughlin",
    "pos": "K",
@@ -365,6 +356,15 @@
    "proj_this_week": 9.02,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 46060,
+   "name": "Jason Myers",
+   "pos": "K",
+   "proj_4wk": 16.8,
+   "proj_this_week": 8.37,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 89068,
@@ -413,21 +413,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Mike Gesicki",
-   "pos": "TE",
-   "proj_4wk": 16.3,
-   "proj_this_week": 8.0,
-   "status": null,
-   "team": "CIN"
-  },
-  {
-   "adds_24h": 0,
    "name": "Romeo Doubs",
    "pos": "WR",
    "proj_4wk": 16.3,
    "proj_this_week": 8.49,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Mike Gesicki",
+   "pos": "TE",
+   "proj_4wk": 16.3,
+   "proj_this_week": 8.0,
+   "status": null,
+   "team": "CIN"
   },
   {
    "adds_24h": 0,
@@ -646,15 +646,6 @@
    "team": "WAS"
   },
   {
-   "adds_24h": 0,
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "proj_4wk": 14.3,
-   "proj_this_week": 7.02,
-   "status": null,
-   "team": "HOU"
-  },
-  {
    "adds_24h": 43635,
    "name": "Audric Estime",
    "pos": "RB",
@@ -662,6 +653,15 @@
    "proj_this_week": 7.77,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "proj_4wk": 14.3,
+   "proj_this_week": 7.02,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -710,21 +710,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Greg Dulcich",
-   "pos": "TE",
-   "proj_4wk": 13.8,
-   "proj_this_week": 7.43,
-   "status": null,
-   "team": "MIA"
-  },
-  {
-   "adds_24h": 0,
    "name": "Keon Coleman",
    "pos": "WR",
    "proj_4wk": 13.8,
    "proj_this_week": 6.5,
    "status": null,
    "team": "BUF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Greg Dulcich",
+   "pos": "TE",
+   "proj_4wk": 13.8,
+   "proj_this_week": 7.43,
+   "status": null,
+   "team": "MIA"
   },
   {
    "adds_24h": 1038429,
@@ -826,7 +826,7 @@
    "team": "GB"
   }
  ],
- "generated_at": "2026-12-23T01:57:45Z",
+ "generated_at": "2026-12-23T02:02:48Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -928,14 +928,14 @@
   "source": "matchup week 16",
   "swaps": [
    {
-    "bench": "12512",
+    "bench": "2216",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (10.9) over Quinshon Judkins (RB, CLE) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (10.9) over Mike Evans (WR, SF) (0.0)"
    },
    {
-    "bench": "2216",
+    "bench": "12512",
     "start": "1479",
-    "text": "Start Keenan Allen (WR, SF) (9.4) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Keenan Allen (WR, SF) (9.4) over Quinshon Judkins (RB, CLE) (0.0)"
    }
   ],
   "week": 16
