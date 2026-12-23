@@ -1,70 +1,101 @@
-# Week 16 check-in · Tue Dec 22
-_Conorrhea · No Fun League · record 3-11 · 10th · playoff odds 0% (eliminated) · data as of 7:36 AM MT Dec 22 (fresh monitor run succeeded)_
+# Week 16 · Tue Dec 22 PM report
+_Conorrhea · No Fun League · record 3-11 · data as of 5:36 PM MT Dec 22 (fresh monitor run succeeded)_
 
-> **Your season is probably over.** You lost the Week 15 consolation game, 113.2–133.6. Sleeper now lists **no Week 16 opponent** for you. Sleeper had already loaded your Week 16 lineup, and this is still true on Tuesday morning. In a Sleeper consolation bracket, only winners advance (Sleeper support), so this fits being knocked out. **Check League → Playoffs in Sleeper.** If you have no game, skip the waiver claims below. The lineup swaps cost nothing, so make them anyway.
+> **Sleeper still lists no Week 16 opponent for you.** Your season is most likely over (my estimate: ~80%). You lost the Week 15 consolation game, and in a Sleeper consolation bracket only winners advance. Check League → Playoffs. Everything below matters only if a game still counts. The lineup swaps cost nothing, so make them anyway.
 
-## Last week
-**Lost 113.2–133.6 to Never Going Go Scottsdale (7-7) in the consolation round.**
-- **Carried you:** DJ Moore 29.3, Josh Jacobs 17.5 (played through the flu), Mike Evans 15.6 (before his Achilles exit), Kittle 13.8.
-- **Let you down:** Goff 6.6 (St. Brown was hurt). Judkins 0 again: he was inactive and stuck in RB2 after Mason locked.
-- **Bench points left on the table: ~6.8.** Dowdle (6.8) could have replaced Judkins (0) at Sunday 11 AM MT. Tyson (7.8) can't play RB. Even the best lineup loses by ~13.
-- **Lesson:** the loss came from their 133, not your lineup. Judkins cost points for the third week in a row. A starter in the concussion protocol is a zero until he's cleared.
+## Bottom line
+- **Your Sleeper lineup is still unchanged.** It projects 83.8 with Judkins and Evans in, both tagged Out. Make the two swaps now: **Dowdle for Judkins** at RB2 and **Keenan Allen for Evans** at FLEX. That brings it to 104.0.
+- **New: Stefon Diggs is now Questionable.** He's dealing with knee and foot injuries and was listed as DNP on Tuesday's estimated report (the team only held a walkthrough). Keep him in for now. If he's Out or Doubtful on Thursday's report, start **Jordyn Tyson** (Sunday 1 PM ET).
+- **Jacobs:** limited on Tuesday (finger, illness). Rotoworld still expects him to play Christmas. Locks Fri 11:00 AM MT.
+- **Waivers:** claim only if Sleeper shows a Week 16 game. In that case: HOU D/ST $2–5 (drop LAR), Mendoza $5–10 (drop Kiner).
 
-## Where you stand
-- **10th of 10, final regular-season record 3-11** (points for 1,485.6, the league's lowest). Playoff games don't change the record.
-- **Week 16 status (my estimate):** about 80% that you have no counted game. You lost in a winners-advance consolation bracket, and Sleeper gave you no matchup. The other ~20% covers a placement game Sleeper hasn't paired yet, or a Toilet Bowl, where losers advance. Low-medium confidence: the monitor can't see the bracket itself.
-- **Remaining schedule:** Week 16 likely none. Week 17 depends on the bracket.
-
-## This week
-**No opponent listed, so there's no win chance.** As set, the lineup projects 84.6; the best lineup projects 105.2. If a game does count, make these zero-cost swaps now:
-
+## Recommended lineup
 | Slot | Player | Game (ET) | Proj | Plays? (est.) | Confidence | Why |
 |---|---|---|---|---|---|---|
-| QB | Jared Goff | NYG @ DET, Mon 8:15 PM | 17.9 | ~99% | Medium | Home, indoors. St. Brown had good news on his rib tests (Dec 21). |
-| RB | Josh Jacobs | GB @ CHI, Fri 1:00 PM | 13.2 | ~88% | Medium | Still tagged Questionable after the flu. No new Packers report yet. |
-| RB | **Rico Dowdle** (swap in for Judkins) | CAR @ PIT, Sun 1:00 PM | 11.2 | ~97% | Medium | Steady ~15 touches. Judkins hasn't been cleared. |
-| WR | DJ Moore | BUF @ DEN, Fri 4:30 PM | 13.5 | ~97% | High | Coming off 29.3. |
-| WR | Stefon Diggs | WAS @ MIN, Sat 8:00 PM | 11.3 | ~96% | Medium | Steady role. |
-| TE | George Kittle | SF @ KC, Sun 4:25 PM | 13.4 | ~95% | High | More targets if Evans or Samuel sits. |
-| FLEX | **Keenan Allen** (swap in for Evans) | SF @ KC, Sun 4:25 PM | 9.5 | ~97% | Medium | Same game as Evans, so you can switch back at Sunday inactives. |
-| K | Jake Bates | NYG @ DET, Mon 8:15 PM | 9.4 | ~99% | Medium | Indoors. |
-| DEF | LAR D/ST | LAR @ SEA, Fri 8:15 PM | 6.0 | — | Low | HOU is the stream if a game counts. |
+| QB | Jared Goff | NYG @ DET, Mon 8:15 PM | 18.1 | ~99% | Medium | Home, indoors. St. Brown's rib scans were good. Campbell: "if he can play, he's going to play" (Dec 22). |
+| RB | Josh Jacobs | GB @ CHI, Fri 1:00 PM | 13.2 | ~90% | Medium | Limited Tue, the same as last week before he was cleared. Lost 10 lbs to the flu. |
+| RB | **Rico Dowdle** (swap in for Judkins) | CAR @ PIT, Sun 1:00 PM | 10.9 | ~97% | Medium | 15 touches vs Baltimore (Dec 20). Judkins hasn't practiced yet. |
+| WR | DJ Moore | BUF @ DEN, Fri 4:30 PM | 14.0 | ~97% | High | No injury news. Coming off 29.3. |
+| WR | Stefon Diggs | WAS @ MIN, Sat 8:00 PM | 9.7 | ~70% | Low | New knee and foot injuries. DNP on Tuesday's estimated report. Tyson is the pivot. |
+| TE | George Kittle | SF @ KC, Sun 4:25 PM | 13.2 | ~95% | High | More targets if Evans or Samuel sits. |
+| FLEX | **Keenan Allen** (swap in for Evans) | SF @ KC, Sun 4:25 PM | 9.4 | ~97% | Medium | Same game as Evans, so you can switch back at Sunday inactives. |
+| K | Jake Bates | NYG @ DET, Mon 8:15 PM | 9.5 | ~99% | Medium | Indoors. |
+| DEF | LAR D/ST | LAR @ SEA, Fri 8:15 PM | 6.0 | — | Low | Claim HOU only if a game counts. |
 
-**Decisions to revisit, if a game counts:**
-- **Evans (~45–50%, est.).** Still no practice report. Rapoport (Dec 18) says he's "intent on playing." A Niner Noise column (Dec 21) argues SF should rest him: they lead the NFC by two games and are playing for the playoffs. Put him back over Allen only if he's active at inactives (~12:55 PM MT Sunday) with no snap limit reported.
-- **Judkins (~50%, est.).** Monken expected him to practice this week (Dec 21). Swap him back over Dowdle only if he's a full participant by Friday with no game status. The game is at Baltimore.
-- **Jacobs.** If he's ruled out or doubtful on the Wednesday or Thursday report, start Mason (Saturday) in his slot. Locks Fri 11:00 AM MT.
+**Projected total: ~102.** That's 104.0 from Sleeper, discounted for the risk on Diggs and Jacobs.
 
-## Waiver plan
-**Only claim if Sleeper shows you have a Week 16 game.** FAAB ($78 left) expires after this season, so spend freely in that case.
+## This week's matchup
+**No opponent listed.** Sleeper gave roster 7 a Week 16 lineup but no matchup pairing, so the monitor shows no win chance. That fits elimination from a winners-advance consolation bracket. My estimate: about 80% that you have no counted game (low-medium confidence, because the monitor can't see the bracket itself).
 
-| Priority | Add | Drop | Bid | Why |
+## Key decisions
+### WR2: Diggs or Tyson
+- **News:** Tuesday (Dec 22), Washington listed Diggs as DNP with knee and foot injuries. That was an *estimated* report after a walkthrough (PFT). Last week he led the team with 5–74 but played only 27 snaps, behind Burks (39). Quinn wants more snaps for Antonio Williams (On SI, Dec 22).
+- **Chance he plays:** ~70% (estimate). He played through an injury listing last week, and Washington's receiver room is thin (Burks is a "long shot"). That keeps him involved if he can go.
+- **Floor and ceiling:** Diggs projects 9.7, with a low floor if he's on a snap count. Tyson projects 8.6 (NO vs ARI, Sun 1 PM ET).
+- **Recommendation:** start Diggs for now (Low confidence). **What flips it:** an Out or Doubtful tag on Thursday's report, or a second DNP on Wednesday, means start Tyson. If he's Questionable, wait for Saturday inactives (~6:30 PM ET / 4:30 PM MT). Tyson's game is still unlocked then. Don't use Mason as the pivot: he plays in the same game and can only go in FLEX.
+
+### FLEX: Allen now, Evans only if active
+- **News:** Evans has Achilles tendinitis in both legs. Rapoport says he's "intent on playing" (via Athlon, Dec 21). The Yahoo injury report (Dec 22) says he "insists on continuing to play." Sleeper tags him Out, and there's no practice report yet (SF's first is Wednesday).
+- **Chance he plays:** ~45% (estimate). SF leads the NFC and may rest him.
+- **Recommendation:** Allen (Medium). Put Evans back only if he's active at Sunday inactives (~2:55 PM MT) with no snap limit reported.
+
+### RB2: Dowdle over Judkins
+- **News:** Monken expects Judkins to practice Wednesday, his first practice since the concussion (FantasyPros, Dec 21). He still has to clear the protocol.
+- **Chance he plays:** ~50% (estimate).
+- **Recommendation:** Dowdle (Medium). Switch back only if Judkins is a full participant by Friday with no game status. The game is at Baltimore, a tough matchup, so Dowdle's steady ~15 touches are a fine floor anyway.
+
+### RB1: Jacobs (Friday lock)
+- Limited Tuesday, the same pattern as last week before he was cleared and ran for 105 yards (Rotoworld, Dec 22). ~90% (estimate).
+- **What flips it:** Out or Doubtful on Wednesday's or Thursday's report means start Mason (Sat 8 PM ET) in his slot. Locks Fri 11:00 AM MT.
+
+## Injury watch
+| Player | Status | Latest news (date) | Chance to play (est.) | Next update |
 |---|---|---|---|---|
-| 1 | HOU D/ST | LAR D/ST | $2–5 | 8.5 vs 6.0. The Eagles start third-stringer Tanner McKee; Milton has a high ankle sprain (Dec 21). Heavily added (84k). Locks Thu 6:15 PM MT. |
-| 2 | Fernando Mendoza (QB, LV) | Corey Kiner | $5–10 | St. Brown insurance; Mendoza projects 18.7 vs Tennessee. Start him only if St. Brown is ruled out Saturday. |
-| 3 | Harrison Wallace III (WR, ARI) | Jordyn Tyson | $1–5 | 11.7 projected and 0 adds. A Sunday 1 PM pivot if both Evans and Allen fall through. |
+| Stefon Diggs | Q (knee, foot) | DNP on Tuesday's estimated report (Dec 22) | ~70% | Wed report; designations Thu |
+| Josh Jacobs | Q (finger, illness) | Limited Tue; expected to play (Dec 22) | ~90% | Wed and Thu reports |
+| Mike Evans | Out (Sleeper), Achilles | "Insists on continuing to play" (Dec 22) | ~45% | SF practice Wed; inactives Sun |
+| Quinshon Judkins | Out (Sleeper), concussion | Expected to practice Wed (Dec 21) | ~50% | Browns practice Wed |
+| Davante Adams | IR (hamstring) | Practice window officially opened; targeting Christmas (Dec 22) | ~50% (Fri) | Rams practice/activation Wed–Thu |
+| Amon-Ra St. Brown (Goff's WR1) | Ribs | Scans good; "if he can play, he's going to play" (Dec 22) | ~70% | Lions reports Thu–Sat |
 
-- **Emanuel Wilson is gone.** He's no longer on the free-agent list. Seattle says he'd lead if Charbonnet sits, with Joe Mixon elevated behind him (Yahoo, Dec 21).
-- **Skip:** Caleb Douglas and Denzel Boston (the monitor's top two). They gain +1.6 to +2.3 over Kiner, but Kiner isn't in your lineup, so they only replace bench depth.
-- **Reserve:** none needed. Unused FAAB has no value after Week 17.
+## Waivers & FAAB
+**Only claim if Sleeper shows a Week 16 game.** FAAB is $78 and has no value after Week 17.
 
-## Trade ideas
-_Ideas only._ **None worth sending.** The engine's top idea is Mason + Tyson for Pat Bryant (DeshaunDontTouchdownThere, +3.1/week). With no game, or at most one, there's no payoff, and Sleeper usually locks trades during the playoffs.
+| Add | Drop | Bid | Why |
+|---|---|---|---|
+| HOU D/ST | LAR D/ST | $2–5 | 8.5 vs 6.0. The Eagles start third-stringer Tanner McKee (Fantasy Footballers). The game is Thu Dec 24, which locks first. |
+| Fernando Mendoza (QB, LV) | Corey Kiner | $5–10 | Projects 19.2 vs Tennessee, which gives up the most QB points. He's had uneven play and was pulled in Week 14 (Draft Sharks, Dec 14). Goff insurance only. 312k adds, so he may be gone. |
+| Harrison Wallace III (WR, ARI) | Jordyn Tyson | $1 | Only if you want a Sunday pivot with a slightly higher projection (11.7 vs 8.6). Skip if Diggs is ruled out, because Tyson becomes your starter. |
 
-## Roster health
-- **Davante Adams (IR, hamstring):** his practice window opened Monday, and the Rams hope he plays on Christmas vs Seattle (Yahoo, Dec 21). If they activate him and you still have a game, bench him and drop Kiner. Otherwise it doesn't matter.
-- **Evans:** two Achilles problems. It's tendinitis, not a tear, but the 49ers may rest him.
-- **Judkins:** close to clearing the concussion protocol.
-- **Nothing to stash.** This is a redraft league, so the roster resets after Week 17.
+- **Skip:** Caleb Douglas and Denzel Boston. They would only replace Kiner on your bench.
+
+## Trades
+**None worth sending.** The engine's best idea is still Mason + Tyson for Pat Bryant (+2.8/week). With no game, or at most one, it isn't worth it. Trades are usually locked during the playoffs.
+
+## Kicker & defense
+HOU D/ST over LAR if a game counts. The monitor's Matt Gay stream gains only +0.6 over Bates, so keep Bates.
+
+## Looking ahead
+Week 17 is the last week, and your roster resets after it in a redraft league. Nothing to stash. If the Rams activate Adams and a game still counts, move him to the bench and drop Kiner.
+
+## Changes since last report
+- **Diggs: new Q tag.** Yesterday he was ~96% with a steady role. Now he's listed as DNP with knee and foot injuries (Dec 22). Chance cut to ~70%, and Tyson is the named pivot. Moved from Medium to Low confidence.
+- **Jacobs:** went from ~88% with no report to ~90% after a limited Tuesday practice. He followed last week's pattern and is expected to play.
+- **Adams:** the Rams made the practice window official (Dec 22). He's still IR on Sleeper.
+- **Lineup:** Sleeper still has Judkins and Evans starting. The swaps haven't been made.
+- **Bracket:** still no Week 16 opponent after the evening monitor run.
 
 ## Sources
-- [Consolation Bracket / Toilet Bowl – Sleeper Support](https://support.sleeper.com/leagues/fantasy-football-leagues/consolation-bracket-toilet-bowl) — in a consolation bracket, only winners advance
-- [49ers gifted clarity on looming Mike Evans decision for Week 16 – Niner Noise, Dec 21](https://ninernoise.com/49ers-gifted-clarity-looming-mike-evans-decision-week16-chiefs) — argues SF should rest Evans
-- [Rap: Evans (Achilles) 'intent on playing' in Wk 16 – NBC Sports, Dec 18](https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/rap-evans-achilles-intent-on-playing-in-wk-16)
-- [Mike Evans positive update opens opportunity for Keenan Allen – Yahoo/SI, Dec 21](https://sports.yahoo.com/fantasy/articles/mike-evans-gets-positive-injury-210454169.html)
-- [Monken anticipates Judkins returning to practice – NBC Sports, Dec 21](https://www.nbcsports.com/fantasy/football/player-news/2026-12-21/monken-anticipates-judkins-returning-to-practice)
-- [Josh Jacobs totals 105 yards, TD in flu game – NBC Sports, Dec 20](https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/josh-jacobs-totals-105-yards-td-in-win)
-- [Seahawks unsure about Charbonnet's availability for Christmas – Yahoo Sports, Dec 21](https://sports.yahoo.com/nfl/articles/seahawks-unsure-zach-charbonnets-availability-193033557.html) — Wilson leads, Mixon elevated, Adams window open
-- [NFL news, live updates Week 16 (Milton high ankle sprain) – Yahoo Sports, Dec 21](https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html)
-- [NFL news roundup, Monday Dec 21 – NFL.com](https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21)
-- Monitor data: `data/latest.json` (2026-12-22T14:36Z), with no Week 16 matchup pairing for roster 7. Previous report: `2026/week-16/2026-12-22-flash-0205.md`
+- [Stefon Diggs, Frankie Luvu listed as out of Commanders practice Tuesday – PFT/NBC Sports, Dec 22](https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-frankie-luvu-listed-as-out-of-commanders-practice-tuesday): estimated DNP, knee and foot
+- [Commanders-Vikings injury report points to a bigger role for Antonio Williams – On SI, Dec 22](https://www.si.com/nfl/commanders/onsi/commanders-vikings-tuesday-injury-report-week-16): Diggs 27 snaps, Burks a long shot
+- [Josh Jacobs (finger/illness) limited on Tuesday – NBC Sports, Dec 22](https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/josh-jacobs-finger-illness-limited-on-tuesday)
+- [NFL Week 16 Injury Report – Yahoo Sports, Dec 22](https://sports.yahoo.com/fantasy/articles/nfl-week-16-injury-report-222502637.html): Evans, Judkins, Adams, St. Brown, Milton
+- [Mike Evans, Deebo Samuel injuries test 49ers vs. Chiefs – Athlon, Dec 21](https://athlonsports.com/nfl/san-francisco-49ers/49ers-mike-evans-deebo-samuel-injuries-test-vs-chiefs)
+- [Quinshon Judkins (concussion) expected to practice Wednesday – FantasyPros, Dec 21](https://www.fantasypros.com/nfl/news/628261/quinshon-judkins-concussion-expected-to-practice-wednesday.php)
+- [Rams make Davante Adams move official before Seahawks Christmas clash – ClutchPoints, Dec 22](https://clutchpoints.com/nfl/los-angeles-rams/rams-news-davante-adams-move-official-christmas-clash-seahawks)
+- [Rico Dowdle player news – NBC Sports](https://www.nbcsports.com/football/nfl/player/58472/rico-dowdle): 15 touches vs Ravens, Dec 20
+- [Tanner McKee preparing to start in Week 16 – Fantasy Footballers](https://www.thefantasyfootballers.com/news/654246/tanner-mckee-preparing-to-start-in-week-16/)
+- [Fernando Mendoza can't get off the mat – Draft Sharks, Dec 14](https://www.draftsharks.com/fantasy-football-news/84939/fernando-mendoza-cant-get-off-the-mat-even-with-a-soft-playoff-slate)
+- [Saints 2026 schedule – NewOrleansSaints.com](https://www.neworleanssaints.com/news/saints-schedule-2026-nfl-season-opponents-matchups-key-dates): NO vs ARI, Sun Dec 27, 1 PM ET
+- [Consolation Bracket / Toilet Bowl – Sleeper Support](https://support.sleeper.com/leagues/fantasy-football-leagues/consolation-bracket-toilet-bowl)
+- Monitor data: `data/latest.json` (2026-12-23T00:36Z). Previous report: `2026/week-16/2026-12-22-weekly.md`
