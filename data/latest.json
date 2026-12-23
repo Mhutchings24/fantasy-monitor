@@ -1,5 +1,5 @@
 {
- "content_hash": "02704f66c2419d4d3a20b7b4e7e990193dbfe7c0",
+ "content_hash": "b9b501f667a14a33753987d3f71628b11bdfd657",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -167,15 +167,6 @@
    "proj_this_week": 11.11,
    "status": null,
    "team": "ATL"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Harrison Wallace III",
-   "pos": "WR",
-   "proj_4wk": 23.8,
-   "proj_this_week": 11.67,
-   "status": null,
-   "team": "ARI"
   },
   {
    "adds_24h": 53368,
@@ -458,6 +449,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "SF D/ST",
+   "pos": "DEF",
+   "proj_4wk": 15.9,
+   "proj_this_week": 6.09,
+   "status": null,
+   "team": "SF"
+  },
+  {
+   "adds_24h": 0,
    "name": "Cairo Santos",
    "pos": "K",
    "proj_4wk": 15.7,
@@ -628,6 +628,15 @@
    "team": "PHI"
   },
   {
+   "adds_24h": 446390,
+   "name": "Gunnar Helm",
+   "pos": "TE",
+   "proj_4wk": 14.4,
+   "proj_this_week": 7.63,
+   "status": null,
+   "team": "TEN"
+  },
+  {
    "adds_24h": 0,
    "name": "Wil Lutz",
    "pos": "K",
@@ -716,15 +725,6 @@
    "proj_this_week": 6.74,
    "status": null,
    "team": "CLE"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Greg Dulcich",
-   "pos": "TE",
-   "proj_4wk": 13.7,
-   "proj_this_week": 7.39,
-   "status": null,
-   "team": "MIA"
   },
   {
    "adds_24h": 1168398,
@@ -817,7 +817,7 @@
    "team": "GB"
   }
  ],
- "generated_at": "2026-12-23T16:41:08Z",
+ "generated_at": "2026-12-23T16:46:11Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1100,10 +1100,10 @@
     "pa": 1777.62,
     "pf": 1851.52,
     "power_rank": 1,
-    "proj_avg": 135.7,
+    "proj_avg": 136.8,
     "proj_by_week": {
      "16": 136.42,
-     "17": 134.94
+     "17": 137.15
     },
     "rank": 6,
     "roster_id": 2,
@@ -1508,6 +1508,43 @@
   {
    "get": [
     {
+     "name": "Ladd McConkey",
+     "pid": "11635",
+     "pos": "WR",
+     "ros_per_week": 13.7,
+     "status": null,
+     "team": "LAC"
+    }
+   ],
+   "give": [
+    {
+     "name": "Stefon Diggs",
+     "pid": "2449",
+     "pos": "WR",
+     "ros_per_week": 11.2,
+     "status": "Questionable",
+     "team": "WAS"
+    }
+   ],
+   "likelihood": "Possible",
+   "partner": "Glizzy Globbler ",
+   "partner_roster_id": 2,
+   "summary": "Give Stefon Diggs, get Ladd McConkey from Glizzy Globbler : +2.5 pts/week for you, -0.1 for them.",
+   "their_gain_per_week": -0.1,
+   "value_ratio": 1.23,
+   "why_them": [
+    "Stefon Diggs would start 0 of 2 weeks for them",
+    "Ladd McConkey only starts 1 of 2 weeks on their roster"
+   ],
+   "why_you": [
+    "Ladd McConkey would start 2 of 2 weeks for you",
+    "Stefon Diggs starts 2 of 2 weeks for you"
+   ],
+   "your_gain_per_week": 2.5
+  },
+  {
+   "get": [
+    {
      "name": "Travis Etienne Jr.",
      "pid": "7543",
      "pos": "RB",
@@ -1699,43 +1736,6 @@
     "Stefon Diggs starts 2 of 2 weeks for you"
    ],
    "your_gain_per_week": 1.7
-  },
-  {
-   "get": [
-    {
-     "name": "Omarion Hampton",
-     "pid": "12507",
-     "pos": "RB",
-     "ros_per_week": 12.8,
-     "status": null,
-     "team": "LAC"
-    }
-   ],
-   "give": [
-    {
-     "name": "Stefon Diggs",
-     "pid": "2449",
-     "pos": "WR",
-     "ros_per_week": 11.2,
-     "status": "Questionable",
-     "team": "WAS"
-    }
-   ],
-   "likelihood": "Possible",
-   "partner": "Glizzy Globbler ",
-   "partner_roster_id": 2,
-   "summary": "Give Stefon Diggs, get Omarion Hampton from Glizzy Globbler : +1.6 pts/week for you, +0.0 for them.",
-   "their_gain_per_week": 0.0,
-   "value_ratio": 1.15,
-   "why_them": [
-    "Stefon Diggs would start 0 of 2 weeks for them",
-    "Omarion Hampton only starts 0 of 2 weeks on their roster"
-   ],
-   "why_you": [
-    "Omarion Hampton would start 2 of 2 weeks for you",
-    "Stefon Diggs starts 2 of 2 weeks for you"
-   ],
-   "your_gain_per_week": 1.6
   }
  ],
  "waivers": [
@@ -1755,23 +1755,6 @@
    "stream": false,
    "team": "MIA",
    "trending_adds_24h": 53368
-  },
-  {
-   "drop": "12491",
-   "drop_name": "Corey Kiner",
-   "gain_this_week": 1.97,
-   "gain_window": 1.97,
-   "name": "Harrison Wallace III",
-   "pid": "13670",
-   "pos": "WR",
-   "proj_by_week": {
-    "16": 11.67,
-    "17": 12.1
-   },
-   "status": null,
-   "stream": false,
-   "team": "ARI",
-   "trending_adds_24h": 0
   },
   {
    "drop": "12491",
