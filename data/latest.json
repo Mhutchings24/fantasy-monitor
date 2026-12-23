@@ -1,5 +1,5 @@
 {
- "content_hash": "071f6d0875534db513ae6c8adcfd76b71530521d",
+ "content_hash": "c01f93183e6b048963dad8bb083bfd173c7585a0",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -646,15 +646,6 @@
    "team": "WAS"
   },
   {
-   "adds_24h": 0,
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "proj_4wk": 14.3,
-   "proj_this_week": 7.02,
-   "status": null,
-   "team": "HOU"
-  },
-  {
    "adds_24h": 44133,
    "name": "Audric Estime",
    "pos": "RB",
@@ -662,6 +653,15 @@
    "proj_this_week": 7.77,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "proj_4wk": 14.3,
+   "proj_this_week": 7.02,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -710,21 +710,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Greg Dulcich",
-   "pos": "TE",
-   "proj_4wk": 13.8,
-   "proj_this_week": 7.43,
-   "status": null,
-   "team": "MIA"
-  },
-  {
-   "adds_24h": 0,
    "name": "Keon Coleman",
    "pos": "WR",
    "proj_4wk": 13.8,
    "proj_this_week": 6.5,
    "status": null,
    "team": "BUF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Greg Dulcich",
+   "pos": "TE",
+   "proj_4wk": 13.8,
+   "proj_this_week": 7.43,
+   "status": null,
+   "team": "MIA"
   },
   {
    "adds_24h": 1049211,
@@ -826,7 +826,7 @@
    "team": "GB"
   }
  ],
- "generated_at": "2026-12-23T02:07:51Z",
+ "generated_at": "2026-12-23T02:12:54Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -928,14 +928,14 @@
   "source": "matchup week 16",
   "swaps": [
    {
-    "bench": "2216",
+    "bench": "12512",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (10.9) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (10.9) over Quinshon Judkins (RB, CLE) (0.0)"
    },
    {
-    "bench": "12512",
+    "bench": "2216",
     "start": "1479",
-    "text": "Start Keenan Allen (WR, SF) (9.4) over Quinshon Judkins (RB, CLE) (0.0)"
+    "text": "Start Keenan Allen (WR, SF) (9.4) over Mike Evans (WR, SF) (0.0)"
    }
   ],
   "week": 16
