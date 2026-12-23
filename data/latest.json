@@ -1,5 +1,5 @@
 {
- "content_hash": "a4d48cb40992bef290705004ce07d7424b12c820",
+ "content_hash": "56e032170f6a4bbc48ec4cf8d856202c18fe00d5",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -340,15 +340,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 46168,
-   "name": "Chase McLaughlin",
-   "pos": "K",
-   "proj_4wk": 16.8,
-   "proj_this_week": 9.02,
-   "status": null,
-   "team": "TB"
-  },
-  {
    "adds_24h": 74245,
    "name": "Jason Myers",
    "pos": "K",
@@ -356,6 +347,15 @@
    "proj_this_week": 8.37,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 46168,
+   "name": "Chase McLaughlin",
+   "pos": "K",
+   "proj_4wk": 16.8,
+   "proj_this_week": 9.02,
+   "status": null,
+   "team": "TB"
   },
   {
    "adds_24h": 125559,
@@ -655,15 +655,6 @@
    "team": "WAS"
   },
   {
-   "adds_24h": 62331,
-   "name": "Audric Estime",
-   "pos": "RB",
-   "proj_4wk": 14.3,
-   "proj_this_week": 7.77,
-   "status": null,
-   "team": "NO"
-  },
-  {
    "adds_24h": 0,
    "name": "Dalton Schultz",
    "pos": "TE",
@@ -671,6 +662,15 @@
    "proj_this_week": 7.02,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 62331,
+   "name": "Audric Estime",
+   "pos": "RB",
+   "proj_4wk": 14.3,
+   "proj_this_week": 7.77,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -826,7 +826,7 @@
    "team": "ATL"
   }
  ],
- "generated_at": "2026-12-23T16:20:57Z",
+ "generated_at": "2026-12-23T16:26:00Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
