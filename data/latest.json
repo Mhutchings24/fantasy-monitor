@@ -1,5 +1,5 @@
 {
- "content_hash": "3a8d2f3fb75b2ac12fe9d7ef4b2a75242f8761c8",
+ "content_hash": "7e0c44e8dba5b8b0043be52e4b607a3dd4f7be22",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -133,15 +133,6 @@
    "team": "ARI"
   },
   {
-   "adds_24h": 0,
-   "name": "Tommy DeVito",
-   "pos": "QB",
-   "proj_4wk": 28.7,
-   "proj_this_week": 15.25,
-   "status": null,
-   "team": "NE"
-  },
-  {
    "adds_24h": 162645,
    "name": "Will Howard",
    "pos": "QB",
@@ -158,6 +149,15 @@
    "proj_this_week": 11.55,
    "status": null,
    "team": "LAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Tommy DeVito",
+   "pos": "QB",
+   "proj_4wk": 26.4,
+   "proj_this_week": 12.96,
+   "status": "Questionable",
+   "team": "NE"
   },
   {
    "adds_24h": 35720,
@@ -190,8 +190,8 @@
    "adds_24h": 155000,
    "name": "Tanner McKee",
    "pos": "QB",
-   "proj_4wk": 20.8,
-   "proj_this_week": 11.57,
+   "proj_4wk": 21.1,
+   "proj_this_week": 11.91,
    "status": null,
    "team": "PHI"
   },
@@ -331,15 +331,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 54368,
-   "name": "Chase McLaughlin",
-   "pos": "K",
-   "proj_4wk": 16.8,
-   "proj_this_week": 9.02,
-   "status": null,
-   "team": "TB"
-  },
-  {
    "adds_24h": 79020,
    "name": "Jason Myers",
    "pos": "K",
@@ -347,6 +338,15 @@
    "proj_this_week": 8.37,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 54368,
+   "name": "Chase McLaughlin",
+   "pos": "K",
+   "proj_4wk": 16.8,
+   "proj_this_week": 9.02,
+   "status": null,
+   "team": "TB"
   },
   {
    "adds_24h": 0,
@@ -394,15 +394,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 0,
-   "name": "Mike Gesicki",
-   "pos": "TE",
-   "proj_4wk": 16.3,
-   "proj_this_week": 8.0,
-   "status": null,
-   "team": "CIN"
-  },
-  {
    "adds_24h": 33714,
    "name": "Hunter Henry",
    "pos": "TE",
@@ -410,6 +401,15 @@
    "proj_this_week": 8.56,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Mike Gesicki",
+   "pos": "TE",
+   "proj_4wk": 16.3,
+   "proj_this_week": 8.0,
+   "status": null,
+   "team": "CIN"
   },
   {
    "adds_24h": 0,
@@ -473,15 +473,6 @@
    "proj_this_week": 7.23,
    "status": null,
    "team": "GB"
-  },
-  {
-   "adds_24h": 0,
-   "name": "DeMario Douglas",
-   "pos": "WR",
-   "proj_4wk": 15.4,
-   "proj_this_week": 8.11,
-   "status": null,
-   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -638,6 +629,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Dallas Goedert",
+   "pos": "TE",
+   "proj_4wk": 14.3,
+   "proj_this_week": 7.37,
+   "status": null,
+   "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
    "name": "Dalton Schultz",
    "pos": "TE",
    "proj_4wk": 14.3,
@@ -656,12 +656,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Dallas Goedert",
-   "pos": "TE",
+   "name": "DeMario Douglas",
+   "pos": "WR",
    "proj_4wk": 14.2,
-   "proj_this_week": 7.31,
-   "status": null,
-   "team": "PHI"
+   "proj_this_week": 6.89,
+   "status": "Questionable",
+   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -748,8 +748,8 @@
    "adds_24h": 486206,
    "name": "Tank Bigsby",
    "pos": "RB",
-   "proj_4wk": 10.1,
-   "proj_this_week": 7.73,
+   "proj_4wk": 10.3,
+   "proj_this_week": 7.91,
    "status": null,
    "team": "PHI"
   },
@@ -817,7 +817,7 @@
    "team": "GB"
   }
  ],
- "generated_at": "2026-12-23T21:31:30Z",
+ "generated_at": "2026-12-23T21:36:33Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1032,9 +1032,9 @@
     "pa": 1769.44,
     "pf": 1870.6,
     "power_rank": 2,
-    "proj_avg": 134.7,
+    "proj_avg": 133.6,
     "proj_by_week": {
-     "16": 134.89,
+     "16": 132.64,
      "17": 134.54
     },
     "rank": 2,
@@ -1119,7 +1119,7 @@
     "power_rank": 8,
     "proj_avg": 118.1,
     "proj_by_week": {
-     "16": 115.89,
+     "16": 116.07,
      "17": 120.22
     },
     "rank": 7,
@@ -1424,80 +1424,6 @@
   {
    "get": [
     {
-     "name": "Sean Tucker",
-     "pid": "9506",
-     "pos": "RB",
-     "ros_per_week": 9.0,
-     "status": null,
-     "team": "TB"
-    }
-   ],
-   "give": [
-    {
-     "name": "Jordan Mason",
-     "pid": "8408",
-     "pos": "RB",
-     "ros_per_week": 9.1,
-     "status": null,
-     "team": "MIN"
-    }
-   ],
-   "likelihood": "Possible",
-   "partner": "I’m stuck Step Burrow",
-   "partner_roster_id": 8,
-   "summary": "Give Jordan Mason, get Sean Tucker from I’m stuck Step Burrow: +3.8 pts/week for you, -0.4 for them.",
-   "their_gain_per_week": -0.4,
-   "value_ratio": 0.99,
-   "why_them": [
-    "Jordan Mason would start 0 of 2 weeks for them",
-    "Sean Tucker only starts 1 of 2 weeks on their roster"
-   ],
-   "why_you": [
-    "Sean Tucker would start 1 of 2 weeks for you",
-    "Jordan Mason starts only 0 of 2 weeks for you"
-   ],
-   "your_gain_per_week": 3.8
-  },
-  {
-   "get": [
-    {
-     "name": "Sean Tucker",
-     "pid": "9506",
-     "pos": "RB",
-     "ros_per_week": 9.0,
-     "status": null,
-     "team": "TB"
-    }
-   ],
-   "give": [
-    {
-     "name": "Jordyn Tyson",
-     "pid": "13281",
-     "pos": "WR",
-     "ros_per_week": 8.7,
-     "status": null,
-     "team": "NO"
-    }
-   ],
-   "likelihood": "Possible",
-   "partner": "I’m stuck Step Burrow",
-   "partner_roster_id": 8,
-   "summary": "Give Jordyn Tyson, get Sean Tucker from I’m stuck Step Burrow: +3.8 pts/week for you, -0.4 for them.",
-   "their_gain_per_week": -0.4,
-   "value_ratio": 1.03,
-   "why_them": [
-    "Jordyn Tyson would start 0 of 2 weeks for them",
-    "Sean Tucker only starts 1 of 2 weeks on their roster"
-   ],
-   "why_you": [
-    "Sean Tucker would start 1 of 2 weeks for you",
-    "Jordyn Tyson starts only 0 of 2 weeks for you"
-   ],
-   "your_gain_per_week": 3.8
-  },
-  {
-   "get": [
-    {
      "name": "Luther Burden III",
      "pid": "12519",
      "pos": "WR",
@@ -1590,6 +1516,43 @@
   {
    "get": [
     {
+     "name": "Bhayshul Tuten",
+     "pid": "12490",
+     "pos": "RB",
+     "ros_per_week": 13.6,
+     "status": "Questionable",
+     "team": "JAX"
+    }
+   ],
+   "give": [
+    {
+     "name": "Rico Dowdle",
+     "pid": "7021",
+     "pos": "RB",
+     "ros_per_week": 10.9,
+     "status": null,
+     "team": "PIT"
+    }
+   ],
+   "likelihood": "Possible",
+   "partner": "I’m stuck Step Burrow",
+   "partner_roster_id": 8,
+   "summary": "Give Rico Dowdle, get Bhayshul Tuten from I’m stuck Step Burrow: +2.6 pts/week for you, -0.3 for them.",
+   "their_gain_per_week": -0.3,
+   "value_ratio": 1.24,
+   "why_them": [
+    "Rico Dowdle would start 0 of 2 weeks for them",
+    "Bhayshul Tuten only starts 1 of 2 weeks on their roster"
+   ],
+   "why_you": [
+    "Bhayshul Tuten would start 2 of 2 weeks for you",
+    "Rico Dowdle starts 2 of 2 weeks for you"
+   ],
+   "your_gain_per_week": 2.6
+  },
+  {
+   "get": [
+    {
      "name": "Pat Bryant",
      "pid": "12492",
      "pos": "WR",
@@ -1670,6 +1633,43 @@
     "Jordan Mason starts only 0 of 2 weeks for you"
    ],
    "your_gain_per_week": 2.6
+  },
+  {
+   "get": [
+    {
+     "name": "Bhayshul Tuten",
+     "pid": "12490",
+     "pos": "RB",
+     "ros_per_week": 13.6,
+     "status": "Questionable",
+     "team": "JAX"
+    }
+   ],
+   "give": [
+    {
+     "name": "Stefon Diggs",
+     "pid": "2449",
+     "pos": "WR",
+     "ros_per_week": 11.0,
+     "status": "Questionable",
+     "team": "WAS"
+    }
+   ],
+   "likelihood": "Possible",
+   "partner": "I’m stuck Step Burrow",
+   "partner_roster_id": 8,
+   "summary": "Give Stefon Diggs, get Bhayshul Tuten from I’m stuck Step Burrow: +2.5 pts/week for you, -0.3 for them.",
+   "their_gain_per_week": -0.3,
+   "value_ratio": 1.23,
+   "why_them": [
+    "Stefon Diggs would start 0 of 2 weeks for them",
+    "Bhayshul Tuten only starts 1 of 2 weeks on their roster"
+   ],
+   "why_you": [
+    "Bhayshul Tuten would start 2 of 2 weeks for you",
+    "Stefon Diggs starts 2 of 2 weeks for you"
+   ],
+   "your_gain_per_week": 2.5
   },
   {
    "get": [

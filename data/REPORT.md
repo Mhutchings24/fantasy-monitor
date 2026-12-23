@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-23T21:31:30Z UTC
+Week 16 · record 3-11 · updated 2026-12-23T21:36:33Z UTC
 
 ## Lineup check
 Current lineup projects **100.4**, best possible **106.5**.
@@ -35,7 +35,7 @@ vs **Bradsbaconisundercooked** (6-8): you **100.4** – 101.0 projected · win c
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 5 | 126.6 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 134.7 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 133.6 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.4 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 4 | 127.5 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 131.7 | — |
@@ -48,12 +48,12 @@ vs **Bradsbaconisundercooked** (6-8): you **100.4** – 101.0 projected · win c
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Possible** · Give Jordan Mason, get Sean Tucker from I’m stuck Step Burrow: +3.8 pts/week for you, -0.4 for them.
-- **Possible** · Give Jordyn Tyson, get Sean Tucker from I’m stuck Step Burrow: +3.8 pts/week for you, -0.4 for them.
 - **Likely** · Give Stefon Diggs + Rico Dowdle, get Luther Burden III from Never Going Go Scottsdale: +1.5 pts/week for you, +0.3 for them.
 - **Likely** · Give Rico Dowdle + Jordyn Tyson, get Luther Burden III from Never Going Go Scottsdale: +1.5 pts/week for you, +0.3 for them.
+- **Possible** · Give Rico Dowdle, get Bhayshul Tuten from I’m stuck Step Burrow: +2.6 pts/week for you, -0.3 for them.
 - **Possible** · Give Stefon Diggs, get Pat Bryant from DeshaunDontTouchdownThere: +2.6 pts/week for you, +0.0 for them.
 - **Possible** · Give Stefon Diggs + Jordan Mason, get Pat Bryant from DeshaunDontTouchdownThere: +2.6 pts/week for you, +0.0 for them.
+- **Possible** · Give Stefon Diggs, get Bhayshul Tuten from I’m stuck Step Burrow: +2.5 pts/week for you, -0.3 for them.
 - **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +1.9 pts/week for you, +0.0 for them.
 - **Possible** · Give Stefon Diggs, get Omarion Hampton from Glizzy Globbler : +1.8 pts/week for you, +0.0 for them.
 
