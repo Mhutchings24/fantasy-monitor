@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-24T01:49:39Z UTC
+Week 16 · record 3-11 · updated 2026-12-24T01:54:41Z UTC
 
 ## Lineup check
-Current lineup projects **101.1**, best possible **107.3**.
+Current lineup projects **101.2**, best possible **107.4**.
 
 - 🔁 Start Rico Dowdle (RB, PIT) (10.9) over Quinshon Judkins (RB, CLE) (4.7)
 
@@ -23,19 +23,20 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.2 | +0.2 | 0 |
 | Tank Bigsby | RB | PHI | Corey Kiner | +0.1 | +0.1 | 716,198 |
+| Jawhar Jordan | RB | HOU | Corey Kiner | +0.1 | +0.1 | 0 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+2.5 pts this week)
 
-**K stream this week:** add Matt Gay for Jake Bates (+0.7 pts this week)
+**K stream this week:** add Matt Gay for Jake Bates (+0.6 pts this week)
 
 ## This week's matchup
-vs **Bradsbaconisundercooked** (6-8): you **101.1** – 101.1 projected · win chance **50%**
+vs **Bradsbaconisundercooked** (6-8): you **101.2** – 101.0 projected · win chance **50%**
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 5 | 126.7 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 132.3 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 132.4 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 119.6 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 4 | 127.5 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 130.9 | — |
@@ -61,8 +62,8 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Player | Pos | Team | Spot | Status | Wk 16 | Wk 17 |
 |---|---|---|---|---|---|---|
 | LAR D/ST | DEF | LAR | starter |  | 6.0 | 7.9 |
-| Jake Bates | K | DET | starter |  | 9.5 | 7.5 |
-| Jared Goff | QB | DET | starter |  | 18.1 | 18.2 |
+| Jake Bates | K | DET | starter |  | 9.6 | 7.5 |
+| Jared Goff | QB | DET | starter |  | 18.2 | 18.2 |
 | Josh Jacobs | RB | GB | starter | Questionable | 14.0 | 15.7 |
 | Quinshon Judkins | RB | CLE | starter | Questionable | 4.7 | 7.3 |
 | George Kittle | TE | SF | starter |  | 13.3 | 14.0 |
