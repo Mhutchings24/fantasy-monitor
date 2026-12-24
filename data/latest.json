@@ -1,5 +1,5 @@
 {
- "content_hash": "d4104cfbecf0ae23c4609ab24d6521585642b4ad",
+ "content_hash": "ac2a4a1f9c209409dd291b82392712a2c54f4dd0",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -73,8 +73,8 @@
    "adds_24h": 0,
    "name": "Sam Darnold",
    "pos": "QB",
-   "proj_4wk": 31.2,
-   "proj_this_week": 14.59,
+   "proj_4wk": 31.3,
+   "proj_this_week": 14.75,
    "status": null,
    "team": "SEA"
   },
@@ -143,21 +143,21 @@
   },
   {
    "adds_24h": 0,
+   "name": "Matthew Stafford",
+   "pos": "QB",
+   "proj_4wk": 26.6,
+   "proj_this_week": 11.79,
+   "status": null,
+   "team": "LAR"
+  },
+  {
+   "adds_24h": 0,
    "name": "Tommy DeVito",
    "pos": "QB",
    "proj_4wk": 26.5,
    "proj_this_week": 13.05,
    "status": "Questionable",
    "team": "NE"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Matthew Stafford",
-   "pos": "QB",
-   "proj_4wk": 26.5,
-   "proj_this_week": 11.68,
-   "status": null,
-   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -344,7 +344,7 @@
    "name": "Jason Myers",
    "pos": "K",
    "proj_4wk": 16.7,
-   "proj_this_week": 8.29,
+   "proj_this_week": 8.33,
    "status": null,
    "team": "SEA"
   },
@@ -565,6 +565,15 @@
    "team": "JAX"
   },
   {
+   "adds_24h": 0,
+   "name": "AJ Barner",
+   "pos": "TE",
+   "proj_4wk": 14.7,
+   "proj_this_week": 6.9,
+   "status": null,
+   "team": "SEA"
+  },
+  {
    "adds_24h": 433995,
    "name": "NO D/ST",
    "pos": "DEF",
@@ -581,15 +590,6 @@
    "proj_this_week": 6.78,
    "status": null,
    "team": "BAL"
-  },
-  {
-   "adds_24h": 0,
-   "name": "AJ Barner",
-   "pos": "TE",
-   "proj_4wk": 14.6,
-   "proj_this_week": 6.83,
-   "status": null,
-   "team": "SEA"
   },
   {
    "adds_24h": 0,
@@ -668,7 +668,7 @@
    "name": "Brandon McManus",
    "pos": "K",
    "proj_4wk": 14.1,
-   "proj_this_week": 6.69,
+   "proj_this_week": 6.72,
    "status": null,
    "team": "LAR"
   },
@@ -731,7 +731,7 @@
    "name": "Emanuel Wilson",
    "pos": "RB",
    "proj_4wk": 13.3,
-   "proj_this_week": 7.62,
+   "proj_this_week": 7.67,
    "status": null,
    "team": "SEA"
   },
@@ -808,7 +808,7 @@
    "team": "NYJ"
   }
  ],
- "generated_at": "2026-12-24T15:57:05Z",
+ "generated_at": "2026-12-24T16:02:08Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -886,12 +886,12 @@
    {
     "name": "LAR D/ST",
     "pid": "LAR",
-    "proj": 5.9,
+    "proj": 5.93,
     "slot": "DEF"
    }
   ],
-  "best_projected": 106.47,
-  "current_projected": 100.32,
+  "best_projected": 106.5,
+  "current_projected": 100.35,
   "gain": 6.15,
   "problems": [],
   "source": "matchup week 16",
@@ -1023,9 +1023,9 @@
     "pa": 1769.44,
     "pf": 1870.6,
     "power_rank": 3,
-    "proj_avg": 131.1,
+    "proj_avg": 131.2,
     "proj_by_week": {
-     "16": 127.86,
+     "16": 128.02,
      "17": 134.42
     },
     "rank": 2,
@@ -1144,7 +1144,7 @@
     "power_rank": 6,
     "proj_avg": 120.7,
     "proj_by_week": {
-     "16": 120.61,
+     "16": 120.76,
      "17": 120.7
     },
     "rank": 9,
@@ -1159,9 +1159,9 @@
     "pa": 1802.9,
     "pf": 1485.56,
     "power_rank": 9,
-    "proj_avg": 111.6,
+    "proj_avg": 111.7,
     "proj_by_week": {
-     "16": 106.47,
+     "16": 106.5,
      "17": 116.82
     },
     "rank": 10,
@@ -1180,7 +1180,7 @@
    "pid": "LAR",
    "pos": "DEF",
    "proj_by_week": {
-    "16": 5.9,
+    "16": 5.93,
     "17": 7.86
    },
    "slot": "starter",
@@ -1374,8 +1374,8 @@
   {
    "drop": "LAR",
    "drop_name": "LAR D/ST",
-   "gain_this_week": 2.59,
-   "gain_window": 2.59,
+   "gain_this_week": 2.56,
+   "gain_window": 2.56,
    "name": "HOU D/ST",
    "pid": "HOU",
    "pos": "DEF",
