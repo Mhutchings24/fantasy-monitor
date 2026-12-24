@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-24T20:53:16Z UTC
+Week 16 · record 3-11 · updated 2026-12-24T20:58:21Z UTC
 
 ## Lineup check
 Current lineup projects **102.6**, best possible **108.8**.
@@ -13,14 +13,14 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Caleb Douglas | WR | MIA | Corey Kiner | +2.4 | +2.4 | 57,088 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +2.4 | +2.4 | 57,584 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.4 | +0.0 | 0 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.1 | +1.1 | 0 |
-| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 68,805 |
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.0 | +1.0 | 123,308 |
-| Tank Bigsby | RB | PHI | Corey Kiner | +0.7 | +0.7 | 1,108,212 |
+| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 69,399 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.0 | +1.0 | 124,332 |
+| Tank Bigsby | RB | PHI | Corey Kiner | +0.7 | +0.7 | 1,114,666 |
 | Tyler Allgeier | RB | ARI | Corey Kiner | +0.6 | +0.6 | 0 |
-| Tre Tucker | WR | LV | Corey Kiner | +0.5 | +0.5 | 27,240 |
+| Tre Tucker | WR | LV | Corey Kiner | +0.5 | +0.5 | 27,540 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.2 | +0.2 | 0 |
 | Jawhar Jordan | RB | HOU | Corey Kiner | +0.1 | +0.1 | 0 |
@@ -30,7 +30,7 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 **K stream this week:** add Brandon Aubrey for Jake Bates (+0.3 pts this week)
 
 ## This week's matchup
-vs **Bradsbaconisundercooked** (6-8): you **102.6** – 99.3 projected · win chance **54%**
+vs **Bradsbaconisundercooked** (6-8): you **102.6** – 100.5 projected · win chance **52%**
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
@@ -42,7 +42,7 @@ vs **Bradsbaconisundercooked** (6-8): you **102.6** – 99.3 projected · win ch
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 132.8 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 136.9 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.0 | — |
-| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 110.2 | — |
+| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 110.8 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 7 | 120.5 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 112.8 | — |
 
