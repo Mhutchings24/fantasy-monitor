@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-24T01:02:57Z UTC
+Week 16 · record 3-11 · updated 2026-12-24T01:44:36Z UTC
 
 ## Lineup check
 Current lineup projects **101.1**, best possible **107.3**.
@@ -13,16 +13,16 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Caleb Douglas | WR | MIA | Corey Kiner | +2.4 | +2.4 | 71,072 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +2.4 | +2.4 | 70,992 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.4 | +0.0 | 0 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.1 | +1.1 | 0 |
-| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 97,110 |
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.0 | +1.0 | 365,536 |
+| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 97,047 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.0 | +1.0 | 346,744 |
 | Tyler Allgeier | RB | ARI | Corey Kiner | +0.6 | +0.6 | 0 |
-| Tre Tucker | WR | LV | Corey Kiner | +0.5 | +0.5 | 43,224 |
+| Tre Tucker | WR | LV | Corey Kiner | +0.5 | +0.5 | 42,540 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.2 | +0.2 | 0 |
-| Tank Bigsby | RB | PHI | Corey Kiner | +0.1 | +0.1 | 689,052 |
+| Tank Bigsby | RB | PHI | Corey Kiner | +0.1 | +0.1 | 707,448 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+2.5 pts this week)
 
@@ -39,10 +39,10 @@ vs **Bradsbaconisundercooked** (6-8): you **101.1** – 101.1 projected · win c
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 119.6 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 4 | 127.5 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 130.9 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 135.8 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 135.7 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.1 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 110.8 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 120.9 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 120.8 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 112.1 | — |
 
 ## Trade ideas
