@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-24T16:07:11Z UTC
+Week 16 · record 3-11 · updated 2026-12-24T16:17:15Z UTC
 
 ## Lineup check
 Current lineup projects **100.3**, best possible **106.5**.
@@ -13,14 +13,14 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Caleb Douglas | WR | MIA | Corey Kiner | +2.4 | +2.4 | 59,688 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +2.4 | +2.4 | 60,152 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.4 | +0.0 | 0 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.1 | +1.1 | 0 |
-| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 76,824 |
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.0 | +1.0 | 148,776 |
-| Tank Bigsby | RB | PHI | Corey Kiner | +0.7 | +0.7 | 929,502 |
+| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 77,229 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.0 | +1.0 | 149,772 |
+| Tank Bigsby | RB | PHI | Corey Kiner | +0.7 | +0.7 | 937,013 |
 | Tyler Allgeier | RB | ARI | Corey Kiner | +0.6 | +0.6 | 0 |
-| Tre Tucker | WR | LV | Corey Kiner | +0.5 | +0.5 | 29,676 |
+| Tre Tucker | WR | LV | Corey Kiner | +0.5 | +0.5 | 29,874 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.2 | +0.2 | 0 |
 | Jawhar Jordan | RB | HOU | Corey Kiner | +0.1 | +0.1 | 0 |
