@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-24T21:08:27Z UTC
+Week 16 · record 3-11 · updated 2026-12-24T21:13:31Z UTC
 
 ## Lineup check
 Current lineup projects **102.6**, best possible **108.8**.
@@ -38,7 +38,7 @@ vs **Bradsbaconisundercooked** (6-8): you **102.6** – 100.5 projected · win c
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.2 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 4 | 131.0 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 121.1 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 129.5 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.3 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 3 | 132.8 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 136.9 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.0 | — |
