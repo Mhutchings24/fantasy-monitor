@@ -1,5 +1,5 @@
 {
- "content_hash": "4519ab6c174e745251f9a930dc894984ecd5cf7e",
+ "content_hash": "edbce248af572ada9f8c624425209f85dd221762",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -331,15 +331,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 60360,
-   "name": "Chase McLaughlin",
-   "pos": "K",
-   "proj_4wk": 16.8,
-   "proj_this_week": 9.02,
-   "status": null,
-   "team": "TB"
-  },
-  {
    "adds_24h": 82045,
    "name": "Jason Myers",
    "pos": "K",
@@ -347,6 +338,15 @@
    "proj_this_week": 8.37,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 60360,
+   "name": "Chase McLaughlin",
+   "pos": "K",
+   "proj_4wk": 16.8,
+   "proj_this_week": 9.02,
+   "status": null,
+   "team": "TB"
   },
   {
    "adds_24h": 0,
@@ -719,12 +719,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Keon Coleman",
-   "pos": "WR",
+   "name": "Greg Dulcich",
+   "pos": "TE",
    "proj_4wk": 13.7,
-   "proj_this_week": 6.5,
+   "proj_this_week": 7.38,
    "status": null,
-   "team": "BUF"
+   "team": "MIA"
   },
   {
    "adds_24h": 899721,
@@ -808,7 +808,7 @@
    "team": "GB"
   }
  ],
- "generated_at": "2026-12-24T02:09:49Z",
+ "generated_at": "2026-12-24T02:14:52Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
