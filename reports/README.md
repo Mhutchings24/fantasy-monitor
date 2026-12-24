@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 16
+- [Wed Dec 23 · PM](2026/week-16/2026-12-23-pm.md) — Swaps still not made: Dowdle for Judkins (Judkins full practice but 3-way split), Allen for Evans (DNP Wed). Claim HOU D/ST by Thu 6:15 PM MT; Ayomanor $3–8 for Kiner (Wallace gone). Diggs, Jacobs limited, both ~80–90%.
 - [Wed Dec 23 · AM](2026/week-16/2026-12-23-am.md) — NEW: Sleeper now lists a Wk 16 game vs Bradsbaconisundercooked (49%, coin flip). Swap Dowdle for Judkins and Allen for Evans now (Evans back only if active, Sun 12:55 PM MT). Claim HOU D/ST $5–10, Wallace $2–5 for Kiner. Diggs ~65%.
 - [Wed Dec 23 · Flash 2:10 AM](2026/week-16/2026-12-23-flash-0210.md) — Sleeper upgraded Judkins and Evans to Q (no new news; first practice reports Wed). Still start Dowdle over Judkins now. Allen in for Evans until Sunday inactives (same game).
 - [Tue Dec 22 · Flash 6:06 PM](2026/week-16/2026-12-22-flash-1806.md) — Diggs now Q in Sleeper (knee/foot); no new news. Keep him in; start Tyson if Out/Doubtful Thu. Swaps still not made: Dowdle for Judkins, Allen for Evans.
