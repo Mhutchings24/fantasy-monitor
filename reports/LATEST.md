@@ -1,23 +1,26 @@
-# Flash: Diggs cleared for Saturday, and the HOU D/ST lock is ~3 hours away
-_Conorrhea · No Fun League · Thu Dec 24, 3:03 PM MT · fresh monitor run 22:02 UTC succeeded_
+# Week 16 game-day check · Thu 4:52 PM MT
+_Conorrhea · No Fun League · record 3-11 · vs Bradsbaconisundercooked, 104.3–100.5 projected (54%) · fresh monitor run 23:51 UTC succeeded_
 
-## What changed
-- **Stefon Diggs has no injury designation on Washington's final report** for Saturday night's game at MIN (Commanders.com game-status post, NBC Sports "Antonio Williams, Stefon Diggs cleared to play", Dec 24). Commanders.com lists him as DNP Tuesday, then limited Wednesday and Thursday (knee/foot). Sleeper projects him at 11.2. **Chance he plays: ~95%** (up from ~80%). Keep him in your WR3 spot. You don't need the Tyson or Ayomanor pivot.
-- **Antonio Williams is also off the report.** That gives Washington a full receiver room around Diggs and caps his volume a little. It doesn't change the start decision.
-- **Your lineup is still unchanged.** Sleeper still starts **LAR D/ST, Judkins and Evans**. It has you at 104.3 to 100.5 as set, a 54% win chance, and puts your best lineup at 110.4.
-- **Evans:** I found no Thursday 49ers practice report yet. Wednesday's report had him at DNP (Achilles tendinitis, now in both legs). Rapoport reports that he plans to play. Evans is still at **~45%**.
+## Make these moves now
+1. **Add HOU D/ST and drop LAR D/ST, then start HOU. Do it before 6:15 PM MT, about 80 minutes from now.** HOU plays at PHI tonight and locks at kickoff. HOU is still a free agent in the 23:51 UTC data (88k adds in 24h), so it's an instant add with no waiver. It projects 8.5 to LAR's 5.9 (+2.6). In a 54% game, that's the biggest single gain you have left.
+2. **Start Dowdle in place of Judkins** (10.8 vs 4.7). Both play Sunday at 1 PM ET (11 AM MT), so you have time, but it's free to do it now while you're in the app.
+3. **Start Keenan Allen in place of Evans** as insurance. They play in the same game, Sunday 4:25 PM ET. Switch back to Evans only if he's **active at inactives, Sun 12:55 PM MT**.
 
-## What to do
-1. **Add HOU D/ST and drop LAR D/ST before 6:15 PM MT tonight.** That's about 3 hours from now, and it's still the most urgent move. HOU projects 8.5 to LAR's 5.9 (+2.6). They play at PHI tonight.
-2. **Start Dowdle in place of Judkins now** (10.8 vs 4.7). They both play Sunday at 1 PM ET.
-3. **Start Keenan Allen in place of Evans now, as insurance.** They play in the same game. Switch back to Evans only if he's **active at inactives, Sun 12:55 PM MT**.
-4. **Keep Diggs and Jacobs in.** Both are cleared. Jacobs locks Fri 11 AM MT.
+None of your current starters play tonight. HOU D/ST is the only part of your lineup that depends on tonight's game.
+
+## Inactives and late news
+- **HOU D/ST (add):** Philadelphia's final report has **QB Joe Milton OUT** (ankle), so **Tanner McKee starts** with Cole Payton as backup. **Saquon Barkley is OUT** (neck, done for the year). RB Will Shipley and WR Darius Cooper are also out. Houston's pass rush was full go in practice (Anderson Jr., Hunter and Clowney all full). Source: Eagles.com injury report, Dec 23. I didn't find official inactives yet (they're due ~6:45 PM ET). Nothing found changes the call.
+- **Stefon Diggs:** cleared, with no designation for Saturday at MIN (from the 3:03 PM flash). Start him.
+- **Josh Jacobs:** cleared, starting. He locks Fri 11 AM MT (Christmas game).
+- **Mike Evans:** no new news since Wednesday's DNP (Achilles tendinitis). About 45% to play.
+
+## Still to decide
+- **Evans vs Allen:** 49ers inactives are due **Sun 12:55 PM MT**, 90 minutes before kickoff. Start Evans only if he's active.
+- **Judkins:** stays on the bench whatever the news, because of the three-way split. Dowdle starts.
 
 ## Sources
-- [Game status: Burks, Omenihu, Martin ruled out vs. Vikings – Commanders.com](https://www.commanders.com/news/game-status-burks-omenihu-martin-ruled-out-vs-vikings)
+- [Texans vs. Eagles Injury Report – PhiladelphiaEagles.com, Dec 23](https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve) — Milton, Barkley out; McKee starts
+- [Eagles vs. Texans injury report: McKee starts, Barkley done for the year – Yahoo Sports](https://sports.yahoo.com/nfl/articles/eagles-vs-texans-injury-report-171700189.html)
+- [5 Eagles who will likely be inactive vs. Texans – SI](https://www.si.com/nfl/eagles/onsi/5-eagles-likely-inactive-texans-byron-young-week-16-injury-news-01mafmpw1hxz)
 - [Antonio Williams, Stefon Diggs cleared to play – NBC Sports, Dec 24](https://nbcsports.com/fantasy/football/player-news/2026-12-24/antonio-williams-stefon-diggs-cleared-to-play)
-- [Stefon Diggs (knee/foot) resumes practicing, LP – NBC Sports, Dec 23](https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/stefon-diggs-knee-foot-resumes-practicing-lp)
-- [Stefon Diggs expected to play in Week 16 – Yahoo Sports](https://sports.yahoo.com/nfl/articles/stefon-diggs-expected-play-week-213611981.html)
-- [49ers get concerning injury update on Mike Evans, Deebo Samuel – Yahoo Sports, Dec 23](https://sports.yahoo.com/nfl/articles/49ers-concerning-injury-mike-evans-235411872.html)
-- [49ers vs. Chiefs injury report (Wed) – 49ers Webzone](https://www.49erswebzone.com/articles/206465-chiefs-injury-report-players-practice/)
-- Monitor data: `data/latest.json` and `data/REPORT.md` (2026-12-24T22:02Z). Event `2026-12-24T21:28:40Z-0`
+- Monitor data: `data/latest.json` / `data/REPORT.md` (2026-12-24T23:51Z)
