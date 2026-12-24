@@ -1,5 +1,5 @@
 {
- "content_hash": "8ad4a17f62a8983e2b7660ec28f098aa937906d1",
+ "content_hash": "fdffe3f4c846812656c503b556d50fb7ae0554fc",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -65,7 +65,7 @@
    "name": "Anthony Richardson Sr.",
    "pos": "QB",
    "proj_4wk": 31.3,
-   "proj_this_week": 17.51,
+   "proj_this_week": 17.47,
    "status": null,
    "team": "IND"
   },
@@ -331,15 +331,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 61104,
-   "name": "Chase McLaughlin",
-   "pos": "K",
-   "proj_4wk": 16.8,
-   "proj_this_week": 9.02,
-   "status": null,
-   "team": "TB"
-  },
-  {
    "adds_24h": 82750,
    "name": "Jason Myers",
    "pos": "K",
@@ -347,6 +338,15 @@
    "proj_this_week": 8.37,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 61104,
+   "name": "Chase McLaughlin",
+   "pos": "K",
+   "proj_4wk": 16.8,
+   "proj_this_week": 9.02,
+   "status": null,
+   "team": "TB"
   },
   {
    "adds_24h": 0,
@@ -385,15 +385,6 @@
    "team": "NO"
   },
   {
-   "adds_24h": 36924,
-   "name": "Hunter Henry",
-   "pos": "TE",
-   "proj_4wk": 16.3,
-   "proj_this_week": 8.58,
-   "status": null,
-   "team": "NE"
-  },
-  {
    "adds_24h": 140272,
    "name": "Charlie Smyth",
    "pos": "K",
@@ -401,6 +392,15 @@
    "proj_this_week": 8.75,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 36924,
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "proj_4wk": 16.3,
+   "proj_this_week": 8.58,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -719,12 +719,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Keon Coleman",
-   "pos": "WR",
+   "name": "Greg Dulcich",
+   "pos": "TE",
    "proj_4wk": 13.7,
-   "proj_this_week": 6.5,
+   "proj_this_week": 7.38,
    "status": null,
-   "team": "BUF"
+   "team": "MIA"
   },
   {
    "adds_24h": 905562,
@@ -794,7 +794,7 @@
    "name": "Seth McGowan",
    "pos": "RB",
    "proj_4wk": 12.5,
-   "proj_this_week": 6.69,
+   "proj_this_week": 6.65,
    "status": null,
    "team": "IND"
   },
@@ -808,7 +808,7 @@
    "team": "GB"
   }
  ],
- "generated_at": "2026-12-24T02:24:57Z",
+ "generated_at": "2026-12-24T02:30:00Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -992,7 +992,7 @@
   },
   "matchup": {
    "my_proj": 101.2,
-   "opp_best_possible": 105.38,
+   "opp_best_possible": 105.41,
    "opp_proj": 101.0,
    "opponent": "Bradsbaconisundercooked",
    "opponent_record": "6-8",
@@ -1040,9 +1040,9 @@
     "pa": 1541.78,
     "pf": 1675.98,
     "power_rank": 7,
-    "proj_avg": 119.6,
+    "proj_avg": 119.5,
     "proj_by_week": {
-     "16": 118.2,
+     "16": 118.06,
      "17": 120.97
     },
     "rank": 3,
@@ -1057,9 +1057,9 @@
     "pa": 1791.58,
     "pf": 1869.88,
     "power_rank": 4,
-    "proj_avg": 127.5,
+    "proj_avg": 127.6,
     "proj_by_week": {
-     "16": 123.67,
+     "16": 123.75,
      "17": 131.37
     },
     "rank": 4,
@@ -1076,7 +1076,7 @@
     "power_rank": 3,
     "proj_avg": 130.9,
     "proj_by_week": {
-     "16": 132.28,
+     "16": 132.34,
      "17": 129.46
     },
     "rank": 5,
@@ -1093,7 +1093,7 @@
     "power_rank": 1,
     "proj_avg": 135.7,
     "proj_by_week": {
-     "16": 134.05,
+     "16": 134.04,
      "17": 137.39
     },
     "rank": 6,
@@ -1127,7 +1127,7 @@
     "power_rank": 10,
     "proj_avg": 110.8,
     "proj_by_week": {
-     "16": 105.38,
+     "16": 105.41,
      "17": 116.25
     },
     "rank": 8,
@@ -1144,7 +1144,7 @@
     "power_rank": 6,
     "proj_avg": 120.8,
     "proj_by_week": {
-     "16": 121.39,
+     "16": 121.43,
      "17": 120.26
     },
     "rank": 9,
