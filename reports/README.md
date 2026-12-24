@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 16
+- [Thu Dec 24 · Flash 2:09 PM](2026/week-16/2026-12-24-flash-1409.md) — Jacobs and Tyson cleared, so keep Jacobs in. Add HOU D/ST for LAR before 6:15 PM MT tonight. Swaps still not made: Dowdle in for Judkins, Allen in for Evans (Evans back only if active Sun 12:55 PM MT).
 - [Thu Dec 24 · AM](2026/week-16/2026-12-24-am.md) — No news overnight. Swaps still not made: Dowdle for Judkins, Allen for Evans. Add HOU D/ST before tonight's 6:15 PM MT lock; Ayomanor for Kiner. Jacobs status due this afternoon (Mason if Out, by Fri 11 AM MT).
 - [Wed Dec 23 · Flash 6:03 PM](2026/week-16/2026-12-23-flash-1803.md) — Tyson (bench) Q, knee, limited Wed; no other news. Pivot to Ayomanor over Tyson if Diggs sits. Swaps still not made: Dowdle for Judkins, Allen for Evans; HOU D/ST by Thu 6:15 PM MT.
 - [Wed Dec 23 · PM](2026/week-16/2026-12-23-pm.md) — Swaps still not made: Dowdle for Judkins (Judkins full practice but 3-way split), Allen for Evans (DNP Wed). Claim HOU D/ST by Thu 6:15 PM MT; Ayomanor $3–8 for Kiner (Wallace gone). Diggs, Jacobs limited, both ~80–90%.
