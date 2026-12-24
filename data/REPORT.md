@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-24T15:47:00Z UTC
+Week 16 · record 3-11 · updated 2026-12-24T15:52:03Z UTC
 
 ## Lineup check
 Current lineup projects **100.3**, best possible **106.5**.
@@ -41,10 +41,10 @@ vs **Bradsbaconisundercooked** (6-8): you **100.3** – 101.1 projected · win c
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 4 | 127.7 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 2 | 131.5 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 136.8 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.2 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.1 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 111.1 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 120.7 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 111.7 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 111.6 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -66,7 +66,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jared Goff | QB | DET | starter |  | 18.2 | 18.2 |
 | Josh Jacobs | RB | GB | starter | Questionable | 13.1 | 15.9 |
 | Quinshon Judkins | RB | CLE | starter | Questionable | 4.7 | 7.3 |
-| George Kittle | TE | SF | starter |  | 13.3 | 14.0 |
+| George Kittle | TE | SF | starter |  | 13.3 | 13.9 |
 | DJ Moore | WR | BUF | starter |  | 14.0 | 15.2 |
 | Mike Evans | WR | SF | starter | Questionable | 12.0 | 14.7 |
 | Stefon Diggs | WR | WAS | starter | Questionable | 9.5 | 12.5 |
