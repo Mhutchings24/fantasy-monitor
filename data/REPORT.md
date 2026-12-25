@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-25T20:46:53Z UTC
+Week 16 · record 3-11 · updated 2026-12-25T20:51:55Z UTC
 
 ## Lineup check
 Current lineup projects **106.6**, best possible **111.9**.
@@ -13,14 +13,16 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
+| Elic Ayomanor | WR | TEN | Corey Kiner | +2.4 | +2.4 | 91,392 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.7 | +0.0 | 0 |
-| Cam Ward | QB | TEN | Corey Kiner | +0.9 | +0.9 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.7 | +0.7 | 47,992 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.4 | +1.4 | 261,192 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.7 | +0.7 | 52,968 |
+| Cam Ward | QB | TEN | Corey Kiner | +0.5 | +0.5 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.2 | +0.2 | 0 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+1.7 pts this week)
 
-**K stream this week:** add Brandon Aubrey for Jake Bates (+0.3 pts this week)
+**K stream this week:** add Brandon Aubrey for Jake Bates (+0.2 pts this week)
 
 ## This week's matchup
 vs **Bradsbaconisundercooked** (6-8): you **106.6** – 74.8 projected · win chance **82%**
@@ -28,11 +30,11 @@ vs **Bradsbaconisundercooked** (6-8): you **106.6** – 74.8 projected · win ch
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.2 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.1 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 134.4 | — |
-| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.6 | — |
+| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.7 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.7 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.5 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.4 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 136.5 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.3 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 106.0 | — |
