@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-24T23:51:51Z UTC
+Week 16 · record 3-11 · updated 2026-12-25T00:37:03Z UTC
 
 ## Lineup check
 Current lineup projects **104.3**, best possible **110.4**.
@@ -14,7 +14,7 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.4 | +0.0 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.8 | +0.8 | 53,736 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.7 | +0.7 | 56,440 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.2 | +0.2 | 0 |
 
@@ -29,14 +29,14 @@ vs **Bradsbaconisundercooked** (6-8): you **104.3** – 100.5 projected · win c
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.1 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 134.8 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 134.5 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 121.1 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.3 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.8 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 136.9 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.0 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 110.8 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 7 | 120.5 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 7 | 120.4 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.5 | — |
 
 ## Trade ideas
@@ -49,7 +49,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give Stefon Diggs, get Pat Bryant from DeshaunDontTouchdownThere: +1.8 pts/week for you, +0.0 for them.
 - **Possible** · Give Stefon Diggs + Jordan Mason, get Pat Bryant from DeshaunDontTouchdownThere: +1.8 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +1.5 pts/week for you, -0.2 for them.
-- **Possible** · Give Jared Goff + Jordan Mason, get Caleb Williams from Gibbs me Nabers 😵‍💫: +1.5 pts/week for you, -0.2 for them.
+- **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +1.3 pts/week for you, -0.1 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 16 | Wk 17 |
