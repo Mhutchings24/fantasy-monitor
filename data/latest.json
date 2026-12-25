@@ -1,5 +1,5 @@
 {
- "content_hash": "529c50c268bfd2ed86bab111f5ce3347575e1fcc",
+ "content_hash": "ac3cfeb04af0ccb789bf3303ce6311f40e1de787",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -46,8 +46,8 @@
    "adds_24h": 0,
    "name": "Justin Herbert",
    "pos": "QB",
-   "proj_4wk": 33.1,
-   "proj_this_week": 18.43,
+   "proj_4wk": 33.0,
+   "proj_this_week": 18.38,
    "status": null,
    "team": "LAC"
   },
@@ -56,7 +56,7 @@
    "name": "Bryce Young",
    "pos": "QB",
    "proj_4wk": 31.7,
-   "proj_this_week": 16.97,
+   "proj_this_week": 16.98,
    "status": null,
    "team": "CAR"
   },
@@ -101,7 +101,7 @@
    "name": "Geno Smith",
    "pos": "QB",
    "proj_4wk": 30.5,
-   "proj_this_week": 16.12,
+   "proj_this_week": 16.13,
    "status": null,
    "team": "NYJ"
   },
@@ -119,7 +119,7 @@
    "name": "Jacoby Brissett",
    "pos": "QB",
    "proj_4wk": 29.0,
-   "proj_this_week": 13.3,
+   "proj_this_week": 13.29,
    "status": null,
    "team": "BAL"
   },
@@ -137,7 +137,7 @@
    "name": "Will Howard",
    "pos": "QB",
    "proj_4wk": 27.2,
-   "proj_this_week": 12.65,
+   "proj_this_week": 12.66,
    "status": null,
    "team": "PIT"
   },
@@ -173,7 +173,7 @@
    "name": "Caleb Douglas",
    "pos": "WR",
    "proj_4wk": 22.1,
-   "proj_this_week": 11.91,
+   "proj_this_week": 11.93,
    "status": null,
    "team": "MIA"
   },
@@ -182,7 +182,7 @@
    "name": "Denzel Boston",
    "pos": "WR",
    "proj_4wk": 21.5,
-   "proj_this_week": 10.62,
+   "proj_this_week": 10.59,
    "status": null,
    "team": "CLE"
   },
@@ -335,7 +335,7 @@
    "name": "Quentin Johnston",
    "pos": "WR",
    "proj_4wk": 16.7,
-   "proj_this_week": 8.75,
+   "proj_this_week": 8.76,
    "status": null,
    "team": "LAC"
   },
@@ -416,7 +416,7 @@
    "name": "Pat Freiermuth",
    "pos": "TE",
    "proj_4wk": 16.2,
-   "proj_this_week": 6.84,
+   "proj_this_week": 6.86,
    "status": "Questionable",
    "team": "PIT"
   },
@@ -470,7 +470,7 @@
    "name": "Cairo Santos",
    "pos": "K",
    "proj_4wk": 15.7,
-   "proj_this_week": 7.72,
+   "proj_this_week": 7.75,
    "status": null,
    "team": "CHI"
   },
@@ -505,8 +505,8 @@
    "adds_24h": 0,
    "name": "Trey Smack",
    "pos": "K",
-   "proj_4wk": 15.5,
-   "proj_this_week": 7.23,
+   "proj_4wk": 15.4,
+   "proj_this_week": 7.2,
    "status": null,
    "team": "GB"
   },
@@ -524,7 +524,7 @@
    "name": "Mark Andrews",
    "pos": "TE",
    "proj_4wk": 15.1,
-   "proj_this_week": 6.97,
+   "proj_this_week": 6.96,
    "status": null,
    "team": "BAL"
   },
@@ -587,7 +587,7 @@
    "name": "Ja'Kobi Lane",
    "pos": "WR",
    "proj_4wk": 14.6,
-   "proj_this_week": 6.78,
+   "proj_this_week": 6.76,
    "status": null,
    "team": "BAL"
   },
@@ -647,21 +647,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Brandon McManus",
-   "pos": "K",
-   "proj_4wk": 14.0,
-   "proj_this_week": 6.66,
-   "status": null,
-   "team": "LAR"
-  },
-  {
-   "adds_24h": 0,
    "name": "Jahan Dotson",
    "pos": "WR",
    "proj_4wk": 14.0,
    "proj_this_week": 6.74,
    "status": null,
    "team": "ATL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Brandon McManus",
+   "pos": "K",
+   "proj_4wk": 14.0,
+   "proj_this_week": 6.66,
+   "status": null,
+   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -695,7 +695,7 @@
    "name": "Greg Dulcich",
    "pos": "TE",
    "proj_4wk": 13.7,
-   "proj_this_week": 7.42,
+   "proj_this_week": 7.43,
    "status": null,
    "team": "MIA"
   },
@@ -808,7 +808,7 @@
    "team": "NE"
   }
  ],
- "generated_at": "2026-12-25T08:28:22Z",
+ "generated_at": "2026-12-25T08:33:24Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -844,7 +844,7 @@
    {
     "name": "Josh Jacobs",
     "pid": "5850",
-    "proj": 15.55,
+    "proj": 15.46,
     "slot": "RB"
    },
    {
@@ -890,8 +890,8 @@
     "slot": "DEF"
    }
   ],
-  "best_projected": 110.82,
-  "current_projected": 104.67,
+  "best_projected": 110.73,
+  "current_projected": 104.58,
   "gain": 6.15,
   "problems": [],
   "source": "matchup week 16",
@@ -991,12 +991,12 @@
    "week": 15
   },
   "matchup": {
-   "my_proj": 104.7,
-   "opp_best_possible": 104.95,
-   "opp_proj": 100.5,
+   "my_proj": 104.6,
+   "opp_best_possible": 104.97,
+   "opp_proj": 100.6,
    "opponent": "Bradsbaconisundercooked",
    "opponent_record": "6-8",
-   "win_prob": 0.547
+   "win_prob": 0.545
   },
   "playoff": null,
   "standings": [
@@ -1008,7 +1008,7 @@
     "power_rank": 2,
     "proj_avg": 136.8,
     "proj_by_week": {
-     "16": 136.56,
+     "16": 136.54,
      "17": 137.13
     },
     "rank": 1,
@@ -1042,7 +1042,7 @@
     "power_rank": 6,
     "proj_avg": 120.8,
     "proj_by_week": {
-     "16": 121.33,
+     "16": 121.3,
      "17": 120.26
     },
     "rank": 3,
@@ -1074,9 +1074,9 @@
     "pa": 1683.38,
     "pf": 1664.6,
     "power_rank": 4,
-    "proj_avg": 132.8,
+    "proj_avg": 132.7,
     "proj_by_week": {
-     "16": 136.2,
+     "16": 136.06,
      "17": 129.4
     },
     "rank": 5,
@@ -1091,9 +1091,9 @@
     "pa": 1777.62,
     "pf": 1851.52,
     "power_rank": 1,
-    "proj_avg": 137.0,
+    "proj_avg": 136.9,
     "proj_by_week": {
-     "16": 137.1,
+     "16": 136.88,
      "17": 136.99
     },
     "rank": 6,
@@ -1110,7 +1110,7 @@
     "power_rank": 8,
     "proj_avg": 117.6,
     "proj_by_week": {
-     "16": 114.12,
+     "16": 114.19,
      "17": 120.98
     },
     "rank": 7,
@@ -1127,7 +1127,7 @@
     "power_rank": 10,
     "proj_avg": 110.8,
     "proj_by_week": {
-     "16": 104.95,
+     "16": 104.97,
      "17": 116.57
     },
     "rank": 8,
@@ -1144,7 +1144,7 @@
     "power_rank": 7,
     "proj_avg": 120.5,
     "proj_by_week": {
-     "16": 120.44,
+     "16": 120.51,
      "17": 120.54
     },
     "rank": 9,
@@ -1159,9 +1159,9 @@
     "pa": 1802.9,
     "pf": 1485.56,
     "power_rank": 9,
-    "proj_avg": 114.1,
+    "proj_avg": 114.0,
     "proj_by_week": {
-     "16": 110.82,
+     "16": 110.73,
      "17": 117.34
     },
     "rank": 10,
@@ -1219,7 +1219,7 @@
    "pid": "5850",
    "pos": "RB",
    "proj_by_week": {
-    "16": 15.55,
+    "16": 15.46,
     "17": 15.79
    },
    "slot": "starter",
@@ -1760,13 +1760,13 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 0.75,
-   "gain_window": 0.75,
+   "gain_this_week": 0.77,
+   "gain_window": 0.77,
    "name": "Caleb Douglas",
    "pid": "13296",
    "pos": "WR",
    "proj_by_week": {
-    "16": 11.91,
+    "16": 11.93,
     "17": 10.19
    },
    "status": null,
@@ -1794,13 +1794,13 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 0.25,
-   "gain_window": 0.25,
+   "gain_this_week": 0.2,
+   "gain_window": 0.2,
    "name": "Justin Herbert",
    "pid": "6797",
    "pos": "QB",
    "proj_by_week": {
-    "16": 18.43,
+    "16": 18.38,
     "17": 14.65
    },
    "status": null,
