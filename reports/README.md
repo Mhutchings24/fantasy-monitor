@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 16
+- [Thu Dec 24 · PM](2026/week-16/2026-12-24-pm.md) — Add HOU D/ST for LAR before 6:15 PM MT tonight (free agent). Allen in for Evans (DNP Wed+Thu, ~25%; back only if active Sun 12:55 PM MT). Dowdle in for Judkins. Optional: Ayomanor for Kiner. ~62% with all moves.
 - [Thu Dec 24 · Game day 4:52 PM](2026/week-16/2026-12-24-gameday-1652.md) — No starters play tonight. Add HOU D/ST for LAR before 6:15 PM MT lock (free agent, instant; Eagles start McKee, no Barkley). Still: Dowdle in for Judkins, Allen in for Evans (back only if active Sun 12:55 PM MT).
 - [Thu Dec 24 · Flash 3:03 PM](2026/week-16/2026-12-24-flash-1503.md) — Diggs cleared (no designation), keep him in. Add HOU D/ST for LAR before 6:15 PM MT tonight. Swaps still not made: Dowdle in for Judkins, Allen in for Evans (Evans back only if active Sun 12:55 PM MT).
 - [Thu Dec 24 · Flash 2:09 PM](2026/week-16/2026-12-24-flash-1409.md) — Jacobs and Tyson cleared, so keep Jacobs in. Add HOU D/ST for LAR before 6:15 PM MT tonight. Swaps still not made: Dowdle in for Judkins, Allen in for Evans (Evans back only if active Sun 12:55 PM MT).
