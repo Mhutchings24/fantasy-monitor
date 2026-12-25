@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-25T07:58:06Z UTC
+Week 16 · record 3-11 · updated 2026-12-25T08:03:09Z UTC
 
 ## Lineup check
-Current lineup projects **104.6**, best possible **110.7**.
+Current lineup projects **104.7**, best possible **110.8**.
 
 - 🔁 Start Rico Dowdle (RB, PIT) (10.8) over Quinshon Judkins (RB, CLE) (4.7)
 
@@ -23,7 +23,7 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 **K stream this week:** add Brandon Aubrey for Jake Bates (+0.2 pts this week)
 
 ## This week's matchup
-vs **Bradsbaconisundercooked** (6-8): you **104.6** – 100.5 projected · win chance **55%**
+vs **Bradsbaconisundercooked** (6-8): you **104.7** – 100.5 projected · win chance **55%**
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
@@ -33,11 +33,11 @@ vs **Bradsbaconisundercooked** (6-8): you **104.6** – 100.5 projected · win c
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 120.8 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.4 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.8 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 136.9 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 137.0 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.6 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 110.8 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 7 | 120.5 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 114.0 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 114.1 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -57,7 +57,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | LAR D/ST | DEF | LAR | starter |  | 5.9 | 7.9 |
 | Jake Bates | K | DET | starter |  | 9.6 | 7.5 |
 | Jared Goff | QB | DET | starter |  | 18.2 | 17.9 |
-| Josh Jacobs | RB | GB | starter |  | 15.5 | 15.8 |
+| Josh Jacobs | RB | GB | starter |  | 15.6 | 15.8 |
 | Quinshon Judkins | RB | CLE | starter | Questionable | 4.7 | 7.3 |
 | George Kittle | TE | SF | starter |  | 13.5 | 14.3 |
 | DJ Moore | WR | BUF | starter |  | 14.0 | 15.2 |
