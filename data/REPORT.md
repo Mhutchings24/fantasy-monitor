@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-25T21:17:09Z UTC
+Week 16 · record 3-11 · updated 2026-12-25T21:22:12Z UTC
 
 ## Lineup check
-Current lineup projects **94.4**, best possible **109.3**.
+Current lineup projects **93.4**, best possible **108.2**.
 
 - ⚠️ Mike Evans (WR, SF) is Out
 - 🔁 Start Rico Dowdle (RB, PIT) (10.8) over Mike Evans (WR, SF) (0.0)
@@ -15,25 +15,25 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Elic Ayomanor | WR | TEN | Corey Kiner | +4.1 | +4.1 | 110,248 |
-| Brian Robinson Jr. | RB | ATL | Corey Kiner | +2.7 | +2.7 | 331,344 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +2.4 | +2.4 | 57,760 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +4.1 | +4.1 | 128,128 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +2.7 | +2.7 | 380,760 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +2.4 | +2.4 | 61,080 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.7 | +0.0 | 0 |
-| Xavier Restrepo | WR | TEN | Corey Kiner | +1.2 | +1.2 | 41,090 |
-| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 48,843 |
+| Xavier Restrepo | WR | TEN | Corey Kiner | +1.2 | +1.2 | 46,790 |
+| Brenton Strange | TE | JAX | Corey Kiner | +1.1 | +1.1 | 50,103 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.1 | +1.1 | 0 |
-| Jahan Dotson | WR | ATL | Corey Kiner | +0.8 | +0.8 | 15,921 |
+| Jahan Dotson | WR | ATL | Corey Kiner | +0.8 | +0.8 | 24,816 |
 | Tyler Allgeier | RB | ARI | Corey Kiner | +0.6 | +0.6 | 0 |
-| Tank Bigsby | RB | PHI | Corey Kiner | +0.6 | +0.6 | 256,438 |
+| Tank Bigsby | RB | PHI | Corey Kiner | +0.6 | +0.6 | 257,348 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.5 | +0.5 | 0 |
-| Tre Tucker | WR | LV | Corey Kiner | +0.5 | +0.5 | 27,978 |
+| Tre Tucker | WR | LV | Corey Kiner | +0.5 | +0.5 | 29,742 |
 
-**DEF stream this week:** add HOU D/ST for LAR D/ST (+1.7 pts this week)
+**DEF stream this week:** add HOU D/ST for LAR D/ST (+2.7 pts this week)
 
 **K stream this week:** add Brandon Aubrey for Jake Bates (+0.2 pts this week)
 
 ## This week's matchup
-vs **Bradsbaconisundercooked** (6-8): you **94.4** – 74.8 projected · win chance **71%**
+vs **Bradsbaconisundercooked** (6-8): you **93.4** – 74.8 projected · win chance **70%**
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
@@ -47,7 +47,7 @@ vs **Bradsbaconisundercooked** (6-8): you **94.4** – 74.8 projected · win cha
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.3 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 106.0 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 120.8 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.1 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 112.5 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -64,7 +64,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 16 | Wk 17 |
 |---|---|---|---|---|---|---|
-| LAR D/ST | DEF | LAR | starter |  | 6.8 | 7.9 |
+| LAR D/ST | DEF | LAR | starter |  | 5.8 | 7.9 |
 | Jake Bates | K | DET | starter |  | 9.6 | 7.5 |
 | Jared Goff | QB | DET | starter |  | 18.2 | 17.8 |
 | Josh Jacobs | RB | GB | starter |  | 15.5 | 15.9 |
