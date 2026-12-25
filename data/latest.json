@@ -1,5 +1,5 @@
 {
- "content_hash": "11434bd0d0e43269757dd8f3705a522419aecbe5",
+ "content_hash": "03485b7de5612d96f9b29027717c3d8c2b946d57",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -190,8 +190,8 @@
    "adds_24h": 66123,
    "name": "Brenton Strange",
    "pos": "TE",
-   "proj_4wk": 20.4,
-   "proj_this_week": 10.55,
+   "proj_4wk": 20.5,
+   "proj_this_week": 10.59,
    "status": null,
    "team": "JAX"
   },
@@ -227,7 +227,7 @@
    "name": "Brandon Aubrey",
    "pos": "K",
    "proj_4wk": 19.3,
-   "proj_this_week": 9.84,
+   "proj_this_week": 9.8,
    "status": null,
    "team": "DAL"
   },
@@ -290,7 +290,7 @@
    "name": "Jakobi Meyers",
    "pos": "WR",
    "proj_4wk": 18.0,
-   "proj_this_week": 9.29,
+   "proj_this_week": 9.33,
    "status": null,
    "team": "JAX"
   },
@@ -361,8 +361,8 @@
    "adds_24h": 0,
    "name": "Ryan Flournoy",
    "pos": "WR",
-   "proj_4wk": 16.5,
-   "proj_this_week": 8.3,
+   "proj_4wk": 16.4,
+   "proj_this_week": 8.29,
    "status": null,
    "team": "DAL"
   },
@@ -568,8 +568,8 @@
    "adds_24h": 0,
    "name": "JAX D/ST",
    "pos": "DEF",
-   "proj_4wk": 14.7,
-   "proj_this_week": 6.4,
+   "proj_4wk": 14.8,
+   "proj_this_week": 6.42,
    "status": null,
    "team": "JAX"
   },
@@ -656,21 +656,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Brandon McManus",
-   "pos": "K",
-   "proj_4wk": 14.0,
-   "proj_this_week": 6.66,
-   "status": null,
-   "team": "LAR"
-  },
-  {
-   "adds_24h": 0,
    "name": "Jahan Dotson",
    "pos": "WR",
    "proj_4wk": 14.0,
    "proj_this_week": 6.74,
    "status": null,
    "team": "ATL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Brandon McManus",
+   "pos": "K",
+   "proj_4wk": 14.0,
+   "proj_this_week": 6.66,
+   "status": null,
+   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -808,7 +808,7 @@
    "team": "IND"
   }
  ],
- "generated_at": "2026-12-25T01:21:25Z",
+ "generated_at": "2026-12-25T01:26:28Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1006,9 +1006,9 @@
     "pa": 1736.3,
     "pf": 1898.98,
     "power_rank": 1,
-    "proj_avg": 137.2,
+    "proj_avg": 137.1,
     "proj_by_week": {
-     "16": 135.0,
+     "16": 134.83,
      "17": 139.38
     },
     "rank": 1,
@@ -1042,7 +1042,7 @@
     "power_rank": 6,
     "proj_avg": 121.1,
     "proj_by_week": {
-     "16": 121.28,
+     "16": 121.31,
      "17": 120.85
     },
     "rank": 3,
@@ -1059,7 +1059,7 @@
     "power_rank": 5,
     "proj_avg": 130.3,
     "proj_by_week": {
-     "16": 128.94,
+     "16": 128.91,
      "17": 131.73
     },
     "rank": 4,
@@ -1093,7 +1093,7 @@
     "power_rank": 2,
     "proj_avg": 136.9,
     "proj_by_week": {
-     "16": 136.91,
+     "16": 136.84,
      "17": 136.92
     },
     "rank": 6,
@@ -1108,9 +1108,9 @@
     "pa": 1676.02,
     "pf": 1675.98,
     "power_rank": 8,
-    "proj_avg": 117.1,
+    "proj_avg": 117.0,
     "proj_by_week": {
-     "16": 114.13,
+     "16": 114.07,
      "17": 119.98
     },
     "rank": 7,
@@ -1144,7 +1144,7 @@
     "power_rank": 7,
     "proj_avg": 120.4,
     "proj_by_week": {
-     "16": 120.47,
+     "16": 120.51,
      "17": 120.38
     },
     "rank": 9,
@@ -1391,13 +1391,13 @@
   {
    "drop": "11539",
    "drop_name": "Jake Bates",
-   "gain_this_week": 0.27,
-   "gain_window": 0.27,
+   "gain_this_week": 0.23,
+   "gain_window": 0.23,
    "name": "Brandon Aubrey",
    "pid": "11533",
    "pos": "K",
    "proj_by_week": {
-    "16": 9.84,
+    "16": 9.8,
     "17": 9.47
    },
    "status": null,
@@ -1483,7 +1483,7 @@
    "likelihood": "Possible",
    "partner": "I’m stuck Step Burrow",
    "partner_roster_id": 8,
-   "summary": "Give Rico Dowdle, get Bhayshul Tuten from I’m stuck Step Burrow: +2.6 pts/week for you, -0.3 for them.",
+   "summary": "Give Rico Dowdle, get Bhayshul Tuten from I’m stuck Step Burrow: +2.7 pts/week for you, -0.3 for them.",
    "their_gain_per_week": -0.3,
    "value_ratio": 1.24,
    "why_them": [
@@ -1494,7 +1494,7 @@
     "Bhayshul Tuten would start 2 of 2 weeks for you",
     "Rico Dowdle starts 2 of 2 weeks for you"
    ],
-   "your_gain_per_week": 2.6
+   "your_gain_per_week": 2.7
   },
   {
    "get": [
