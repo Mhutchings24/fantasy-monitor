@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-25T00:37:03Z UTC
+Week 16 · record 3-11 · updated 2026-12-25T01:11:20Z UTC
 
 ## Lineup check
 Current lineup projects **104.3**, best possible **110.4**.
@@ -14,13 +14,13 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.4 | +0.0 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.7 | +0.7 | 56,440 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.7 | +0.7 | 55,640 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.2 | +0.2 | 0 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+2.6 pts this week)
 
-**K stream this week:** add Brandon Aubrey for Jake Bates (+0.2 pts this week)
+**K stream this week:** add Brandon Aubrey for Jake Bates (+0.3 pts this week)
 
 ## This week's matchup
 vs **Bradsbaconisundercooked** (6-8): you **104.3** – 100.5 projected · win chance **54%**
@@ -28,13 +28,13 @@ vs **Bradsbaconisundercooked** (6-8): you **104.3** – 100.5 projected · win c
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.1 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.2 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 134.5 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 121.1 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.3 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.8 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 136.9 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.0 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.1 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 110.8 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 7 | 120.4 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.5 | — |
@@ -43,7 +43,7 @@ vs **Bradsbaconisundercooked** (6-8): you **104.3** – 100.5 projected · win c
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
 - **Likely** · Give Jordan Mason + Jordyn Tyson, get DeVonta Smith from Never Going Go Scottsdale: +1.3 pts/week for you, +0.4 for them.
-- **Possible** · Give Rico Dowdle, get Bhayshul Tuten from I’m stuck Step Burrow: +2.7 pts/week for you, -0.3 for them.
+- **Possible** · Give Rico Dowdle, get Bhayshul Tuten from I’m stuck Step Burrow: +2.6 pts/week for you, -0.3 for them.
 - **Possible** · Give Rico Dowdle, get Travis Etienne Jr. from I’m stuck Step Burrow: +2.0 pts/week for you, -0.2 for them.
 - **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +1.9 pts/week for you, +0.0 for them.
 - **Possible** · Give Stefon Diggs, get Pat Bryant from DeshaunDontTouchdownThere: +1.8 pts/week for you, +0.0 for them.
