@@ -1,5 +1,5 @@
 {
- "content_hash": "50a4839fbfd29f212081eb9d605b46407b4eaefc",
+ "content_hash": "d5df86fa61e231dec5a6a6d41ff314767d958d3d",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -277,15 +277,6 @@
    "team": "ARI"
   },
   {
-   "adds_24h": 0,
-   "name": "Jakobi Meyers",
-   "pos": "WR",
-   "proj_4wk": 18.1,
-   "proj_this_week": 9.33,
-   "status": null,
-   "team": "JAX"
-  },
-  {
    "adds_24h": 621859,
    "name": "Tank Bigsby",
    "pos": "RB",
@@ -293,6 +284,15 @@
    "proj_this_week": 10.08,
    "status": null,
    "team": "PHI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jakobi Meyers",
+   "pos": "WR",
+   "proj_4wk": 18.1,
+   "proj_this_week": 9.33,
+   "status": null,
+   "team": "JAX"
   },
   {
    "adds_24h": 0,
@@ -808,7 +808,7 @@
    "team": "NE"
   }
  ],
- "generated_at": "2026-12-25T08:13:14Z",
+ "generated_at": "2026-12-25T08:18:17Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
