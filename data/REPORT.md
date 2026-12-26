@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-26T14:54:44Z UTC
+Week 16 · record 3-11 · updated 2026-12-26T14:59:47Z UTC
 
 ## Lineup check
 Current lineup projects **92.5**, best possible **109.7**.
@@ -31,15 +31,15 @@ vs **Bradsbaconisundercooked** (6-8): you **92.5** – 74.2 projected · win cha
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.6 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.7 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 134.4 | — |
-| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.5 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 131.1 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.7 | — |
+| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.6 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 131.2 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.8 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 137.1 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.8 | — |
-| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 105.9 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 120.7 | — |
+| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 106.0 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 120.8 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.1 | — |
 
 ## Trade ideas

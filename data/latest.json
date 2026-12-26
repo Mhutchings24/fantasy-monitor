@@ -1,5 +1,5 @@
 {
- "content_hash": "1776e1b1fea0505be40f60a6021423e1e0189a3f",
+ "content_hash": "cdf78f2a4b861b3b2389b277fd268376ca2ca534",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -71,6 +71,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "proj_4wk": 31.2,
+   "proj_this_week": 17.29,
+   "status": null,
+   "team": "IND"
+  },
+  {
+   "adds_24h": 0,
    "name": "Malik Willis",
    "pos": "QB",
    "proj_4wk": 31.1,
@@ -86,15 +95,6 @@
    "proj_this_week": 14.53,
    "status": null,
    "team": "SEA"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Anthony Richardson Sr.",
-   "pos": "QB",
-   "proj_4wk": 31.1,
-   "proj_this_week": 17.19,
-   "status": null,
-   "team": "IND"
   },
   {
    "adds_24h": 0,
@@ -371,7 +371,7 @@
    "name": "Mike Gesicki",
    "pos": "TE",
    "proj_4wk": 16.7,
-   "proj_this_week": 8.27,
+   "proj_this_week": 8.32,
    "status": null,
    "team": "CIN"
   },
@@ -638,21 +638,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Germie Bernard",
-   "pos": "WR",
-   "proj_4wk": 14.4,
-   "proj_this_week": 6.72,
-   "status": null,
-   "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
    "name": "Wil Lutz",
    "pos": "K",
    "proj_4wk": 14.4,
    "proj_this_week": 7.74,
    "status": null,
    "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Germie Bernard",
+   "pos": "WR",
+   "proj_4wk": 14.4,
+   "proj_this_week": 6.72,
+   "status": null,
+   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -776,12 +776,12 @@
    "name": "Seth McGowan",
    "pos": "RB",
    "proj_4wk": 12.3,
-   "proj_this_week": 6.56,
+   "proj_this_week": 6.55,
    "status": null,
    "team": "IND"
   }
  ],
- "generated_at": "2026-12-26T14:54:44Z",
+ "generated_at": "2026-12-26T14:59:47Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -977,7 +977,7 @@
   },
   "matchup": {
    "my_proj": 92.5,
-   "opp_best_possible": 95.16,
+   "opp_best_possible": 95.24,
    "opp_proj": 74.2,
    "opponent": "Bradsbaconisundercooked",
    "opponent_record": "6-8",
@@ -991,9 +991,9 @@
     "pa": 1736.3,
     "pf": 1898.98,
     "power_rank": 1,
-    "proj_avg": 137.6,
+    "proj_avg": 137.7,
     "proj_by_week": {
-     "16": 137.84,
+     "16": 138.04,
      "17": 137.27
     },
     "rank": 1,
@@ -1025,9 +1025,9 @@
     "pa": 1541.78,
     "pf": 1675.98,
     "power_rank": 7,
-    "proj_avg": 120.5,
+    "proj_avg": 120.6,
     "proj_by_week": {
-     "16": 121.1,
+     "16": 121.17,
      "17": 119.95
     },
     "rank": 3,
@@ -1042,9 +1042,9 @@
     "pa": 1791.58,
     "pf": 1869.88,
     "power_rank": 5,
-    "proj_avg": 131.1,
+    "proj_avg": 131.2,
     "proj_by_week": {
-     "16": 130.31,
+     "16": 130.6,
      "17": 131.89
     },
     "rank": 4,
@@ -1059,9 +1059,9 @@
     "pa": 1683.38,
     "pf": 1664.6,
     "power_rank": 4,
-    "proj_avg": 132.7,
+    "proj_avg": 132.8,
     "proj_by_week": {
-     "16": 135.52,
+     "16": 135.71,
      "17": 129.9
     },
     "rank": 5,
@@ -1078,7 +1078,7 @@
     "power_rank": 2,
     "proj_avg": 137.1,
     "proj_by_week": {
-     "16": 136.74,
+     "16": 136.8,
      "17": 137.45
     },
     "rank": 6,
@@ -1110,9 +1110,9 @@
     "pa": 1787.94,
     "pf": 1605.24,
     "power_rank": 10,
-    "proj_avg": 105.9,
+    "proj_avg": 106.0,
     "proj_by_week": {
-     "16": 95.16,
+     "16": 95.24,
      "17": 116.7
     },
     "rank": 8,
@@ -1127,9 +1127,9 @@
     "pa": 1694.7,
     "pf": 1663.32,
     "power_rank": 6,
-    "proj_avg": 120.7,
+    "proj_avg": 120.8,
     "proj_by_week": {
-     "16": 120.98,
+     "16": 121.02,
      "17": 120.48
     },
     "rank": 9,
