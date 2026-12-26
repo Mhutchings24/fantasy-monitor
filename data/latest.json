@@ -1,5 +1,5 @@
 {
- "content_hash": "764e0bdeb8c4d69668f52dba28ed8b1324e4da0d",
+ "content_hash": "4a8404e586190dfb39fec7be7535e78ccd577091",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -376,15 +376,6 @@
    "team": "SEA"
   },
   {
-   "adds_24h": 0,
-   "name": "Mike Gesicki",
-   "pos": "TE",
-   "proj_4wk": 16.6,
-   "proj_this_week": 8.17,
-   "status": null,
-   "team": "CIN"
-  },
-  {
    "adds_24h": 20616,
    "name": "Chase McLaughlin",
    "pos": "K",
@@ -392,6 +383,15 @@
    "proj_this_week": 8.9,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Mike Gesicki",
+   "pos": "TE",
+   "proj_4wk": 16.6,
+   "proj_this_week": 8.17,
+   "status": null,
+   "team": "CIN"
   },
   {
    "adds_24h": 0,
@@ -493,15 +493,6 @@
    "team": "NE"
   },
   {
-   "adds_24h": 24165,
-   "name": "Konata Mumpfield",
-   "pos": "WR",
-   "proj_4wk": 15.5,
-   "proj_this_week": 9.17,
-   "status": null,
-   "team": "LAR"
-  },
-  {
    "adds_24h": 0,
    "name": "Dalton Kincaid",
    "pos": "TE",
@@ -509,6 +500,15 @@
    "proj_this_week": 6.88,
    "status": "Questionable",
    "team": "BUF"
+  },
+  {
+   "adds_24h": 24165,
+   "name": "Konata Mumpfield",
+   "pos": "WR",
+   "proj_4wk": 15.5,
+   "proj_this_week": 9.17,
+   "status": null,
+   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -781,7 +781,7 @@
    "team": "IND"
   }
  ],
- "generated_at": "2026-12-26T14:14:26Z",
+ "generated_at": "2026-12-26T14:19:28Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
