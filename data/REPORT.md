@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-26T22:46:52Z UTC
+Week 16 · record 3-11 · updated 2026-12-26T22:51:55Z UTC
 
 ## Lineup check
 Current lineup projects **92.4**, best possible **109.7**.
@@ -32,14 +32,14 @@ vs **Bradsbaconisundercooked** (6-8): you **92.4** – 75.2 projected · win cha
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.5 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 134.2 | — |
-| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.6 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.6 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 134.3 | — |
+| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.7 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.7 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.4 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 136.6 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.8 | — |
-| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 100.1 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 122.3 | — |
+| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 100.2 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 122.1 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.2 | — |
 
 ## Trade ideas
@@ -52,7 +52,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give Stefon Diggs, get Pat Bryant from DeshaunDontTouchdownThere: +1.9 pts/week for you, +0.0 for them.
 - **Possible** · Give Stefon Diggs + Jordan Mason, get Pat Bryant from DeshaunDontTouchdownThere: +1.9 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +1.7 pts/week for you, +0.0 for them.
-- **Possible** · Give Jordan Mason, get Carnell Tate from Never Going Go Scottsdale: +1.6 pts/week for you, -0.5 for them.
+- **Possible** · Give Jordan Mason, get Carnell Tate from Never Going Go Scottsdale: +1.6 pts/week for you, -0.4 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 16 | Wk 17 |
@@ -61,13 +61,13 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jake Bates | K | DET | starter |  | 9.6 | 7.5 |
 | Jared Goff | QB | DET | starter |  | 18.2 | 17.8 |
 | Josh Jacobs | RB | GB | starter |  | 15.5 | 15.8 |
-| Quinshon Judkins | RB | CLE | starter |  | 5.5 | 7.3 |
+| Quinshon Judkins | RB | CLE | starter |  | 5.5 | 7.2 |
 | George Kittle | TE | SF | starter |  | 13.7 | 14.1 |
-| DJ Moore | WR | BUF | starter | Questionable | 12.0 | 15.2 |
+| DJ Moore | WR | BUF | starter | Questionable | 12.0 | 15.3 |
 | Stefon Diggs | WR | WAS | starter |  | 11.1 | 12.6 |
 | Mike Evans | WR | SF | starter | Out | 0.0 | 14.9 |
 | Rico Dowdle | RB | PIT | bench |  | 11.0 | 10.9 |
-| Jordan Mason | RB | MIN | bench |  | 9.0 | 9.1 |
+| Jordan Mason | RB | MIN | bench |  | 9.0 | 9.2 |
 | Corey Kiner | RB | NE | bench |  | 2.0 | 2.0 |
 | Keenan Allen | WR | SF | bench |  | 11.8 | 6.7 |
 | Jordyn Tyson | WR | NO | bench |  | 8.6 | 8.8 |
