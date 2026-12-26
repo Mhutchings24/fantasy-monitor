@@ -1,5 +1,5 @@
 {
- "content_hash": "ec42cffeb6e7602566877335ddefd920cf6c6d91",
+ "content_hash": "f6d0d48a2cd615a4cd84c38b828ca5e3aef5274c",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -199,8 +199,8 @@
    "adds_24h": 38529,
    "name": "Brenton Strange",
    "pos": "TE",
-   "proj_4wk": 20.5,
-   "proj_this_week": 10.55,
+   "proj_4wk": 20.4,
+   "proj_this_week": 10.54,
    "status": null,
    "team": "JAX"
   },
@@ -236,7 +236,7 @@
    "name": "Brandon Aubrey",
    "pos": "K",
    "proj_4wk": 19.3,
-   "proj_this_week": 9.84,
+   "proj_this_week": 9.8,
    "status": null,
    "team": "DAL"
   },
@@ -308,7 +308,7 @@
    "name": "Jakobi Meyers",
    "pos": "WR",
    "proj_4wk": 18.0,
-   "proj_this_week": 9.29,
+   "proj_this_week": 9.27,
    "status": null,
    "team": "JAX"
   },
@@ -397,8 +397,8 @@
    "adds_24h": 0,
    "name": "Ryan Flournoy",
    "pos": "WR",
-   "proj_4wk": 16.5,
-   "proj_this_week": 8.3,
+   "proj_4wk": 16.4,
+   "proj_this_week": 8.29,
    "status": null,
    "team": "DAL"
   },
@@ -586,8 +586,8 @@
    "adds_24h": 0,
    "name": "JAX D/ST",
    "pos": "DEF",
-   "proj_4wk": 14.7,
-   "proj_this_week": 6.4,
+   "proj_4wk": 14.8,
+   "proj_this_week": 6.42,
    "status": null,
    "team": "JAX"
   },
@@ -781,7 +781,7 @@
    "team": "NE"
   }
  ],
- "generated_at": "2026-12-26T19:22:19Z",
+ "generated_at": "2026-12-26T19:27:21Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -993,7 +993,7 @@
     "power_rank": 1,
     "proj_avg": 137.5,
     "proj_by_week": {
-     "16": 137.82,
+     "16": 137.71,
      "17": 137.27
     },
     "rank": 1,
@@ -1025,9 +1025,9 @@
     "pa": 1541.78,
     "pf": 1675.98,
     "power_rank": 7,
-    "proj_avg": 120.5,
+    "proj_avg": 120.6,
     "proj_by_week": {
-     "16": 121.08,
+     "16": 121.15,
      "17": 119.98
     },
     "rank": 3,
@@ -1044,7 +1044,7 @@
     "power_rank": 5,
     "proj_avg": 130.8,
     "proj_by_week": {
-     "16": 130.09,
+     "16": 130.06,
      "17": 131.57
     },
     "rank": 4,
@@ -1076,9 +1076,9 @@
     "pa": 1777.62,
     "pf": 1851.52,
     "power_rank": 2,
-    "proj_avg": 136.6,
+    "proj_avg": 136.5,
     "proj_by_week": {
-     "16": 136.56,
+     "16": 136.49,
      "17": 136.56
     },
     "rank": 6,
@@ -1129,7 +1129,7 @@
     "power_rank": 6,
     "proj_avg": 120.7,
     "proj_by_week": {
-     "16": 120.88,
+     "16": 120.92,
      "17": 120.46
     },
     "rank": 9,
@@ -1376,13 +1376,13 @@
   {
    "drop": "11539",
    "drop_name": "Jake Bates",
-   "gain_this_week": 0.27,
-   "gain_window": 0.27,
+   "gain_this_week": 0.23,
+   "gain_window": 0.23,
    "name": "Brandon Aubrey",
    "pid": "11533",
    "pos": "K",
    "proj_by_week": {
-    "16": 9.84,
+    "16": 9.8,
     "17": 9.47
    },
    "status": null,
@@ -1468,7 +1468,7 @@
    "partner_roster_id": 8,
    "summary": "Give Rico Dowdle + Jordan Mason, get Bhayshul Tuten from I’m stuck Step Burrow: +3.7 pts/week for you, -0.3 for them.",
    "their_gain_per_week": -0.3,
-   "value_ratio": 0.73,
+   "value_ratio": 0.74,
    "why_them": [
     "Rico Dowdle would start 0 of 2 weeks for them",
     "Jordan Mason would start 0 of 2 weeks for them",
