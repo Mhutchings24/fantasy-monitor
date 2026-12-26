@@ -1,5 +1,5 @@
 {
- "content_hash": "39bfcc017ce2bd119bb02987bd1312fa0bdea2ae",
+ "content_hash": "8a76cf6227bad11a3758610fd48990b2368fa78e",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -493,15 +493,6 @@
    "team": "NE"
   },
   {
-   "adds_24h": 0,
-   "name": "Dalton Kincaid",
-   "pos": "TE",
-   "proj_4wk": 15.5,
-   "proj_this_week": 6.88,
-   "status": "Questionable",
-   "team": "BUF"
-  },
-  {
    "adds_24h": 23607,
    "name": "Konata Mumpfield",
    "pos": "WR",
@@ -509,6 +500,15 @@
    "proj_this_week": 9.17,
    "status": null,
    "team": "LAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "proj_4wk": 15.5,
+   "proj_this_week": 6.88,
+   "status": "Questionable",
+   "team": "BUF"
   },
   {
    "adds_24h": 0,
@@ -781,7 +781,7 @@
    "team": "IND"
   }
  ],
- "generated_at": "2026-12-26T14:34:36Z",
+ "generated_at": "2026-12-26T14:36:57Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
