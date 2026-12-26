@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-26T00:59:50Z UTC
+Week 16 · record 3-11 · updated 2026-12-26T01:04:53Z UTC
 
 ## Lineup check
 Current lineup projects **94.9**, best possible **109.9**.
@@ -15,18 +15,18 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Elic Ayomanor | WR | TEN | Corey Kiner | +3.9 | +3.9 | 183,564 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +2.5 | +2.5 | 63,112 |
-| Brian Robinson Jr. | RB | ATL | Corey Kiner | +2.4 | +2.4 | 583,656 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +3.9 | +3.9 | 188,988 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +2.5 | +2.5 | 64,416 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +2.4 | +2.4 | 599,226 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.3 | +0.0 | 0 |
-| Xavier Restrepo | WR | TEN | Corey Kiner | +1.0 | +1.0 | 59,460 |
+| Xavier Restrepo | WR | TEN | Corey Kiner | +1.0 | +1.0 | 60,808 |
 | Denzel Boston | WR | CLE | Corey Kiner | +0.9 | +0.9 | 0 |
-| Brenton Strange | TE | JAX | Corey Kiner | +0.9 | +0.9 | 41,094 |
+| Brenton Strange | TE | JAX | Corey Kiner | +0.9 | +0.9 | 41,706 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.6 | +0.6 | 0 |
-| Jahan Dotson | WR | ATL | Corey Kiner | +0.6 | +0.6 | 59,811 |
+| Jahan Dotson | WR | ATL | Corey Kiner | +0.6 | +0.6 | 62,052 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.5 | +0.5 | 0 |
 | Tyler Allgeier | RB | ARI | Corey Kiner | +0.5 | +0.5 | 0 |
-| Tank Bigsby | RB | PHI | Corey Kiner | +0.4 | +0.4 | 76,104 |
+| Tank Bigsby | RB | PHI | Corey Kiner | +0.4 | +0.4 | 76,377 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+1.7 pts this week)
 
