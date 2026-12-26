@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-26T14:49:42Z UTC
+Week 16 · record 3-11 · updated 2026-12-26T14:54:44Z UTC
 
 ## Lineup check
 Current lineup projects **92.5**, best possible **109.7**.
@@ -16,9 +16,9 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.8 | +0.0 | 0 |
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.7 | +1.7 | 225,976 |
-| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.6 | +1.6 | 723,108 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.9 | +0.9 | 65,688 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.7 | +1.7 | 226,536 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.6 | +1.6 | 724,974 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.9 | +0.9 | 65,840 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+1.7 pts this week)
@@ -33,26 +33,26 @@ vs **Bradsbaconisundercooked** (6-8): you **92.5** – 74.2 projected · win cha
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.6 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 134.4 | — |
-| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.6 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 131.2 | — |
+| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.5 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 131.1 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.7 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 137.1 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.7 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.8 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 105.9 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 120.7 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.0 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.1 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
 - **Possible** · Give Rico Dowdle + Jordan Mason, get Bhayshul Tuten from I’m stuck Step Burrow: +3.9 pts/week for you, -0.3 for them.
 - **Possible** · Give Rico Dowdle + Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +3.9 pts/week for you, -0.3 for them.
-- **Possible** · Give Stefon Diggs, get Pat Bryant from DeshaunDontTouchdownThere: +1.9 pts/week for you, +0.0 for them.
-- **Possible** · Give Stefon Diggs + Jordan Mason, get Pat Bryant from DeshaunDontTouchdownThere: +1.9 pts/week for you, +0.0 for them.
+- **Possible** · Give Stefon Diggs, get Pat Bryant from DeshaunDontTouchdownThere: +2.0 pts/week for you, +0.0 for them.
+- **Possible** · Give Stefon Diggs + Jordan Mason, get Pat Bryant from DeshaunDontTouchdownThere: +2.0 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +1.7 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +1.5 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +1.1 pts/week for you, +0.0 for them.
-- **Possible** · Give Keenan Allen + Jordan Mason, get DeVonta Smith from Never Going Go Scottsdale: +1.0 pts/week for you, +0.0 for them.
+- **Possible** · Give Keenan Allen + Jordan Mason, get DeVonta Smith from Never Going Go Scottsdale: +1.1 pts/week for you, +0.0 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 16 | Wk 17 |
@@ -62,13 +62,13 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jared Goff | QB | DET | starter |  | 18.2 | 17.8 |
 | Josh Jacobs | RB | GB | starter |  | 15.5 | 15.7 |
 | Quinshon Judkins | RB | CLE | starter |  | 5.5 | 7.3 |
-| George Kittle | TE | SF | starter |  | 13.7 | 14.0 |
+| George Kittle | TE | SF | starter |  | 13.7 | 14.1 |
 | DJ Moore | WR | BUF | starter | Questionable | 12.0 | 15.2 |
 | Stefon Diggs | WR | WAS | starter |  | 11.2 | 12.6 |
-| Mike Evans | WR | SF | starter | Out | 0.0 | 14.8 |
+| Mike Evans | WR | SF | starter | Out | 0.0 | 14.9 |
 | Rico Dowdle | RB | PIT | bench |  | 10.9 | 11.0 |
 | Jordan Mason | RB | MIN | bench |  | 9.1 | 9.0 |
-| Corey Kiner | RB | NE | bench |  | 2.0 | 2.0 |
+| Corey Kiner | RB | NE | bench |  | 2.0 | 1.9 |
 | Keenan Allen | WR | SF | bench |  | 11.8 | 6.7 |
 | Jordyn Tyson | WR | NO | bench |  | 8.6 | 8.8 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 |
