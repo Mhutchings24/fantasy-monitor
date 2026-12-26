@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-26T00:37:06Z UTC
+Week 16 · record 3-11 · updated 2026-12-26T00:59:50Z UTC
 
 ## Lineup check
-Current lineup projects **93.8**, best possible **108.8**.
+Current lineup projects **94.9**, best possible **109.9**.
 
 - ⚠️ Mike Evans (WR, SF) is Out
 - 🔁 Start Rico Dowdle (RB, PIT) (10.9) over Mike Evans (WR, SF) (0.0)
@@ -15,39 +15,39 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Elic Ayomanor | WR | TEN | Corey Kiner | +3.9 | +3.9 | 183,928 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +2.5 | +2.5 | 65,496 |
-| Brian Robinson Jr. | RB | ATL | Corey Kiner | +2.4 | +2.4 | 577,140 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +3.9 | +3.9 | 183,564 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +2.5 | +2.5 | 63,112 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +2.4 | +2.4 | 583,656 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.3 | +0.0 | 0 |
-| Xavier Restrepo | WR | TEN | Corey Kiner | +1.0 | +1.0 | 60,662 |
+| Xavier Restrepo | WR | TEN | Corey Kiner | +1.0 | +1.0 | 59,460 |
 | Denzel Boston | WR | CLE | Corey Kiner | +0.9 | +0.9 | 0 |
-| Brenton Strange | TE | JAX | Corey Kiner | +0.9 | +0.9 | 44,442 |
+| Brenton Strange | TE | JAX | Corey Kiner | +0.9 | +0.9 | 41,094 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.6 | +0.6 | 0 |
-| Jahan Dotson | WR | ATL | Corey Kiner | +0.6 | +0.6 | 57,888 |
+| Jahan Dotson | WR | ATL | Corey Kiner | +0.6 | +0.6 | 59,811 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.5 | +0.5 | 0 |
 | Tyler Allgeier | RB | ARI | Corey Kiner | +0.5 | +0.5 | 0 |
-| Tank Bigsby | RB | PHI | Corey Kiner | +0.4 | +0.4 | 119,210 |
+| Tank Bigsby | RB | PHI | Corey Kiner | +0.4 | +0.4 | 76,104 |
 
-**DEF stream this week:** add HOU D/ST for LAR D/ST (+2.7 pts this week)
+**DEF stream this week:** add HOU D/ST for LAR D/ST (+1.7 pts this week)
 
 **K stream this week:** add Brandon Aubrey for Jake Bates (+0.2 pts this week)
 
 ## This week's matchup
-vs **Bradsbaconisundercooked** (6-8): you **93.8** – 74.7 projected · win chance **70%**
+vs **Bradsbaconisundercooked** (6-8): you **94.9** – 74.7 projected · win chance **72%**
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.1 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 134.3 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 2 | 137.1 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 134.4 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 6 | 121.9 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.6 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.1 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 136.8 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.8 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.2 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 1 | 137.2 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 118.2 | — |
-| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 106.0 | — |
+| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 106.1 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 7 | 120.8 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.2 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.4 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -64,13 +64,13 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 16 | Wk 17 |
 |---|---|---|---|---|---|---|
-| LAR D/ST | DEF | LAR | starter |  | 5.8 | 7.9 |
+| LAR D/ST | DEF | LAR | starter |  | 6.8 | 7.9 |
 | Jake Bates | K | DET | starter |  | 9.6 | 7.5 |
 | Jared Goff | QB | DET | starter |  | 18.2 | 18.2 |
-| Josh Jacobs | RB | GB | starter |  | 15.5 | 15.7 |
-| Quinshon Judkins | RB | CLE | starter |  | 5.5 | 7.2 |
+| Josh Jacobs | RB | GB | starter |  | 15.5 | 15.6 |
+| Quinshon Judkins | RB | CLE | starter |  | 5.5 | 7.3 |
 | George Kittle | TE | SF | starter |  | 13.9 | 14.1 |
-| DJ Moore | WR | BUF | starter |  | 14.1 | 15.6 |
+| DJ Moore | WR | BUF | starter |  | 14.1 | 15.2 |
 | Stefon Diggs | WR | WAS | starter |  | 11.2 | 12.6 |
 | Mike Evans | WR | SF | starter | Out | 0.0 | 14.9 |
 | Rico Dowdle | RB | PIT | bench |  | 10.9 | 10.9 |
