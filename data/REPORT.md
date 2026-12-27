@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-27T15:46:41Z UTC
+Week 16 · record 3-11 · updated 2026-12-27T15:51:44Z UTC
 
 ## Lineup check
 Current lineup projects **92.4**, best possible **109.7**.
@@ -15,13 +15,13 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.8 | +1.8 | 92,432 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.8 | +1.8 | 93,152 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.7 | +0.0 | 0 |
-| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.6 | +1.6 | 270,036 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.1 | +1.1 | 27,288 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.6 | +1.6 | 271,752 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.1 | +1.1 | 27,632 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.3 | +0.3 | 0 |
-| Spencer Rattler | QB | NO | Corey Kiner | +0.1 | +0.1 | 29,088 |
+| Spencer Rattler | QB | NO | Corey Kiner | +0.1 | +0.1 | 29,368 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+1.7 pts this week)
 
@@ -41,20 +41,20 @@ vs **Bradsbaconisundercooked** (6-8): you **92.4** – 74.9 projected · win cha
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 134.6 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.8 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 100.0 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 122.4 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 124.5 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.2 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Possible** · Give Rico Dowdle, get Bijan Robinson from Bradsbaconisundercooked: +4.5 pts/week for you, +0.1 for them.
+- **Possible** · Give Rico Dowdle, get Bijan Robinson from Bradsbaconisundercooked: +4.4 pts/week for you, +0.1 for them.
 - **Possible** · Give Rico Dowdle, get Bhayshul Tuten from I’m stuck Step Burrow: +3.8 pts/week for you, -0.4 for them.
 - **Possible** · Give Rico Dowdle + Jordan Mason, get Bhayshul Tuten from I’m stuck Step Burrow: +3.8 pts/week for you, -0.4 for them.
 - **Likely** · Give Jordan Mason, get Drake London from Bradsbaconisundercooked: +1.5 pts/week for you, +1.6 for them.
 - **Possible** · Give Stefon Diggs, get Pat Bryant from DeshaunDontTouchdownThere: +2.0 pts/week for you, +0.0 for them.
-- **Possible** · Give Stefon Diggs + Jordan Mason, get Pat Bryant from DeshaunDontTouchdownThere: +2.0 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +1.7 pts/week for you, +0.0 for them.
-- **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +1.5 pts/week for you, +0.0 for them.
+- **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +1.3 pts/week for you, +0.0 for them.
+- **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +1.1 pts/week for you, +0.0 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 16 | Wk 17 |
