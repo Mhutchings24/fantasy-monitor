@@ -1,42 +1,34 @@
-# Week 16 game-day check · Sun 9:43 AM MT
-_Conorrhea · No Fun League · record 3-11 · data as of 9:42 AM MT Dec 27 (fresh monitor run succeeded)_
+# Week 16 game-day check · Sun 12:48 PM MT
+_Conorrhea · No Fun League · record 3-11 · data as of 12:47 PM MT Dec 27 (fresh monitor run succeeded)_
 
 ## Make these moves now
-**The lineup is still unchanged.** Mike Evans (Out) and Quinshon Judkins are still starting, and neither add has been made.
+**Mike Evans (Out) is still in your WR spot, so he'll score 0 unless you swap him.** The 1 PM games have started, so Judkins and every early player are locked. Two lineup spots can still change: Evans's WR spot (late games) and the Monday DET players.
 
-1. **By 11:00 AM MT (1:00 PM ET lock): add Brian Robinson Jr. (RB, ATL), drop Quinshon Judkins, and start Robinson at RB2.** He's active on the Falcons' official list, and Bijan is inactive. He's a free agent, so the add is instant.
-   - If you'd rather not add anyone, **start Rico Dowdle over Judkins** by the same 11:00 AM MT lock. Dowdle is active.
-   - After 11:00 AM MT, every bench RB is locked, so this is the last chance.
-2. **Add Elic Ayomanor (WR, TEN), drop Corey Kiner, and start Ayomanor in Evans's WR spot.** Lock: **2:05 PM MT** (TEN @ LV, 4:05 PM ET). You can do it now. He's a free agent, so the add is instant.
-   - Fallback: if you skip the add, or Ayomanor is a surprise inactive (Titans list ~12:35 PM MT), **start Keenan Allen over Evans by 2:25 PM MT** (SF @ KC, 4:25 PM ET).
-3. Leave everything else as is. Kittle, Goff and Bates stay in.
+1. **Add Elic Ayomanor (WR, TEN), drop Corey Kiner, and start Ayomanor in place of Mike Evans.** Lock: **2:05 PM MT** (TEN @ LV, 4:05 PM ET). He's **active**: he isn't on the Titans' official inactives list (posted 12:37 PM MT), and Carnell Tate is inactive, so Ayomanor is the Titans' WR1. He's a free agent, so the add is instant. Confidence: Medium (Ayomanor 12.9 projected vs Allen 11.8).
+2. **Fallback, if you skip the add:** **start Keenan Allen over Evans by 2:25 PM MT** (SF @ KC, 4:25 PM ET). With Evans and Samuel out, Allen is the 49ers' top WR. Either move is worth about 12 points. Leaving Evans in is the only real mistake.
+3. Leave Kittle, Goff and Bates in.
 
 ## Inactives and late news
 | Player | Game (ET) | Status | Source (time) |
 |---|---|---|---|
-| Brian Robinson Jr. (add) | TB @ ATL, 1:00 PM | **Active.** He starts with Bijan Robinson and Drake London inactive. | Falcons official inactives (11:30 AM ET); ESPN inactives watch (today) |
-| Quinshon Judkins | CLE @ BAL, 1:00 PM | **Active.** He's not on the Browns' list, and ESPN says he "will play" after clearing the concussion protocol. He's still in a three-way split, and Sleeper projects him at 5.5. | NBC Sports / Browns inactives (today); ESPN (today) |
-| Rico Dowdle | CAR @ PIT, 1:00 PM | **Active.** Warren is also active, and Freiermuth is inactive. Will Howard makes his first start at QB. | NBC Sports, Steelers inactives (11:37 AM ET) |
-| Jordyn Tyson (bench) | ARI @ NO, 1:00 PM | Expected active: he was a full participant Thursday with the knee. No reason to start him. | Fantasy Footballers (Dec 24) |
-| Elic Ayomanor (add) | TEN @ LV, 4:05 PM | No designation. He's the WR1 with Tate Out. The inactives list isn't out yet (~2:35 PM ET). | Fantasy Footballers (Dec 26); ESPN (today) |
-| Keenan Allen (bench) | SF @ KC, 4:25 PM | No designation. More usage expected with Evans and Samuel out. He's a WR3 or flex option. | ESPN inactives watch (today) |
-| George Kittle | SF @ KC, 4:25 PM | No designation. "Expect bigger days." | ESPN inactives watch (today) |
-| Mike Evans | SF @ KC, 4:25 PM | **Out** (Achilles), so he scores 0 if he stays in. | 49ers.com (Dec 25) |
-| Amon-Ra St. Brown (Goff's WR1) | NYG @ DET, Mon 8:15 PM | Questionable (ribs), up in the air. He was limited Friday and Saturday. | ESPN (today) |
+| Elic Ayomanor (add) | TEN @ LV, 4:05 PM | **Active.** He's not on the Titans' inactives list. Tate (WR) is inactive, so Ayomanor leads the WRs. On the Raiders side, Maxx Crosby and Jeremy Chinn are inactive, which helps. | Yahoo/Titans inactives (12:37 PM MT) |
+| Mike Evans | SF @ KC, 4:25 PM | **Out** (Achilles). | 49ers.com (Dec 25) |
+| Keenan Allen (bench) | SF @ KC, 4:25 PM | No designation, so he's expected active. He's projected as the 49ers' top WR. The 49ers' inactives aren't out yet (~12:55 PM MT). | ESPN inactives watch (today); Rotoballer (Dec 26) |
+| George Kittle | SF @ KC, 4:25 PM | No designation, so he's expected active. The 49ers' list is due ~12:55 PM MT. | ESPN inactives watch (today) |
+| Amon-Ra St. Brown (Goff's WR1) | NYG @ DET, Mon 8:15 PM | Questionable (ribs), limited Friday and Saturday. He's a game-time call. | ESPN (today) |
+| Jared Goff, Jake Bates | NYG @ DET, Mon 8:15 PM | No designation. | Sleeper; ESPN |
 
-Opponent news: Bijan Robinson and Drake London are officially inactive (Falcons, 11:30 AM ET). Both are on Bradsbaconisundercooked's roster.
+Opponent: Bijan Robinson and Drake London were inactive this morning (Falcons official list).
 
 ## Still to decide
-- **Titans inactives, ~12:35 PM MT:** if Ayomanor is inactive, start Allen by **2:25 PM MT**.
-- **49ers inactives, ~12:55 PM MT:** Kittle has no tag. If he's a surprise inactive, there's no bench TE. Allen can't replace him, so he stays in.
-- **Monday, NYG @ DET (6:15 PM MT kickoff):** St. Brown's status changes Goff's ceiling only. There's no QB alternative worth adding (McCarthy and Cam Ward are no better), so keep Goff either way.
-- Win chance: ~68% with both moves (my estimate), ~52% if the lineup stays as is.
+- **49ers inactives, ~12:55 PM MT:** if Allen is somehow inactive, Ayomanor is the only option, so add him by 2:05 PM MT. Kittle has no bench TE behind him. If he's a surprise inactive, there's no fix, because Allen can't play TE.
+- **If you go with Allen and he's inactive, after 2:05 PM MT:** Ayomanor is locked, and no WR is left to start. That's another reason to make the Ayomanor add now.
+- **Monday, NYG @ DET (6:15 PM MT kickoff; the Lions list ~4:45 PM MT):** keep Goff and Bates either way. St. Brown sitting lowers Goff's ceiling, but the free-agent QBs (McCarthy, Cam Ward) are no better.
+- Win chance: ~66% per Sleeper projections if the Evans slot is filled. My estimate is about 10 points lower if Evans stays in.
 
 ## Sources
-- [Atlanta Falcons Week 16 inactives vs. Buccaneers](https://www.atlantafalcons.com/news/atlanta-falcons-week-16-inactives-vs-tampa-bay-buccaneers): official list, Dec 27, 11:30 AM ET
-- [ESPN Week 16 inactives watch](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active): Robinson, Judkins, Ayomanor, Allen, Kittle, St. Brown
-- [NBC Sports: Browns announce Week 16 inactives vs. Ravens](https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/browns-announce-week-16-inactives-vs-ravens): Judkins not listed
-- [NBC Sports: Pat Freiermuth headlines Steelers inactives](https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/pat-freiermuth-headline-steelers-inactives): Dowdle and Warren active
-- [Yahoo Sports Week 16 live updates](https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-16-schedule-inactives-highlights-stats-where-to-watch-140634046.html): kickoff times
-- [Fantasy Footballers: Ayomanor set for WR1 duties sans Tate](https://www.thefantasyfootballers.com/news/655147/elic-ayomanor-set-for-wr1-duties-sans-tate/)
-- [Fantasy Footballers: Jordyn Tyson full practice Thursday](https://www.thefantasyfootballers.com/news/655005/jordyn-tyson-full-practice-thursday/)
+- [Yahoo Sports: Titans vs Raiders inactive players](https://sports.yahoo.com/nfl/articles/titans-vs-las-vegas-raiders-193752482.html): official lists, 12:37 PM MT
+- [ESPN Week 16 inactives watch](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active): Tate out, Allen/Kittle outlook, St. Brown
+- [49ers.com: Evans, Lenoir, Puni, Samuel ruled out vs. Chiefs](https://www.49ers.com/news/evans-lenoir-puni-and-samuel-sr-ruled-out-vs-chiefs-practice-report-sfvskc)
+- [Rotoballer: Keenan Allen set to operate as top WR](https://www.rotoballer.com/player-news/keenan-allen-set-to-operate-as-the-top-wide-receiver-in-week-16/2032027)
+- [Rotoballer: Ayomanor should play large role vs Raiders](https://www.rotoballer.com/player-news/elic-ayomanor-should-play-large-role-vs-raiders/2031437)
