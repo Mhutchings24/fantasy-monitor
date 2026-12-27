@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-27T15:51:44Z UTC
+Week 16 · record 3-11 · updated 2026-12-27T15:56:46Z UTC
 
 ## Lineup check
 Current lineup projects **92.4**, best possible **109.7**.
@@ -17,11 +17,10 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 |---|---|---|---|---|---|---|
 | Elic Ayomanor | WR | TEN | Corey Kiner | +1.8 | +1.8 | 93,152 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.7 | +0.0 | 0 |
-| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.6 | +1.6 | 271,752 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.7 | +1.7 | 271,752 |
 | Caleb Douglas | WR | MIA | Corey Kiner | +1.1 | +1.1 | 27,632 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.3 | +0.3 | 0 |
-| Spencer Rattler | QB | NO | Corey Kiner | +0.1 | +0.1 | 29,368 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+1.7 pts this week)
 
@@ -33,14 +32,14 @@ vs **Bradsbaconisundercooked** (6-8): you **92.4** – 74.9 projected · win cha
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.8 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 137.7 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 134.1 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.5 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.8 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.6 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.3 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 134.6 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 134.4 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.8 | — |
-| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 100.0 | — |
+| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 99.9 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 124.5 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.2 | — |
 
@@ -72,5 +71,5 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jordan Mason | RB | MIN | bench |  | 9.0 | 9.0 |
 | Corey Kiner | RB | NE | bench |  | 2.0 | 2.0 |
 | Keenan Allen | WR | SF | bench |  | 11.8 | 6.7 |
-| Jordyn Tyson | WR | NO | bench |  | 8.7 | 8.8 |
+| Jordyn Tyson | WR | NO | bench |  | 8.6 | 8.8 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 | 0.0 |
