@@ -1,5 +1,5 @@
 {
- "content_hash": "bf39446effbc56ab9cd5e1ec13be19579370a025",
+ "content_hash": "e9b5da1e56c489b5bd34c4867593303f41a051ea",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -178,15 +178,6 @@
    "team": "MIA"
   },
   {
-   "adds_24h": 0,
-   "name": "Denzel Boston",
-   "pos": "WR",
-   "proj_4wk": 21.6,
-   "proj_this_week": 10.62,
-   "status": null,
-   "team": "CLE"
-  },
-  {
    "adds_24h": 127080,
    "name": "Elic Ayomanor",
    "pos": "WR",
@@ -194,6 +185,15 @@
    "proj_this_week": 12.93,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Denzel Boston",
+   "pos": "WR",
+   "proj_4wk": 21.6,
+   "proj_this_week": 10.62,
+   "status": null,
+   "team": "CLE"
   },
   {
    "adds_24h": 37242,
@@ -395,21 +395,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "proj_4wk": 16.4,
-   "proj_this_week": 8.04,
-   "status": null,
-   "team": "NO"
-  },
-  {
-   "adds_24h": 0,
    "name": "Mike Gesicki",
    "pos": "TE",
    "proj_4wk": 16.4,
    "proj_this_week": 8.04,
    "status": null,
    "team": "CIN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "proj_4wk": 16.4,
+   "proj_this_week": 8.04,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 12474,
@@ -790,7 +790,7 @@
    "team": "SF"
   }
  ],
- "generated_at": "2026-12-27T02:17:37Z",
+ "generated_at": "2026-12-27T02:22:39Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
