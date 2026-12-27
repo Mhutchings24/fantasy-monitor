@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-27T20:48:26Z UTC
+Week 16 · record 3-11 · updated 2026-12-27T20:53:29Z UTC
 
 ## Lineup check
 Current lineup projects **92.4**, best possible **109.7**.
@@ -15,10 +15,10 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.8 | +1.8 | 96,420 |
-| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.7 | +1.7 | 213,588 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.8 | +1.8 | 97,232 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.7 | +1.7 | 213,714 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.7 | +0.0 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.2 | +1.2 | 27,712 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.2 | +1.2 | 28,440 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.3 | +0.3 | 0 |
 
@@ -41,12 +41,12 @@ vs **Bradsbaconisundercooked** (6-8): you **92.4** – 77.9 projected · win cha
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 118.7 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 101.2 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 124.5 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.2 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.1 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Possible** · Give Rico Dowdle, get Bijan Robinson from Bradsbaconisundercooked: +4.5 pts/week for you, +0.0 for them.
+- **Possible** · Give Rico Dowdle, get Bijan Robinson from Bradsbaconisundercooked: +4.5 pts/week for you, +0.1 for them.
 - **Possible** · Give Rico Dowdle + Jordan Mason, get Bhayshul Tuten from I’m stuck Step Burrow: +3.8 pts/week for you, -0.4 for them.
 - **Possible** · Give Rico Dowdle + Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +3.8 pts/week for you, -0.4 for them.
 - **Likely** · Give Jordan Mason, get Drake London from Bradsbaconisundercooked: +1.5 pts/week for you, +1.6 for them.
@@ -63,10 +63,10 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jared Goff | QB | DET | starter |  | 18.2 | 17.9 |
 | Josh Jacobs | RB | GB | starter |  | 15.5 | 15.7 |
 | Quinshon Judkins | RB | CLE | starter |  | 5.5 | 7.4 |
-| George Kittle | TE | SF | starter |  | 13.7 | 14.1 |
+| George Kittle | TE | SF | starter |  | 13.7 | 14.0 |
 | DJ Moore | WR | BUF | starter | Questionable | 12.0 | 15.3 |
 | Stefon Diggs | WR | WAS | starter |  | 11.1 | 12.6 |
-| Mike Evans | WR | SF | starter | Out | 0.0 | 14.9 |
+| Mike Evans | WR | SF | starter | Out | 0.0 | 14.8 |
 | Rico Dowdle | RB | PIT | bench |  | 11.0 | 10.9 |
 | Jordan Mason | RB | MIN | bench |  | 9.0 | 9.0 |
 | Corey Kiner | RB | NE | bench |  | 2.0 | 2.0 |
