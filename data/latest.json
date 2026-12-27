@@ -1,5 +1,5 @@
 {
- "content_hash": "ffa917391a89ac07206aff83f661905aa9d21065",
+ "content_hash": "eb3093e0c90eb438a0e468a1d86e7be91bfb0947",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -403,15 +403,6 @@
    "team": "DAL"
   },
   {
-   "adds_24h": 40296,
-   "name": "Charlie Smyth",
-   "pos": "K",
-   "proj_4wk": 16.4,
-   "proj_this_week": 8.86,
-   "status": null,
-   "team": "NO"
-  },
-  {
    "adds_24h": 12822,
    "name": "Hunter Henry",
    "pos": "TE",
@@ -419,6 +410,15 @@
    "proj_this_week": 8.57,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 40296,
+   "name": "Charlie Smyth",
+   "pos": "K",
+   "proj_4wk": 16.4,
+   "proj_this_week": 8.86,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -575,21 +575,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "JAX D/ST",
-   "pos": "DEF",
-   "proj_4wk": 14.7,
-   "proj_this_week": 6.4,
-   "status": null,
-   "team": "JAX"
-  },
-  {
-   "adds_24h": 0,
    "name": "Chig Okonkwo",
    "pos": "TE",
    "proj_4wk": 14.7,
    "proj_this_week": 6.97,
    "status": null,
    "team": "WAS"
+  },
+  {
+   "adds_24h": 0,
+   "name": "JAX D/ST",
+   "pos": "DEF",
+   "proj_4wk": 14.7,
+   "proj_this_week": 6.4,
+   "status": null,
+   "team": "JAX"
   },
   {
    "adds_24h": 0,
@@ -701,21 +701,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Greg Dulcich",
-   "pos": "TE",
-   "proj_4wk": 13.9,
-   "proj_this_week": 7.56,
-   "status": null,
-   "team": "MIA"
-  },
-  {
-   "adds_24h": 0,
    "name": "Brandon McManus",
    "pos": "K",
    "proj_4wk": 13.9,
    "proj_this_week": 6.59,
    "status": null,
    "team": "LAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Greg Dulcich",
+   "pos": "TE",
+   "proj_4wk": 13.9,
+   "proj_this_week": 7.56,
+   "status": null,
+   "team": "MIA"
   },
   {
    "adds_24h": 0,
@@ -790,7 +790,7 @@
    "team": "SF"
   }
  ],
- "generated_at": "2026-12-27T15:41:39Z",
+ "generated_at": "2026-12-27T15:46:41Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
