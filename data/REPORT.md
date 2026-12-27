@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-27T09:23:45Z UTC
+Week 16 · record 3-11 · updated 2026-12-27T09:28:48Z UTC
 
 ## Lineup check
 Current lineup projects **92.3**, best possible **109.6**.
@@ -15,10 +15,10 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.9 | +1.9 | 97,432 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.9 | +1.9 | 97,528 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.7 | +0.0 | 0 |
-| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.4 | +1.4 | 291,234 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.1 | +1.1 | 27,816 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.4 | +1.4 | 291,444 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.1 | +1.1 | 27,856 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+1.7 pts this week)
