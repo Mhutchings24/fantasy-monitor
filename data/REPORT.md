@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-27T19:47:00Z UTC
+Week 16 · record 3-11 · updated 2026-12-27T20:08:06Z UTC
 
 ## Lineup check
 Current lineup projects **92.4**, best possible **109.7**.
@@ -15,10 +15,10 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.8 | +1.8 | 99,064 |
-| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.7 | +1.7 | 266,412 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.8 | +1.8 | 100,232 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.7 | +1.7 | 266,574 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.7 | +0.0 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.2 | +1.2 | 30,560 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.2 | +1.2 | 30,608 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 | Justin Herbert | QB | LAC | Corey Kiner | +0.3 | +0.3 | 0 |
 
@@ -35,7 +35,7 @@ vs **Bradsbaconisundercooked** (6-8): you **92.4** – 77.9 projected · win cha
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 136.5 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 135.2 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 120.9 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.3 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 129.3 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.5 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 3 | 134.9 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 118.7 | — |
