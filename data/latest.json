@@ -1,5 +1,5 @@
 {
- "content_hash": "a7592ee866e861f23a2d2d02766145db9b55b927",
+ "content_hash": "2163413af805c2dc14a1e8ec89660749f2899ce4",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -178,15 +178,6 @@
    "team": "MIA"
   },
   {
-   "adds_24h": 0,
-   "name": "Denzel Boston",
-   "pos": "WR",
-   "proj_4wk": 21.6,
-   "proj_this_week": 10.62,
-   "status": null,
-   "team": "CLE"
-  },
-  {
    "adds_24h": 118008,
    "name": "Elic Ayomanor",
    "pos": "WR",
@@ -194,6 +185,15 @@
    "proj_this_week": 12.93,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Denzel Boston",
+   "pos": "WR",
+   "proj_4wk": 21.6,
+   "proj_this_week": 10.62,
+   "status": null,
+   "team": "CLE"
   },
   {
    "adds_24h": 36387,
@@ -367,15 +367,6 @@
    "team": "ATL"
   },
   {
-   "adds_24h": 0,
-   "name": "Jason Myers",
-   "pos": "K",
-   "proj_4wk": 16.6,
-   "proj_this_week": 8.18,
-   "status": null,
-   "team": "SEA"
-  },
-  {
    "adds_24h": 13184,
    "name": "Chase McLaughlin",
    "pos": "K",
@@ -383,6 +374,15 @@
    "proj_this_week": 8.94,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jason Myers",
+   "pos": "K",
+   "proj_4wk": 16.6,
+   "proj_this_week": 8.18,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 0,
@@ -574,15 +574,6 @@
    "team": "LAC"
   },
   {
-   "adds_24h": 0,
-   "name": "Chig Okonkwo",
-   "pos": "TE",
-   "proj_4wk": 14.7,
-   "proj_this_week": 6.97,
-   "status": null,
-   "team": "WAS"
-  },
-  {
    "adds_24h": 9456,
    "name": "JAX D/ST",
    "pos": "DEF",
@@ -590,6 +581,15 @@
    "proj_this_week": 6.4,
    "status": null,
    "team": "JAX"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Chig Okonkwo",
+   "pos": "TE",
+   "proj_4wk": 14.7,
+   "proj_this_week": 6.97,
+   "status": null,
+   "team": "WAS"
   },
   {
    "adds_24h": 0,
@@ -790,7 +790,7 @@
    "team": "SF"
   }
  ],
- "generated_at": "2026-12-27T02:37:48Z",
+ "generated_at": "2026-12-27T02:42:51Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
