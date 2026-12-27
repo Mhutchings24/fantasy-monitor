@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 16
+- [Sat Dec 26 · PM](2026/week-16/2026-12-26-pm.md) — Still unchanged: Evans (Out) and Judkins starting. Add Brian Robinson Jr. (drop Judkins) by Sun 11 AM MT; add Ayomanor (drop Kiner) for Evans, Tate officially Out (Allen pivot by 2:25 PM MT). Diggs active tonight. ~75%.
 - [Sat Dec 26 · AM](2026/week-16/2026-12-26-am.md) — Evans (Out) and Judkins still starting. Add Brian Robinson Jr. (Bijan out), drop Judkins, start him by Sun 11 AM MT. Add Ayomanor, drop Kiner, start for Evans (TEN at LV 2:05 PM MT; Allen pivot by 2:25). Diggs tonight, no tag. ~72%.
 - [Sat Dec 26 · Flash 1:04 AM](2026/week-16/2026-12-26-flash-0104.md) — DJ Moore Q (knee hyperextension); Week 16 done (3-70-1), only Week 17 at risk. Still open: Ayomanor (drop Kiner) or Allen in for Evans (Out), and Dowdle over Judkins, by Sun 11 AM MT.
 - [Fri Dec 25 · PM](2026/week-16/2026-12-25-pm.md) — Lineup still unchanged. Before 6:15 PM MT tonight: BAL D/ST for LAR, Ayomanor (drop Kiner) in for Evans (or Allen by Sun 2:25 PM MT). Dowdle over Judkins by Sun 11 AM MT. Jacobs dud (~5.6), Moore knee scare. ~65%.
