@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-27T08:48:22Z UTC
+Week 16 · record 3-11 · updated 2026-12-27T08:53:26Z UTC
 
 ## Lineup check
 Current lineup projects **92.3**, best possible **109.6**.
@@ -15,10 +15,10 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.9 | +1.9 | 97,004 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.9 | +1.9 | 97,120 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.7 | +0.0 | 0 |
-| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.4 | +1.4 | 290,430 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.1 | +1.1 | 27,688 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.4 | +1.4 | 290,646 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.1 | +1.1 | 27,720 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+1.7 pts this week)
@@ -37,7 +37,7 @@ vs **Bradsbaconisundercooked** (6-8): you **92.3** – 75.2 projected · win cha
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 130.4 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 4 | 132.5 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 2 | 136.6 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.8 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.9 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 10 | 100.0 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 122.3 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 9 | 113.1 | — |
