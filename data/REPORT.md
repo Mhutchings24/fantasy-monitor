@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-26T23:32:12Z UTC
+Week 16 · record 3-11 · updated 2026-12-27T00:37:01Z UTC
 
 ## Lineup check
-Current lineup projects **92.4**, best possible **109.7**.
+Current lineup projects **92.4**, best possible **109.6**.
 
 - ⚠️ Mike Evans (WR, SF) is Out
 - 🔁 Start Keenan Allen (WR, SF) (11.8) over Mike Evans (WR, SF) (0.0)
@@ -15,15 +15,15 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Elic Ayomanor | WR | TEN | Corey Kiner | +1.8 | +1.8 | 170,332 |
+| Elic Ayomanor | WR | TEN | Corey Kiner | +1.9 | +1.9 | 139,008 |
 | J.J. McCarthy | QB | NYG | Corey Kiner | +1.7 | +0.0 | 0 |
-| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.5 | +1.5 | 512,814 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.0 | +1.0 | 42,192 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.5 | +1.5 | 414,360 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.1 | +1.1 | 35,960 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.4 | +0.4 | 0 |
 
 **DEF stream this week:** add HOU D/ST for LAR D/ST (+1.7 pts this week)
 
-**K stream this week:** add Brandon Aubrey for Jake Bates (+0.2 pts this week)
+**K stream this week:** add Brandon Aubrey for Jake Bates (+0.3 pts this week)
 
 ## This week's matchup
 vs **Bradsbaconisundercooked** (6-8): you **92.4** – 75.2 projected · win chance **69%**
@@ -46,11 +46,11 @@ vs **Bradsbaconisundercooked** (6-8): you **92.4** – 75.2 projected · win cha
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
 - **Possible** · Give Rico Dowdle, get Bijan Robinson from Bradsbaconisundercooked: +4.4 pts/week for you, +0.1 for them.
+- **Possible** · Give Rico Dowdle, get Bhayshul Tuten from I’m stuck Step Burrow: +3.8 pts/week for you, -0.3 for them.
 - **Possible** · Give Rico Dowdle + Jordan Mason, get Bhayshul Tuten from I’m stuck Step Burrow: +3.8 pts/week for you, -0.3 for them.
-- **Possible** · Give Rico Dowdle + Jordyn Tyson, get Bhayshul Tuten from I’m stuck Step Burrow: +3.8 pts/week for you, -0.3 for them.
 - **Likely** · Give Jordan Mason, get Drake London from Bradsbaconisundercooked: +1.5 pts/week for you, +1.6 for them.
-- **Possible** · Give Stefon Diggs, get Pat Bryant from DeshaunDontTouchdownThere: +1.9 pts/week for you, +0.0 for them.
-- **Possible** · Give Stefon Diggs + Jordan Mason, get Pat Bryant from DeshaunDontTouchdownThere: +1.9 pts/week for you, +0.0 for them.
+- **Possible** · Give Stefon Diggs, get Pat Bryant from DeshaunDontTouchdownThere: +2.0 pts/week for you, +0.0 for them.
+- **Possible** · Give Stefon Diggs + Jordan Mason, get Pat Bryant from DeshaunDontTouchdownThere: +2.0 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Omarion Hampton from Glizzy Globbler : +1.7 pts/week for you, +0.0 for them.
 - **Possible** · Give Jordan Mason, get Carnell Tate from Never Going Go Scottsdale: +1.6 pts/week for you, -0.4 for them.
 
