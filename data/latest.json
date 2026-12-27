@@ -1,5 +1,5 @@
 {
- "content_hash": "27817aa46d1d304c21d0845f4eced5ca37072935",
+ "content_hash": "7fe68da8c2205345a2a66e868c8fddc329daad94",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -295,15 +295,6 @@
    "team": "ARI"
   },
   {
-   "adds_24h": 10696,
-   "name": "Tank Bigsby",
-   "pos": "RB",
-   "proj_4wk": 18.0,
-   "proj_this_week": 10.08,
-   "status": null,
-   "team": "PHI"
-  },
-  {
    "adds_24h": 0,
    "name": "Jakobi Meyers",
    "pos": "WR",
@@ -311,6 +302,15 @@
    "proj_this_week": 9.32,
    "status": null,
    "team": "JAX"
+  },
+  {
+   "adds_24h": 10696,
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "proj_4wk": 18.0,
+   "proj_this_week": 10.08,
+   "status": null,
+   "team": "PHI"
   },
   {
    "adds_24h": 38286,
@@ -701,21 +701,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Brandon McManus",
-   "pos": "K",
-   "proj_4wk": 13.9,
-   "proj_this_week": 6.59,
-   "status": null,
-   "team": "LAR"
-  },
-  {
-   "adds_24h": 0,
    "name": "Greg Dulcich",
    "pos": "TE",
    "proj_4wk": 13.9,
    "proj_this_week": 7.56,
    "status": null,
    "team": "MIA"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Brandon McManus",
+   "pos": "K",
+   "proj_4wk": 13.9,
+   "proj_this_week": 6.59,
+   "status": null,
+   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -790,7 +790,7 @@
    "team": "SF"
   }
  ],
- "generated_at": "2026-12-27T16:01:49Z",
+ "generated_at": "2026-12-27T16:06:51Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
