@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 16
+- [Mon Dec 28 · AM](2026/week-16/2026-12-28-am.md) — Evans (Out) still starting; Meyers window closed. Add Malachi Fields (NYG, WR2 with Mooney out), drop Kiner, start him for Evans by 6:15 PM MT. Keep Goff and Bates. ~55–60% with the move.
 - [Sun Dec 27 · PM](2026/week-16/2026-12-27-pm.md) — Evans (Out) still starting; Allen window closed (he scored ~15 on bench). Add Jakobi Meyers (JAX, Hunter inactive), drop Kiner, start him for Evans by 6:20 PM MT. Fallback: Malachi Fields by Mon 6:15 PM MT.
 - [Sun Dec 27 · Game day 12:48 PM](2026/week-16/2026-12-27-gameday-1248.md) — Evans (Out) still starting. Add Ayomanor (active, Tate inactive), drop Kiner, start him for Evans by 2:05 PM MT; or start Allen by 2:25 PM MT. Keep Kittle, Goff, Bates.
 - [Sun Dec 27 · Game day 9:43 AM](2026/week-16/2026-12-27-gameday-0943.md) — Lineup still unchanged. By 11 AM MT: add Brian Robinson Jr. (active, official), drop Judkins, start him (or Dowdle, active). Add Ayomanor (drop Kiner) for Evans (Out) by 2:05 PM MT, or Allen by 2:25.

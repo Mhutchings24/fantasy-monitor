@@ -1,83 +1,87 @@
-# Week 16 · Sun Dec 27 PM report
-_Conorrhea · No Fun League · record 3-11 · data as of 5:36 PM MT Dec 27 (fresh monitor run succeeded)_
+# Week 16 · Mon Dec 28 AM report
+_Conorrhea · No Fun League · record 3-11 · data as of 7:36 AM MT Dec 28 (fresh monitor run succeeded)_
 
 ## Bottom line
-- **Mike Evans (Out) is still in your WR spot, and the Allen pivot is gone.** SF @ KC has finished: Keenan Allen caught 7 for 79 (~14.9 pts) on your bench. Evans scores 0 unless you swap in a player from a game that hasn't started.
-- **By 6:20 PM MT tonight: add Jakobi Meyers (WR, JAX), drop Corey Kiner, and start Meyers over Evans.** Travis Hunter (thumb) is inactive, so Meyers is a top-two Jaguars WR in the night's highest-scoring projection (JAX 29.8, DAL 26.8). He's a free agent, so the add is instant. Confidence: Medium.
-- **If you miss 6:20 PM MT:** add **Malachi Fields (WR, NYG)** instead and start him for Evans by **Mon 6:15 PM MT**. He's a weaker play (8.8 projected) but still beats a zero.
-- **Keep Goff and Bates in for Monday.** Watch St. Brown's status (Lions inactives ~4:45 PM MT Monday). It changes Goff's ceiling only.
+- **Mike Evans (Out) is still in your WR slot.** The Meyers window closed Sunday night with no add. The only fix left is a player from tonight's game: **NYG @ DET, 6:15 PM MT (8:15 PM ET).**
+- **Do this now (it's free, and the free agent is added right away): add Malachi Fields (WR, NYG), drop Corey Kiner, and start Fields over Evans.** With Darnell Mooney (knee) out, Fields is the Giants' WR2 and runs ~89% of pass routes. His recent lines are thin, but any points beat a guaranteed zero. Confidence: **High** that you should make the move, **Low** on how much he scores.
+- **Keep Goff and Bates in.** Both play tonight indoors at Ford Field. Lions -5.5, total 48.5, Detroit implied ~27.
+- **Watch for:** Amon-Ra St. Brown (broken ribs) is still a game-time decision. Lions inactives come out at ~4:45 PM MT. That only affects Goff's ceiling and changes no move.
 
 ## Recommended lineup
 | Slot | Player | Game (ET) | Proj | Plays? (est.) | Confidence | Why |
 |---|---|---|---|---|---|---|
-| QB | Jared Goff | NYG @ DET, Mon 8:15 PM | 18.2 | ~99% | Medium | At home vs the Giants. St. Brown (broken rib) is a game-time call. |
-| RB | Josh Jacobs | GB @ CHI, **final** | ~5.6 actual | Played | — | Locked |
-| RB | Quinshon Judkins | CLE @ BAL, **final** | — | Played | — | Locked (no swap was made) |
-| WR | DJ Moore | BUF @ DEN, **final** | ~14 actual | Played | — | Locked |
-| WR | **Jakobi Meyers** ⬅ add, start for Evans | JAX @ DAL, Sun 8:20 PM | 9.4 (likely higher with Hunter out) | ~99% | Medium | Hunter inactive, more targets. High-scoring game. |
-| TE | George Kittle | SF @ KC, **final** | — | Played | — | Locked. SF lost 20–9, so expect a modest line. |
-| FLEX | Stefon Diggs | WAS @ MIN, **final** | ~1.7 actual | Played | — | Locked |
-| K | Jake Bates | NYG @ DET, Mon 8:15 PM | 9.6 | ~99% | Medium | Indoors. Aubrey (DAL, tonight) adds only +0.4, so it's not worth the churn. |
+| QB | Jared Goff | NYG @ DET, Mon 8:15 PM | 18.3 | ~99% | Medium | At home, a 5.5-pt favorite against a Giants secondary missing Adebo and Banks. St. Brown is a game-time call. |
+| RB | Josh Jacobs | **final** | — | Played | — | Locked |
+| RB | Quinshon Judkins | **final** | — | Played | — | Locked |
+| WR | DJ Moore | **final** | — | Played | — | Locked |
+| WR | **Malachi Fields** ⬅ add, start for Evans | NYG @ DET, Mon 8:15 PM | 8.8 | ~97% | High (move) | Evans = 0. Fields is a full-time WR2 with Mooney out. |
+| TE | George Kittle | **final** | — | Played | — | Locked |
+| FLEX | Stefon Diggs | **final** | — | Played | — | Locked |
+| K | Jake Bates | NYG @ DET, Mon 8:15 PM | 9.6 | ~99% | Medium | Indoors. The Lions' implied ~27 points should mean plenty of kicks. |
 | DEF | LAR D/ST | **final** | — | Played | — | Locked |
 
-**Bench:** Allen, Dowdle, Mason, Tyson have all played. Kiner is the drop. Adams is on IR.
+**Bench:** All bench players have played. Kiner (2.0 projected, NE) is the drop. Adams is on IR.
 
 ## This week's matchup
-- **Opponent:** Bradsbaconisundercooked (6-8). Sleeper projects them at **77.9**, and their best possible lineup is 86.3. Bijan Robinson and Drake London were inactive.
-- **You:** Sleeper shows **92.3**, but that counts pre-game projections and doesn't reflect Diggs's 1.7 or the Evans zero. The monitor data has no live scores, so I can't see the current score. Check the Sleeper matchup screen.
-- **Win chance (my rough estimate):** about **60% with a Meyers or Fields add**, about **45–50% if Evans stays in**. Filling the spot is worth roughly 9–11 points, and it's the only lever left besides Goff and Bates.
-- **Approach:** take the WR with the most volume. Tonight that's Meyers.
+- **Opponent:** Bradsbaconisundercooked (6-8). Before the games, Sleeper projected them at 77.8, with a best possible lineup of 86.3. Bijan Robinson and Drake London were inactive.
+- **You:** Sleeper shows 92.4, but that uses pre-game projections and counts Evans at 0. The monitor has no live scores, so check the Sleeper matchup screen to see how far ahead or behind you are going into tonight.
+- **Win chance (rough estimate):** about **55–60% with Fields in**, about **45–50% if Evans stays in**. Filling the slot is worth about 6–9 expected points, and it's the only lever you have besides Goff and Bates.
+- **Approach:** if you're trailing, you need ceiling, and Fields (14+ air yards per target) is the only WR in tonight's game who has any. If you're ahead, he still beats a zero.
 
 ## Key decisions
-### WR: Meyers (tonight) or Fields (Monday) for Evans
-- **News:** Travis Hunter (thumb) is **inactive**, his first missed game of the season. Trevor Lawrence is out of the concussion protocol and starts (Rotowire, Dec 27). VAVEL's preview (Dec 27) says Hunter's absence "puts extra attention" on Meyers. Brian Thomas Jr. and Brenton Strange are the other main targets.
-- **Game:** JAX @ DAL, 8:20 PM ET. Projected scores are JAX 29.8, DAL 26.8, so a total of about 56. Dallas's secondary is thin: DaRon Bland is out for the season and Malik Hooker is inactive.
-- **Alternatives:** Ryan Flournoy (DAL, 8.4) is the Cowboys' WR3 behind Lamb and Pickens, with Ferguson on IR. Malachi Fields (NYG, 8.8) is on Monday. He's a backup plan, and his recent lines have been thin (one catch in Week 15).
-- **Outcomes (est.):** Meyers ~5 / 11 / 20 (floor / median / ceiling). Fields ~3 / 8 / 15. Flournoy ~2 / 7 / 15.
-- **Recommendation:** **add Meyers, drop Kiner, start Meyers (Medium).** Deadline: **6:20 PM MT** kickoff.
-- **What flips it:** nothing realistic. Meyers isn't on the Jaguars' injury list. If you miss the kickoff, use Fields on Monday.
+### WR: Malachi Fields for Evans (the only option left)
+- **News:** Darnell Mooney (knee) is listed **out**, which leaves Fields as the WR2 behind Malik Nabers (Giants.com, Dec 26). Sharp Football (Dec 24) has him on **89% of pass plays** with 14.1 air yards per target. It also has him at just 3 catches for 29 yards over his last three games, and a 43% catch rate with J.J. McCarthy throwing.
+- **Game:** Lions -5.5, total 48.5, Giants implied ~21. A trailing script means the Giants pass more, which helps Fields' volume.
+- **Alternatives in tonight's game:** Jalin Hyatt (1.2 projected) and Tay Martin (DET, 0.3) are depth players with almost no role. Tyrone Tracy Jr. is an RB, so he can't fill the WR slot, and your FLEX (Diggs) is locked.
+- **Outcomes (est.):** Fields floor ~1, median ~6–7, ceiling ~16 (one deep catch plus a TD).
+- **Recommendation:** **add Fields, drop Kiner, start him over Evans (High).** Deadline: **6:15 PM MT** kickoff.
+- **What flips it:** only a surprise Fields inactive. In that case, start Hyatt. Kiner has no value in Week 17, so dropping him costs nothing.
+
+### QB: Goff, with or without St. Brown
+- **News:** St. Brown (broken ribs) is "very much up in the air" (Schefter via Yahoo, Dec 27). Glazer says he's trying to play but expects the Lions to "get a little bit careful" (Fox, Dec 27). Giants Wire (Dec 28, 12:55 UTC) says the call "will arrive late."
+- **Outlook:** Goff averages 17.2 pass points at home, but he scored 6.6 under pressure at Minnesota last week. Without St. Brown, Sharp calls him a fringe QB1. J.J. McCarthy (NYG, 16.7 projected) is a free agent, but he's a lower-projected QB in the same game, so it's not worth the swap.
+- **Recommendation:** **keep Goff (High).** No outcome on St. Brown changes this.
 
 ## Injury watch
 | Player | Status | Latest news (date) | Chance to play (est.) | Next update |
 |---|---|---|---|---|
-| Mike Evans | Out (Achilles) | Ruled out (49ers.com, Dec 25) | 0% | Week 17 practices (Wed) |
-| Jakobi Meyers (add) | No designation | Hunter inactive, so a bigger role (Rotowire, Dec 27) | ~99% | Kickoff 6:20 PM MT |
-| Amon-Ra St. Brown (Goff's WR1) | Questionable (broken rib) | Says he hopes to play (Dec 25). A game-time call (ESPN, Dec 27). | ~50% | Lions inactives, Mon ~4:45 PM MT |
-| DJ Moore | Q (knee hyperextension) | Played through it Week 16 | ~75% for Week 17 | Bills' Wed Dec 30 practice |
-| Davante Adams | IR (hamstring) | — | 0% | Week 17 |
+| Mike Evans | Out (Achilles) | Ruled out for Week 16 (49ers.com, Dec 25) | 0% this week | 49ers practice, Wed Dec 30 |
+| Malachi Fields (add) | No designation | WR2 with Mooney out (Giants.com, Dec 26) | ~97% | Giants inactives ~4:45 PM MT |
+| Amon-Ra St. Brown (Goff's WR1) | Questionable (broken ribs) | Decision "will arrive late" (Giants Wire, Dec 28) | ~50% | Lions inactives ~4:45 PM MT |
+| DJ Moore | Q (knee hyperextension) | Played through it in Week 16 | ~75% for Week 17 | Bills practice, Wed Dec 30 |
+| Davante Adams | IR (hamstring) | No new news found | ~0% for Week 17 | Rams practice, Wed |
 
 ## Waivers & FAAB
-FAAB: $78 left. It's worthless after Week 17, and these are free agents, so the adds are instant.
+You have $78 FAAB left, and it's worthless after Week 17. This add is a free agent, so it goes through right away.
 
 | Add | Drop | Bid | Why |
 |---|---|---|---|
-| Jakobi Meyers (WR, JAX) | Corey Kiner | Free agent | The only fix for Evans's zero tonight. **Kickoff 6:20 PM MT.** |
-| *(fallback)* Malachi Fields (WR, NYG) | Corey Kiner | Free agent | Only if you miss Meyers. **Start by Mon 6:15 PM MT.** |
+| Malachi Fields (WR, NYG) | Corey Kiner | Free agent | The only WR still to play who can replace Evans's zero. **Start him by 6:15 PM MT.** |
 
-**Skip:** J.J. McCarthy (Goff is fine), Brenton Strange (TE, no open TE slot), and the Aubrey kicker swap (+0.4).
+**Skip:** J.J. McCarthy (Goff is better), and Ayomanor, Brian Robinson Jr. and Douglas (their games are over). For Week 17, Jakobi Meyers is still a free agent and worth a look Tuesday if Travis Hunter stays out.
 
 ## Trades
-None. The season is in its last two weeks, and the engine's top idea (Dowdle for Bijan Robinson) gets you an injured player.
+None. Only one week is left after tonight, and the engine's top idea gets you Bijan Robinson, who was inactive this week.
 
 ## Kicker & defense
-DEF is locked. Keep Bates for Monday indoors.
+DEF is locked. Keep Bates. Aubrey and HOU D/ST have already played.
 
 ## Looking ahead
-Week 17 is the final week. Evans (Achilles) and Moore (knee) are the questions. Allen just showed he's a usable fallback (7-79), and Meyers is worth keeping if Hunter stays out. Watch Wednesday practice reports.
+Week 17 is the last week. The open questions are Evans (Achilles) and Moore (knee). Keenan Allen showed he's a usable fallback (7-79 in Week 16). Plan Tuesday adds around Wednesday practice reports, and spend FAAB freely, since it has no value after Week 17.
 
 ## Changes since last report
-- **The Allen pivot closed** at 2:25 PM MT, and no swap was made. Allen scored ~14.9 on the bench (theScore box score).
-- **The Ayomanor window closed** at 2:05 PM MT without the add.
-- **New option:** Jakobi Meyers in the Sunday night game. Hunter's inactive status makes him the best remaining WR.
-- **Win estimate:** down to ~60% with the add, or ~45–50% without it. That's rough, because there are no live scores in the monitor data.
+- **The Meyers window closed** at 6:20 PM MT Sunday with no add. Meyers is still a free agent.
+- **Evans is still in the lineup.** The fallback (Fields) is now the main and only move.
+- **New:** Mooney is confirmed out, which makes Fields the clear WR2. St. Brown is still undecided.
+- **Win estimate:** unchanged at ~55–60% with the move and ~45–50% without. It's rough, because the monitor has no live scores.
 
 ## Sources
-- [CBS Sports: NFL Week 16 schedule](https://www.cbssports.com/nfl/schedule/2026/regular/16/) — JAX @ DAL 8:20 PM ET; NYG @ DET Mon 8:15 PM ET
-- [theScore: 49ers @ Chiefs, Dec 27](https://www.thescore.com/nfl/event/140814) — KC 20–9; Keenan Allen 7-79
-- [Rotowire: Cowboys vs. Jaguars, Week 16](https://www.rotowire.com/betting/nfl/game/cowboys-vs-jaguars-odds-2026-12-27-2978807) — Hunter, Hooker inactive; Lawrence starts; projected 29.8–26.8
-- [VAVEL: Jaguars vs. Cowboys live](https://www.vavel.com/en-us/nfl/2026/12/27/1285255-jaguars-vs-cowboys-live-nfl-score-updates-and-touchdowns.html) — Meyers in focus with Hunter out; Dallas injuries
-- [Rotoballer: Malachi Fields offers Monday night insurance](https://www.rotoballer.com/player-news/malachi-fields-offers-monday-night-insurance-in-week-16/2028496)
-- [News Tribune: St. Brown reveals broken rib, still hopes to play on MNF (Dec 25)](https://www.newstribune.com/news/2026/dec/25/lions-wr-st-brown-reveals-broken-rib-still-hopes-to-play-on-mnf/)
-- [ESPN Week 16 inactives watch](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active) — St. Brown game-time call
+- [Giants.com: 10 things to watch in Giants vs. Lions (Dec 26)](https://www.giants.com/news/week-16-monday-night-football-john-harbaugh-nfc-east-playoffs-offensive-line-jahmyr-gibbs) — Mooney out; kickoff 8:15 PM ET
+- [Sharp Football: Giants-Lions Week 16 worksheet (Dec 24)](https://www.sharpfootballanalysis.com/fantasy/giants-lions-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/amp/) — Fields 89% routes, 3-29 in last 3 games; Goff home splits; DET -6, implied 27.5–21.5
+- [Covers: Giants vs Lions odds](https://www.covers.com/nfl/giants-vs-lions-prediction-picks-odds-early-leans-week-16-2026) — Lions -5.5, total 48.5
+- [Giants Wire via Yahoo: St. Brown status remains fluid (Dec 28)](https://sports.yahoo.com/nfl/articles/amon-ra-st-browns-status-125529407.html) — decision late; Adebo and Banks out
+- [Yahoo: Schefter on St. Brown (Dec 27)](https://sports.yahoo.com/nfl/articles/lions-amon-ra-st-brown-233421565.html) — "very much up in the air"
+- [Fox Sports: Glazer on St. Brown (Dec 27)](https://www.foxsports.com/stories/nfl/amon-ra-st-brown-will-out-monday-night-against-giants-per-jay-glazer) — trying to play; Lions may be careful
+- [Yahoo: Giants injury updates (Dec 23)](https://sports.yahoo.com/nfl/articles/ny-giants-injury-updates-ahead-165804971.html) — Fields is the WR2 behind Nabers; secondary injuries
 - [49ers.com: Evans ruled out vs. Chiefs](https://www.49ers.com/news/evans-lenoir-puni-and-samuel-sr-ruled-out-vs-chiefs-practice-report-sfvskc)
-- Monitor data: `data/latest.json` (2026-12-28T00:36Z)
+- Monitor data: `data/latest.json` (2026-12-28T14:36Z)
