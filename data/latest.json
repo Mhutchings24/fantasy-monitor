@@ -1,5 +1,5 @@
 {
- "content_hash": "e5777b1e2c457750dc269cf7dffec177b617efc3",
+ "content_hash": "b148708b7652fd03b779c2a32fc4cbabd6aeeda0",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -88,15 +88,6 @@
    "team": "LAR"
   },
   {
-   "adds_24h": 0,
-   "name": "Justin Herbert",
-   "pos": "QB",
-   "proj_4wk": 14.6,
-   "proj_this_week": 14.6,
-   "status": null,
-   "team": "LAC"
-  },
-  {
    "adds_24h": 103509,
    "name": "Drew Allar",
    "pos": "QB",
@@ -104,6 +95,15 @@
    "proj_this_week": 14.6,
    "status": null,
    "team": "PIT"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Justin Herbert",
+   "pos": "QB",
+   "proj_4wk": 14.6,
+   "proj_this_week": 14.6,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -296,21 +296,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Reggie Virgil",
-   "pos": "WR",
-   "proj_4wk": 9.0,
-   "proj_this_week": 9.03,
-   "status": null,
-   "team": "ARI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Omar Cooper Jr.",
    "pos": "WR",
    "proj_4wk": 9.0,
    "proj_this_week": 9.03,
    "status": null,
    "team": "NYJ"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Reggie Virgil",
+   "pos": "WR",
+   "proj_4wk": 9.0,
+   "proj_this_week": 9.03,
+   "status": null,
+   "team": "ARI"
   },
   {
    "adds_24h": 0,
@@ -394,15 +394,6 @@
    "team": "BAL"
   },
   {
-   "adds_24h": 122532,
-   "name": "LV D/ST",
-   "pos": "DEF",
-   "proj_4wk": 8.2,
-   "proj_this_week": 8.21,
-   "status": null,
-   "team": "LV"
-  },
-  {
    "adds_24h": 39096,
    "name": "JAX D/ST",
    "pos": "DEF",
@@ -410,6 +401,15 @@
    "proj_this_week": 8.21,
    "status": null,
    "team": "JAX"
+  },
+  {
+   "adds_24h": 122532,
+   "name": "LV D/ST",
+   "pos": "DEF",
+   "proj_4wk": 8.2,
+   "proj_this_week": 8.21,
+   "status": null,
+   "team": "LV"
   },
   {
    "adds_24h": 0,
@@ -476,21 +476,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Hunter Henry",
-   "pos": "TE",
-   "proj_4wk": 7.8,
-   "proj_this_week": 7.83,
-   "status": null,
-   "team": "NE"
-  },
-  {
-   "adds_24h": 0,
    "name": "AJ Barner",
    "pos": "TE",
    "proj_4wk": 7.8,
    "proj_this_week": 7.83,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "proj_4wk": 7.8,
+   "proj_this_week": 7.83,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 21042,
@@ -602,21 +602,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Andre Szmyt",
-   "pos": "K",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.22,
-   "status": null,
-   "team": "CLE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Jahan Dotson",
    "pos": "WR",
    "proj_4wk": 7.2,
    "proj_this_week": 7.22,
    "status": null,
    "team": "ATL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Andre Szmyt",
+   "pos": "K",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.22,
+   "status": null,
+   "team": "CLE"
   },
   {
    "adds_24h": 0,
@@ -656,15 +656,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "NE D/ST",
-   "pos": "DEF",
-   "proj_4wk": 7.0,
-   "proj_this_week": 7.05,
-   "status": null,
-   "team": "NE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Dalton Schultz",
    "pos": "TE",
    "proj_4wk": 7.0,
@@ -674,12 +665,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Chad Ryland",
-   "pos": "K",
-   "proj_4wk": 6.9,
-   "proj_this_week": 6.94,
+   "name": "NE D/ST",
+   "pos": "DEF",
+   "proj_4wk": 7.0,
+   "proj_this_week": 7.05,
    "status": null,
-   "team": "ARI"
+   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -689,6 +680,15 @@
    "proj_this_week": 6.94,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Chad Ryland",
+   "pos": "K",
+   "proj_4wk": 6.9,
+   "proj_this_week": 6.94,
+   "status": null,
+   "team": "ARI"
   },
   {
    "adds_24h": 0,
@@ -781,7 +781,7 @@
    "team": "DET"
   }
  ],
- "generated_at": "2026-12-29T17:06:53Z",
+ "generated_at": "2026-12-29T17:11:56Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
