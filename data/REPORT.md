@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2026-12-29T08:29:07Z UTC
+Week 17 · record 3-11 · updated 2026-12-29T08:34:10Z UTC
 
 ## Lineup check
 Current lineup projects **93.7**, best possible **105.7**.
@@ -15,14 +15,14 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Konata Mumpfield | WR | LAR | Corey Kiner | +2.3 | +2.3 | 30,987 |
-| Antonio Williams | WR | WAS | Corey Kiner | +1.6 | +1.6 | 22,789 |
+| Konata Mumpfield | WR | LAR | Corey Kiner | +2.3 | +2.3 | 31,392 |
+| Antonio Williams | WR | WAS | Corey Kiner | +1.6 | +1.6 | 23,029 |
 | Tre Tucker | WR | LV | Corey Kiner | +1.5 | +1.5 | 0 |
-| Audric Estime | RB | NO | Corey Kiner | +1.5 | +1.5 | 113,178 |
-| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +1.1 | +1.1 | 14,504 |
-| Brenton Strange | TE | JAX | Corey Kiner | +0.7 | +0.7 | 13,509 |
+| Audric Estime | RB | NO | Corey Kiner | +1.5 | +1.5 | 114,222 |
+| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +1.1 | +1.1 | 14,588 |
+| Brenton Strange | TE | JAX | Corey Kiner | +0.7 | +0.7 | 13,671 |
 | Tyler Allgeier | RB | ARI | Corey Kiner | +0.4 | +0.4 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.4 | 37,192 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.4 | 37,448 |
 | Kyle Pitts Sr. | TE | ATL | Corey Kiner | +0.3 | +0.3 | 0 |
 | Denzel Boston (Questionable) | WR | CLE | Corey Kiner | +0.3 | +0.3 | 0 |
 | Reggie Virgil | WR | ARI | Corey Kiner | +0.2 | +0.2 | 0 |
