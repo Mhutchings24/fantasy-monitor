@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 16 · record 3-11 · updated 2026-12-29T00:45:19Z UTC
+Week 16 · record 3-11 · updated 2026-12-29T00:50:21Z UTC
 
 ## Lineup check
 Current lineup projects **92.9**, best possible **110.1**.
@@ -15,11 +15,11 @@ Gain = extra projected starting points over weeks 16–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| J.J. McCarthy | QB | NYG | Corey Kiner | +2.5 | +0.0 | 9,528 |
+| J.J. McCarthy | QB | NYG | Corey Kiner | +2.5 | +0.0 | 9,633 |
 | Elic Ayomanor | WR | TEN | Corey Kiner | +2.0 | +2.0 | 0 |
-| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.7 | +1.7 | 5,448 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +1.2 | +1.2 | 26,264 |
-| Audric Estime | RB | NO | Corey Kiner | +0.4 | +0.0 | 58,665 |
+| Brian Robinson Jr. | RB | ATL | Corey Kiner | +1.7 | +1.7 | 5,472 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +1.2 | +1.2 | 26,536 |
+| Audric Estime | RB | NO | Corey Kiner | +0.4 | +0.0 | 59,208 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +0.3 | +0.0 | 0 |
 | Cam Ward | QB | TEN | Corey Kiner | +0.3 | +0.3 | 0 |
 
@@ -33,7 +33,7 @@ vs **Bradsbaconisundercooked** (6-8): you **92.9** – 77.8 projected · win cha
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 138.2 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 138.3 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 134.1 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 121.8 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 128.6 | — |
@@ -48,7 +48,7 @@ vs **Bradsbaconisundercooked** (6-8): you **92.9** – 77.8 projected · win cha
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
 - **Possible** · Give Rico Dowdle, get Bijan Robinson from Bradsbaconisundercooked: +4.5 pts/week for you, +0.1 for them.
-- **Possible** · Give Stefon Diggs, get Bhayshul Tuten from I’m stuck Step Burrow: +3.4 pts/week for you, -0.4 for them.
+- **Possible** · Give Stefon Diggs, get Bhayshul Tuten from I’m stuck Step Burrow: +3.4 pts/week for you, -0.3 for them.
 - **Likely** · Give Jordan Mason, get Drake London from Bradsbaconisundercooked: +1.9 pts/week for you, +1.6 for them.
 - **Likely** · Give DJ Moore, get Bhayshul Tuten from I’m stuck Step Burrow: +1.4 pts/week for you, +0.8 for them.
 - **Possible** · Give Stefon Diggs, get Pat Bryant from DeshaunDontTouchdownThere: +2.4 pts/week for you, +0.0 for them.
