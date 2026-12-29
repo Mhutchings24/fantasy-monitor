@@ -1,20 +1,11 @@
 {
- "content_hash": "3af4b8ba9b5061ee116ce0844d1552d33721df86",
+ "content_hash": "d9a0a1830f129ffb12f8fc7e09b95dc657444e55",
  "faab": {
   "budget": 100,
   "remaining": 78,
   "used": 22
  },
  "free_agents": [
-  {
-   "adds_24h": 39248,
-   "name": "Jameis Winston",
-   "pos": "QB",
-   "proj_4wk": 17.4,
-   "proj_this_week": 17.39,
-   "status": null,
-   "team": "NYG"
-  },
   {
    "adds_24h": 0,
    "name": "Jayden Daniels",
@@ -23,6 +14,15 @@
    "proj_this_week": 17.39,
    "status": null,
    "team": "WAS"
+  },
+  {
+   "adds_24h": 39248,
+   "name": "Jameis Winston",
+   "pos": "QB",
+   "proj_4wk": 17.4,
+   "proj_this_week": 17.39,
+   "status": null,
+   "team": "NYG"
   },
   {
    "adds_24h": 247904,
@@ -503,21 +503,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "DeMario Douglas",
-   "pos": "WR",
-   "proj_4wk": 7.4,
-   "proj_this_week": 7.36,
-   "status": null,
-   "team": "NE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Jake Moody",
    "pos": "K",
    "proj_4wk": 7.4,
    "proj_this_week": 7.36,
    "status": null,
    "team": "ATL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "proj_4wk": 7.4,
+   "proj_this_week": 7.36,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -557,21 +557,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Jahan Dotson",
-   "pos": "WR",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.22,
-   "status": null,
-   "team": "ATL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Andre Szmyt",
    "pos": "K",
    "proj_4wk": 7.2,
    "proj_this_week": 7.22,
    "status": null,
    "team": "CLE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jahan Dotson",
+   "pos": "WR",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.22,
+   "status": null,
+   "team": "ATL"
   },
   {
    "adds_24h": 0,
@@ -683,6 +683,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "proj_4wk": 6.9,
+   "proj_this_week": 6.94,
+   "status": null,
+   "team": "HOU"
+  },
+  {
+   "adds_24h": 0,
    "name": "Ted Hurst III",
    "pos": "WR",
    "proj_4wk": 6.9,
@@ -698,15 +707,6 @@
    "proj_this_week": 6.94,
    "status": null,
    "team": "ARI"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "proj_4wk": 6.9,
-   "proj_this_week": 6.94,
-   "status": null,
-   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -763,7 +763,7 @@
    "team": "SF"
   }
  ],
- "generated_at": "2026-12-29T22:35:57Z",
+ "generated_at": "2026-12-29T22:41:00Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
