@@ -1,5 +1,5 @@
 {
- "content_hash": "444d2c8418c9e3f96334a51a6ea72a4be1c831b9",
+ "content_hash": "41e1d5ab36c510579ef5aac97df3b64f5d730d20",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -7,7 +7,7 @@
  },
  "free_agents": [
   {
-   "adds_24h": 9861,
+   "adds_24h": 9972,
    "name": "J.J. McCarthy",
    "pos": "QB",
    "proj_4wk": 36.4,
@@ -25,7 +25,7 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 53888,
+   "adds_24h": 54352,
    "name": "Spencer Rattler",
    "pos": "QB",
    "proj_4wk": 34.0,
@@ -142,7 +142,7 @@
    "team": "ATL"
   },
   {
-   "adds_24h": 26968,
+   "adds_24h": 27184,
    "name": "Caleb Douglas",
    "pos": "WR",
    "proj_4wk": 21.7,
@@ -160,7 +160,7 @@
    "team": "LV"
   },
   {
-   "adds_24h": 6498,
+   "adds_24h": 6579,
    "name": "Konata Mumpfield",
    "pos": "WR",
    "proj_4wk": 20.5,
@@ -169,7 +169,7 @@
    "team": "LAR"
   },
   {
-   "adds_24h": 9675,
+   "adds_24h": 9747,
    "name": "Brenton Strange",
    "pos": "TE",
    "proj_4wk": 20.5,
@@ -196,7 +196,7 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 11350,
+   "adds_24h": 11444,
    "name": "Antonio Williams",
    "pos": "WR",
    "proj_4wk": 19.8,
@@ -241,7 +241,7 @@
    "team": "ATL"
   },
   {
-   "adds_24h": 15604,
+   "adds_24h": 15786,
    "name": "Tyrone Tracy Jr.",
    "pos": "RB",
    "proj_4wk": 19.3,
@@ -250,7 +250,7 @@
    "team": "NYG"
   },
   {
-   "adds_24h": 10065,
+   "adds_24h": 10166,
    "name": "BUF D/ST",
    "pos": "DEF",
    "proj_4wk": 19.0,
@@ -259,7 +259,7 @@
    "team": "BUF"
   },
   {
-   "adds_24h": 13083,
+   "adds_24h": 13164,
    "name": "SF D/ST",
    "pos": "DEF",
    "proj_4wk": 18.7,
@@ -268,7 +268,7 @@
    "team": "SF"
   },
   {
-   "adds_24h": 15813,
+   "adds_24h": 15876,
    "name": "Quentin Johnston",
    "pos": "WR",
    "proj_4wk": 18.5,
@@ -277,7 +277,7 @@
    "team": "LAC"
   },
   {
-   "adds_24h": 60165,
+   "adds_24h": 60714,
    "name": "Audric Estime",
    "pos": "RB",
    "proj_4wk": 18.3,
@@ -313,7 +313,7 @@
    "team": "JAX"
   },
   {
-   "adds_24h": 42080,
+   "adds_24h": 42390,
    "name": "Malachi Fields",
    "pos": "WR",
    "proj_4wk": 17.8,
@@ -331,7 +331,7 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 12712,
+   "adds_24h": 12838,
    "name": "Tank Bigsby",
    "pos": "RB",
    "proj_4wk": 17.6,
@@ -340,7 +340,7 @@
    "team": "PHI"
   },
   {
-   "adds_24h": 5568,
+   "adds_24h": 5610,
    "name": "Brian Robinson Jr.",
    "pos": "RB",
    "proj_4wk": 17.4,
@@ -367,7 +367,7 @@
    "team": "ATL"
   },
   {
-   "adds_24h": 5382,
+   "adds_24h": 5424,
    "name": "Justin Tucker",
    "pos": "K",
    "proj_4wk": 16.9,
@@ -376,22 +376,13 @@
    "team": "KC"
   },
   {
-   "adds_24h": 9016,
+   "adds_24h": 9128,
    "name": "Ryan Flournoy",
    "pos": "WR",
    "proj_4wk": 16.8,
    "proj_this_week": 8.49,
    "status": null,
    "team": "DAL"
-  },
-  {
-   "adds_24h": 4700,
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "proj_4wk": 16.7,
-   "proj_this_week": 8.2,
-   "status": null,
-   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -401,6 +392,15 @@
    "proj_this_week": 8.04,
    "status": null,
    "team": "CIN"
+  },
+  {
+   "adds_24h": 4748,
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "proj_4wk": 16.7,
+   "proj_this_week": 8.2,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -421,7 +421,7 @@
    "team": "SEA"
   },
   {
-   "adds_24h": 7288,
+   "adds_24h": 7344,
    "name": "Chase McLaughlin",
    "pos": "K",
    "proj_4wk": 16.5,
@@ -502,7 +502,7 @@
    "team": "BAL"
   },
   {
-   "adds_24h": 5852,
+   "adds_24h": 5880,
    "name": "Dalton Kincaid",
    "pos": "TE",
    "proj_4wk": 15.3,
@@ -547,7 +547,7 @@
    "team": "BAL"
   },
   {
-   "adds_24h": 6544,
+   "adds_24h": 6584,
    "name": "Calvin Ridley",
    "pos": "WR",
    "proj_4wk": 15.0,
@@ -574,6 +574,15 @@
    "team": "LAC"
   },
   {
+   "adds_24h": 9732,
+   "name": "JAX D/ST",
+   "pos": "DEF",
+   "proj_4wk": 14.7,
+   "proj_this_week": 6.47,
+   "status": null,
+   "team": "JAX"
+  },
+  {
    "adds_24h": 0,
    "name": "Chig Okonkwo",
    "pos": "TE",
@@ -583,16 +592,7 @@
    "team": "WAS"
   },
   {
-   "adds_24h": 9660,
-   "name": "JAX D/ST",
-   "pos": "DEF",
-   "proj_4wk": 14.7,
-   "proj_this_week": 6.47,
-   "status": null,
-   "team": "JAX"
-  },
-  {
-   "adds_24h": 27036,
+   "adds_24h": 27246,
    "name": "LV D/ST",
    "pos": "DEF",
    "proj_4wk": 14.6,
@@ -637,7 +637,7 @@
    "team": "WAS"
   },
   {
-   "adds_24h": 55719,
+   "adds_24h": 56025,
    "name": "Drew Allar",
    "pos": "QB",
    "proj_4wk": 14.2,
@@ -727,7 +727,7 @@
    "team": "LV"
   },
   {
-   "adds_24h": 136773,
+   "adds_24h": 137664,
    "name": "Cade Klubnik",
    "pos": "QB",
    "proj_4wk": 11.3,
@@ -736,7 +736,7 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 50484,
+   "adds_24h": 50890,
    "name": "Savion Williams",
    "pos": "WR",
    "proj_4wk": 11.9,
@@ -745,7 +745,7 @@
    "team": "GB"
   },
   {
-   "adds_24h": 21483,
+   "adds_24h": 22001,
    "name": "Sione Vaki",
    "pos": "RB",
    "proj_4wk": 5.8,
@@ -754,7 +754,7 @@
    "team": "DET"
   },
   {
-   "adds_24h": 19304,
+   "adds_24h": 19528,
    "name": "Tay Martin",
    "pos": "WR",
    "proj_4wk": 2.0,
@@ -763,7 +763,7 @@
    "team": "DET"
   },
   {
-   "adds_24h": 13626,
+   "adds_24h": 13662,
    "name": "Jalin Hyatt",
    "pos": "WR",
    "proj_4wk": 1.2,
@@ -772,7 +772,7 @@
    "team": "NYG"
   },
   {
-   "adds_24h": 7832,
+   "adds_24h": 8152,
    "name": "Cedrick Wilson Jr.",
    "pos": "WR",
    "proj_4wk": 2.9,
@@ -781,7 +781,7 @@
    "team": "DET"
   },
   {
-   "adds_24h": 7748,
+   "adds_24h": 7832,
    "name": "Marvin Harrison Jr.",
    "pos": "WR",
    "proj_4wk": 12.3,
@@ -790,7 +790,7 @@
    "team": "HOU"
   },
   {
-   "adds_24h": 6168,
+   "adds_24h": 6222,
    "name": "Demarcus Robinson",
    "pos": "WR",
    "proj_4wk": 8.5,
@@ -799,7 +799,7 @@
    "team": "SF"
   },
   {
-   "adds_24h": 4544,
+   "adds_24h": 4624,
    "name": "Isiah Pacheco",
    "pos": "RB",
    "proj_4wk": 1.6,
@@ -808,7 +808,7 @@
    "team": "DET"
   }
  ],
- "generated_at": "2026-12-29T01:15:35Z",
+ "generated_at": "2026-12-29T01:20:38Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1747,7 +1747,7 @@
    "status": null,
    "stream": false,
    "team": "NYG",
-   "trending_adds_24h": 9861
+   "trending_adds_24h": 9972
   },
   {
    "drop": "12491",
@@ -1781,7 +1781,7 @@
    "status": null,
    "stream": false,
    "team": "ATL",
-   "trending_adds_24h": 5568
+   "trending_adds_24h": 5610
   },
   {
    "drop": "12491",
@@ -1798,7 +1798,7 @@
    "status": null,
    "stream": false,
    "team": "MIA",
-   "trending_adds_24h": 26968
+   "trending_adds_24h": 27184
   },
   {
    "drop": "12491",
@@ -1832,7 +1832,7 @@
    "status": null,
    "stream": false,
    "team": "NO",
-   "trending_adds_24h": 60165
+   "trending_adds_24h": 60714
   },
   {
    "drop": "12491",
