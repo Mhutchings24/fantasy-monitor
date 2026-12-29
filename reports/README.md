@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 17
+- [Tue Dec 29 · Weekly](2026/week-17/2026-12-29-weekly.md) — No Week 17 opponent listed yet (~35% a game counts; check League → Playoffs). Bench Evans (Out) and Judkins; start Dowdle and Allen. Add Mumpfield (drop Kiner) for FLEX, SF D/ST for LAR. Last week: 31.3 bench points left.
 - [Tue Dec 29 · Flash 1:10 AM](2026/week-17/2026-12-29-flash-0110.md) — Evans (Out) still starting in Week 17. Bench Evans and Judkins; start Dowdle (RB) and Mason (FLEX). Optional: add Mumpfield for Kiner; SF D/ST over LAR. Re-check Evans at Wednesday practice.
 
 ## 2026 · Week 16
