@@ -1,5 +1,5 @@
 {
- "content_hash": "80b19c89a1963f39abc1b367aa0a63549d1ab6cb",
+ "content_hash": "4e5c8fd2b6f64933993698d295505e2b34f91702",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -574,15 +574,6 @@
    "team": "LAC"
   },
   {
-   "adds_24h": 9768,
-   "name": "JAX D/ST",
-   "pos": "DEF",
-   "proj_4wk": 14.7,
-   "proj_this_week": 6.47,
-   "status": null,
-   "team": "JAX"
-  },
-  {
    "adds_24h": 0,
    "name": "Chig Okonkwo",
    "pos": "TE",
@@ -590,6 +581,15 @@
    "proj_this_week": 6.97,
    "status": null,
    "team": "WAS"
+  },
+  {
+   "adds_24h": 9768,
+   "name": "JAX D/ST",
+   "pos": "DEF",
+   "proj_4wk": 14.7,
+   "proj_this_week": 6.47,
+   "status": null,
+   "team": "JAX"
   },
   {
    "adds_24h": 27396,
@@ -656,21 +656,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Emari Demercado",
-   "pos": "RB",
-   "proj_4wk": 14.2,
-   "proj_this_week": 7.27,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Germie Bernard",
    "pos": "WR",
    "proj_4wk": 14.2,
    "proj_this_week": 6.72,
    "status": null,
    "team": "PIT"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Emari Demercado",
+   "pos": "RB",
+   "proj_4wk": 14.2,
+   "proj_this_week": 7.27,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -808,7 +808,7 @@
    "team": "DET"
   }
  ],
- "generated_at": "2026-12-29T01:30:43Z",
+ "generated_at": "2026-12-29T01:35:46Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
