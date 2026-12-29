@@ -3,6 +3,9 @@
 Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
+## 2026 · Week 17
+- [Tue Dec 29 · Flash 1:10 AM](2026/week-17/2026-12-29-flash-0110.md) — Evans (Out) still starting in Week 17. Bench Evans and Judkins; start Dowdle (RB) and Mason (FLEX). Optional: add Mumpfield for Kiner; SF D/ST over LAR. Re-check Evans at Wednesday practice.
+
 ## 2026 · Week 16
 - [Mon Dec 28 · PM](2026/week-16/2026-12-28-pm.md) — Evans (Out) still starting, Fields still not added. Before 6:15 PM MT: add Malachi Fields (NYG, confirmed active), drop Kiner, start him for Evans. Keep Goff and Bates (St. Brown active). ~60% with the move.
 - [Mon Dec 28 · Game day 4:54 PM](2026/week-16/2026-12-28-gameday-1654.md) — Evans (Out) still starting, Fields not added. Before 6:15 PM MT: add Malachi Fields (NYG), drop Kiner, start him for Evans. St. Brown active; keep Goff and Bates.
