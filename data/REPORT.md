@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2026-12-30T18:21:11Z UTC
+Week 17 · record 3-11 · updated 2026-12-30T18:26:14Z UTC
 
 ## Lineup check
-Current lineup projects **104.5**, best possible **104.7**.
+Current lineup projects **102.8**, best possible **103.0**.
 
 - 🔁 Start Rico Dowdle (RB, PIT) (10.1) over Stefon Diggs (WR, WAS) (9.8)
 
@@ -21,7 +21,7 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 | Antonio Williams | WR | WAS | Corey Kiner | +0.8 | +0.8 | 79,727 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +0.8 | +0.8 | 0 |
 | Spencer Rattler | QB | NO | Corey Kiner | +0.5 | +0.5 | 428,168 |
-| Sam Darnold | QB | SEA | Corey Kiner | +0.4 | +0.4 | 0 |
+| Sam Darnold | QB | SEA | Corey Kiner | +0.3 | +0.3 | 0 |
 
 **DEF stream this week:** add SF D/ST for LAR D/ST (+4.5 pts this week)
 
@@ -36,10 +36,10 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 128.2 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 1 | 133.7 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 4 | 128.9 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 123.6 | — |
-| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 107.5 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 122.5 | — |
+| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 107.8 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 123.7 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 104.7 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 103.0 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -49,8 +49,8 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give Rico Dowdle, get Pat Bryant from DeshaunDontTouchdownThere: +3.5 pts/week for you, +0.0 for them.
 - **Possible** · Give Quinshon Judkins, get Pat Bryant from DeshaunDontTouchdownThere: +3.3 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +3.1 pts/week for you, +0.0 for them.
-- **Possible** · Give Rico Dowdle, get DeVonta Smith from Never Going Go Scottsdale: +2.9 pts/week for you, -0.3 for them.
-- **Possible** · Give Stefon Diggs, get DeVonta Smith from Never Going Go Scottsdale: +2.9 pts/week for you, -0.3 for them.
+- **Possible** · Give Rico Dowdle, get Carnell Tate from Never Going Go Scottsdale: +2.6 pts/week for you, -0.5 for them.
+- **Possible** · Give Stefon Diggs, get Carnell Tate from Never Going Go Scottsdale: +2.6 pts/week for you, -0.5 for them.
 - **Possible** · Give Rico Dowdle, get Bhayshul Tuten from I’m stuck Step Burrow: +2.3 pts/week for you, +0.0 for them.
 
 ## Roster
@@ -61,13 +61,13 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jared Goff | QB | DET | starter |  | 16.5 |
 | Josh Jacobs | RB | GB | starter |  | 15.2 |
 | Quinshon Judkins | RB | CLE | starter |  | 10.2 |
-| George Kittle | TE | SF | starter |  | 13.2 |
+| George Kittle | TE | SF | starter |  | 12.3 |
 | DJ Moore | WR | BUF | starter | Questionable | 12.5 |
-| Mike Evans | WR | SF | starter | Questionable | 11.8 |
+| Mike Evans | WR | SF | starter | Questionable | 11.0 |
 | Stefon Diggs | WR | WAS | starter | Questionable | 9.8 |
 | Rico Dowdle | RB | PIT | bench |  | 10.1 |
 | Jordan Mason | RB | MIN | bench |  | 9.2 |
 | Corey Kiner | RB | NE | bench |  | 1.9 |
 | Jordyn Tyson | WR | NO | bench |  | 9.0 |
-| Keenan Allen | WR | SF | bench |  | 8.0 |
+| Keenan Allen | WR | SF | bench |  | 7.4 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 |
