@@ -1,5 +1,5 @@
 {
- "content_hash": "81812f1598f403386549cb4481d7c20863be3e94",
+ "content_hash": "53b48b576615c282f35ca7bb0657a656e5b69b1d",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -655,15 +655,6 @@
    "team": "NYG"
   },
   {
-   "adds_24h": 22484,
-   "name": "Dalton Kincaid",
-   "pos": "TE",
-   "proj_4wk": 7.0,
-   "proj_this_week": 7.0,
-   "status": "Questionable",
-   "team": "BUF"
-  },
-  {
    "adds_24h": 0,
    "name": "Tyler Higbee",
    "pos": "TE",
@@ -671,6 +662,15 @@
    "proj_this_week": 7.0,
    "status": null,
    "team": "LAR"
+  },
+  {
+   "adds_24h": 22484,
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "proj_4wk": 7.0,
+   "proj_this_week": 7.0,
+   "status": "Questionable",
+   "team": "BUF"
   },
   {
    "adds_24h": 0,
@@ -683,21 +683,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "proj_4wk": 6.9,
-   "proj_this_week": 6.94,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Ted Hurst III",
    "pos": "WR",
    "proj_4wk": 6.9,
    "proj_this_week": 6.94,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "proj_4wk": 6.9,
+   "proj_this_week": 6.94,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -772,7 +772,7 @@
    "team": "SF"
   }
  ],
- "generated_at": "2026-12-30T18:51:26Z",
+ "generated_at": "2026-12-30T18:56:28Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
