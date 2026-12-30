@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2026-12-30T18:26:14Z UTC
+Week 17 · record 3-11 · updated 2026-12-30T18:31:16Z UTC
 
 ## Lineup check
-Current lineup projects **102.8**, best possible **103.0**.
+Current lineup projects **102.9**, best possible **103.2**.
 
 - 🔁 Start Rico Dowdle (RB, PIT) (10.1) over Stefon Diggs (WR, WAS) (9.8)
 
@@ -13,15 +13,15 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +2.5 | +2.5 | 128,056 |
-| Konata Mumpfield | WR | LAR | Corey Kiner | +2.4 | +2.4 | 327,339 |
+| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +2.5 | +2.5 | 123,766 |
+| Konata Mumpfield | WR | LAR | Corey Kiner | +2.4 | +2.4 | 314,100 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.3 | +1.3 | 0 |
-| Audric Estime | RB | NO | Corey Kiner | +1.3 | +1.3 | 362,634 |
-| Jameis Winston | QB | NYG | Corey Kiner | +1.0 | +1.0 | 94,280 |
-| Antonio Williams | WR | WAS | Corey Kiner | +0.8 | +0.8 | 79,727 |
+| Audric Estime | RB | NO | Corey Kiner | +1.3 | +1.3 | 342,486 |
+| Jameis Winston | QB | NYG | Corey Kiner | +1.0 | +1.0 | 88,900 |
+| Antonio Williams | WR | WAS | Corey Kiner | +0.8 | +0.8 | 76,021 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +0.8 | +0.8 | 0 |
-| Spencer Rattler | QB | NO | Corey Kiner | +0.5 | +0.5 | 428,168 |
-| Sam Darnold | QB | SEA | Corey Kiner | +0.3 | +0.3 | 0 |
+| Spencer Rattler | QB | NO | Corey Kiner | +0.5 | +0.5 | 414,448 |
+| Sam Darnold | QB | SEA | Corey Kiner | +0.4 | +0.4 | 0 |
 
 **DEF stream this week:** add SF D/ST for LAR D/ST (+4.5 pts this week)
 
@@ -34,12 +34,12 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 133.2 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 8 | 121.0 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 128.2 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 1 | 133.7 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 1 | 133.8 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 4 | 128.9 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 122.5 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 122.3 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 107.8 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 123.7 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 103.0 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 123.5 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 103.2 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
@@ -60,8 +60,8 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jake Bates | K | DET | starter |  | 7.2 |
 | Jared Goff | QB | DET | starter |  | 16.5 |
 | Josh Jacobs | RB | GB | starter |  | 15.2 |
-| Quinshon Judkins | RB | CLE | starter |  | 10.2 |
-| George Kittle | TE | SF | starter |  | 12.3 |
+| Quinshon Judkins | RB | CLE | starter |  | 10.3 |
+| George Kittle | TE | SF | starter |  | 12.4 |
 | DJ Moore | WR | BUF | starter | Questionable | 12.5 |
 | Mike Evans | WR | SF | starter | Questionable | 11.0 |
 | Stefon Diggs | WR | WAS | starter | Questionable | 9.8 |
