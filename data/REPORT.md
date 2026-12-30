@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2026-12-30T18:36:19Z UTC
+Week 17 · record 3-11 · updated 2026-12-30T18:41:21Z UTC
 
 ## Lineup check
 Current lineup projects **102.9**, best possible **103.2**.
@@ -13,14 +13,14 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +2.5 | +2.5 | 123,766 |
-| Konata Mumpfield | WR | LAR | Corey Kiner | +2.4 | +2.4 | 314,100 |
+| Konata Mumpfield | WR | LAR | Corey Kiner | +2.4 | +2.4 | 316,449 |
+| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +1.5 | +1.5 | 124,552 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.3 | +1.3 | 0 |
-| Audric Estime | RB | NO | Corey Kiner | +1.3 | +1.3 | 342,486 |
-| Jameis Winston | QB | NYG | Corey Kiner | +1.0 | +1.0 | 88,900 |
-| Antonio Williams | WR | WAS | Corey Kiner | +0.8 | +0.8 | 76,021 |
+| Audric Estime | RB | NO | Corey Kiner | +1.3 | +1.3 | 343,518 |
+| Jameis Winston | QB | NYG | Corey Kiner | +1.1 | +1.1 | 89,354 |
+| Antonio Williams | WR | WAS | Corey Kiner | +0.8 | +0.8 | 76,338 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +0.8 | +0.8 | 0 |
-| Spencer Rattler | QB | NO | Corey Kiner | +0.5 | +0.5 | 414,448 |
+| Spencer Rattler | QB | NO | Corey Kiner | +0.5 | +0.5 | 417,136 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.4 | +0.4 | 0 |
 
 **DEF stream this week:** add SF D/ST for LAR D/ST (+4.5 pts this week)
@@ -30,14 +30,14 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 130.2 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 131.2 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 133.2 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 8 | 121.0 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 128.2 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 1 | 133.8 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 4 | 128.9 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 122.3 | — |
-| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 107.8 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 128.0 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 1 | 133.9 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 4 | 129.1 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 122.0 | — |
+| 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 107.9 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 123.5 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 103.2 | — |
 
@@ -49,9 +49,9 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Possible** · Give Rico Dowdle, get Pat Bryant from DeshaunDontTouchdownThere: +3.5 pts/week for you, +0.0 for them.
 - **Possible** · Give Quinshon Judkins, get Pat Bryant from DeshaunDontTouchdownThere: +3.3 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +3.1 pts/week for you, +0.0 for them.
-- **Possible** · Give Rico Dowdle, get Carnell Tate from Never Going Go Scottsdale: +2.6 pts/week for you, -0.5 for them.
-- **Possible** · Give Stefon Diggs, get Carnell Tate from Never Going Go Scottsdale: +2.6 pts/week for you, -0.5 for them.
 - **Possible** · Give Rico Dowdle, get Bhayshul Tuten from I’m stuck Step Burrow: +2.3 pts/week for you, +0.0 for them.
+- **Possible** · Give Stefon Diggs, get Bhayshul Tuten from I’m stuck Step Burrow: +2.3 pts/week for you, +0.0 for them.
+- **Possible** · Give Rico Dowdle, get Khalil Shakir from Bradsgay: +2.2 pts/week for you, +0.0 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 17 |
