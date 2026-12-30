@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2026-12-30T23:39:40Z UTC
+Week 17 · record 3-11 · updated 2026-12-30T23:44:44Z UTC
 
 ## Lineup check
 Current lineup projects **91.5**, best possible **102.2**.
@@ -14,16 +14,16 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Konata Mumpfield | WR | LAR | Corey Kiner | +2.4 | +2.4 | 318,762 |
-| Jameis Winston | QB | NYG | Corey Kiner | +1.6 | +1.6 | 78,637 |
+| Konata Mumpfield | WR | LAR | Corey Kiner | +2.4 | +2.4 | 320,652 |
+| Jameis Winston | QB | NYG | Corey Kiner | +1.6 | +1.6 | 78,938 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +1.4 | +1.4 | 0 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.0 | +1.0 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.9 | +0.9 | 0 |
-| Spencer Rattler | QB | NO | Corey Kiner | +0.9 | +0.9 | 398,288 |
-| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.8 | +0.8 | 113,086 |
-| Antonio Williams | WR | WAS | Corey Kiner | +0.8 | +0.8 | 66,493 |
+| Spencer Rattler | QB | NO | Corey Kiner | +0.9 | +0.9 | 399,880 |
+| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.8 | +0.8 | 113,334 |
+| Antonio Williams | WR | WAS | Corey Kiner | +0.8 | +0.8 | 66,702 |
 | Jakobi Meyers | WR | JAX | Corey Kiner | +0.5 | +0.5 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.3 | +0.3 | 49,776 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.3 | +0.3 | 50,008 |
 
 **DEF stream this week:** add SF D/ST for LAR D/ST (+4.5 pts this week)
 
