@@ -70,7 +70,7 @@ Claim only if Sleeper gives you a Week 17 game. Your $78 has no value after this
 | SF D/ST | LAR D/ST | $2–5 | +4.5 points. Tanner McKee is back as the Eagles' starter, with Hurts on IR (Dec 30). Smith and Mailata both missed Wednesday. |
 | Brandon Aubrey (K, DAL) | Jake Bates | $1 | +1.8 points, indoors. |
 
-**Downgraded: Tyrone Tracy Jr.** He projects 10.9, only +0.5 over Judkins, and the Giants' backfield has been a split with Skattebo (59%–41% snaps in Week 15). Skip him; at most a $1 flier for Mason.
+**Downgraded: Tyrone Tracy Jr.** He projects 10.9, only +0.5 over Judkins, and the Giants' backfield has been a split with Skattebo (59%–41% snaps in Week 15). Skip him; at most a $1 flier (drop Mason).
 **Skip:** Winston (+1.4 over Goff isn't worth the churn), Denzel Boston and Antonio Williams (only if Diggs is ruled out, and Mumpfield is better).
 
 ## Trades
