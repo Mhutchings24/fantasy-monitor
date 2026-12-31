@@ -1,5 +1,5 @@
 {
- "content_hash": "895bb51751f0b5561836ed96b5c0295b7cfb8574",
+ "content_hash": "e693134bd9b0cf73aeced3790aea3a0e1a833011",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -62,21 +62,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Bryce Young",
-   "pos": "QB",
-   "proj_4wk": 15.0,
-   "proj_this_week": 15.04,
-   "status": null,
-   "team": "CAR"
-  },
-  {
-   "adds_24h": 0,
    "name": "Bo Nix",
    "pos": "QB",
    "proj_4wk": 15.0,
    "proj_this_week": 15.04,
    "status": null,
    "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Bryce Young",
+   "pos": "QB",
+   "proj_4wk": 15.0,
+   "proj_this_week": 15.04,
+   "status": null,
+   "team": "CAR"
   },
   {
    "adds_24h": 123309,
@@ -196,15 +196,6 @@
    "team": "CLE"
   },
   {
-   "adds_24h": 0,
-   "name": "Kyle McCord",
-   "pos": "QB",
-   "proj_4wk": 10.9,
-   "proj_this_week": 10.9,
-   "status": null,
-   "team": "MIA"
-  },
-  {
    "adds_24h": 98512,
    "name": "Tyrone Tracy Jr.",
    "pos": "RB",
@@ -212,6 +203,15 @@
    "proj_this_week": 10.9,
    "status": null,
    "team": "NYG"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Kyle McCord",
+   "pos": "QB",
+   "proj_4wk": 10.9,
+   "proj_this_week": 10.9,
+   "status": null,
+   "team": "MIA"
   },
   {
    "adds_24h": 53861,
@@ -277,15 +277,6 @@
    "team": "LV"
   },
   {
-   "adds_24h": 38990,
-   "name": "Brandon Aubrey",
-   "pos": "K",
-   "proj_4wk": 9.1,
-   "proj_this_week": 9.07,
-   "status": null,
-   "team": "DAL"
-  },
-  {
    "adds_24h": 0,
    "name": "Omar Cooper Jr.",
    "pos": "WR",
@@ -293,6 +284,15 @@
    "proj_this_week": 9.07,
    "status": null,
    "team": "NYJ"
+  },
+  {
+   "adds_24h": 38990,
+   "name": "Brandon Aubrey",
+   "pos": "K",
+   "proj_4wk": 9.1,
+   "proj_this_week": 9.07,
+   "status": null,
+   "team": "DAL"
   },
   {
    "adds_24h": 52641,
@@ -781,7 +781,7 @@
    "team": "PHI"
   }
  ],
- "generated_at": "2026-12-31T03:54:11Z",
+ "generated_at": "2026-12-31T03:59:15Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
