@@ -1,8 +1,8 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2026-12-31T04:19:26Z UTC
+Week 17 · record 3-11 · updated 2026-12-31T04:24:28Z UTC
 
 ## Lineup check
-Current lineup projects **92.2**, best possible **103.0**.
+Current lineup projects **92.3**, best possible **103.1**.
 
 - 🔁 Start Keenan Allen (WR, SF) (10.5) over Mike Evans (WR, SF) (0.0)
 - 🔁 Start Rico Dowdle (RB, PIT) (10.1) over Stefon Diggs (WR, WAS) (9.8)
@@ -14,16 +14,16 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Konata Mumpfield | WR | LAR | Corey Kiner | +2.4 | +2.4 | 307,998 |
-| Jameis Winston | QB | NYG | Corey Kiner | +1.4 | +1.4 | 68,563 |
+| Konata Mumpfield | WR | LAR | Corey Kiner | +2.4 | +2.4 | 309,105 |
+| Jameis Winston | QB | NYG | Corey Kiner | +1.4 | +1.4 | 68,800 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.0 | +1.0 | 0 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +1.0 | +1.0 | 0 |
-| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.8 | +0.8 | 98,902 |
-| Antonio Williams | WR | WAS | Corey Kiner | +0.8 | +0.8 | 54,174 |
+| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.8 | +0.8 | 99,082 |
+| Antonio Williams | WR | WAS | Corey Kiner | +0.8 | +0.8 | 54,331 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.6 | +0.6 | 0 |
 | Jakobi Meyers | WR | JAX | Corey Kiner | +0.5 | +0.5 | 0 |
-| Spencer Rattler | QB | NO | Corey Kiner | +0.5 | +0.5 | 359,760 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.3 | +0.3 | 44,440 |
+| Spencer Rattler | QB | NO | Corey Kiner | +0.5 | +0.5 | 360,704 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.3 | +0.3 | 44,608 |
 
 **DEF stream this week:** add SF D/ST for LAR D/ST (+4.5 pts this week)
 
@@ -32,25 +32,25 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 134.7 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 127.8 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 1 | 134.8 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 127.7 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 8 | 118.2 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 4 | 127.4 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 2 | 132.4 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 5 | 125.3 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 5 | 125.2 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 7 | 121.4 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 108.8 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 123.7 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 103.0 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 103.1 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +4.4 pts/week for you, +0.0 for them.
-- **Possible** · Give Jared Goff + Stefon Diggs, get Caleb Williams from Gibbs me Nabers 😵‍💫: +4.4 pts/week for you, +0.0 for them.
-- **Possible** · Give Rico Dowdle, get Pat Bryant from DeshaunDontTouchdownThere: +3.4 pts/week for you, +0.0 for them.
-- **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +3.4 pts/week for you, +0.0 for them.
-- **Possible** · Give Quinshon Judkins, get Pat Bryant from DeshaunDontTouchdownThere: +3.1 pts/week for you, +0.0 for them.
+- **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +4.3 pts/week for you, +0.0 for them.
+- **Possible** · Give Jared Goff + Stefon Diggs, get Caleb Williams from Gibbs me Nabers 😵‍💫: +4.3 pts/week for you, +0.0 for them.
+- **Possible** · Give Rico Dowdle, get Pat Bryant from DeshaunDontTouchdownThere: +3.5 pts/week for you, +0.0 for them.
+- **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +3.5 pts/week for you, +0.0 for them.
+- **Possible** · Give Quinshon Judkins, get Pat Bryant from DeshaunDontTouchdownThere: +3.2 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Bhayshul Tuten from I’m stuck Step Burrow: +2.3 pts/week for you, +0.0 for them.
 - **Possible** · Give Stefon Diggs, get Bhayshul Tuten from I’m stuck Step Burrow: +2.3 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Khalil Shakir from Bradsgay: +2.0 pts/week for you, +0.0 for them.
