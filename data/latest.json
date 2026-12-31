@@ -1,5 +1,5 @@
 {
- "content_hash": "51b15020b916de7925a204bab56beacead56174c",
+ "content_hash": "a53011cdc827b68405f5bf134f0c0dcd967249f2",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -196,15 +196,6 @@
    "team": "CLE"
   },
   {
-   "adds_24h": 0,
-   "name": "Kyle McCord",
-   "pos": "QB",
-   "proj_4wk": 10.9,
-   "proj_this_week": 10.9,
-   "status": null,
-   "team": "MIA"
-  },
-  {
    "adds_24h": 61386,
    "name": "Tyrone Tracy Jr.",
    "pos": "RB",
@@ -212,6 +203,15 @@
    "proj_this_week": 10.9,
    "status": null,
    "team": "NYG"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Kyle McCord",
+   "pos": "QB",
+   "proj_4wk": 10.9,
+   "proj_this_week": 10.9,
+   "status": null,
+   "team": "MIA"
   },
   {
    "adds_24h": 31378,
@@ -277,6 +277,15 @@
    "team": "LV"
   },
   {
+   "adds_24h": 43884,
+   "name": "Brenton Strange",
+   "pos": "TE",
+   "proj_4wk": 9.1,
+   "proj_this_week": 9.07,
+   "status": null,
+   "team": "JAX"
+  },
+  {
    "adds_24h": 30254,
    "name": "Brandon Aubrey",
    "pos": "K",
@@ -293,15 +302,6 @@
    "proj_this_week": 9.07,
    "status": null,
    "team": "NYJ"
-  },
-  {
-   "adds_24h": 43884,
-   "name": "Brenton Strange",
-   "pos": "TE",
-   "proj_4wk": 9.1,
-   "proj_this_week": 9.07,
-   "status": null,
-   "team": "JAX"
   },
   {
    "adds_24h": 0,
@@ -458,21 +458,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Hunter Henry",
-   "pos": "TE",
-   "proj_4wk": 7.8,
-   "proj_this_week": 7.85,
-   "status": null,
-   "team": "NE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Pat Freiermuth",
    "pos": "TE",
    "proj_4wk": 7.8,
    "proj_this_week": 7.85,
    "status": "Questionable",
    "team": "PIT"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "proj_4wk": 7.8,
+   "proj_this_week": 7.85,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 30904,
@@ -611,21 +611,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Ryan Fitzgerald",
-   "pos": "K",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.18,
-   "status": null,
-   "team": "CAR"
-  },
-  {
-   "adds_24h": 0,
    "name": "Elic Ayomanor",
    "pos": "WR",
    "proj_4wk": 7.2,
    "proj_this_week": 7.18,
    "status": null,
    "team": "TEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Ryan Fitzgerald",
+   "pos": "K",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.18,
+   "status": null,
+   "team": "CAR"
   },
   {
    "adds_24h": 0,
@@ -638,21 +638,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "proj_4wk": 7.1,
-   "proj_this_week": 7.11,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Malachi Fields",
    "pos": "WR",
    "proj_4wk": 7.1,
    "proj_this_week": 7.11,
    "status": null,
    "team": "NYG"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "proj_4wk": 7.1,
+   "proj_this_week": 7.11,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -718,13 +718,13 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 17115,
-   "name": "Tank Bigsby",
-   "pos": "RB",
+   "adds_24h": 0,
+   "name": "Cameron Dicker",
+   "pos": "K",
    "proj_4wk": 6.8,
    "proj_this_week": 6.83,
    "status": null,
-   "team": "PHI"
+   "team": "LAC"
   },
   {
    "adds_24h": 326886,
@@ -761,9 +761,18 @@
    "proj_this_week": 6.52,
    "status": null,
    "team": "HOU"
+  },
+  {
+   "adds_24h": 17115,
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "proj_4wk": 6.8,
+   "proj_this_week": 6.83,
+   "status": null,
+   "team": "PHI"
   }
  ],
- "generated_at": "2026-12-31T12:47:13Z",
+ "generated_at": "2026-12-31T12:52:16Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
