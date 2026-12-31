@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 17
+- [Thu Dec 31 · Game day 4:55 PM](2026/week-17/2026-12-31-gameday-1655.md) — No changes needed for tonight: none of your players are in CIN @ BAL. Diggs is Q after a limited Thursday, so keep him (inactives Sat ~1 PM MT). Evans is still starting: swap in Allen before Sun 2:25 PM MT.
 - [Thu Dec 31 · AM](2026/week-17/2026-12-31-am.md) — Evans still starting: bench him for Keenan Allen now. Thursday's final Commanders report decides FLEX: Diggs DNP/Doubtful → start Dowdle. Keep Moore (Tyson pivot; BUF need tied to Sat WAS@JAX). No opponent yet (~15%).
 - [Wed Dec 30 · PM](2026/week-17/2026-12-30-pm.md) — Evans out (DNP, Shanahan doubts any practice): bench him for Keenan Allen at FLEX (SF WR1 vs PHI). Moore (knee) and Diggs (illness) DNP Wed; keep both, pivot Tyson/Dowdle. Diggs inactives Sat 1 PM MT. If a game counts: Mumpfield over Diggs, SF D/ST, Aubrey.
 - [Wed Dec 30 · AM](2026/week-17/2026-12-30-am.md) — Still no Wk 17 opponent (~25%). Bench Evans (Sleeper Q reset, ~30%), start Dowdle at FLEX; Evans can't swap back in later. If a game counts: Mumpfield, Tracy, SF D/ST, Aubrey. Diggs locks Sat 2:30 PM MT.
