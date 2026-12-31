@@ -1,5 +1,5 @@
 {
- "content_hash": "06e63e1b2ceb13ba582bdb2e12763cde651901bc",
+ "content_hash": "66d1dc29b80b0a39da4538eb9047c59420a14f71",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -62,21 +62,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Bryce Young",
-   "pos": "QB",
-   "proj_4wk": 15.0,
-   "proj_this_week": 15.04,
-   "status": null,
-   "team": "CAR"
-  },
-  {
-   "adds_24h": 0,
    "name": "Bo Nix",
    "pos": "QB",
    "proj_4wk": 15.0,
    "proj_this_week": 15.04,
    "status": null,
    "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Bryce Young",
+   "pos": "QB",
+   "proj_4wk": 15.0,
+   "proj_this_week": 15.04,
+   "status": null,
+   "team": "CAR"
   },
   {
    "adds_24h": 124578,
@@ -196,15 +196,6 @@
    "team": "CLE"
   },
   {
-   "adds_24h": 99082,
-   "name": "Tyrone Tracy Jr.",
-   "pos": "RB",
-   "proj_4wk": 10.9,
-   "proj_this_week": 10.9,
-   "status": null,
-   "team": "NYG"
-  },
-  {
    "adds_24h": 0,
    "name": "Kyle McCord",
    "pos": "QB",
@@ -212,6 +203,15 @@
    "proj_this_week": 10.9,
    "status": null,
    "team": "MIA"
+  },
+  {
+   "adds_24h": 99082,
+   "name": "Tyrone Tracy Jr.",
+   "pos": "RB",
+   "proj_4wk": 10.9,
+   "proj_this_week": 10.9,
+   "status": null,
+   "team": "NYG"
   },
   {
    "adds_24h": 54331,
@@ -602,21 +602,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Elic Ayomanor",
-   "pos": "WR",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.18,
-   "status": null,
-   "team": "TEN"
-  },
-  {
-   "adds_24h": 0,
    "name": "Ryan Fitzgerald",
    "pos": "K",
    "proj_4wk": 7.2,
    "proj_this_week": 7.18,
    "status": null,
    "team": "CAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.18,
+   "status": null,
+   "team": "TEN"
   },
   {
    "adds_24h": 0,
@@ -683,21 +683,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Dalton Schultz",
-   "pos": "TE",
-   "proj_4wk": 6.9,
-   "proj_this_week": 6.94,
-   "status": null,
-   "team": "HOU"
-  },
-  {
-   "adds_24h": 0,
    "name": "Ted Hurst III",
    "pos": "WR",
    "proj_4wk": 6.9,
    "proj_this_week": 6.94,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Schultz",
+   "pos": "TE",
+   "proj_4wk": 6.9,
+   "proj_this_week": 6.94,
+   "status": null,
+   "team": "HOU"
   },
   {
    "adds_24h": 0,
@@ -781,7 +781,7 @@
    "team": "PHI"
   }
  ],
- "generated_at": "2026-12-31T04:29:30Z",
+ "generated_at": "2026-12-31T04:34:32Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
