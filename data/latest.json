@@ -1,5 +1,5 @@
 {
- "content_hash": "e3e72d56a37c3e52c382854aaa85ca3e24e9d167",
+ "content_hash": "b99e672b171b7d38eb3bec0c07f1c3d9e7ed1a53",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -196,15 +196,6 @@
    "team": "CLE"
   },
   {
-   "adds_24h": 0,
-   "name": "Kyle McCord",
-   "pos": "QB",
-   "proj_4wk": 10.9,
-   "proj_this_week": 10.9,
-   "status": null,
-   "team": "MIA"
-  },
-  {
    "adds_24h": 65946,
    "name": "Tyrone Tracy Jr.",
    "pos": "RB",
@@ -212,6 +203,15 @@
    "proj_this_week": 10.9,
    "status": null,
    "team": "NYG"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Kyle McCord",
+   "pos": "QB",
+   "proj_4wk": 10.9,
+   "proj_this_week": 10.9,
+   "status": null,
+   "team": "MIA"
   },
   {
    "adds_24h": 32957,
@@ -286,15 +286,6 @@
    "team": "JAX"
   },
   {
-   "adds_24h": 31654,
-   "name": "Brandon Aubrey",
-   "pos": "K",
-   "proj_4wk": 9.1,
-   "proj_this_week": 9.07,
-   "status": null,
-   "team": "DAL"
-  },
-  {
    "adds_24h": 0,
    "name": "Omar Cooper Jr.",
    "pos": "WR",
@@ -302,6 +293,15 @@
    "proj_this_week": 9.07,
    "status": null,
    "team": "NYJ"
+  },
+  {
+   "adds_24h": 31654,
+   "name": "Brandon Aubrey",
+   "pos": "K",
+   "proj_4wk": 9.1,
+   "proj_this_week": 9.07,
+   "status": null,
+   "team": "DAL"
   },
   {
    "adds_24h": 0,
@@ -521,21 +521,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Andre Szmyt",
-   "pos": "K",
-   "proj_4wk": 7.4,
-   "proj_this_week": 7.38,
-   "status": null,
-   "team": "CLE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Chig Okonkwo",
    "pos": "TE",
    "proj_4wk": 7.4,
    "proj_this_week": 7.38,
    "status": null,
    "team": "WAS"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Andre Szmyt",
+   "pos": "K",
+   "proj_4wk": 7.4,
+   "proj_this_week": 7.38,
+   "status": null,
+   "team": "CLE"
   },
   {
    "adds_24h": 0,
@@ -548,21 +548,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Jahan Dotson",
-   "pos": "WR",
-   "proj_4wk": 7.3,
-   "proj_this_week": 7.3,
-   "status": null,
-   "team": "ATL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Wil Lutz",
    "pos": "K",
    "proj_4wk": 7.3,
    "proj_this_week": 7.3,
    "status": null,
    "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jahan Dotson",
+   "pos": "WR",
+   "proj_4wk": 7.3,
+   "proj_this_week": 7.3,
+   "status": null,
+   "team": "ATL"
   },
   {
    "adds_24h": 0,
@@ -772,7 +772,7 @@
    "team": "PHI"
   }
  ],
- "generated_at": "2026-12-31T12:27:01Z",
+ "generated_at": "2026-12-31T12:32:04Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
