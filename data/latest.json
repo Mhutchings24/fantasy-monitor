@@ -1,5 +1,5 @@
 {
- "content_hash": "5205a1a98c1c6ed8d4e42e41fec429dcfb7af344",
+ "content_hash": "90659f32a2de0fb2ae7d6f24740475f4597f60a3",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -286,15 +286,6 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 31591,
-   "name": "Brandon Aubrey",
-   "pos": "K",
-   "proj_4wk": 9.1,
-   "proj_this_week": 9.07,
-   "status": null,
-   "team": "DAL"
-  },
-  {
    "adds_24h": 45189,
    "name": "Brenton Strange",
    "pos": "TE",
@@ -302,6 +293,15 @@
    "proj_this_week": 9.07,
    "status": null,
    "team": "JAX"
+  },
+  {
+   "adds_24h": 31591,
+   "name": "Brandon Aubrey",
+   "pos": "K",
+   "proj_4wk": 9.1,
+   "proj_this_week": 9.07,
+   "status": null,
+   "team": "DAL"
   },
   {
    "adds_24h": 0,
@@ -458,21 +458,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Pat Freiermuth",
-   "pos": "TE",
-   "proj_4wk": 7.8,
-   "proj_this_week": 7.85,
-   "status": "Questionable",
-   "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
    "name": "Hunter Henry",
    "pos": "TE",
    "proj_4wk": 7.8,
    "proj_this_week": 7.85,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "proj_4wk": 7.8,
+   "proj_this_week": 7.85,
+   "status": "Questionable",
+   "team": "PIT"
   },
   {
    "adds_24h": 32392,
@@ -548,21 +548,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Wil Lutz",
-   "pos": "K",
-   "proj_4wk": 7.3,
-   "proj_this_week": 7.3,
-   "status": null,
-   "team": "DEN"
-  },
-  {
-   "adds_24h": 0,
    "name": "Jahan Dotson",
    "pos": "WR",
    "proj_4wk": 7.3,
    "proj_this_week": 7.3,
    "status": null,
    "team": "ATL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Wil Lutz",
+   "pos": "K",
+   "proj_4wk": 7.3,
+   "proj_this_week": 7.3,
+   "status": null,
+   "team": "DEN"
   },
   {
    "adds_24h": 0,
@@ -683,15 +683,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Chad Ryland",
-   "pos": "K",
-   "proj_4wk": 6.9,
-   "proj_this_week": 6.94,
-   "status": null,
-   "team": "ARI"
-  },
-  {
-   "adds_24h": 0,
    "name": "Dalton Schultz",
    "pos": "TE",
    "proj_4wk": 6.9,
@@ -707,6 +698,15 @@
    "proj_this_week": 6.94,
    "status": null,
    "team": "TB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Chad Ryland",
+   "pos": "K",
+   "proj_4wk": 6.9,
+   "proj_this_week": 6.94,
+   "status": null,
+   "team": "ARI"
   },
   {
    "adds_24h": 0,
@@ -763,7 +763,7 @@
    "team": "HOU"
   }
  ],
- "generated_at": "2026-12-31T12:16:55Z",
+ "generated_at": "2026-12-31T12:21:58Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
