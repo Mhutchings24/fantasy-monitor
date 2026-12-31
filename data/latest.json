@@ -1,5 +1,5 @@
 {
- "content_hash": "8166df90a5aba9c5bed4319d254c91b4e40cfdca",
+ "content_hash": "b78fa2d048de8d8bb568fbd33f0ef31402b3d6de",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -10,8 +10,8 @@
    "adds_24h": 30270,
    "name": "Jameis Winston",
    "pos": "QB",
-   "proj_4wk": 17.7,
-   "proj_this_week": 17.68,
+   "proj_4wk": 18.4,
+   "proj_this_week": 18.41,
    "status": null,
    "team": "NYG"
   },
@@ -47,7 +47,7 @@
    "name": "Cam Ward",
    "pos": "QB",
    "proj_4wk": 15.1,
-   "proj_this_week": 15.12,
+   "proj_this_week": 15.07,
    "status": null,
    "team": "TEN"
   },
@@ -208,8 +208,8 @@
    "adds_24h": 26526,
    "name": "Tyrone Tracy Jr.",
    "pos": "RB",
-   "proj_4wk": 10.9,
-   "proj_this_week": 10.89,
+   "proj_4wk": 10.8,
+   "proj_this_week": 10.78,
    "status": null,
    "team": "NYG"
   },
@@ -430,15 +430,6 @@
    "team": "CHI"
   },
   {
-   "adds_24h": 24726,
-   "name": "AJ Barner",
-   "pos": "TE",
-   "proj_4wk": 7.9,
-   "proj_this_week": 7.88,
-   "status": null,
-   "team": "SEA"
-  },
-  {
    "adds_24h": 0,
    "name": "Charlie Smyth",
    "pos": "K",
@@ -446,6 +437,15 @@
    "proj_this_week": 7.88,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 24726,
+   "name": "AJ Barner",
+   "pos": "TE",
+   "proj_4wk": 7.9,
+   "proj_this_week": 7.88,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 0,
@@ -497,7 +497,7 @@
    "name": "Germie Bernard",
    "pos": "WR",
    "proj_4wk": 7.5,
-   "proj_this_week": 7.52,
+   "proj_this_week": 7.51,
    "status": null,
    "team": "PIT"
   },
@@ -611,21 +611,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Riley Patterson",
-   "pos": "K",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
-   "status": null,
-   "team": "WAS"
-  },
-  {
-   "adds_24h": 0,
    "name": "Ryan Fitzgerald",
    "pos": "K",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
    "status": null,
    "team": "CAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Riley Patterson",
+   "pos": "K",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.15,
+   "status": null,
+   "team": "WAS"
   },
   {
    "adds_24h": 0,
@@ -683,21 +683,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Ted Hurst III",
-   "pos": "WR",
-   "proj_4wk": 6.9,
-   "proj_this_week": 6.94,
-   "status": null,
-   "team": "TB"
-  },
-  {
-   "adds_24h": 0,
    "name": "Chad Ryland",
    "pos": "K",
    "proj_4wk": 6.9,
    "proj_this_week": 6.94,
    "status": null,
    "team": "ARI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Ted Hurst III",
+   "pos": "WR",
+   "proj_4wk": 6.9,
+   "proj_this_week": 6.94,
+   "status": null,
+   "team": "TB"
   },
   {
    "adds_24h": 0,
@@ -790,7 +790,7 @@
    "team": "MIA"
   }
  ],
- "generated_at": "2026-12-31T20:24:20Z",
+ "generated_at": "2026-12-31T20:29:22Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -826,7 +826,7 @@
    {
     "name": "Josh Jacobs",
     "pid": "5850",
-    "proj": 14.97,
+    "proj": 14.96,
     "slot": "RB"
    },
    {
@@ -872,8 +872,8 @@
     "slot": "DEF"
    }
   ],
-  "best_projected": 102.73,
-  "current_projected": 92.04,
+  "best_projected": 102.72,
+  "current_projected": 92.03,
   "gain": 10.69,
   "problems": [],
   "source": "matchup week 17",
@@ -986,9 +986,9 @@
     "pa": 1736.3,
     "pf": 1898.98,
     "power_rank": 1,
-    "proj_avg": 134.4,
+    "proj_avg": 134.3,
     "proj_by_week": {
-     "17": 134.39
+     "17": 134.26
     },
     "rank": 1,
     "roster_id": 4,
@@ -1036,7 +1036,7 @@
     "power_rank": 4,
     "proj_avg": 127.3,
     "proj_by_week": {
-     "17": 127.28
+     "17": 127.35
     },
     "rank": 4,
     "roster_id": 9,
@@ -1052,7 +1052,7 @@
     "power_rank": 2,
     "proj_avg": 132.6,
     "proj_by_week": {
-     "17": 132.56
+     "17": 132.62
     },
     "rank": 5,
     "roster_id": 8,
@@ -1098,9 +1098,9 @@
     "pa": 1787.94,
     "pf": 1605.24,
     "power_rank": 9,
-    "proj_avg": 109.7,
+    "proj_avg": 109.5,
     "proj_by_week": {
-     "17": 109.67
+     "17": 109.55
     },
     "rank": 8,
     "roster_id": 1,
@@ -1116,7 +1116,7 @@
     "power_rank": 5,
     "proj_avg": 125.6,
     "proj_by_week": {
-     "17": 125.62
+     "17": 125.56
     },
     "rank": 9,
     "roster_id": 3,
@@ -1132,7 +1132,7 @@
     "power_rank": 10,
     "proj_avg": 102.7,
     "proj_by_week": {
-     "17": 102.73
+     "17": 102.72
     },
     "rank": 10,
     "roster_id": 7,
@@ -1186,7 +1186,7 @@
    "pid": "5850",
    "pos": "RB",
    "proj_by_week": {
-    "17": 14.97
+    "17": 14.96
    },
    "slot": "starter",
    "status": null,
@@ -1675,6 +1675,22 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
+   "gain_this_week": 2.13,
+   "gain_window": 2.13,
+   "name": "Jameis Winston",
+   "pid": "2306",
+   "pos": "QB",
+   "proj_by_week": {
+    "17": 18.41
+   },
+   "status": null,
+   "stream": false,
+   "team": "NYG",
+   "trending_adds_24h": 30270
+  },
+  {
+   "drop": "12491",
+   "drop_name": "Corey Kiner",
    "gain_this_week": 1.56,
    "gain_window": 1.56,
    "name": "Konata Mumpfield",
@@ -1687,22 +1703,6 @@
    "stream": false,
    "team": "LAR",
    "trending_adds_24h": 176598
-  },
-  {
-   "drop": "12491",
-   "drop_name": "Corey Kiner",
-   "gain_this_week": 1.4,
-   "gain_window": 1.4,
-   "name": "Jameis Winston",
-   "pid": "2306",
-   "pos": "QB",
-   "proj_by_week": {
-    "17": 17.68
-   },
-   "status": null,
-   "stream": false,
-   "team": "NYG",
-   "trending_adds_24h": 30270
   },
   {
    "drop": "12491",
@@ -1755,22 +1755,6 @@
   {
    "drop": "12491",
    "drop_name": "Corey Kiner",
-   "gain_this_week": 0.81,
-   "gain_window": 0.81,
-   "name": "Tyrone Tracy Jr.",
-   "pid": "11655",
-   "pos": "RB",
-   "proj_by_week": {
-    "17": 10.89
-   },
-   "status": null,
-   "stream": false,
-   "team": "NYG",
-   "trending_adds_24h": 26526
-  },
-  {
-   "drop": "12491",
-   "drop_name": "Corey Kiner",
    "gain_this_week": 0.76,
    "gain_window": 0.76,
    "name": "Sam Darnold",
@@ -1783,6 +1767,22 @@
    "stream": false,
    "team": "SEA",
    "trending_adds_24h": 0
+  },
+  {
+   "drop": "12491",
+   "drop_name": "Corey Kiner",
+   "gain_this_week": 0.7,
+   "gain_window": 0.7,
+   "name": "Tyrone Tracy Jr.",
+   "pid": "11655",
+   "pos": "RB",
+   "proj_by_week": {
+    "17": 10.78
+   },
+   "status": null,
+   "stream": false,
+   "team": "NYG",
+   "trending_adds_24h": 26526
   },
   {
    "drop": "12491",
