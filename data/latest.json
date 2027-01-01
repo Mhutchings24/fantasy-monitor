@@ -1,5 +1,5 @@
 {
- "content_hash": "c102714e55f685690935a9b890ed28f63660ebaa",
+ "content_hash": "31e6d91ec0a1c2857e4569e2aa452ce340877df1",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -412,15 +412,6 @@
    "team": "CHI"
   },
   {
-   "adds_24h": 0,
-   "name": "Romeo Doubs",
-   "pos": "WR",
-   "proj_4wk": 7.9,
-   "proj_this_week": 7.88,
-   "status": null,
-   "team": "NE"
-  },
-  {
    "adds_24h": 22146,
    "name": "AJ Barner",
    "pos": "TE",
@@ -437,6 +428,15 @@
    "proj_this_week": 7.88,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Romeo Doubs",
+   "pos": "WR",
+   "proj_4wk": 7.9,
+   "proj_this_week": 7.88,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -484,15 +484,6 @@
    "team": "PIT"
   },
   {
-   "adds_24h": 0,
-   "name": "Jake Moody",
-   "pos": "K",
-   "proj_4wk": 7.5,
-   "proj_this_week": 7.46,
-   "status": null,
-   "team": "ATL"
-  },
-  {
    "adds_24h": 68664,
    "name": "Demarcus Robinson",
    "pos": "WR",
@@ -500,6 +491,15 @@
    "proj_this_week": 7.46,
    "status": null,
    "team": "SF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jake Moody",
+   "pos": "K",
+   "proj_4wk": 7.5,
+   "proj_this_week": 7.46,
+   "status": null,
+   "team": "ATL"
   },
   {
    "adds_24h": 0,
@@ -583,15 +583,6 @@
    "team": "BAL"
   },
   {
-   "adds_24h": 0,
-   "name": "Elic Ayomanor",
-   "pos": "WR",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.18,
-   "status": null,
-   "team": "TEN"
-  },
-  {
    "adds_24h": 19076,
    "name": "Jordan James",
    "pos": "RB",
@@ -601,13 +592,13 @@
    "team": "SF"
   },
   {
-   "adds_24h": 75498,
-   "name": "LV D/ST",
-   "pos": "DEF",
+   "adds_24h": 0,
+   "name": "Elic Ayomanor",
+   "pos": "WR",
    "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
+   "proj_this_week": 7.18,
    "status": null,
-   "team": "LV"
+   "team": "TEN"
   },
   {
    "adds_24h": 0,
@@ -620,6 +611,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.15,
+   "status": "Questionable",
+   "team": "BUF"
+  },
+  {
+   "adds_24h": 0,
    "name": "Ryan Fitzgerald",
    "pos": "K",
    "proj_4wk": 7.2,
@@ -628,13 +628,13 @@
    "team": "CAR"
   },
   {
-   "adds_24h": 0,
-   "name": "Dalton Kincaid",
-   "pos": "TE",
+   "adds_24h": 75498,
+   "name": "LV D/ST",
+   "pos": "DEF",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
-   "status": "Questionable",
-   "team": "BUF"
+   "status": null,
+   "team": "LV"
   },
   {
    "adds_24h": 0,
@@ -799,7 +799,7 @@
    "team": "NYJ"
   }
  ],
- "generated_at": "2027-01-01T17:23:46Z",
+ "generated_at": "2027-01-01T17:28:48Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
