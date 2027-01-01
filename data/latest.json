@@ -1,5 +1,5 @@
 {
- "content_hash": "8ac04480b463161f2b2008aeb0bbf9275de1f386",
+ "content_hash": "1b0d344c643a44081ab4a53a76688413036c8b37",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -421,15 +421,6 @@
    "team": "CHI"
   },
   {
-   "adds_24h": 0,
-   "name": "Charlie Smyth",
-   "pos": "K",
-   "proj_4wk": 7.9,
-   "proj_this_week": 7.88,
-   "status": null,
-   "team": "NO"
-  },
-  {
    "adds_24h": 24288,
    "name": "AJ Barner",
    "pos": "TE",
@@ -437,6 +428,15 @@
    "proj_this_week": 7.88,
    "status": null,
    "team": "SEA"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Charlie Smyth",
+   "pos": "K",
+   "proj_4wk": 7.9,
+   "proj_this_week": 7.88,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -601,24 +601,6 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 0,
-   "name": "Ryan Fitzgerald",
-   "pos": "K",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
-   "status": null,
-   "team": "CAR"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Dalton Kincaid",
-   "pos": "TE",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
-   "status": "Questionable",
-   "team": "BUF"
-  },
-  {
    "adds_24h": 110946,
    "name": "LV D/ST",
    "pos": "DEF",
@@ -629,12 +611,30 @@
   },
   {
    "adds_24h": 0,
+   "name": "Ryan Fitzgerald",
+   "pos": "K",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.15,
+   "status": null,
+   "team": "CAR"
+  },
+  {
+   "adds_24h": 0,
    "name": "Riley Patterson",
    "pos": "K",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
    "status": null,
    "team": "WAS"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.15,
+   "status": "Questionable",
+   "team": "BUF"
   },
   {
    "adds_24h": 0,
@@ -655,15 +655,6 @@
    "team": "BAL"
   },
   {
-   "adds_24h": 29225,
-   "name": "Jonnu Smith",
-   "pos": "TE",
-   "proj_4wk": 7.1,
-   "proj_this_week": 7.08,
-   "status": null,
-   "team": "GB"
-  },
-  {
    "adds_24h": 0,
    "name": "NE D/ST",
    "pos": "DEF",
@@ -671,6 +662,15 @@
    "proj_this_week": 7.08,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 29225,
+   "name": "Jonnu Smith",
+   "pos": "TE",
+   "proj_4wk": 7.1,
+   "proj_this_week": 7.08,
+   "status": null,
+   "team": "GB"
   },
   {
    "adds_24h": 0,
@@ -710,21 +710,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cameron Dicker",
-   "pos": "K",
-   "proj_4wk": 6.9,
-   "proj_this_week": 6.86,
-   "status": null,
-   "team": "LAC"
-  },
-  {
-   "adds_24h": 0,
    "name": "Keon Coleman",
    "pos": "WR",
    "proj_4wk": 6.9,
    "proj_this_week": 6.86,
    "status": null,
    "team": "BUF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cameron Dicker",
+   "pos": "K",
+   "proj_4wk": 6.9,
+   "proj_this_week": 6.86,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 202538,
@@ -790,7 +790,7 @@
    "team": "PHI"
   }
  ],
- "generated_at": "2027-01-01T01:23:13Z",
+ "generated_at": "2027-01-01T01:28:15Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
