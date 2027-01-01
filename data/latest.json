@@ -1,5 +1,5 @@
 {
- "content_hash": "5166a8d87bda51d1a32c396c8263e58c8da49fc1",
+ "content_hash": "9b701ce8343ac1d9876b45dbe15e726c919ca573",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -53,21 +53,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Jacoby Brissett",
-   "pos": "QB",
-   "proj_4wk": 15.1,
-   "proj_this_week": 15.05,
-   "status": null,
-   "team": "BAL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Bo Nix",
    "pos": "QB",
    "proj_4wk": 15.1,
    "proj_this_week": 15.05,
    "status": null,
    "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jacoby Brissett",
+   "pos": "QB",
+   "proj_4wk": 15.1,
+   "proj_this_week": 15.05,
+   "status": null,
+   "team": "BAL"
   },
   {
    "adds_24h": 0,
@@ -286,15 +286,6 @@
    "team": "JAX"
   },
   {
-   "adds_24h": 0,
-   "name": "Reggie Virgil",
-   "pos": "WR",
-   "proj_4wk": 9.1,
-   "proj_this_week": 9.1,
-   "status": null,
-   "team": "ARI"
-  },
-  {
    "adds_24h": 20293,
    "name": "Brandon Aubrey",
    "pos": "K",
@@ -302,6 +293,15 @@
    "proj_this_week": 9.1,
    "status": null,
    "team": "DAL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Reggie Virgil",
+   "pos": "WR",
+   "proj_4wk": 9.1,
+   "proj_this_week": 9.1,
+   "status": null,
+   "team": "ARI"
   },
   {
    "adds_24h": 0,
@@ -340,15 +340,6 @@
    "team": "PHI"
   },
   {
-   "adds_24h": 0,
-   "name": "DEN D/ST",
-   "pos": "DEF",
-   "proj_4wk": 8.2,
-   "proj_this_week": 8.25,
-   "status": null,
-   "team": "DEN"
-  },
-  {
    "adds_24h": 79704,
    "name": "Ryan Flournoy",
    "pos": "WR",
@@ -356,6 +347,15 @@
    "proj_this_week": 8.25,
    "status": null,
    "team": "DAL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "DEN D/ST",
+   "pos": "DEF",
+   "proj_4wk": 8.2,
+   "proj_this_week": 8.25,
+   "status": null,
+   "team": "DEN"
   },
   {
    "adds_24h": 0,
@@ -601,13 +601,13 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 0,
-   "name": "Dalton Kincaid",
-   "pos": "TE",
+   "adds_24h": 107352,
+   "name": "LV D/ST",
+   "pos": "DEF",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
-   "status": "Questionable",
-   "team": "BUF"
+   "status": null,
+   "team": "LV"
   },
   {
    "adds_24h": 0,
@@ -619,15 +619,6 @@
    "team": "WAS"
   },
   {
-   "adds_24h": 107352,
-   "name": "LV D/ST",
-   "pos": "DEF",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
-   "status": null,
-   "team": "LV"
-  },
-  {
    "adds_24h": 0,
    "name": "Ryan Fitzgerald",
    "pos": "K",
@@ -635,6 +626,15 @@
    "proj_this_week": 7.15,
    "status": null,
    "team": "CAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.15,
+   "status": "Questionable",
+   "team": "BUF"
   },
   {
    "adds_24h": 0,
@@ -655,15 +655,6 @@
    "team": "NYG"
   },
   {
-   "adds_24h": 29113,
-   "name": "Jonnu Smith",
-   "pos": "TE",
-   "proj_4wk": 7.1,
-   "proj_this_week": 7.08,
-   "status": null,
-   "team": "GB"
-  },
-  {
    "adds_24h": 0,
    "name": "NE D/ST",
    "pos": "DEF",
@@ -671,6 +662,15 @@
    "proj_this_week": 7.08,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 29113,
+   "name": "Jonnu Smith",
+   "pos": "TE",
+   "proj_4wk": 7.1,
+   "proj_this_week": 7.08,
+   "status": null,
+   "team": "GB"
   },
   {
    "adds_24h": 0,
@@ -790,7 +790,7 @@
    "team": "PHI"
   }
  ],
- "generated_at": "2027-01-01T02:03:30Z",
+ "generated_at": "2027-01-01T02:08:32Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
