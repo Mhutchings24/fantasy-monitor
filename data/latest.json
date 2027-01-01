@@ -1,5 +1,5 @@
 {
- "content_hash": "f3bd7295111423deef30a1c4548a7519fd72db92",
+ "content_hash": "1cbd62b0ec389e366626eade073c8cc65f26085d",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -53,21 +53,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Jacoby Brissett",
-   "pos": "QB",
-   "proj_4wk": 15.1,
-   "proj_this_week": 15.05,
-   "status": null,
-   "team": "BAL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Bo Nix",
    "pos": "QB",
    "proj_4wk": 15.1,
    "proj_this_week": 15.05,
    "status": null,
    "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jacoby Brissett",
+   "pos": "QB",
+   "proj_4wk": 15.1,
+   "proj_this_week": 15.05,
+   "status": null,
+   "team": "BAL"
   },
   {
    "adds_24h": 0,
@@ -421,6 +421,15 @@
    "team": "CHI"
   },
   {
+   "adds_24h": 0,
+   "name": "Romeo Doubs",
+   "pos": "WR",
+   "proj_4wk": 7.9,
+   "proj_this_week": 7.88,
+   "status": null,
+   "team": "NE"
+  },
+  {
    "adds_24h": 24564,
    "name": "AJ Barner",
    "pos": "TE",
@@ -440,10 +449,10 @@
   },
   {
    "adds_24h": 0,
-   "name": "Romeo Doubs",
-   "pos": "WR",
-   "proj_4wk": 7.9,
-   "proj_this_week": 7.88,
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "proj_4wk": 7.8,
+   "proj_this_week": 7.85,
    "status": null,
    "team": "NE"
   },
@@ -455,15 +464,6 @@
    "proj_this_week": 7.85,
    "status": "Questionable",
    "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Hunter Henry",
-   "pos": "TE",
-   "proj_4wk": 7.8,
-   "proj_this_week": 7.85,
-   "status": null,
-   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -601,15 +601,6 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 0,
-   "name": "Dalton Kincaid",
-   "pos": "TE",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
-   "status": "Questionable",
-   "team": "BUF"
-  },
-  {
    "adds_24h": 111672,
    "name": "LV D/ST",
    "pos": "DEF",
@@ -617,15 +608,6 @@
    "proj_this_week": 7.15,
    "status": null,
    "team": "LV"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Riley Patterson",
-   "pos": "K",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
-   "status": null,
-   "team": "WAS"
   },
   {
    "adds_24h": 0,
@@ -638,12 +620,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Tyler Loop",
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.15,
+   "status": "Questionable",
+   "team": "BUF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Riley Patterson",
    "pos": "K",
-   "proj_4wk": 7.1,
-   "proj_this_week": 7.1,
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.15,
    "status": null,
-   "team": "BAL"
+   "team": "WAS"
   },
   {
    "adds_24h": 0,
@@ -656,12 +647,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "NE D/ST",
-   "pos": "DEF",
+   "name": "Tyler Loop",
+   "pos": "K",
    "proj_4wk": 7.1,
-   "proj_this_week": 7.08,
+   "proj_this_week": 7.1,
    "status": null,
-   "team": "NE"
+   "team": "BAL"
   },
   {
    "adds_24h": 29540,
@@ -671,6 +662,15 @@
    "proj_this_week": 7.08,
    "status": null,
    "team": "GB"
+  },
+  {
+   "adds_24h": 0,
+   "name": "NE D/ST",
+   "pos": "DEF",
+   "proj_4wk": 7.1,
+   "proj_this_week": 7.08,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -790,7 +790,7 @@
    "team": "PHI"
   }
  ],
- "generated_at": "2027-01-01T01:33:17Z",
+ "generated_at": "2027-01-01T01:38:19Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
