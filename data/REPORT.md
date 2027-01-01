@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2027-01-01T17:18:44Z UTC
+Week 17 · record 3-11 · updated 2027-01-01T17:23:46Z UTC
 
 ## Lineup check
 Current lineup projects **90.0**, best possible **101.2**.
@@ -14,38 +14,39 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Jameis Winston | QB | NYG | Corey Kiner | +2.4 | +2.4 | 23,952 |
-| Konata Mumpfield | WR | LAR | Corey Kiner | +1.6 | +1.6 | 90,738 |
+| Jameis Winston | QB | NYG | Corey Kiner | +2.3 | +2.3 | 24,065 |
+| Konata Mumpfield | WR | LAR | Corey Kiner | +1.6 | +1.6 | 91,386 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +1.4 | +1.4 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.9 | +0.9 | 0 |
-| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.7 | +0.7 | 30,048 |
-| Antonio Williams | WR | WAS | Corey Kiner | +0.7 | +0.7 | 14,638 |
+| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.7 | +0.7 | 30,188 |
+| Antonio Williams | WR | WAS | Corey Kiner | +0.7 | +0.7 | 14,734 |
 | Jakobi Meyers | WR | JAX | Corey Kiner | +0.4 | +0.4 | 0 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.4 | 17,888 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.4 | 18,080 |
+| Ryan Flournoy | WR | DAL | Corey Kiner | +0.3 | +0.3 | 78,528 |
 
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+1.4 pts this week)
 
-**K stream this week:** add Brandon Aubrey for Jake Bates (+1.9 pts this week)
+**K stream this week:** add Brandon Aubrey for Jake Bates (+1.8 pts this week)
 
 ## League overview
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
-| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 129.0 | — |
+| 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 129.5 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 130.4 | — |
-| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 117.7 | — |
+| 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 117.8 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 6 | 124.5 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 1 | 137.1 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 4 | 125.6 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 116.8 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 4 | 125.8 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 116.3 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 110.5 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 5 | 125.3 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 5 | 125.4 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 101.2 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
-- **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +4.2 pts/week for you, +0.0 for them.
-- **Possible** · Give Jared Goff + Stefon Diggs, get Caleb Williams from Gibbs me Nabers 😵‍💫: +4.2 pts/week for you, +0.0 for them.
+- **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +4.3 pts/week for you, +0.0 for them.
+- **Possible** · Give Jared Goff + Stefon Diggs, get Caleb Williams from Gibbs me Nabers 😵‍💫: +4.3 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +4.1 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff + Stefon Diggs, get Patrick Mahomes from Bradsgay: +4.1 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Pat Bryant from DeshaunDontTouchdownThere: +3.5 pts/week for you, +0.0 for them.
