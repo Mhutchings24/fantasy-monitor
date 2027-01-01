@@ -1,5 +1,5 @@
 {
- "content_hash": "c703fbb115f2986fd590adb0861eff9f25cf7668",
+ "content_hash": "e74c445a59acd087e6ad1fbe3de18d1ae806f75e",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -421,6 +421,15 @@
    "team": "CHI"
   },
   {
+   "adds_24h": 0,
+   "name": "Romeo Doubs",
+   "pos": "WR",
+   "proj_4wk": 7.9,
+   "proj_this_week": 7.88,
+   "status": null,
+   "team": "NE"
+  },
+  {
    "adds_24h": 23742,
    "name": "AJ Barner",
    "pos": "TE",
@@ -440,12 +449,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Romeo Doubs",
-   "pos": "WR",
-   "proj_4wk": 7.9,
-   "proj_this_week": 7.88,
-   "status": null,
-   "team": "NE"
+   "name": "Pat Freiermuth",
+   "pos": "TE",
+   "proj_4wk": 7.8,
+   "proj_this_week": 7.85,
+   "status": "Questionable",
+   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -455,15 +464,6 @@
    "proj_this_week": 7.85,
    "status": null,
    "team": "NE"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Pat Freiermuth",
-   "pos": "TE",
-   "proj_4wk": 7.8,
-   "proj_this_week": 7.85,
-   "status": "Questionable",
-   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -539,21 +539,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Jahan Dotson",
-   "pos": "WR",
-   "proj_4wk": 7.3,
-   "proj_this_week": 7.3,
-   "status": null,
-   "team": "ATL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Wil Lutz",
    "pos": "K",
    "proj_4wk": 7.3,
    "proj_this_week": 7.3,
    "status": null,
    "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jahan Dotson",
+   "pos": "WR",
+   "proj_4wk": 7.3,
+   "proj_this_week": 7.3,
+   "status": null,
+   "team": "ATL"
   },
   {
    "adds_24h": 0,
@@ -601,13 +601,13 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 0,
-   "name": "Riley Patterson",
-   "pos": "K",
+   "adds_24h": 106566,
+   "name": "LV D/ST",
+   "pos": "DEF",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
    "status": null,
-   "team": "WAS"
+   "team": "LV"
   },
   {
    "adds_24h": 0,
@@ -628,13 +628,13 @@
    "team": "CAR"
   },
   {
-   "adds_24h": 106566,
-   "name": "LV D/ST",
-   "pos": "DEF",
+   "adds_24h": 0,
+   "name": "Riley Patterson",
+   "pos": "K",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
    "status": null,
-   "team": "LV"
+   "team": "WAS"
   },
   {
    "adds_24h": 0,
@@ -790,7 +790,7 @@
    "team": "PHI"
   }
  ],
- "generated_at": "2027-01-01T01:53:26Z",
+ "generated_at": "2027-01-01T01:58:28Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
