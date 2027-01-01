@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2027-01-01T22:52:45Z UTC
+Week 17 · record 3-11 · updated 2027-01-01T22:57:48Z UTC
 
 ## Lineup check
 Current lineup projects **77.6**, best possible **99.1**.
 
 - ⚠️ DJ Moore (WR, BUF) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Keenan Allen (WR, SF) (11.5) over Mike Evans (WR, SF) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (10.1) over DJ Moore (WR, BUF) (0.0)
+- 🔁 Start Keenan Allen (WR, SF) (11.5) over DJ Moore (WR, BUF) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (10.1) over Mike Evans (WR, SF) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -16,18 +16,18 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Jameis Winston | QB | NYG | Corey Kiner | +2.4 | +2.4 | 21,286 |
-| Konata Mumpfield | WR | LAR | Corey Kiner | +1.8 | +1.8 | 91,413 |
+| Jameis Winston | QB | NYG | Corey Kiner | +2.4 | +2.4 | 21,462 |
+| Konata Mumpfield | WR | LAR | Corey Kiner | +1.8 | +1.8 | 92,331 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +1.4 | +1.4 | 0 |
-| Antonio Williams | WR | WAS | Corey Kiner | +1.4 | +1.4 | 16,450 |
+| Antonio Williams | WR | WAS | Corey Kiner | +1.4 | +1.4 | 16,642 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.4 | +1.4 | 0 |
 | Jakobi Meyers | WR | JAX | Corey Kiner | +1.3 | +1.3 | 0 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.8 | 0 |
-| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.7 | +0.7 | 29,646 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.7 | +0.7 | 25,248 |
+| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.7 | +0.7 | 29,868 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.7 | +0.7 | 25,448 |
 | Tre Tucker | WR | LV | Corey Kiner | +0.6 | +0.6 | 0 |
-| Ryan Flournoy | WR | DAL | Corey Kiner | +0.2 | +0.2 | 174,936 |
-| Keon Coleman | WR | BUF | Corey Kiner | +0.1 | +0.1 | 65,520 |
+| Ryan Flournoy | WR | DAL | Corey Kiner | +0.2 | +0.2 | 178,328 |
+| Keon Coleman | WR | BUF | Corey Kiner | +0.1 | +0.1 | 67,941 |
 
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+1.4 pts this week)
 
