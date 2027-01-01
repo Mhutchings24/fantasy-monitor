@@ -1,5 +1,5 @@
 {
- "content_hash": "48ce5544aad96aab1a66b2533b5d9deb12da7d1c",
+ "content_hash": "fd1899d71c4c86c31ed7fe826171fa3be32d47ad",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -44,6 +44,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Bo Nix",
+   "pos": "QB",
+   "proj_4wk": 15.1,
+   "proj_this_week": 15.05,
+   "status": null,
+   "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
    "name": "Jacoby Brissett",
    "pos": "QB",
    "proj_4wk": 15.1,
@@ -53,12 +62,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Bo Nix",
+   "name": "Bryce Young",
    "pos": "QB",
-   "proj_4wk": 15.1,
-   "proj_this_week": 15.05,
+   "proj_4wk": 14.9,
+   "proj_this_week": 14.95,
    "status": null,
-   "team": "DEN"
+   "team": "CAR"
   },
   {
    "adds_24h": 50220,
@@ -68,15 +77,6 @@
    "proj_this_week": 14.95,
    "status": null,
    "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Bryce Young",
-   "pos": "QB",
-   "proj_4wk": 14.9,
-   "proj_this_week": 14.95,
-   "status": null,
-   "team": "CAR"
   },
   {
    "adds_24h": 0,
@@ -331,15 +331,6 @@
    "team": "PHI"
   },
   {
-   "adds_24h": 0,
-   "name": "DEN D/ST",
-   "pos": "DEF",
-   "proj_4wk": 8.2,
-   "proj_this_week": 8.25,
-   "status": null,
-   "team": "DEN"
-  },
-  {
    "adds_24h": 74992,
    "name": "Ryan Flournoy",
    "pos": "WR",
@@ -347,6 +338,15 @@
    "proj_this_week": 8.25,
    "status": null,
    "team": "DAL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "DEN D/ST",
+   "pos": "DEF",
+   "proj_4wk": 8.2,
+   "proj_this_week": 8.25,
+   "status": null,
+   "team": "DEN"
   },
   {
    "adds_24h": 0,
@@ -412,15 +412,6 @@
    "team": "CHI"
   },
   {
-   "adds_24h": 23592,
-   "name": "AJ Barner",
-   "pos": "TE",
-   "proj_4wk": 7.9,
-   "proj_this_week": 7.88,
-   "status": null,
-   "team": "SEA"
-  },
-  {
    "adds_24h": 0,
    "name": "Charlie Smyth",
    "pos": "K",
@@ -428,6 +419,15 @@
    "proj_this_week": 7.88,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 23592,
+   "name": "AJ Barner",
+   "pos": "TE",
+   "proj_4wk": 7.9,
+   "proj_this_week": 7.88,
+   "status": null,
+   "team": "SEA"
   },
   {
    "adds_24h": 0,
@@ -593,12 +593,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Dalton Kincaid",
-   "pos": "TE",
+   "name": "Ryan Fitzgerald",
+   "pos": "K",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
-   "status": "Questionable",
-   "team": "BUF"
+   "status": null,
+   "team": "CAR"
   },
   {
    "adds_24h": 91902,
@@ -620,21 +620,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Ryan Fitzgerald",
-   "pos": "K",
+   "name": "Dalton Kincaid",
+   "pos": "TE",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
-   "status": null,
-   "team": "CAR"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Malachi Fields",
-   "pos": "WR",
-   "proj_4wk": 7.1,
-   "proj_this_week": 7.1,
-   "status": null,
-   "team": "NYG"
+   "status": "Questionable",
+   "team": "BUF"
   },
   {
    "adds_24h": 0,
@@ -644,6 +635,15 @@
    "proj_this_week": 7.1,
    "status": null,
    "team": "BAL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "proj_4wk": 7.1,
+   "proj_this_week": 7.1,
+   "status": null,
+   "team": "NYG"
   },
   {
    "adds_24h": 29540,
@@ -701,21 +701,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cameron Dicker",
-   "pos": "K",
-   "proj_4wk": 6.9,
-   "proj_this_week": 6.86,
-   "status": null,
-   "team": "LAC"
-  },
-  {
-   "adds_24h": 0,
    "name": "Keon Coleman",
    "pos": "WR",
    "proj_4wk": 6.9,
    "proj_this_week": 6.86,
    "status": null,
    "team": "BUF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cameron Dicker",
+   "pos": "K",
+   "proj_4wk": 6.9,
+   "proj_this_week": 6.86,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -799,7 +799,7 @@
    "team": "BAL"
   }
  ],
- "generated_at": "2027-01-01T09:25:49Z",
+ "generated_at": "2027-01-01T09:30:51Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
