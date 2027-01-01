@@ -1,5 +1,5 @@
 {
- "content_hash": "71e6b671b199180ce4ed55f4761ca6e4319df2d1",
+ "content_hash": "ed1226b45e064f4c656c5740733f49d5c3adb381",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -268,15 +268,6 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 0,
-   "name": "Reggie Virgil",
-   "pos": "WR",
-   "proj_4wk": 9.1,
-   "proj_this_week": 9.1,
-   "status": null,
-   "team": "ARI"
-  },
-  {
    "adds_24h": 19110,
    "name": "Brandon Aubrey",
    "pos": "K",
@@ -284,6 +275,15 @@
    "proj_this_week": 9.1,
    "status": null,
    "team": "DAL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Reggie Virgil",
+   "pos": "WR",
+   "proj_4wk": 9.1,
+   "proj_this_week": 9.1,
+   "status": null,
+   "team": "ARI"
   },
   {
    "adds_24h": 35568,
@@ -412,6 +412,15 @@
    "team": "CHI"
   },
   {
+   "adds_24h": 23454,
+   "name": "AJ Barner",
+   "pos": "TE",
+   "proj_4wk": 7.9,
+   "proj_this_week": 7.88,
+   "status": null,
+   "team": "SEA"
+  },
+  {
    "adds_24h": 0,
    "name": "Romeo Doubs",
    "pos": "WR",
@@ -430,13 +439,13 @@
    "team": "NO"
   },
   {
-   "adds_24h": 23454,
-   "name": "AJ Barner",
+   "adds_24h": 0,
+   "name": "Pat Freiermuth",
    "pos": "TE",
-   "proj_4wk": 7.9,
-   "proj_this_week": 7.88,
-   "status": null,
-   "team": "SEA"
+   "proj_4wk": 7.8,
+   "proj_this_week": 7.85,
+   "status": "Questionable",
+   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -446,15 +455,6 @@
    "proj_this_week": 7.85,
    "status": null,
    "team": "NE"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Pat Freiermuth",
-   "pos": "TE",
-   "proj_4wk": 7.8,
-   "proj_this_week": 7.85,
-   "status": "Questionable",
-   "team": "PIT"
   },
   {
    "adds_24h": 0,
@@ -574,6 +574,15 @@
    "team": "BAL"
   },
   {
+   "adds_24h": 0,
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.18,
+   "status": null,
+   "team": "TEN"
+  },
+  {
    "adds_24h": 15032,
    "name": "Jordan James",
    "pos": "RB",
@@ -584,30 +593,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Elic Ayomanor",
-   "pos": "WR",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.18,
-   "status": null,
-   "team": "TEN"
-  },
-  {
-   "adds_24h": 0,
    "name": "Dalton Kincaid",
    "pos": "TE",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
    "status": "Questionable",
    "team": "BUF"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Riley Patterson",
-   "pos": "K",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
-   "status": null,
-   "team": "WAS"
   },
   {
    "adds_24h": 0,
@@ -629,12 +620,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Malachi Fields",
-   "pos": "WR",
-   "proj_4wk": 7.1,
-   "proj_this_week": 7.1,
+   "name": "Riley Patterson",
+   "pos": "K",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.15,
    "status": null,
-   "team": "NYG"
+   "team": "WAS"
   },
   {
    "adds_24h": 0,
@@ -646,13 +637,13 @@
    "team": "BAL"
   },
   {
-   "adds_24h": 29295,
-   "name": "Jonnu Smith",
-   "pos": "TE",
+   "adds_24h": 0,
+   "name": "Malachi Fields",
+   "pos": "WR",
    "proj_4wk": 7.1,
-   "proj_this_week": 7.08,
+   "proj_this_week": 7.1,
    "status": null,
-   "team": "GB"
+   "team": "NYG"
   },
   {
    "adds_24h": 0,
@@ -662,6 +653,15 @@
    "proj_this_week": 7.08,
    "status": null,
    "team": "NE"
+  },
+  {
+   "adds_24h": 29295,
+   "name": "Jonnu Smith",
+   "pos": "TE",
+   "proj_4wk": 7.1,
+   "proj_this_week": 7.08,
+   "status": null,
+   "team": "GB"
   },
   {
    "adds_24h": 0,
@@ -701,21 +701,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cameron Dicker",
-   "pos": "K",
-   "proj_4wk": 6.9,
-   "proj_this_week": 6.86,
-   "status": null,
-   "team": "LAC"
-  },
-  {
-   "adds_24h": 0,
    "name": "Keon Coleman",
    "pos": "WR",
    "proj_4wk": 6.9,
    "proj_this_week": 6.86,
    "status": null,
    "team": "BUF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cameron Dicker",
+   "pos": "K",
+   "proj_4wk": 6.9,
+   "proj_this_week": 6.86,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -799,7 +799,7 @@
    "team": "BAL"
   }
  ],
- "generated_at": "2027-01-01T09:35:54Z",
+ "generated_at": "2027-01-01T09:40:56Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
