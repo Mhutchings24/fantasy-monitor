@@ -1,5 +1,5 @@
 {
- "content_hash": "4292b5cf601658461a4420d9ad6459664599feb7",
+ "content_hash": "cf7db0d79c8b9abdaa9959b445f01ba1c3cb2d7d",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -314,21 +314,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Kyle Pitts Sr.",
-   "pos": "TE",
-   "proj_4wk": 9.1,
-   "proj_this_week": 9.1,
-   "status": null,
-   "team": "ATL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Reggie Virgil",
    "pos": "WR",
    "proj_4wk": 9.1,
    "proj_this_week": 9.1,
    "status": null,
    "team": "ARI"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Kyle Pitts Sr.",
+   "pos": "TE",
+   "proj_4wk": 9.1,
+   "proj_this_week": 9.1,
+   "status": null,
+   "team": "ATL"
   },
   {
    "adds_24h": 28134,
@@ -448,15 +448,6 @@
    "team": "JAX"
   },
   {
-   "adds_24h": 13937,
-   "name": "Quentin Johnston",
-   "pos": "WR",
-   "proj_4wk": 8.0,
-   "proj_this_week": 7.97,
-   "status": null,
-   "team": "LAC"
-  },
-  {
    "adds_24h": 101820,
    "name": "Demarcus Robinson",
    "pos": "WR",
@@ -464,6 +455,15 @@
    "proj_this_week": 7.97,
    "status": null,
    "team": "SF"
+  },
+  {
+   "adds_24h": 13937,
+   "name": "Quentin Johnston",
+   "pos": "WR",
+   "proj_4wk": 8.0,
+   "proj_this_week": 7.97,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -664,13 +664,13 @@
    "team": "SF"
   },
   {
-   "adds_24h": 48648,
-   "name": "LV D/ST",
-   "pos": "DEF",
+   "adds_24h": 0,
+   "name": "Riley Patterson",
+   "pos": "K",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
    "status": null,
-   "team": "LV"
+   "team": "WAS"
   },
   {
    "adds_24h": 0,
@@ -682,13 +682,13 @@
    "team": "CAR"
   },
   {
-   "adds_24h": 0,
-   "name": "Riley Patterson",
-   "pos": "K",
+   "adds_24h": 48648,
+   "name": "LV D/ST",
+   "pos": "DEF",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
    "status": null,
-   "team": "WAS"
+   "team": "LV"
   },
   {
    "adds_24h": 0,
@@ -790,7 +790,7 @@
    "team": null
   }
  ],
- "generated_at": "2027-01-01T22:47:43Z",
+ "generated_at": "2027-01-01T22:52:45Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
