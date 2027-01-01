@@ -1,5 +1,5 @@
 {
- "content_hash": "c9c093769f49b691fe5e4a53faae7a06b191ff28",
+ "content_hash": "d4daf6f30b17baa86059bd2488650cbdbebabd10",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -44,15 +44,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Jacoby Brissett",
-   "pos": "QB",
-   "proj_4wk": 15.1,
-   "proj_this_week": 15.05,
-   "status": null,
-   "team": "BAL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Bo Nix",
    "pos": "QB",
    "proj_4wk": 15.1,
@@ -62,12 +53,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Bryce Young",
+   "name": "Jacoby Brissett",
    "pos": "QB",
-   "proj_4wk": 14.9,
-   "proj_this_week": 14.95,
+   "proj_4wk": 15.1,
+   "proj_this_week": 15.05,
    "status": null,
-   "team": "CAR"
+   "team": "BAL"
   },
   {
    "adds_24h": 50184,
@@ -77,6 +68,15 @@
    "proj_this_week": 14.95,
    "status": null,
    "team": "PIT"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Bryce Young",
+   "pos": "QB",
+   "proj_4wk": 14.9,
+   "proj_this_week": 14.95,
+   "status": null,
+   "team": "CAR"
   },
   {
    "adds_24h": 0,
@@ -422,6 +422,15 @@
   },
   {
    "adds_24h": 0,
+   "name": "Romeo Doubs",
+   "pos": "WR",
+   "proj_4wk": 7.9,
+   "proj_this_week": 7.88,
+   "status": null,
+   "team": "NE"
+  },
+  {
+   "adds_24h": 0,
    "name": "Charlie Smyth",
    "pos": "K",
    "proj_4wk": 7.9,
@@ -431,10 +440,10 @@
   },
   {
    "adds_24h": 0,
-   "name": "Romeo Doubs",
-   "pos": "WR",
-   "proj_4wk": 7.9,
-   "proj_this_week": 7.88,
+   "name": "Hunter Henry",
+   "pos": "TE",
+   "proj_4wk": 7.8,
+   "proj_this_week": 7.85,
    "status": null,
    "team": "NE"
   },
@@ -446,15 +455,6 @@
    "proj_this_week": 7.85,
    "status": "Questionable",
    "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Hunter Henry",
-   "pos": "TE",
-   "proj_4wk": 7.8,
-   "proj_this_week": 7.85,
-   "status": null,
-   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -530,21 +530,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Jahan Dotson",
-   "pos": "WR",
-   "proj_4wk": 7.3,
-   "proj_this_week": 7.3,
-   "status": null,
-   "team": "ATL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Wil Lutz",
    "pos": "K",
    "proj_4wk": 7.3,
    "proj_this_week": 7.3,
    "status": null,
    "team": "DEN"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Jahan Dotson",
+   "pos": "WR",
+   "proj_4wk": 7.3,
+   "proj_this_week": 7.3,
+   "status": null,
+   "team": "ATL"
   },
   {
    "adds_24h": 0,
@@ -574,6 +574,15 @@
    "team": "BAL"
   },
   {
+   "adds_24h": 14948,
+   "name": "Jordan James",
+   "pos": "RB",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.18,
+   "status": null,
+   "team": "SF"
+  },
+  {
    "adds_24h": 0,
    "name": "Elic Ayomanor",
    "pos": "WR",
@@ -583,13 +592,13 @@
    "team": "TEN"
   },
   {
-   "adds_24h": 14948,
-   "name": "Jordan James",
-   "pos": "RB",
+   "adds_24h": 0,
+   "name": "Ryan Fitzgerald",
+   "pos": "K",
    "proj_4wk": 7.2,
-   "proj_this_week": 7.18,
+   "proj_this_week": 7.15,
    "status": null,
-   "team": "SF"
+   "team": "CAR"
   },
   {
    "adds_24h": 91794,
@@ -602,12 +611,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Ryan Fitzgerald",
-   "pos": "K",
+   "name": "Dalton Kincaid",
+   "pos": "TE",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
-   "status": null,
-   "team": "CAR"
+   "status": "Questionable",
+   "team": "BUF"
   },
   {
    "adds_24h": 0,
@@ -617,15 +626,6 @@
    "proj_this_week": 7.15,
    "status": null,
    "team": "WAS"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Dalton Kincaid",
-   "pos": "TE",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
-   "status": "Questionable",
-   "team": "BUF"
   },
   {
    "adds_24h": 0,
@@ -799,7 +799,7 @@
    "team": "BAL"
   }
  ],
- "generated_at": "2027-01-01T09:15:44Z",
+ "generated_at": "2027-01-01T09:20:46Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
