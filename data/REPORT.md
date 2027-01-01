@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2027-01-01T01:43:21Z UTC
+Week 17 · record 3-11 · updated 2027-01-01T01:48:23Z UTC
 
 ## Lineup check
 Current lineup projects **90.5**, best possible **101.5**.
@@ -24,7 +24,7 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 | Jakobi Meyers | WR | JAX | Corey Kiner | +0.6 | +0.6 | 0 |
 | Caleb Douglas | WR | MIA | Corey Kiner | +0.4 | +0.4 | 20,216 |
 
-**DEF stream this week:** add SF D/ST for LAR D/ST (+4.3 pts this week)
+**DEF stream this week:** add BUF D/ST for LAR D/ST (+1.4 pts this week)
 
 **K stream this week:** add Brandon Aubrey for Jake Bates (+1.9 pts this week)
 
@@ -35,7 +35,7 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 3 | 128.2 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 117.7 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 4 | 127.7 | — |
-| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 1 | 132.7 | — |
+| 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 1 | 136.8 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 6 | 124.9 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 8 | 117.1 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 9 | 110.5 | — |
