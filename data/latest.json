@@ -1,5 +1,5 @@
 {
- "content_hash": "2ce9e34287f9abe644dffb2c9a7105bd419b2de9",
+ "content_hash": "ed86484ef058d1a290b5a7897c712fc62e31e8fe",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -268,15 +268,6 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 0,
-   "name": "Reggie Virgil",
-   "pos": "WR",
-   "proj_4wk": 9.1,
-   "proj_this_week": 9.1,
-   "status": null,
-   "team": "ARI"
-  },
-  {
    "adds_24h": 19306,
    "name": "Brandon Aubrey",
    "pos": "K",
@@ -284,6 +275,15 @@
    "proj_this_week": 9.1,
    "status": null,
    "team": "DAL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Reggie Virgil",
+   "pos": "WR",
+   "proj_4wk": 9.1,
+   "proj_this_week": 9.1,
+   "status": null,
+   "team": "ARI"
   },
   {
    "adds_24h": 35757,
@@ -376,15 +376,6 @@
    "team": "JAX"
   },
   {
-   "adds_24h": 0,
-   "name": "Quentin Johnston",
-   "pos": "WR",
-   "proj_4wk": 8.0,
-   "proj_this_week": 7.97,
-   "status": null,
-   "team": "LAC"
-  },
-  {
    "adds_24h": 14652,
    "name": "Juwan Johnson",
    "pos": "TE",
@@ -392,6 +383,15 @@
    "proj_this_week": 7.97,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Quentin Johnston",
+   "pos": "WR",
+   "proj_4wk": 8.0,
+   "proj_this_week": 7.97,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -412,6 +412,15 @@
    "team": "CHI"
   },
   {
+   "adds_24h": 23532,
+   "name": "AJ Barner",
+   "pos": "TE",
+   "proj_4wk": 7.9,
+   "proj_this_week": 7.88,
+   "status": null,
+   "team": "SEA"
+  },
+  {
    "adds_24h": 0,
    "name": "Charlie Smyth",
    "pos": "K",
@@ -430,13 +439,13 @@
    "team": "NE"
   },
   {
-   "adds_24h": 23532,
-   "name": "AJ Barner",
+   "adds_24h": 0,
+   "name": "Hunter Henry",
    "pos": "TE",
-   "proj_4wk": 7.9,
-   "proj_this_week": 7.88,
+   "proj_4wk": 7.8,
+   "proj_this_week": 7.85,
    "status": null,
-   "team": "SEA"
+   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -446,15 +455,6 @@
    "proj_this_week": 7.85,
    "status": "Questionable",
    "team": "PIT"
-  },
-  {
-   "adds_24h": 0,
-   "name": "Hunter Henry",
-   "pos": "TE",
-   "proj_4wk": 7.8,
-   "proj_this_week": 7.85,
-   "status": null,
-   "team": "NE"
   },
   {
    "adds_24h": 0,
@@ -593,15 +593,6 @@
   },
   {
    "adds_24h": 0,
-   "name": "Riley Patterson",
-   "pos": "K",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
-   "status": null,
-   "team": "WAS"
-  },
-  {
-   "adds_24h": 0,
    "name": "Dalton Kincaid",
    "pos": "TE",
    "proj_4wk": 7.2,
@@ -611,12 +602,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Ryan Fitzgerald",
+   "name": "Riley Patterson",
    "pos": "K",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
    "status": null,
-   "team": "CAR"
+   "team": "WAS"
   },
   {
    "adds_24h": 91644,
@@ -629,12 +620,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Tyler Loop",
+   "name": "Ryan Fitzgerald",
    "pos": "K",
-   "proj_4wk": 7.1,
-   "proj_this_week": 7.1,
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.15,
    "status": null,
-   "team": "BAL"
+   "team": "CAR"
   },
   {
    "adds_24h": 0,
@@ -644,6 +635,15 @@
    "proj_this_week": 7.1,
    "status": null,
    "team": "NYG"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Tyler Loop",
+   "pos": "K",
+   "proj_4wk": 7.1,
+   "proj_this_week": 7.1,
+   "status": null,
+   "team": "BAL"
   },
   {
    "adds_24h": 29442,
@@ -701,21 +701,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Cameron Dicker",
-   "pos": "K",
-   "proj_4wk": 6.9,
-   "proj_this_week": 6.86,
-   "status": null,
-   "team": "LAC"
-  },
-  {
-   "adds_24h": 0,
    "name": "Keon Coleman",
    "pos": "WR",
    "proj_4wk": 6.9,
    "proj_this_week": 6.86,
    "status": null,
    "team": "BUF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Cameron Dicker",
+   "pos": "K",
+   "proj_4wk": 6.9,
+   "proj_this_week": 6.86,
+   "status": null,
+   "team": "LAC"
   },
   {
    "adds_24h": 0,
@@ -799,7 +799,7 @@
    "team": "BAL"
   }
  ],
- "generated_at": "2027-01-01T08:55:34Z",
+ "generated_at": "2027-01-01T09:00:36Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
