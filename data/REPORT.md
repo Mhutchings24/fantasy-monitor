@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2027-01-02T00:36:48Z UTC
+Week 17 · record 3-11 · updated 2027-01-02T03:13:48Z UTC
 
 ## Lineup check
 Current lineup projects **77.6**, best possible **99.1**.
 
 - ⚠️ DJ Moore (WR, BUF) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Keenan Allen (WR, SF) (11.5) over Mike Evans (WR, SF) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (10.1) over DJ Moore (WR, BUF) (0.0)
+- 🔁 Start Keenan Allen (WR, SF) (11.5) over DJ Moore (WR, BUF) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (10.1) over Mike Evans (WR, SF) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -16,19 +16,19 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Jameis Winston | QB | NYG | Corey Kiner | +2.4 | +2.4 | 18,249 |
-| Konata Mumpfield | WR | LAR | Corey Kiner | +1.8 | +1.8 | 83,322 |
+| Jameis Winston | QB | NYG | Corey Kiner | +2.4 | +2.4 | 16,167 |
+| Konata Mumpfield | WR | LAR | Corey Kiner | +1.8 | +1.8 | 80,019 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +1.4 | +1.4 | 0 |
-| Antonio Williams | WR | WAS | Corey Kiner | +1.4 | +1.4 | 15,193 |
+| Antonio Williams | WR | WAS | Corey Kiner | +1.4 | +1.4 | 14,729 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.4 | +1.4 | 0 |
-| Jakobi Meyers | WR | JAX | Corey Kiner | +1.3 | +1.3 | 11,844 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.8 | +0.8 | 24,880 |
+| Jakobi Meyers | WR | JAX | Corey Kiner | +1.3 | +1.3 | 12,486 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.8 | +0.8 | 24,712 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.8 | 0 |
-| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.7 | +0.7 | 23,812 |
+| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.7 | +0.7 | 20,008 |
 | Tre Tucker | WR | LV | Corey Kiner | +0.6 | +0.6 | 0 |
-| Ryan Flournoy | WR | DAL | Corey Kiner | +0.2 | +0.2 | 190,488 |
+| Ryan Flournoy | WR | DAL | Corey Kiner | +0.2 | +0.2 | 206,920 |
 
-**DEF stream this week:** add BUF D/ST for LAR D/ST (+1.3 pts this week)
+**DEF stream this week:** add BUF D/ST for LAR D/ST (+1.4 pts this week)
 
 **K stream this week:** add Brandon Aubrey for Jake Bates (+1.9 pts this week)
 
@@ -38,12 +38,12 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 128.9 | — |
 | 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 129.8 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 117.2 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 126.1 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 126.0 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 1 | 138.0 | — |
 | 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 4 | 128.1 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 9 | 110.8 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 8 | 113.5 | — |
-| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 125.2 | — |
+| 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 125.1 | — |
 | 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 99.1 | — |
 
 ## Trade ideas
@@ -64,7 +64,7 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | LAR D/ST | DEF | LAR | starter |  | 8.1 |
 | Jake Bates | K | DET | starter |  | 7.2 |
 | Jared Goff | QB | DET | starter |  | 16.1 |
-| Josh Jacobs | RB | GB | starter | Questionable | 12.9 |
+| Josh Jacobs | RB | GB | starter | Questionable | 12.8 |
 | Quinshon Judkins | RB | CLE | starter |  | 10.5 |
 | George Kittle | TE | SF | starter |  | 13.0 |
 | Stefon Diggs | WR | WAS | starter | Questionable | 9.8 |
