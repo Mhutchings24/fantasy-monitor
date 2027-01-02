@@ -1,5 +1,5 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2027-01-02T17:53:32Z UTC
+Week 17 · record 3-11 · updated 2027-01-02T17:58:35Z UTC
 
 ## Lineup check
 Current lineup projects **77.1**, best possible **98.7**.
@@ -36,11 +36,11 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 128.4 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 129.8 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 129.7 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 116.5 | — |
-| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 126.0 | — |
+| 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 125.9 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 1 | 137.9 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 4 | 128.1 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 4 | 128.0 | — |
 | 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 9 | 110.2 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 8 | 113.5 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 124.6 | — |
@@ -53,9 +53,9 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 - **Likely** · Give Rico Dowdle + Stefon Diggs, get Kaelon Black from Never Going Go Scottsdale: +3.9 pts/week for you, +0.3 for them.
 - **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +4.2 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff + Jordan Mason, get Caleb Williams from Gibbs me Nabers 😵‍💫: +4.2 pts/week for you, +0.0 for them.
-- **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +4.0 pts/week for you, +0.0 for them.
-- **Possible** · Give Jared Goff + Jordan Mason, get Patrick Mahomes from Bradsgay: +4.0 pts/week for you, +0.0 for them.
-- **Possible** · Give Rico Dowdle, get Rashee Rice from I’m stuck Step Burrow: +3.4 pts/week for you, +0.0 for them.
+- **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +3.9 pts/week for you, +0.0 for them.
+- **Possible** · Give Jared Goff + Jordan Mason, get Patrick Mahomes from Bradsgay: +3.9 pts/week for you, +0.0 for them.
+- **Possible** · Give Rico Dowdle, get Rashee Rice from I’m stuck Step Burrow: +3.3 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Pat Bryant from DeshaunDontTouchdownThere: +3.2 pts/week for you, +0.0 for them.
 
 ## Roster

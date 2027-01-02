@@ -1,5 +1,5 @@
 {
- "content_hash": "8aa4ca0a278eb5697b640e3c2bdf7f10458c907d",
+ "content_hash": "bce51435beb1aa756555caad5352faadd64a3b1f",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -82,8 +82,8 @@
    "adds_24h": 0,
    "name": "Justin Herbert",
    "pos": "QB",
-   "proj_4wk": 14.6,
-   "proj_this_week": 14.58,
+   "proj_4wk": 14.4,
+   "proj_this_week": 14.43,
    "status": null,
    "team": "LAC"
   },
@@ -376,15 +376,6 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 27354,
-   "name": "Justin Tucker",
-   "pos": "K",
-   "proj_4wk": 8.6,
-   "proj_this_week": 8.56,
-   "status": null,
-   "team": "KC"
-  },
-  {
    "adds_24h": 0,
    "name": "Devaughn Vele",
    "pos": "WR",
@@ -392,6 +383,15 @@
    "proj_this_week": 8.56,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 27354,
+   "name": "Justin Tucker",
+   "pos": "K",
+   "proj_4wk": 8.5,
+   "proj_this_week": 8.53,
+   "status": null,
+   "team": "KC"
   },
   {
    "adds_24h": 0,
@@ -461,7 +461,7 @@
    "name": "Quentin Johnston",
    "pos": "WR",
    "proj_4wk": 8.0,
-   "proj_this_week": 7.97,
+   "proj_this_week": 7.96,
    "status": null,
    "team": "LAC"
   },
@@ -638,21 +638,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Brandon McManus",
-   "pos": "K",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.2,
-   "status": null,
-   "team": "LAR"
-  },
-  {
-   "adds_24h": 0,
    "name": "Jordan Watkins",
    "pos": "WR",
    "proj_4wk": 7.2,
    "proj_this_week": 7.2,
    "status": null,
    "team": "SF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Brandon McManus",
+   "pos": "K",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.2,
+   "status": null,
+   "team": "LAR"
   },
   {
    "adds_24h": 0,
@@ -683,21 +683,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Tyler Loop",
-   "pos": "K",
-   "proj_4wk": 7.1,
-   "proj_this_week": 7.1,
-   "status": null,
-   "team": "BAL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Malachi Fields",
    "pos": "WR",
    "proj_4wk": 7.1,
    "proj_this_week": 7.1,
    "status": null,
    "team": "NYG"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Tyler Loop",
+   "pos": "K",
+   "proj_4wk": 7.1,
+   "proj_this_week": 7.1,
+   "status": null,
+   "team": "BAL"
   },
   {
    "adds_24h": 0,
@@ -709,15 +709,6 @@
    "team": "NE"
   },
   {
-   "adds_24h": 12852,
-   "name": "Jonnu Smith",
-   "pos": "TE",
-   "proj_4wk": 7.0,
-   "proj_this_week": 7.05,
-   "status": null,
-   "team": "GB"
-  },
-  {
    "adds_24h": 0,
    "name": "Mike Gesicki",
    "pos": "TE",
@@ -725,6 +716,15 @@
    "proj_this_week": 7.05,
    "status": null,
    "team": "CIN"
+  },
+  {
+   "adds_24h": 12852,
+   "name": "Jonnu Smith",
+   "pos": "TE",
+   "proj_4wk": 7.0,
+   "proj_this_week": 7.05,
+   "status": null,
+   "team": "GB"
   },
   {
    "adds_24h": 57000,
@@ -799,7 +799,7 @@
    "team": null
   }
  ],
- "generated_at": "2027-01-02T17:53:32Z",
+ "generated_at": "2027-01-02T17:58:35Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -1024,9 +1024,9 @@
     "pa": 1769.44,
     "pf": 1870.6,
     "power_rank": 2,
-    "proj_avg": 129.8,
+    "proj_avg": 129.7,
     "proj_by_week": {
-     "17": 129.77
+     "17": 129.74
     },
     "rank": 2,
     "roster_id": 10,
@@ -1056,9 +1056,9 @@
     "pa": 1791.58,
     "pf": 1869.88,
     "power_rank": 5,
-    "proj_avg": 126.0,
+    "proj_avg": 125.9,
     "proj_by_week": {
-     "17": 125.98
+     "17": 125.87
     },
     "rank": 4,
     "roster_id": 9,
@@ -1088,9 +1088,9 @@
     "pa": 1777.62,
     "pf": 1851.52,
     "power_rank": 4,
-    "proj_avg": 128.1,
+    "proj_avg": 128.0,
     "proj_by_week": {
-     "17": 128.12
+     "17": 128.04
     },
     "rank": 6,
     "roster_id": 2,
@@ -1569,7 +1569,7 @@
      "name": "Patrick Mahomes",
      "pid": "4046",
      "pos": "QB",
-     "ros_per_week": 19.8,
+     "ros_per_week": 19.7,
      "status": null,
      "team": "KC"
     }
@@ -1587,9 +1587,9 @@
    "likelihood": "Possible",
    "partner": "Bradsgay",
    "partner_roster_id": 9,
-   "summary": "Give Jared Goff, get Patrick Mahomes from Bradsgay: +4.0 pts/week for you, +0.0 for them.",
+   "summary": "Give Jared Goff, get Patrick Mahomes from Bradsgay: +3.9 pts/week for you, +0.0 for them.",
    "their_gain_per_week": 0.0,
-   "value_ratio": 1.26,
+   "value_ratio": 1.25,
    "why_them": [
     "Jared Goff would start 0 of 1 weeks for them",
     "Patrick Mahomes only starts 0 of 1 weeks on their roster"
@@ -1598,7 +1598,7 @@
     "Patrick Mahomes would start 1 of 1 weeks for you",
     "Jared Goff starts 1 of 1 weeks for you"
    ],
-   "your_gain_per_week": 4.0
+   "your_gain_per_week": 3.9
   },
   {
    "get": [
@@ -1606,7 +1606,7 @@
      "name": "Patrick Mahomes",
      "pid": "4046",
      "pos": "QB",
-     "ros_per_week": 19.8,
+     "ros_per_week": 19.7,
      "status": null,
      "team": "KC"
     }
@@ -1632,9 +1632,9 @@
    "likelihood": "Possible",
    "partner": "Bradsgay",
    "partner_roster_id": 9,
-   "summary": "Give Jared Goff + Jordan Mason, get Patrick Mahomes from Bradsgay: +4.0 pts/week for you, +0.0 for them.",
+   "summary": "Give Jared Goff + Jordan Mason, get Patrick Mahomes from Bradsgay: +3.9 pts/week for you, +0.0 for them.",
    "their_gain_per_week": 0.0,
-   "value_ratio": 0.8,
+   "value_ratio": 0.79,
    "why_them": [
     "Jared Goff would start 0 of 1 weeks for them",
     "Jordan Mason would start 0 of 1 weeks for them",
@@ -1645,7 +1645,7 @@
     "Jared Goff starts 1 of 1 weeks for you",
     "Jordan Mason starts only 0 of 1 weeks for you"
    ],
-   "your_gain_per_week": 4.0
+   "your_gain_per_week": 3.9
   },
   {
    "get": [
@@ -1653,7 +1653,7 @@
      "name": "Rashee Rice",
      "pid": "10229",
      "pos": "WR",
-     "ros_per_week": 13.4,
+     "ros_per_week": 13.3,
      "status": null,
      "team": "KC"
     }
@@ -1671,9 +1671,9 @@
    "likelihood": "Possible",
    "partner": "I’m stuck Step Burrow",
    "partner_roster_id": 8,
-   "summary": "Give Rico Dowdle, get Rashee Rice from I’m stuck Step Burrow: +3.4 pts/week for you, +0.0 for them.",
+   "summary": "Give Rico Dowdle, get Rashee Rice from I’m stuck Step Burrow: +3.3 pts/week for you, +0.0 for them.",
    "their_gain_per_week": 0.0,
-   "value_ratio": 1.34,
+   "value_ratio": 1.33,
    "why_them": [
     "Rico Dowdle would start 0 of 1 weeks for them",
     "Rashee Rice only starts 0 of 1 weeks on their roster"
@@ -1682,7 +1682,7 @@
     "Rashee Rice would start 1 of 1 weeks for you",
     "Rico Dowdle starts 1 of 1 weeks for you"
    ],
-   "your_gain_per_week": 3.4
+   "your_gain_per_week": 3.3
   },
   {
    "get": [
