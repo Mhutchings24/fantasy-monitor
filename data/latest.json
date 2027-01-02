@@ -1,5 +1,5 @@
 {
- "content_hash": "a41ae2c116b6e00c043f71c244281b79c7eb15e4",
+ "content_hash": "81ea7ec488ffde93e89b22b5c668b0cb76f88810",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -313,15 +313,6 @@
    "team": "ATL"
   },
   {
-   "adds_24h": 0,
-   "name": "Reggie Virgil",
-   "pos": "WR",
-   "proj_4wk": 9.1,
-   "proj_this_week": 9.1,
-   "status": null,
-   "team": "ARI"
-  },
-  {
    "adds_24h": 10542,
    "name": "Brandon Aubrey",
    "pos": "K",
@@ -329,6 +320,15 @@
    "proj_this_week": 9.1,
    "status": null,
    "team": "DAL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Reggie Virgil",
+   "pos": "WR",
+   "proj_4wk": 9.1,
+   "proj_this_week": 9.1,
+   "status": null,
+   "team": "ARI"
   },
   {
    "adds_24h": 18000,
@@ -376,15 +376,6 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 31632,
-   "name": "Justin Tucker",
-   "pos": "K",
-   "proj_4wk": 8.6,
-   "proj_this_week": 8.56,
-   "status": null,
-   "team": "KC"
-  },
-  {
    "adds_24h": 0,
    "name": "Devaughn Vele",
    "pos": "WR",
@@ -392,6 +383,15 @@
    "proj_this_week": 8.56,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 31632,
+   "name": "Justin Tucker",
+   "pos": "K",
+   "proj_4wk": 8.6,
+   "proj_this_week": 8.56,
+   "status": null,
+   "team": "KC"
   },
   {
    "adds_24h": 0,
@@ -467,21 +467,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Romeo Doubs",
-   "pos": "WR",
-   "proj_4wk": 7.9,
-   "proj_this_week": 7.88,
-   "status": null,
-   "team": "NE"
-  },
-  {
-   "adds_24h": 0,
    "name": "Charlie Smyth",
    "pos": "K",
    "proj_4wk": 7.9,
    "proj_this_week": 7.88,
    "status": null,
    "team": "NO"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Romeo Doubs",
+   "pos": "WR",
+   "proj_4wk": 7.9,
+   "proj_this_week": 7.88,
+   "status": null,
+   "team": "NE"
   },
   {
    "adds_24h": 11034,
@@ -655,15 +655,6 @@
    "team": "SF"
   },
   {
-   "adds_24h": 27006,
-   "name": "LV D/ST",
-   "pos": "DEF",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
-   "status": null,
-   "team": "LV"
-  },
-  {
    "adds_24h": 0,
    "name": "Riley Patterson",
    "pos": "K",
@@ -671,6 +662,15 @@
    "proj_this_week": 7.15,
    "status": null,
    "team": "WAS"
+  },
+  {
+   "adds_24h": 27006,
+   "name": "LV D/ST",
+   "pos": "DEF",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.15,
+   "status": null,
+   "team": "LV"
   },
   {
    "adds_24h": 0,
@@ -692,21 +692,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Malachi Fields",
-   "pos": "WR",
-   "proj_4wk": 7.1,
-   "proj_this_week": 7.1,
-   "status": null,
-   "team": "NYG"
-  },
-  {
-   "adds_24h": 0,
    "name": "Tyler Loop",
    "pos": "K",
    "proj_4wk": 7.1,
    "proj_this_week": 7.1,
    "status": null,
    "team": "BAL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "proj_4wk": 7.1,
+   "proj_this_week": 7.1,
+   "status": null,
+   "team": "NYG"
   },
   {
    "adds_24h": 0,
@@ -790,7 +790,7 @@
    "team": null
   }
  ],
- "generated_at": "2027-01-02T03:59:07Z",
+ "generated_at": "2027-01-02T04:04:10Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
@@ -892,14 +892,14 @@
   "source": "matchup week 17",
   "swaps": [
    {
-    "bench": "4983",
+    "bench": "2216",
     "start": "1479",
-    "text": "Start Keenan Allen (WR, SF) (11.5) over DJ Moore (WR, BUF) (0.0)"
+    "text": "Start Keenan Allen (WR, SF) (11.5) over Mike Evans (WR, SF) (0.0)"
    },
    {
-    "bench": "2216",
+    "bench": "4983",
     "start": "7021",
-    "text": "Start Rico Dowdle (RB, PIT) (10.1) over Mike Evans (WR, SF) (0.0)"
+    "text": "Start Rico Dowdle (RB, PIT) (10.1) over DJ Moore (WR, BUF) (0.0)"
    }
   ],
   "week": 17
