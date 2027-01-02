@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2027-01-02T10:41:12Z UTC
+Week 17 · record 3-11 · updated 2027-01-02T10:46:14Z UTC
 
 ## Lineup check
 Current lineup projects **77.8**, best possible **99.5**.
 
 - ⚠️ DJ Moore (WR, BUF) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Keenan Allen (WR, SF) (11.7) over Mike Evans (WR, SF) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (10.1) over DJ Moore (WR, BUF) (0.0)
+- 🔁 Start Keenan Allen (WR, SF) (11.7) over DJ Moore (WR, BUF) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (10.1) over Mike Evans (WR, SF) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
