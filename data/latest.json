@@ -1,5 +1,5 @@
 {
- "content_hash": "96d0ea54fcb59ecb8de8389d06bf3453091ba096",
+ "content_hash": "3f0bfae01d2d64561f1c0a16387ca17600ec42c9",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -305,12 +305,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Kyle Pitts Sr.",
-   "pos": "TE",
+   "name": "Reggie Virgil",
+   "pos": "WR",
    "proj_4wk": 9.1,
    "proj_this_week": 9.1,
    "status": null,
-   "team": "ATL"
+   "team": "ARI"
   },
   {
    "adds_24h": 9191,
@@ -323,12 +323,12 @@
   },
   {
    "adds_24h": 0,
-   "name": "Reggie Virgil",
-   "pos": "WR",
+   "name": "Kyle Pitts Sr.",
+   "pos": "TE",
    "proj_4wk": 9.1,
    "proj_this_week": 9.1,
    "status": null,
-   "team": "ARI"
+   "team": "ATL"
   },
   {
    "adds_24h": 14202,
@@ -619,15 +619,6 @@
    "team": "NE"
   },
   {
-   "adds_24h": 88501,
-   "name": "Savion Williams",
-   "pos": "WR",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.22,
-   "status": null,
-   "team": "GB"
-  },
-  {
    "adds_24h": 0,
    "name": "Mark Andrews",
    "pos": "TE",
@@ -635,6 +626,15 @@
    "proj_this_week": 7.22,
    "status": null,
    "team": "BAL"
+  },
+  {
+   "adds_24h": 88501,
+   "name": "Savion Williams",
+   "pos": "WR",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.22,
+   "status": null,
+   "team": "GB"
   },
   {
    "adds_24h": 0,
@@ -646,15 +646,6 @@
    "team": "LAR"
   },
   {
-   "adds_24h": 21228,
-   "name": "LV D/ST",
-   "pos": "DEF",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
-   "status": null,
-   "team": "LV"
-  },
-  {
    "adds_24h": 0,
    "name": "Ryan Fitzgerald",
    "pos": "K",
@@ -662,6 +653,15 @@
    "proj_this_week": 7.15,
    "status": null,
    "team": "CAR"
+  },
+  {
+   "adds_24h": 21228,
+   "name": "LV D/ST",
+   "pos": "DEF",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.15,
+   "status": null,
+   "team": "LV"
   },
   {
    "adds_24h": 0,
@@ -781,7 +781,7 @@
    "team": null
   }
  ],
- "generated_at": "2027-01-02T11:11:25Z",
+ "generated_at": "2027-01-02T11:16:28Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
