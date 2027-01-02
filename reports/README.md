@@ -4,6 +4,7 @@ Twice-daily in-depth analysis for Conorrhea · No Fun League. Newest first.
 **Latest:** [LATEST.md](LATEST.md)
 
 ## 2026 · Week 17
+- [Sat Jan 2 · AM](2026/week-17/2027-01-02-am.md) — Lineup still unchanged (Evans, Moore Out and starting). Now: Allen for Evans, Dowdle FLEX for Moore, Mason for Jacobs (quad; GB may be eliminated Sun). Add Mumpfield (drop Kiner) over Diggs; stream BUF D/ST, Aubrey. All lock Sun 11 AM MT.
 - [Fri Jan 1 · PM](2026/week-17/2027-01-01-pm.md) — Lineup still unchanged. Now: Allen for Evans, Dowdle FLEX for Moore, Mason for Jacobs (locks Sun 11 AM MT). Add Mumpfield (drop Kiner) over Diggs; stream BUF D/ST and Aubrey. Optional: Winston over Goff.
 - [Fri Jan 1 · Flash 4:05 PM](2026/week-17/2027-01-01-flash-1605.md) — Evans and Moore ruled out, and Jacobs DNP again. Now: Allen for Evans, Diggs to WR for Moore, Dowdle at FLEX, Mason for Jacobs (locks Sun 11 AM MT). Diggs inactive Sat ~1 PM MT → Tyson.
 - [Fri Jan 1 · AM](2026/week-17/2027-01-01-am.md) — Evans still starting: bench him for Keenan Allen now. Jacobs (quad): Fri GB practice decides; DNP/limited → Mason by Sun 11 AM MT. Moore: Doubtful/Out → Tyson. Keep Diggs (final Q; inactives Sat 1 PM MT). SF D/ST gone.

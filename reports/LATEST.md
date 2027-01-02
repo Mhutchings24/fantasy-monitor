@@ -1,115 +1,134 @@
-# Week 17 · Fri Jan 1 PM report
-_Conorrhea · No Fun League · record 3-11 · data as of 5:36 PM MT Jan 1 (fresh monitor run succeeded)_
+# Week 17 · Sat Jan 2 AM report
+_Conorrhea · No Fun League · record 3-11 · data as of 7:36 AM MT Jan 2 (fresh monitor run succeeded)_
 
-> **Your lineup has not changed.** Evans (Out) and Moore (Out) are still starting, and the lineup as set projects **77.6**.
-> There's still **no Week 17 opponent** (`matchup: null`), so this game probably doesn't count (~15%, estimate). Every move below is free, so make them anyway.
+> **Your Sleeper lineup is still unchanged.** Evans (Out) and Moore (Out) are both still starting, and the lineup projects **77.0** against a best of **98.7**, or about **101** with the free adds.
+> There's still **no Week 17 opponent** (`matchup: null`) on Saturday morning. My estimate is now **~10% that a game counts**. Every move below is free, so make them anyway.
 
 ## Bottom line
-- **Now:** bench **Evans** and start **Keenan Allen** at WR. Bench **Moore** and start **Rico Dowdle** at FLEX.
-- **Now:** add **Konata Mumpfield** (LAR), drop Corey Kiner, and start him at WR over **Diggs**. You no longer need to check Washington's inactives on Saturday.
-- **RB: start Jordan Mason over Josh Jacobs** (quad, DNP Thu and Fri, plays Monday night with no pivot left). Only switch back if GB's Saturday report shows Jacobs practicing in full with no designation, and do it before **Sun 11:00 AM MT**.
-- **Streams (free):** add **BUF D/ST** for LAR D/ST (BUF is a 16.5-point favorite at MIA). Add **Brandon Aubrey** for Jake Bates.
-- Optional, low confidence: **Jameis Winston** (NYG at DAL, total 53.5) over Goff. Drop Evans to add him.
+- **Now:** bench **Evans** and start **Keenan Allen** (full practice Friday). Bench **Moore** and start **Rico Dowdle** at FLEX.
+- **Now:** start **Jordan Mason** over **Josh Jacobs**.
+  - Jacobs (quad) missed practice Thursday and Friday, and he plays Monday night after all your pivots lock.
+  - Green Bay is also eliminated if Seattle wins at Carolina on Sunday at 1 PM ET (Seattle is ~64% to win), which makes it even less likely he plays.
+- **Now:** add **Konata Mumpfield** (LAR), drop Kiner, and start him at WR over **Diggs**. Then you don't need to check Saturday's inactives.
+- **If you skip Mumpfield:** keep Diggs, who is Questionable after a limited Thursday practice (~80% to play).
+  - Check Washington's inactives around **1:00 PM MT today**. His game locks at **2:30 PM MT**.
+  - If he's inactive, start **Tyson**.
+- **Free streams:** add **BUF D/ST** for LAR D/ST and **Brandon Aubrey** for Jake Bates. All of these kick off **Sun 11:00 AM MT**.
 
 ## Recommended lineup
-| Slot | Player | Game (ET) | Proj | Plays? | Confidence | Why |
+| Slot | Player | Game (ET) | Proj | Plays? (est.) | Confidence | Why |
 |---|---|---|---|---|---|---|
-| QB | Jared Goff | DET @ CHI, Sun 4:25 PM | 16.1 | ~99% | Medium | Good script as a 5.5-point dog, with a 49.5 total. Winston is a close alternative. |
-| RB | Jordan Mason | MIN @ NYJ, Sun 1:00 PM | 9.1 | ~98% | Medium | Healthy (not on MIN's final report). Shares carries with Jones, but he'll play. |
-| RB | Quinshon Judkins | IND @ CLE, Sun 1:00 PM | 10.5 | ~95% | Medium | Led CLE in carries in his return (9-36). CLE is a 4.5-point home favorite. |
-| WR | Keenan Allen | PHI @ SF, Sun 4:25 PM | 11.5 | ~98% | High | Evans and Samuel are both out. PHI gives up the 2nd-most PPR points to WRs. |
-| WR | Konata Mumpfield *(add)* | LAR @ TB, Sun 1:00 PM | 11.6 | ~98% | Medium | 5+ catches in 3 straight games, and Adams is out. |
-| TE | George Kittle | PHI @ SF, Sun 4:25 PM | 13.0 | ~98% | High | No injury tag. SF is a 16.5-point favorite. |
-| FLEX | Rico Dowdle | PIT @ TEN, Sun 1:00 PM | 10.1 | ~97% | Medium | Rookie QB Drew Allar's first start should tilt PIT to the run. |
-| K | Brandon Aubrey *(add)* | NYG @ DAL, Sun 1:00 PM | 9.1 | ~99% | Medium | Highest game total of the week (53.5), at home. |
-| DEF | BUF D/ST *(add)* | BUF @ MIA, Sun 1:00 PM | 9.4 | ~99% | Medium | 16.5-point road favorite. |
+| QB | Jared Goff | DET @ CHI, Sun 4:25 PM | 15.6 | ~99% | Medium | Division title game. DET is a 4.5-point dog with a 49.5 total, so passing volume should be there. |
+| RB | Jordan Mason *(in for Jacobs)* | MIN @ NYJ, Sun 1:00 PM | 9.1 | ~98% | High (vs Jacobs) | No injury tag. He's had double-digit carries in 6 of his last 7 games. MIN is about a 2-to-1 favorite. |
+| RB | Quinshon Judkins | IND @ CLE, Sun 1:00 PM | 10.5 | ~95% | Medium | He led CLE in carries in his return (9-36). Sampson still takes passing work, so his floor is low. |
+| WR | Keenan Allen *(in for Evans)* | PHI @ SF, Sun 4:25 PM | 11.6 | ~98% | High | SF's top healthy WR, with Evans, Samuel and McCaffrey all out. Full practice Friday. |
+| WR | Konata Mumpfield *(add)* | LAR @ TB, Sun 1:00 PM | 11.7 | ~98% | Medium | LAR's top receiving option with Adams out. 5+ catches in 3 straight games. |
+| TE | George Kittle | PHI @ SF, Sun 4:25 PM | 13.1 | ~98% | High | No injury tag. He absorbs targets with SF's top three weapons out. |
+| FLEX | Rico Dowdle *(in for Moore)* | PIT @ TEN, Sun 1:00 PM | 10.1 | ~97% | Low | He trailed Warren in touches 14–8 in Week 16. Rookie QB Allar's first start should favor the run. Tyson is a near coin flip. |
+| K | Brandon Aubrey *(add)* | NYG @ DAL, Sun 1:00 PM | 9.1 | ~99% | Medium | At home in the week's highest-total game (53.5). |
+| DEF | BUF D/ST *(add)* | BUF @ MIA, Sun 1:00 PM | 9.4 | ~99% | Medium | BUF is a 16.5-point road favorite. |
 
-**Bench:** Diggs, Tyson, Jacobs, Evans (Out), Moore (Out). **Projection:** about 101 (estimate, using Sleeper's numbers for the adds).
-If you skip the adds, keep Diggs at WR and check Saturday's inactives (~1:00 PM MT). If he's out, start Tyson.
+**Bench:** Diggs, Tyson, Jacobs, Evans (Out), Moore (Out).
+**If you make no adds:** WR Allen + Diggs, FLEX Dowdle, keep Bates and LAR D/ST. That lineup projects about **96**.
 
 ## This week's matchup
-There's no opponent listed for Week 17 in the data (`matchup: null`). Your season record is 3-11, 10th of 10, and last week you lost 50.0–84.4 to Bradsbaconisundercooked.
-Win chance: n/a. If a consolation game does appear, the lineup above is already the highest-projected one, with no injury risk left after Sunday morning.
+There's still no opponent for Week 17 (`overview.matchup` is null, and `playoff` is empty). You're 3-11 and 10th of 10. Last week you lost 50.0–84.4 to Bradsbaconisundercooked.
+- **Win chance:** not applicable.
+- It's Saturday morning with no pairing, so this week almost certainly doesn't count. Check **League → Playoffs** in Sleeper to be sure.
+- If a consolation game does appear, the lineup above is already the highest-projected one with no injury risk after Sunday morning.
 
 ## Key decisions
-### RB2: Josh Jacobs or Jordan Mason
-- **News:** Jacobs (quad) didn't practice Thursday or Friday (Jan 1). LaFleur said the missed practices raise "a little bit of a level of concern." He likely needs to practice Saturday to play. GB's game designations come after Saturday's practice; one report says Sunday (Jan 3).
-- **Chance he plays:** ~35% (estimate, from two straight DNPs and the coach's concern). Even if he plays, he may be limited.
-- **Timing:** GB vs HOU is **Mon 8:15 PM ET**. All your RB pivots lock **Sun 1:00 PM ET (11:00 AM MT)**. If you start Jacobs and he's ruled out late, you'd get 0.
-- **Expected points:** Jacobs ~0.35 × 13 ≈ 4.5. Mason ≈ 8–9, as he shares work with Aaron Jones in a low-total game (37.5) where MIN is a 4.5-point favorite.
-- **Call:** start **Mason** (High confidence). Switch back only if Jacobs practices in full on Saturday and has no designation. A limited practice with a Questionable tag still favors Mason.
+### RB: Jacobs or Mason (locks Sun 11:00 AM MT)
+- **News:**
+  - Jacobs (quad) didn't practice Thursday or Friday.
+  - LaFleur said missing Friday "does give you a little bit of a level of concern" (Jan 1).
+  - A PT analyst who reviewed the practice film said the quad "might wind up keeping him out" (PFN, Jan 1).
+  - GB's Saturday practice report is the next update.
+- **Stakes for Green Bay:** GB must win out and needs Seattle to lose both remaining games (SI). Seattle is at Carolina **Sun 1:00 PM ET** and is ~64% to win (Kalshi).
+  - A Seattle win eliminates GB before Monday night, which raises the chance they rest a hurt Jacobs.
+  - That result comes in after your RB pivots have already locked.
+- **Chance he plays:** ~30% (estimate: two DNPs, the coach's concern, and elimination risk).
+- **Expected points:** Jacobs ≈ 0.30 × 12.8 ≈ 3.8. Mason ≈ 9.1.
+- **Backups if Jacobs sits:** Chris Brooks, Lloyd and Kaleb Johnson would split the work, so there's no clean handcuff.
+- **Call:** start **Mason** (High confidence).
+- **What would flip it:** only a **full** Saturday practice plus no designation. Even then it's close, because of the elimination risk, so lean Mason either way.
 
-### WR2: Diggs, Mumpfield or Tyson
-- **Diggs:** Questionable (illness). He missed Tuesday and Wednesday, then practiced limited on Thursday. Players usually play through illness: ~80% (estimate). Washington is projected for only about 14 points at JAX, and Antonio Williams has had the bigger target share over the last 4 weeks (25% vs 19%). He locks **Sat 2:30 PM MT**.
-- **Mumpfield:** he's the Rams' top receiving option right now, with 6-73-1 in Week 16 and 5+ catches in 3 straight games. Adams is ruled out. Projected 11.6 by Sleeper and 11.3 by ESPN (WR35).
-- **Tyson:** no injury tag. NO is projected for about 26 points at ATL. Projected 8.7–9.8 (ESPN WR45).
-- **Call:** add **Mumpfield** (drop Kiner) and start him (Medium confidence). He has the best projection of the three, and it removes the Saturday inactives risk. Tyson stays as the fallback.
+### WR2: Mumpfield, Diggs or Tyson
+- **Diggs:** Questionable (illness). He went DNP, DNP, then limited Thursday, and reportedly "looked better" (SI, Jan 2).
+  - WR depth is thin: Burks is out, and McLaurin and Aiyuk are unavailable.
+  - Antonio Williams has competed with him for targets.
+  - ~80% to play (estimate). Floor ~4, median ~10, ceiling ~20.
+- **Mumpfield:** his 11.7 projection beats Diggs's 9.8, he has no injury risk, and it's a free add.
+- **Tyson:** 10 targets (6-86) last week and 44 targets in 7 games since becoming a starter. NO is a 2.5-point favorite at ATL. Floor ~5, ceiling ~18.
+- **Call:** add and start **Mumpfield** (Medium confidence). Without the add, keep Diggs and check inactives **today at ~1:00 PM MT**. If he's inactive, start Tyson.
 
 ### FLEX: Dowdle or Tyson
-- Dowdle projects 10.1 (ESPN 9.6, "good" matchup at TEN). PIT starts rookie QB Drew Allar, with Rudolph out, so expect a run-leaning plan in a 38.5-total game. Tyson projects 8.7.
-- **Call:** **Dowdle** (Medium confidence). Switch to Tyson only if Dowdle shows up on PIT's inactives Sunday morning, which is unlikely: he isn't on the Friday report.
-
-### QB: Goff or Winston (optional)
-- Winston is confirmed as the Giants' starter (Dec 29). He projects 18.5 on Sleeper and 16.8 on ESPN (QB13, "great" DFS matchup) in a 53.5-total game at DAL. Goff projects 16.1 / 15.8 at CHI, in a 49.5-total game, as a 5.5-point dog.
-- The edge is small (1–2 points), and Winston is volatile. **Call:** optional, **Low** confidence. If you do it, drop Evans, not Tyson.
+- **Dowdle:** 8 touches to Warren's 14 in Week 16, for 31 scrimmage yards. numberFire projects only 5.0, Sleeper 10.1.
+- **Tyson:** Sleeper projects 8.7, but his usage is rising.
+- **Call:** **Dowdle** (Low confidence). Sleeper's number is the tiebreaker. If you'd rather chase ceiling, Tyson is a reasonable swap. Both kick off Sun 1:00 PM ET.
 
 ## Injury watch
 | Player | Status | Latest news (date) | Chance to play | Next update |
 |---|---|---|---|---|
-| Mike Evans (SF) | Out | Ruled out (Achilles), along with Samuel and McCaffrey (Jan 1) | 0% | None. Bench or drop him. |
-| DJ Moore (BUF) | Out | Joe Brady ruled him out (knee hyperextension) (Jan 1) | 0% | None. Bench him. |
-| Josh Jacobs (GB) | Questionable | DNP Thursday and Friday (quad). LaFleur is concerned (Jan 1) | ~35% | GB's report after Saturday practice |
-| Stefon Diggs (WAS) | Questionable | Illness: DNP, DNP, then limited Thursday (Dec 31) | ~80% | Inactives, Sat ~1:00 PM MT |
-| Davante Adams (LAR) | IR | Rams ruled him out for Week 17 (hamstring) (Jan 1) | 0% | Season over |
-| Jake Bates (DET) | No tag | Listed for personal reasons, full practice Friday (Jan 1) | ~97% | None needed |
+| Mike Evans (SF) | Out | Ruled out, Achilles (Jan 1) | 0% | None. Bench or drop him. |
+| DJ Moore (BUF) | Out | Brady ruled him out, knee (Jan 1) | 0% | None. Bench him. |
+| Josh Jacobs (GB) | Questionable | DNP Thu and Fri (quad). LaFleur concerned (Jan 1) | ~30% | GB's Saturday report, then SEA @ CAR Sunday |
+| Stefon Diggs (WAS) | Questionable | Illness. Limited Thursday, "looked better" (Jan 2) | ~80% | Inactives **today ~1:00 PM MT** |
+| Davante Adams (LAR) | IR | Out for Week 17, hamstring (Dec 30) | 0% | Season over |
+| Keenan Allen (SF) | Healthy | Full practice Friday, rest day earlier (Jan 1) | ~98% | None needed |
 
 ## Waivers & FAAB
-FAAB left: $78. The season ends this week, so FAAB has no future value. Bid **$1–5** on any player still on waivers; if he's a free agent, just add him.
+FAAB left: $78, with no future value. If a player is on waivers, bid $1–5. If he's a free agent, just add him.
 
 | Add | Drop | Bid | Why |
 |---|---|---|---|
-| Konata Mumpfield (WR, LAR) | Corey Kiner | $1–5 | Rams' top receiving option with Adams out. Starts over Diggs. |
-| BUF D/ST | LAR D/ST | $1 | 16.5-point favorite at MIA, vs LAR as only a 3.5-point favorite at TB |
-| Brandon Aubrey (K, DAL) | Jake Bates | $1 | 53.5-total home game, +1.9 projected |
-| Jameis Winston (QB, NYG) *(optional)* | Mike Evans | $1 | +1–2 over Goff. Volatile. |
+| Konata Mumpfield (WR, LAR) | Corey Kiner | $1–5 | LAR's top receiving option with Adams out. Starts over Diggs. |
+| BUF D/ST | LAR D/ST | $1 | 16.5-point favorite at MIA (+1.4 projected). |
+| Brandon Aubrey (K, DAL) | Jake Bates | $1 | 53.5-total home game (+2.0 projected). |
+| Jameis Winston (QB, NYG) *(optional)* | Mike Evans | $1 | +2.9 projected over Goff in a shootout spot. Volatile, Low confidence. |
 
-Passed on: **Antonio Williams** (WAS) has a good target share but a weak offense in the same early game as Diggs. **Jakobi Meyers** (JAX) and **Denzel Boston** (CLE) project close to Tyson, so they aren't worth a roster spot.
+**Passed on:**
+- Antonio Williams: Diggs's teammate, in a weak offense.
+- Meyers and Boston: they project about the same as Tyson.
+- Tracy: split backfield.
+- SF D/ST: no longer among the top free agents.
 
 ## Trades
-Skip. It's the final week, the engine's ideas (Burden for Diggs + Mason, and QB swaps for Goff) add 3–4 projected points at most, and there's no opponent to beat.
+Skip. It's the final week and no opponent is listed. The engine's ideas, like Pickens for Allen + Judkins or Caleb Williams for Goff, add at most ~4 points for one week.
 
 ## Kicker & defense
-Stream **BUF D/ST** (at MIA, -16.5) over LAR D/ST, and **Aubrey** (vs NYG, total 53.5) over Bates. Both are 1:00 PM ET kickoffs.
+Stream **BUF D/ST** over LAR D/ST, and **Aubrey** over Bates. Both play Sun 1:00 PM ET.
 
 ## Looking ahead
-The projection window is Week 17 only, so this is the last fantasy week. Nothing to stash. Evans, Moore, Kiner and Bates can all be dropped for this week's adds at no cost.
+This is the last fantasy week, so there's nothing to stash. Evans, Moore, Kiner and Bates can all be dropped for free.
 
 ## Changes since last report
-Compared with the 4:05 PM flash:
-- **The lineup is still unchanged.** Evans and Moore (both Out) are still starting.
-- **New: add Mumpfield** and start him over Diggs. His projection (11.6) beats Diggs's (9.8), and it removes the Saturday inactives check. If you skip the add, the flash plan (Diggs at WR, Tyson if he's inactive) still holds.
-- **New: stream BUF D/ST and Aubrey.** Both add projected points and cost nothing this late.
-- **Jacobs:** no change (DNP Friday confirmed). Still start Mason. GB's final designation comes after Saturday practice.
-- **New context:** PIT's Drew Allar makes his first start (Rudolph is out). SF is a 16.5-point favorite over an Eagles team missing DeVonta Smith and 4 others. Winston is confirmed as the NYG starter.
+Compared with the Fri Jan 1 PM report:
+- **The lineup is still unchanged:** 77.0 as set, compared with 77.6 Friday night. Evans and Moore are still in starting slots.
+- **Jacobs:** chance to play is down from ~35% to ~30%. This report adds the elimination angle: Seattle at Carolina, Sunday 1 PM ET. The call is still Mason.
+- **Diggs:** new Jan 2 note that he "looked better" at Thursday's practice. Chance to play unchanged at ~80%. His inactives come today, around 1:00 PM MT.
+- **Bracket:** still no pairing on Saturday, so the odds a game counts are down from ~15% to ~10%.
+- **Lines:** DET is now +4.5 at CHI, down from +5.5.
 
 ## Sources
-- [Yahoo Sports: Concern growing over Josh Jacobs' availability for MNF vs. Texans (Jan 1)](https://sports.yahoo.com/nfl/articles/concern-growing-over-josh-jacobs-174910013.html)
-- [El-Balad: Packers injury report, Jacobs DNP Friday, designations Jan 3 (Jan 1)](https://www.el-balad.com/17082260)
-- [Commanders.com: Commanders vs. Jaguars Week 17 injury report](https://commanders.com/news/commanders-vs-jaguars-week-17-injury-report)
-- [Draft Sharks: Stefon Diggs questionable for Week 17 (Jan 1)](https://www.draftsharks.com/fantasy-football-news/85314/stefon-diggs-questionable-for-week-17)
-- [TeamRankings: Washington at Jacksonville injury report and kickoff](https://www.teamrankings.com/nfl/matchup/commanders-jaguars-week-17-2026/injuries)
-- [49ers Webzone: 49ers vs. Eagles final injury report (Jan 1)](https://www.49erswebzone.com/articles/206727-49ers-eagles-injury-report-mccaffrey/)
-- [Draft Sharks: Keenan Allen needs Deebo Samuel to stay out (Dec 28)](https://www.draftsharks.com/fantasy-football-news/85259/keenan-allen-needs-deebo-samuel-to-stay-out)
-- [Bleeding Green Nation: Eagles–49ers final injury report, DeVonta Smith among 5 out](https://www.bleedinggreennation.com/philadelphia-eagles-injuries/195957/eagles-49ers-final-injury-report-devonta-smith-among-5-ruled-out-jalen-carter-doubtful)
-- [NBC Sports: Joe Brady rules out DJ Moore for Week 17 (Jan 1)](https://www.nbcsports.com/fantasy/football/player-news/2027-01-01/joe-brady-rules-out-dj-moore-knee-for-week-17)
-- [Vikings.com: Final Vikings at Jets injury report, Week 17 (Jan 1)](https://www.vikings.com/news/jets-injury-report-week-17-2026-nfl-season)
-- [Steelers Depot: Steelers Week 17 Friday injury report, Allar to start (Jan 1)](https://steelersdepot.com/2027/01/steelers-week-17-friday-injury-report-two-players-questionable-one-ruled-out/)
+- [Packers.com: Packers-Texans injury report (Jan 1)](https://www.packers.com/news/packers-texans-injury-report-jan-1-2027): Jacobs DNP Thursday and Friday
+- [Yahoo Sports: Packers-Texans Friday injury report (Jan 1)](https://sports.yahoo.com/nfl/articles/packers-texans-friday-injury-report-215001888.html): LaFleur's "concern," and the backups
+- [NBC Sports: LaFleur "concern" about Jacobs for MNF (Jan 1)](https://www.nbcsports.com/fantasy/football/player-news/2027-01-01/lafleur-concern-about-jacobs-status-for-mnf)
+- [Pro Football Network: Sports doctor on Jacobs' quad (Jan 1)](https://www.profootballnetwork.com/sports-doctor-josh-jacobs-injury-packers-texans-week-17/)
+- [SI: Packers' one path to the playoffs](https://www.si.com/nfl/packers/onsi/packers-have-exactly-one-impossible-path-to-playoffs-after-christmas-disasters): need Seattle to lose twice
+- [Squawka: Seahawks vs. Panthers Week 17](https://www.squawka.com/us/nfl/nfl-news/seahawks-vs-panthers-prediction-picks-week-17/): Sunday 1 PM ET, SEA ~64%
+- [SI Betting: Is Stefon Diggs playing today? (Jan 2)](https://www.si.com/betting/stefon-diggs-injury-update-betting-impact-for-commanders-vs-jaguars-in-nfl-week-17-2027)
+- [SI: Commanders-Jaguars final injury report (Jan 1)](https://www.si.com/nfl/commanders/onsi/commanders-jaguars-final-injury-report-week-17): Diggs limited and Questionable, Burks out
+- [Yahoo Sports: Jaguars-Commanders injury news (Dec 31)](https://sports.yahoo.com/nfl/articles/jaguars-commanders-injury-news-six-222539697.html)
+- [49ers Webzone: 49ers vs. Eagles final injury report (Jan 1)](https://www.49erswebzone.com/articles/206727-49ers-eagles-injury-report-mccaffrey/): Evans, Samuel and McCaffrey out, Allen full
+- [NBC Sports: Joe Brady rules out DJ Moore (Jan 1)](https://www.nbcsports.com/fantasy/football/player-news/2027-01-01/joe-brady-rules-out-dj-moore-knee-for-week-17)
+- [SI: Rams injury report, Adams out Week 17 (Dec 30)](https://www.si.com/nfl/rams/onsi/rams-injury-report-davante-adams-out-week-17-buccaneers)
+- [FantasyFootballers: Jordan Mason, 65 scrimmage yards (Dec 27)](https://www.thefantasyfootballers.com/news/655378/jordan-mason-generates-65-scrimmage-yards-in-loss/)
+- [Squawka: Vikings vs. Jets Week 17](https://www.squawka.com/us/nfl/nfl-news/vikings-vs-jets-prediction-picks-week-17/): Sunday 1 PM ET, MIN ~66%
 - [FantasyFootballers: Judkins logs 10 touches in return (Dec 27)](https://www.thefantasyfootballers.com/news/655535/quinshon-judkins-logs-10-touches-in-return/)
-- [DetroitLions.com: Lions at Bears injury report, Jan 1](https://www.detroitlions.com/news/lions-at-bears-injury-report-jan-1-gibbs-branch-miller)
-- [BVM Sports: Rams rookie Konata Mumpfield steps up (Jan 1)](https://bvmsports.com/2027/01/01/rams-rookie-konata-mumpfield-steps-up-amid-receiver-injuries/)
-- [NBC Sports: Rams rule out Davante Adams for Week 17 (Jan 1)](https://www.nbcsports.com/fantasy/football/player-news/2027-01-01/rams-rule-out-davante-adams-hamstring-in-week-17)
-- [NBC Sports: Jameis Winston to start for Giants in Week 17 (Dec 29)](https://www.nbcsports.com/fantasy/football/player-news/2026-12-29/jameis-winston-to-start-for-giants-in-week-17)
-- [ESPN: Fantasy playbook, Week 17 projected scores and lineup locks](https://espn.com/fantasy/football/story/_/id/50902429/fantasy-playbook-projections-lineup-locks-week-17-shadow)
-- [Fox Sports: 2026 NFL odds Week 17, lines and spreads (Dec 30)](https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-17-lines-spreads-results-all-16-games)
-- [Where's the Game Tonight: NFL Week 17 TV schedule and kickoff times](https://wheresthegametonight.com/nfl/week-17)
-- Monitor data: `data/latest.json` (generated 2027-01-02T00:36:48Z)
+- [FantasyFootballers: Dowdle, nowhere to go vs. Carolina (Dec 27)](https://www.thefantasyfootballers.com/news/655527/rico-dowdle-nowhere-to-go-against-carolina/)
+- [FanDuel Research: Dowdle Week 17 vs. Titans](https://fanduel.com/research/rico-dowdle-nfl-fantasy-week-17-vs-titans-2026)
+- [FantasyFootballers: Tyson leading receiver in Week 16 win (Dec 28)](https://www.thefantasyfootballers.com/news/655586/jordyn-tyson-leading-receiver-in-week-16-win/)
+- [Sharp Football: Saints-Falcons Week 17 worksheet](https://www.sharpfootballanalysis.com/fantasy/saints-falcons-week-17-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/): NO −2.5
+- [SI Betting: Lions vs. Bears Week 17 odds](https://www.si.com/betting/lions-vs-bears-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026): DET +4.5, total 49.5, 4:25 PM ET
+- Monitor data: `data/latest.json` (generated 2027-01-02T14:36:48Z). Previous report: `2026/week-17/2027-01-01-pm.md`
