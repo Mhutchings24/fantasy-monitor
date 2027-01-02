@@ -1,5 +1,5 @@
 {
- "content_hash": "75b5f859101665090579722b8eacf1b2812d620a",
+ "content_hash": "06d59634e6765487a0d7c4482b720abf5eb0b21c",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -313,15 +313,6 @@
    "team": "ARI"
   },
   {
-   "adds_24h": 9198,
-   "name": "Brandon Aubrey",
-   "pos": "K",
-   "proj_4wk": 9.1,
-   "proj_this_week": 9.1,
-   "status": null,
-   "team": "DAL"
-  },
-  {
    "adds_24h": 0,
    "name": "Kyle Pitts Sr.",
    "pos": "TE",
@@ -329,6 +320,15 @@
    "proj_this_week": 9.1,
    "status": null,
    "team": "ATL"
+  },
+  {
+   "adds_24h": 9198,
+   "name": "Brandon Aubrey",
+   "pos": "K",
+   "proj_4wk": 9.1,
+   "proj_this_week": 9.1,
+   "status": null,
+   "team": "DAL"
   },
   {
    "adds_24h": 14220,
@@ -619,15 +619,6 @@
    "team": "NE"
   },
   {
-   "adds_24h": 88564,
-   "name": "Savion Williams",
-   "pos": "WR",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.22,
-   "status": null,
-   "team": "GB"
-  },
-  {
    "adds_24h": 0,
    "name": "Mark Andrews",
    "pos": "TE",
@@ -635,6 +626,15 @@
    "proj_this_week": 7.22,
    "status": null,
    "team": "BAL"
+  },
+  {
+   "adds_24h": 88564,
+   "name": "Savion Williams",
+   "pos": "WR",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.22,
+   "status": null,
+   "team": "GB"
   },
   {
    "adds_24h": 0,
@@ -656,21 +656,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Riley Patterson",
-   "pos": "K",
-   "proj_4wk": 7.2,
-   "proj_this_week": 7.15,
-   "status": null,
-   "team": "WAS"
-  },
-  {
-   "adds_24h": 0,
    "name": "Ryan Fitzgerald",
    "pos": "K",
    "proj_4wk": 7.2,
    "proj_this_week": 7.15,
    "status": null,
    "team": "CAR"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Riley Patterson",
+   "pos": "K",
+   "proj_4wk": 7.2,
+   "proj_this_week": 7.15,
+   "status": null,
+   "team": "WAS"
   },
   {
    "adds_24h": 0,
@@ -781,7 +781,7 @@
    "team": null
   }
  ],
- "generated_at": "2027-01-02T11:21:30Z",
+ "generated_at": "2027-01-02T11:26:33Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
