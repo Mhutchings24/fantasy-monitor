@@ -1,5 +1,5 @@
 {
- "content_hash": "a3d868770763d688d25b60878d2424b1be946d19",
+ "content_hash": "73bf626b8291f9bfbf9056d41ff04b39c6c0d438",
  "faab": {
   "budget": 100,
   "remaining": 78,
@@ -304,15 +304,6 @@
    "team": "LV"
   },
   {
-   "adds_24h": 0,
-   "name": "Kyle Pitts Sr.",
-   "pos": "TE",
-   "proj_4wk": 9.1,
-   "proj_this_week": 9.1,
-   "status": null,
-   "team": "ATL"
-  },
-  {
    "adds_24h": 9632,
    "name": "Brandon Aubrey",
    "pos": "K",
@@ -320,6 +311,15 @@
    "proj_this_week": 9.1,
    "status": null,
    "team": "DAL"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Kyle Pitts Sr.",
+   "pos": "TE",
+   "proj_4wk": 9.1,
+   "proj_this_week": 9.1,
+   "status": null,
+   "team": "ATL"
   },
   {
    "adds_24h": 0,
@@ -376,15 +376,6 @@
    "team": "NYJ"
   },
   {
-   "adds_24h": 0,
-   "name": "Devaughn Vele",
-   "pos": "WR",
-   "proj_4wk": 8.6,
-   "proj_this_week": 8.56,
-   "status": null,
-   "team": "NO"
-  },
-  {
    "adds_24h": 26784,
    "name": "Justin Tucker",
    "pos": "K",
@@ -392,6 +383,15 @@
    "proj_this_week": 8.56,
    "status": null,
    "team": "KC"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Devaughn Vele",
+   "pos": "WR",
+   "proj_4wk": 8.6,
+   "proj_this_week": 8.56,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -521,21 +521,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "proj_4wk": 7.7,
-   "proj_this_week": 7.74,
-   "status": null,
-   "team": "NO"
-  },
-  {
-   "adds_24h": 0,
    "name": "Eddy Pineiro",
    "pos": "K",
    "proj_4wk": 7.7,
    "proj_this_week": 7.74,
    "status": null,
    "team": "SF"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Juwan Johnson",
+   "pos": "TE",
+   "proj_4wk": 7.7,
+   "proj_this_week": 7.74,
+   "status": null,
+   "team": "NO"
   },
   {
    "adds_24h": 0,
@@ -683,21 +683,21 @@
   },
   {
    "adds_24h": 0,
-   "name": "Tyler Loop",
-   "pos": "K",
-   "proj_4wk": 7.1,
-   "proj_this_week": 7.1,
-   "status": null,
-   "team": "BAL"
-  },
-  {
-   "adds_24h": 0,
    "name": "Malachi Fields",
    "pos": "WR",
    "proj_4wk": 7.1,
    "proj_this_week": 7.1,
    "status": null,
    "team": "NYG"
+  },
+  {
+   "adds_24h": 0,
+   "name": "Tyler Loop",
+   "pos": "K",
+   "proj_4wk": 7.1,
+   "proj_this_week": 7.1,
+   "status": null,
+   "team": "BAL"
   },
   {
    "adds_24h": 0,
@@ -799,7 +799,7 @@
    "team": null
   }
  ],
- "generated_at": "2027-01-02T17:33:22Z",
+ "generated_at": "2027-01-02T17:38:24Z",
  "league": {
   "id": "1389724872015347712",
   "name": "No fun league",
