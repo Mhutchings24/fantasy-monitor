@@ -1,12 +1,12 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2027-01-02T04:04:10Z UTC
+Week 17 · record 3-11 · updated 2027-01-02T10:36:09Z UTC
 
 ## Lineup check
-Current lineup projects **77.6**, best possible **99.1**.
+Current lineup projects **77.8**, best possible **99.5**.
 
 - ⚠️ DJ Moore (WR, BUF) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Keenan Allen (WR, SF) (11.5) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Keenan Allen (WR, SF) (11.7) over Mike Evans (WR, SF) (0.0)
 - 🔁 Start Rico Dowdle (RB, PIT) (10.1) over DJ Moore (WR, BUF) (0.0)
 
 ## Waiver targets
@@ -16,17 +16,17 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Jameis Winston | QB | NYG | Corey Kiner | +2.4 | +2.4 | 15,341 |
-| Konata Mumpfield | WR | LAR | Corey Kiner | +1.8 | +1.8 | 78,210 |
+| Jameis Winston | QB | NYG | Corey Kiner | +2.4 | +2.4 | 13,832 |
+| Konata Mumpfield | WR | LAR | Corey Kiner | +1.8 | +1.8 | 74,763 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +1.4 | +1.4 | 0 |
-| Antonio Williams | WR | WAS | Corey Kiner | +1.4 | +1.4 | 14,419 |
+| Antonio Williams | WR | WAS | Corey Kiner | +1.4 | +1.4 | 14,155 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.4 | +1.4 | 0 |
-| Jakobi Meyers | WR | JAX | Corey Kiner | +1.3 | +1.3 | 12,480 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.8 | +0.8 | 24,344 |
+| Jakobi Meyers | WR | JAX | Corey Kiner | +1.3 | +1.3 | 13,254 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.8 | +0.8 | 24,656 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.8 | 0 |
-| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.7 | +0.7 | 18,620 |
+| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.7 | +0.7 | 16,408 |
 | Tre Tucker | WR | LV | Corey Kiner | +0.6 | +0.6 | 0 |
-| Ryan Flournoy | WR | DAL | Corey Kiner | +0.2 | +0.2 | 211,448 |
+| Ryan Flournoy | WR | DAL | Corey Kiner | +0.2 | +0.2 | 228,328 |
 
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+1.4 pts this week)
 
@@ -36,27 +36,27 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 | # | Team | W-L | PF | PA | Power | Proj/wk | Playoffs |
 |---|---|---|---|---|---|---|---|
 | 1 | Gibbs me Nabers 😵‍💫 | 9-5 | 1899.0 | 1736.3 | 3 | 128.9 | — |
-| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 129.8 | — |
+| 2 | Atticus Dean | 9-5 | 1870.6 | 1769.4 | 2 | 129.9 | — |
 | 3 | Monangynecologist | 9-5 | 1676.0 | 1541.8 | 7 | 117.2 | — |
 | 4 | Bradsgay | 8-6 | 1869.9 | 1791.6 | 5 | 126.0 | — |
 | 5 | I’m stuck Step Burrow | 8-6 | 1664.6 | 1683.4 | 1 | 138.0 | — |
-| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 4 | 128.1 | — |
-| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 9 | 110.8 | — |
+| 6 | Glizzy Globbler  | 7-7 | 1851.5 | 1777.6 | 4 | 128.2 | — |
+| 7 | Never Going Go Scottsdale | 7-7 | 1676.0 | 1676.0 | 9 | 110.9 | — |
 | 8 | Bradsbaconisundercooked | 6-8 | 1605.2 | 1787.9 | 8 | 113.5 | — |
 | 9 | DeshaunDontTouchdownThere | 4-10 | 1663.3 | 1694.7 | 6 | 125.1 | — |
-| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 99.1 | — |
+| 10 | **Conorrhea ** | 3-11 | 1485.6 | 1802.9 | 10 | 99.5 | — |
 
 ## Trade ideas
 Gains are projected starting points per week, rest of season (playoff weeks weighted 1.25x).
 
+- **Likely** · Give Keenan Allen + Quinshon Judkins, get George Pickens from Never Going Go Scottsdale: +4.2 pts/week for you, +0.5 for them.
 - **Likely** · Give Stefon Diggs + Jordan Mason, get Luther Burden III from Never Going Go Scottsdale: +4.1 pts/week for you, +0.5 for them.
-- **Likely** · Give Rico Dowdle + Jordyn Tyson, get Luther Burden III from Never Going Go Scottsdale: +3.9 pts/week for you, +0.3 for them.
 - **Possible** · Give Jared Goff, get Caleb Williams from Gibbs me Nabers 😵‍💫: +4.2 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff + Jordan Mason, get Caleb Williams from Gibbs me Nabers 😵‍💫: +4.2 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff, get Patrick Mahomes from Bradsgay: +3.6 pts/week for you, +0.0 for them.
 - **Possible** · Give Jared Goff + Jordan Mason, get Patrick Mahomes from Bradsgay: +3.6 pts/week for you, +0.0 for them.
 - **Possible** · Give Rico Dowdle, get Rashee Rice from I’m stuck Step Burrow: +3.4 pts/week for you, +0.0 for them.
-- **Possible** · Give Rico Dowdle, get Pat Bryant from DeshaunDontTouchdownThere: +3.3 pts/week for you, +0.0 for them.
+- **Possible** · Give Rico Dowdle, get Pat Bryant from DeshaunDontTouchdownThere: +3.2 pts/week for you, +0.0 for them.
 
 ## Roster
 | Player | Pos | Team | Spot | Status | Wk 17 |
@@ -66,13 +66,13 @@ Gains are projected starting points per week, rest of season (playoff weeks weig
 | Jared Goff | QB | DET | starter |  | 16.1 |
 | Josh Jacobs | RB | GB | starter | Questionable | 12.8 |
 | Quinshon Judkins | RB | CLE | starter |  | 10.5 |
-| George Kittle | TE | SF | starter |  | 13.0 |
+| George Kittle | TE | SF | starter |  | 13.2 |
 | Stefon Diggs | WR | WAS | starter | Questionable | 9.8 |
 | Mike Evans | WR | SF | starter | Out | 0.0 |
 | DJ Moore | WR | BUF | starter | Out | 0.0 |
 | Rico Dowdle | RB | PIT | bench |  | 10.1 |
 | Jordan Mason | RB | MIN | bench |  | 9.1 |
 | Corey Kiner | RB | NE | bench |  | 1.9 |
-| Keenan Allen | WR | SF | bench |  | 11.5 |
+| Keenan Allen | WR | SF | bench |  | 11.7 |
 | Jordyn Tyson | WR | NO | bench |  | 8.7 |
 | Davante Adams | WR | LAR | reserve | IR | 0.0 |
