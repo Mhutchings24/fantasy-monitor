@@ -1,13 +1,13 @@
 # Conorrhea  — No fun league
-Week 17 · record 3-11 · updated 2027-01-02T10:56:19Z UTC
+Week 17 · record 3-11 · updated 2027-01-02T11:01:21Z UTC
 
 ## Lineup check
 Current lineup projects **77.8**, best possible **99.5**.
 
 - ⚠️ DJ Moore (WR, BUF) is Out
 - ⚠️ Mike Evans (WR, SF) is Out
-- 🔁 Start Keenan Allen (WR, SF) (11.7) over DJ Moore (WR, BUF) (0.0)
-- 🔁 Start Rico Dowdle (RB, PIT) (10.1) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Keenan Allen (WR, SF) (11.7) over Mike Evans (WR, SF) (0.0)
+- 🔁 Start Rico Dowdle (RB, PIT) (10.1) over DJ Moore (WR, BUF) (0.0)
 
 ## Waiver targets
 FAAB left: **$78** (league starting budget $100)
@@ -16,17 +16,17 @@ Gain = extra projected starting points over weeks 17–17 after the swap.
 
 | Add | Pos | Team | Drop | Gain | This wk | Adds 24h |
 |---|---|---|---|---|---|---|
-| Jameis Winston | QB | NYG | Corey Kiner | +2.4 | +2.4 | 13,725 |
-| Konata Mumpfield | WR | LAR | Corey Kiner | +1.8 | +1.8 | 74,547 |
+| Jameis Winston | QB | NYG | Corey Kiner | +2.4 | +2.4 | 13,752 |
+| Konata Mumpfield | WR | LAR | Corey Kiner | +1.8 | +1.8 | 74,700 |
 | Jayden Daniels | QB | WAS | Corey Kiner | +1.4 | +1.4 | 0 |
-| Antonio Williams | WR | WAS | Corey Kiner | +1.4 | +1.4 | 14,097 |
+| Antonio Williams | WR | WAS | Corey Kiner | +1.4 | +1.4 | 14,115 |
 | Denzel Boston | WR | CLE | Corey Kiner | +1.4 | +1.4 | 0 |
 | Jakobi Meyers | WR | JAX | Corey Kiner | +1.3 | +1.3 | 13,224 |
-| Caleb Douglas | WR | MIA | Corey Kiner | +0.8 | +0.8 | 24,576 |
+| Caleb Douglas | WR | MIA | Corey Kiner | +0.8 | +0.8 | 24,616 |
 | Sam Darnold | QB | SEA | Corey Kiner | +0.8 | +0.8 | 0 |
-| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.7 | +0.7 | 16,252 |
+| Tyrone Tracy Jr. | RB | NYG | Corey Kiner | +0.7 | +0.7 | 16,272 |
 | Tre Tucker | WR | LV | Corey Kiner | +0.6 | +0.6 | 0 |
-| Ryan Flournoy | WR | DAL | Corey Kiner | +0.2 | +0.2 | 228,496 |
+| Ryan Flournoy | WR | DAL | Corey Kiner | +0.2 | +0.2 | 228,680 |
 
 **DEF stream this week:** add BUF D/ST for LAR D/ST (+1.4 pts this week)
 
